@@ -11,6 +11,7 @@ from pathlib import Path
 
 from agora.catalog import SOURCES
 from agora.ingest import LEGACY_VERSION, MAX_DOWNLOAD_BYTES, PIPELINE_VERSION, make_chunks
+from agora.media import Media
 
 
 def cached_sources(data_dir: Path, metadata: dict, *, skip=None) -> dict[str, bytes]:
@@ -38,6 +39,7 @@ def ingest(
     if not inputs or inputs.keys() - SOURCES.keys():
         raise ValueError("Expected one or more catalogued sources")
     chunks = []
+    attribution = {}
     sources = []
     people = {}
     for slug in sorted(inputs):
@@ -45,14 +47,24 @@ def ingest(
         content = inputs[slug]
         if len(content) > MAX_DOWNLOAD_BYTES:
             raise ValueError("Source exceeds the 2 MB download limit")
-        paragraphs = source.extract(content)
+        media = source.extract if isinstance(source.extract, Media) else None
+        if media:
+            segments = media.segments(content)
+            paragraphs = [body for _, body in segments]
+            speaker = None if source.kind == "x-excerpt" else source.personality
+            for number, (start, _) in enumerate(segments, 1):
+                attribution[slug, number] = (speaker, start)
+        else:
+            paragraphs = source.extract(content)
         windows = make_chunks(paragraphs, max_words, overlap, encoder=encoder)
         if not windows:
             raise ValueError(f"No passages for {slug}")
         chunks.extend((slug, c) for c in windows)
         people[source.person_id] = source.personality
         digest = sha256(content).hexdigest()
-        ext = "html" if source.kind == "article" else "txt"
+        ext = "txt" if source.kind == "book" else "html"
+        if media:
+            ext = {"tsv": "tsv", "no": "md"}.get(media.format, "html")
         sources.append(
             dict(
                 slug=slug,
@@ -64,6 +76,7 @@ def ingest(
                 translator=source.translator,
                 published=source.published,
                 url=source.url,
+                original_url=media.original if media else None,
                 sha256=digest,
                 raw_file=f"raw/{slug}-{digest}.{ext}",
                 paragraph_count=len(paragraphs),
@@ -94,11 +107,13 @@ def ingest(
                     slug TEXT PRIMARY KEY, person_id TEXT NOT NULL REFERENCES personalities(id),
                     kind TEXT NOT NULL, title TEXT NOT NULL, author TEXT NOT NULL,
                     translator TEXT, published TEXT, url TEXT NOT NULL, sha256 TEXT NOT NULL,
-                    raw_file TEXT NOT NULL, paragraph_count INTEGER, chunk_count INTEGER);
+                    raw_file TEXT NOT NULL, paragraph_count INTEGER, chunk_count INTEGER,
+                    original_url TEXT);
                 CREATE TABLE chunks(
                     id INTEGER PRIMARY KEY, source_id TEXT NOT NULL REFERENCES sources(slug),
                     paragraph INTEGER NOT NULL, word_start INTEGER NOT NULL,
-                    word_end INTEGER NOT NULL, text TEXT NOT NULL, speaker TEXT);
+                    word_end INTEGER NOT NULL, text TEXT NOT NULL, speaker TEXT,
+                    start_seconds INTEGER);
                 CREATE INDEX by_source ON chunks(source_id);
             """)
             db.executemany(
@@ -109,13 +124,23 @@ def ingest(
             db.executemany(
                 """INSERT INTO sources VALUES
                 (:slug,:person_id,:kind,:title,:author,:translator,:published,:url,:sha256,
-                 :raw_file,:paragraph_count,:chunk_count)""",
+                 :raw_file,:paragraph_count,:chunk_count,:original_url)""",
                 sources,
             )
             db.executemany(
-                """INSERT INTO chunks(source_id,paragraph,word_start,word_end,text)
-                VALUES (?,?,?,?,?)""",
-                [(slug, c.paragraph, c.word_start, c.word_end, c.text) for slug, c in chunks],
+                """INSERT INTO chunks(source_id,paragraph,word_start,word_end,text,
+                    speaker,start_seconds) VALUES (?,?,?,?,?,?,?)""",
+                [
+                    (
+                        slug,
+                        c.paragraph,
+                        c.word_start,
+                        c.word_end,
+                        c.text,
+                        *attribution.get((slug, c.paragraph), (None, None)),
+                    )
+                    for slug, c in chunks
+                ],
             )
             if encoder:
                 db.execute("""CREATE TABLE vectors(
@@ -140,7 +165,7 @@ def describe(metadata, sources):
 
 
 def read_index(
-    data_dir: Path, *, dense=False, person=None, source_id=None
+    data_dir: Path, *, dense=False, person=None, source_id=None, kind=None
 ) -> tuple[dict, list[dict]]:
     path = (data_dir / "agora.db").resolve()
     if not path.is_file():
@@ -166,9 +191,10 @@ def read_index(
             for s in sources
             if (person is None or s["person_id"] == person)
             and (source_id is None or s["slug"] == source_id)
+            and (kind is None or s["kind"] == kind)
         }
         if not selected:
-            raise ValueError(f"No indexed sources for {source_id or person}")
+            raise ValueError(f"No indexed sources for {source_id or person or kind}")
         join = ""
         if dense:
             from agora.dense import key_for
@@ -178,18 +204,16 @@ def read_index(
             join = "LEFT JOIN vectors ON chunks.id=vectors.chunk_id"
         sql = f"SELECT {select} FROM chunks {join}"
         args = []
-        if version == PIPELINE_VERSION and person:
-            sql += " WHERE source_id IN (SELECT slug FROM sources WHERE person_id=?)"
-            args = [person]
-        if version == PIPELINE_VERSION and source_id:
-            sql += (" AND" if person else " WHERE") + " source_id=?"
-            args.append(source_id)
+        if version == PIPELINE_VERSION and len(selected) < len(sources):
+            args = list(selected)
+            sql += " WHERE source_id IN (" + ",".join("?" for _ in args) + ")"
         rows = []
         for r in db.execute(sql + " ORDER BY chunks.id", args):
             s = selected[r["source_id"]]
             rows.append(
                 {
                     **dict(r),
+                    "original_url": s.get("original_url"),
                     **{
                         k: s[k]
                         for k in (
@@ -206,7 +230,7 @@ def read_index(
                 }
             )
     scoped = list(selected.values())
-    if person or source_id:
+    if person or source_id or kind:
         meta["chunk_count"] = len(rows)
         meta["paragraph_count"] = sum(s["paragraph_count"] for s in scoped)
     return describe(meta, scoped), rows

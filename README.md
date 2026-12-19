@@ -2,7 +2,7 @@
 
 Conversations across centuries, grounded in sources.
 
-**Milestone 5.2** covers six works by Plato and thirteen posts by Andrej Karpathy in one local SQLite
+**Milestone 5.3** covers 36 sources across Socrates and Andrej Karpathy in one local SQLite
 collection. Search with BM25, dense embeddings or hybrid retrieval. Each result
 identifies its source, author and position. The CLI retrieves evidence only.
 
@@ -34,6 +34,48 @@ current working directory. `.data/agora.db` contains metadata and chunks.
 `.data/raw/` retains the original download with its attribution and license. These
 generated files are ignored by Git. Reingestion replaces the index; it does not
 append duplicate chunks. See the two-source setup below to add Karpathy.
+
+## Milestone 5.3 · Lectures, podcasts, interviews, talks and X excerpts
+
+The full index includes the earlier 19 written sources plus 17 new entries.
+Run these from the repository root to build or expand the collection.
+
+```bash
+uv sync --locked --extra dense
+.venv/bin/agora ingest --all
+.venv/bin/agora embed
+.venv/bin/python -m agora.audit
+.venv/bin/agora search "coding agents" --kind podcast --method hybrid
+.venv/bin/agora search "gradients" --kind lecture --method dense
+.venv/bin/agora search "vibe coding" --kind x-excerpt --json
+```
+
+Combine `--kind`, `--source` and `--person` to narrow candidates before scoring.
+The index contains text from reviewed editions. It does not download audio or video.
+The CLI reports the indexed edition and original link separately. In JSON,
+`url` is the indexed copy and `original_url` leads to the recording or post.
+
+- Eight [Zero to Hero lectures](https://github.com/karpathy/nn-zero-to-hero)
+  use [Whisper transcripts](https://github.com/ckaraneen/whisperzh). Neighboring
+  cues are grouped into approximately 125-word blocks. Attribution assumes one lecturer.
+- The [Dwarkesh Podcast](https://www.dwarkesh.com/p/andrej-karpathy),
+  [No Priors](https://www.youtube.com/watch?v=kwSVtQ7dziU) and
+  [Stephanie Zhan interview](https://www.youtube.com/watch?v=96jN2OCOfLs)
+  use labeled turns. We retain the guest’s responses and exclude host turns.
+  The No Priors edition is a [community transcript](https://gist.github.com/idvorkin-ai-tools/0de1c2615dfb58182ac149cdbec53977).
+  The Zhan interview and [YC talk](https://www.youtube.com/watch?v=LCEmiRjPEtQ)
+  use The Singju Post. Their dates reflect transcript publication.
+- Five X excerpts use attributed quotations on [Simon Willison’s blog](https://simonwillison.net/2025/Feb/6/andrej-karpathy/).
+  Each citation must match the expected Karpathy status ID. Dates are UTC dates
+  derived from the post IDs. These excerpts may be edited or incomplete. No timeline
+  crawl, reply collection, or automatic thread reconstruction occurs.
+
+The [media parsers](src/agora/media.py) verify a digest of extracted text and
+timings before indexing. The audit checks stored attribution and word ranges.
+A digest detects changes to an edition. It cannot establish transcript accuracy.
+Where available, `start_seconds` points to a cue group or the beginning of a
+speaker turn. Null means unavailable. Confirm important wording against the original.
+The older guides and benchmark reports describe earlier snapshots.
 
 ## Milestone 5.2 · Expand both collections
 

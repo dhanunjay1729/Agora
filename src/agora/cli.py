@@ -44,6 +44,7 @@ def main(argv: list[str] | None = None) -> int:
     embed = commands.add_parser("embed", help="Build local passage embeddings")
     embed.add_argument("--model", choices=MODELS, default="e5", help="Embedding model (default e5)")
     find.add_argument("--person", choices=find_persons)
+    find.add_argument("--kind", choices=sorted({s.kind for s in SOURCES.values()}))
     find.add_argument("--source", choices=SOURCES, help="Rank only this work")
     find.add_argument("--method", choices=["bm25", "dense", "hybrid"], default="bm25")
     find.add_argument(
@@ -104,6 +105,7 @@ def main(argv: list[str] | None = None) -> int:
             dense=dense,
             person=getattr(args, "person", None),
             source_id=getattr(args, "source", None),
+            kind=getattr(args, "kind", None),
         )
         if args.command == "embed":
             from agora.dense import Encoder
@@ -151,7 +153,20 @@ def main(argv: list[str] | None = None) -> int:
                 print("Translated by", result["translator"])
             if result["published"]:
                 print("Published", result["published"])
-            print(result["url"])
+            if result.get("original_url"):
+                print("Format", result["kind"])
+                if result.get("speaker"):
+                    print("Attributed speaker", result["speaker"])
+                start = result.get("start_seconds")
+                original = result["original_url"]
+                if start is not None:
+                    print("Block or turn starts at", start, "seconds")
+                    if original.startswith("https://www.youtube.com/watch?v="):
+                        original += f"&t={start}s"
+                print("Original", original)
+                print("Indexed edition", result["url"])
+            else:
+                print(result["url"])
             if hybrid:
                 ranks = result["ranks"]
                 print(f"BM25 rank {ranks.get('bm25', '—')} | Dense rank {ranks.get('dense', '—')}")

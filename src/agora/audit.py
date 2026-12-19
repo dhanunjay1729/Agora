@@ -4,6 +4,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from agora.catalog import SOURCES
+from agora.media import Media
 from agora.storage import cached_sources, read_index
 
 
@@ -16,7 +17,13 @@ def audit(data_dir: Path) -> list[dict]:
     reports = []
     for source in metadata["sources"]:
         slug = source["slug"]
-        blocks = [p.split() for p in SOURCES[slug].extract(raw[slug])]
+        extract = SOURCES[slug].extract
+        if isinstance(extract, Media):
+            segments = extract.segments(raw[slug])
+            blocks = [text.split() for _, text in segments]
+            speaker = None if extract.format == "x" else source["personality"]
+        else:
+            blocks = [p.split() for p in extract(raw[slug])]
         if len(blocks) != source["paragraph_count"] or len(groups[slug]) != source["chunk_count"]:
             raise ValueError(f"Incorrect block or chunk count for {slug}")
         ends = [0] * len(blocks)
@@ -29,6 +36,12 @@ def audit(data_dir: Path) -> list[dict]:
                 or row["text"] != " ".join(blocks[i][start:end])
             ):
                 raise ValueError(f"Incorrect text or offsets in {slug} chunk {row['id']}")
+            if isinstance(extract, Media) and (
+                row["speaker"] != speaker
+                or row["start_seconds"] != segments[i][0]
+                or row["original_url"] != extract.original
+            ):
+                raise ValueError(f"Incorrect attribution in {slug} chunk {row['id']}")
             ends[i] = end
         if ends != [len(block) for block in blocks]:
             raise ValueError(f"Incomplete coverage in {slug}")

@@ -7,6 +7,7 @@ from hashlib import sha256
 from html.parser import HTMLParser
 
 from agora.ingest import APOLOGY, Edition, extract_paragraphs
+from agora.media import Media
 
 RECIPE_TITLE = "A Recipe for Training Neural Networks"
 RECIPE_URL = "https://karpathy.github.io/2019/04/25/recipe/"
@@ -285,3 +286,206 @@ SOURCES.update(
         ),
     }
 )
+
+
+# Transcript URLs identify the indexed edition. Original links point to the recording or post.
+MEDIA = {
+    "podcast-dwarkesh": (
+        "podcast",
+        "Dwarkesh Podcast — AGI is still a decade away",
+        "2025-10-17",
+        "https://www.dwarkesh.com/p/andrej-karpathy",
+        Media(
+            "dw",
+            "https://www.youtube.com/watch?v=lXUZvyajciY",
+            "dab2caa5e8cc586b8dec31e48180be38f275b79382b4e502f7e288977ac2dcb8",
+        ),
+    ),
+    "interview-zhan": (
+        "interview",
+        "Stephanie Zhan — From vibe coding to agentic engineering",
+        "2026-08-29",
+        "https://singjupost.com/andrej-karpathy-from-vibe-coding-to-agentic-engineering-w-stephanie-zhan-transcript/",
+        Media(
+            "zhan",
+            "https://www.youtube.com/watch?v=96jN2OCOfLs",
+            "40f5fb0b60d81d14f60749a53ba6a924de10c497ca9e45cd700ecaa120edb585",
+        ),
+    ),
+    "podcast-no-priors": (
+        "podcast",
+        "No Priors — Code agents, autoresearch and the loopy era",
+        "2026-03-20",
+        "https://gist.githubusercontent.com/idvorkin-ai-tools/0de1c2615dfb58182ac149cdbec53977/raw/4f41815ec1e5ef98abd8d2ab7043c7d070ba041d/karpathy-no-priors-transcript.md",
+        Media(
+            "no",
+            "https://www.youtube.com/watch?v=kwSVtQ7dziU",
+            "7f157a63bf94b99c57cd58e738dc425626ff093e788e344edee61547100ab993",
+        ),
+    ),
+    "talk-yc": (
+        "talk",
+        "Y Combinator — Software Is Changing (Again)",
+        "2025-06-20",
+        "https://singjupost.com/andrej-karpathy-software-is-changing-again/",
+        Media(
+            "yc",
+            "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
+            "3ad03afbb16536429f59c4e97d4599047840621a0ec6d1d2532d0999ade9e8ac",
+        ),
+    ),
+    "x-copilot": (
+        "x-excerpt",
+        "GitHub Copilot",
+        "2024-04-10",
+        "https://simonwillison.net/2024/Apr/11/andrej-karpathy/",
+        Media(
+            "x",
+            "https://x.com/karpathy/status/1778190718487634160",
+            "b98c7398f1c7bc46e41f0dca23899aad8c243457deb0c7a20d13536f3fd117d5",
+        ),
+    ),
+    "x-reward-model": (
+        "x-excerpt",
+        "Reward models",
+        "2024-08-07",
+        "https://simonwillison.net/2024/Aug/8/andrej-karpathy/",
+        Media(
+            "x",
+            "https://x.com/karpathy/status/1821277264996352246",
+            "ccb24b0be15ca6776b5275216e240ec0f78835c5c8de8a3fd9bcf7b45ea17e50",
+        ),
+    ),
+    "x-programs": (
+        "x-excerpt",
+        "Verifiable tasks",
+        "2025-11-16",
+        "https://simonwillison.net/2025/Nov/16/andrej-karpathy/",
+        Media(
+            "x",
+            "https://x.com/karpathy/status/1990116666194456651",
+            "640bf6e53eb08f8827f77688c2e7dcc9ba5477b71a48699ba12d84341df3e362",
+        ),
+    ),
+    "x-vibe-coding": (
+        "x-excerpt",
+        "Vibe coding",
+        "2025-02-02",
+        "https://simonwillison.net/2025/Feb/6/andrej-karpathy/",
+        Media(
+            "x",
+            "https://x.com/karpathy/status/1886192184808149383",
+            "f6fe394c710a1709298837e8c7969d868034ccdf2784cb7976e2603dbd1e4bed",
+        ),
+    ),
+    "x-programming": (
+        "x-excerpt",
+        "Changes in programming",
+        "2026-02-25",
+        "https://simonwillison.net/2026/Feb/26/andrej-karpathy/",
+        Media(
+            "x",
+            "https://x.com/karpathy/status/2026731645169185220",
+            "381ca3d5ec5969821756a2908b8127e52f099eaa3c09ded3d5ff4c983f9803fc",
+        ),
+    ),
+    "micrograd": (
+        "lecture",
+        "Building micrograd",
+        None,
+        "https://raw.githubusercontent.com/ckaraneen/whisperzh/91fe2297eb196a256a646a6989c5f5e62d0d09ac/micrograd/micrograd.tsv",
+        Media(
+            "tsv",
+            "https://www.youtube.com/watch?v=VMj-3S1tku0",
+            "bf2dac7d2467ff1e8c07f618641a7a07a99153bcbda89d34319d4f09d9b22b62",
+        ),
+    ),
+    "minbpe": (
+        "lecture",
+        "Building the GPT tokenizer",
+        None,
+        "https://raw.githubusercontent.com/ckaraneen/whisperzh/91fe2297eb196a256a646a6989c5f5e62d0d09ac/minbpe/minbpe.tsv",
+        Media(
+            "tsv",
+            "https://www.youtube.com/watch?v=zduSFxRajkE",
+            "467b9a731d764b6d1d23594cbeba5bf30463fa6a0f372e6d3c4eabe59997d9c0",
+        ),
+    ),
+    "nanogpt": (
+        "lecture",
+        "Building GPT from scratch",
+        None,
+        "https://raw.githubusercontent.com/ckaraneen/whisperzh/91fe2297eb196a256a646a6989c5f5e62d0d09ac/nanoGPT/nanoGPT.tsv",
+        Media(
+            "tsv",
+            "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+            "4ac38f96ab294793ef6b70e11d505dd6c0a55ea0af631a67e9ff84ec34d8ad47",
+        ),
+    ),
+    "makemore1": (
+        "lecture",
+        "Makemore 1 — Bigram language models",
+        None,
+        "https://raw.githubusercontent.com/ckaraneen/whisperzh/91fe2297eb196a256a646a6989c5f5e62d0d09ac/makemore1/makemore1.tsv",
+        Media(
+            "tsv",
+            "https://www.youtube.com/watch?v=PaCmpygFfXo",
+            "62b2389248bc36dc8dfde76d7d057a84786718ea8f8f1f66b4c5130dc01e9184",
+        ),
+    ),
+    "makemore2": (
+        "lecture",
+        "Makemore 2 — Multilayer perceptrons",
+        None,
+        "https://raw.githubusercontent.com/ckaraneen/whisperzh/91fe2297eb196a256a646a6989c5f5e62d0d09ac/makemore2/makemore2.tsv",
+        Media(
+            "tsv",
+            "https://www.youtube.com/watch?v=TCH_1BHY58I",
+            "6e0ef57aa49fe0989a365b794289c171c66f20e93ede67e223319deeeba6b5db",
+        ),
+    ),
+    "makemore3": (
+        "lecture",
+        "Makemore 3 — Activations, gradients and BatchNorm",
+        None,
+        "https://raw.githubusercontent.com/ckaraneen/whisperzh/91fe2297eb196a256a646a6989c5f5e62d0d09ac/makemore3/makemore3.tsv",
+        Media(
+            "tsv",
+            "https://www.youtube.com/watch?v=P6sfmUTpUmc",
+            "5c1b068bdc4989f1d1cecae1fb4d971a22f410feed796e64dc34b85fe4b55a3c",
+        ),
+    ),
+    "makemore4": (
+        "lecture",
+        "Makemore 4 — Backpropagation",
+        None,
+        "https://raw.githubusercontent.com/ckaraneen/whisperzh/91fe2297eb196a256a646a6989c5f5e62d0d09ac/makemore4/makemore4.tsv",
+        Media(
+            "tsv",
+            "https://www.youtube.com/watch?v=q8SA3rM6ckI",
+            "74153165f947548273c735c7d204c22206bb56d5ff5199d5d81058b626596dcf",
+        ),
+    ),
+    "makemore5": (
+        "lecture",
+        "Makemore 5 — WaveNet",
+        None,
+        "https://raw.githubusercontent.com/ckaraneen/whisperzh/91fe2297eb196a256a646a6989c5f5e62d0d09ac/makemore5/makemore5.tsv",
+        Media(
+            "tsv",
+            "https://www.youtube.com/watch?v=t3YJ5hKiMQ0",
+            "5c10a5513d39484b9a8c786f09e44a21c1b0e929c37b0b78657a0a5e5c0a4b33",
+        ),
+    ),
+}
+for slug, (kind, title, published, url, extractor) in MEDIA.items():
+    SOURCES[slug] = Source(
+        "karpathy",
+        "Andrej Karpathy",
+        kind,
+        title,
+        "Andrej Karpathy",
+        url,
+        extractor,
+        published=published,
+    )
