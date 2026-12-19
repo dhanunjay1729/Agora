@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agora · How context changes search</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f3ea;color:#192941;margin:0;font:17px/1.55 system-ui}
+main{max-width:940px;margin:auto;padding:22px 15px 60px}header,section{padding:clamp(18px,4vw,40px);border-radius:22px;background:white;margin:16px 0}header{color:white;background:#192941}header small{color:#91eacb}small{letter-spacing:.06em;font-size:13px;font-weight:700}h1,h2{font:normal clamp(36px,6vw,59px)/1.06 Georgia,serif;margin:18px 0}h2{font-size:34px}
+p{max-width:68ch}aside,.turn,.node{border-radius:12px;padding:14px}aside{background:#fff0c8;color:#583a08;margin-top:18px}
+.turn{background:#ede8ff;color:#492d92;margin:10px 0;width:90%}.guest{background:#d8f6eb;color:#155742;margin-left:auto}
+nav,.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.node{background:#ebf0fb;font-weight:600;font-size:15px}button{cursor:pointer;background:white;font:inherit;color:inherit;padding:8px 13px;border:1px solid #bcc8d8;border-radius:23px;font-size:15px}
+button[aria-pressed=true]{background:#1c3350;color:white}a{color:#493699;text-underline-offset:3px}label{font-weight:650}
+.row{border-top:1px solid #dddfe8;padding:15px 0}.row b{display:block}.row span{display:block;font-size:15px}
+.bar{background:#eceff6;height:10px;border-radius:5px;margin:7px 0}.bar div{background:#168269;height:100%;border-radius:5px}
+#q{font:26px Georgia,serif}code{overflow-wrap:anywhere}
+@media(max-width:520px){main{padding:5px 10px}section,header{padding:17px}h2{font-size:29px}}
+</style>
+<style>
+select,input{width:100%;font:inherit;accent-color:#167d66}
+select{border:1px solid #bcc8d8;border-radius:10px;padding:10px;color:inherit;background:white}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.metrics>div{padding:15px;border-radius:14px;background:#eef2fa}
+.metrics>div:nth-child(2){background:#ede8ff;color:#492d92}
+.metrics>div:last-child{background:#d8f6eb;color:#155742}
+.metrics strong{display:block;font:38px Georgia,serif;margin:10px 0}
+.track{background:#ffffff90;height:9px;border-radius:8px}
+.track i{display:block;height:100%;border-radius:8px;background:currentColor}
+#question{font:26px/1.25 Georgia,serif}
+#weights{display:flex;justify-content:space-between;gap:10px}
+#weights b:last-child{color:#6244b0}a{overflow-wrap:anywhere}
+details{margin:14px 0}summary{cursor:pointer;font-weight:700}
+@media(max-width:580px){.metrics{grid-template-columns:1fr}.metrics strong{display:inline-block;margin:0 10px;font-size:27px}.metrics>div{padding:10px}.track{margin:5px 0}}
+</style>
+<main>
+<header><small>AGORA &nbsp; / &nbsp; 05.4 &nbsp; / &nbsp; CONVERSATION SEARCH</small>
+<h1>What does “I could” mean?</h1>
+<p>On No Priors, Sarah Guo asks whether Andrej Karpathy could work from home. His reply starts with “I could.” Without the previous turn, those words give a search engine very little to work with.</p>
+<p>For the remote-work question below, the target answer went from rank 9 to rank 1 when we gave context a 30% weight.</p>
+</header>
+<section><small>01 &nbsp; / &nbsp; FOLLOW THE REFERENCE</small><h2>Store the question once</h2>
+<p>Paraphrased from <a href="https://www.youtube.com/watch?v=kwSVtQ7dziU">No Priors</a></p>
+<div class="turn"><b>Context · Sarah Guo · turn 113</b><br>Could you do your job from home?</div>
+<div class="turn guest"><b>Evidence · Andrej Karpathy · turn 114</b><br>Most of it, yes. The relationship side would be harder.</div>
+<div class="flow"><span class="node">Answer window</span> → <span class="node">Turn 114</span> → <span class="node">Parent 113</span></div>
+<p>Imagine a much longer reply. Every window points to the same answer turn. That turn points to its parent. SQLite stores the parent text once in this index. The ID tells us where to look. It carries no meaning for the embedding model.</p>
+<details><summary>What happens to a 2,000-word answer?</summary>
+<p>Start with up to 180 words, overlap by 30, and shorten windows as needed for the encoder. Store only the answer turn ID and word range alongside the vectors. At search time the highest scoring window represents that turn, so one long answer gets one slot.</p>
+<p>Combined encoding repeats the context in each model input. When space is tight Agora keeps the answer window and the tail of the context. Separate scoring computes one parent similarity and reuses it for every sibling window.</p></details>
+</section>
+<section><small>02 &nbsp; / &nbsp; REPLAY THE EXPERIMENT</small>
+<h2>How much should context count?</h2>
+<label for="case">Select a question</label><select id="case"></select>
+<p id="question"></p><p id="target"></p>
+<div id="weights"><b id="a"></b><b id="c"></b></div>
+<input aria-label="Context percentage" id="weight" type="range" min="0" max="100" step="10" value="30">
+<button id="reset">Reset to 30%</button> <button id="loss">Show a regression</button>
+<div aria-live="polite"><h3>Rank of the labeled answer</h3><div id="rank" class="metrics"></div>
+<p id="change"></p>
+<h3>Top-three hits across 28 questions</h3><div id="total" class="metrics"></div></div>
+<aside>Each slider position replays measured E5 ranks. Only separate scoring uses the slider. At 100% every linked window sharing a parent receives the same score. Unlinked answers keep their own score.</aside>
+<details open><summary>Where do the three scores come from?</summary>
+<p><b>Answer only</b> compares the query with each answer window. That works when the answer itself contains the key terms.</p>
+<p><b>Combined</b> encodes the parent and window together. The model can interpret one in light of the other, but the parent is processed repeatedly.</p>
+<p><b>Separate</b> encodes the parent and answer independently. The query vector is compared with both. For linked answers, the current formula is</p>
+<div class="node" id="formula"></div>
+<p>Changing a weight requires arithmetic alone. When two windows share the same parent, adding its score cannot change their relative order below 100% context. It can change their position relative to other turns.</p>
+</details></section>
+<section><small>03 &nbsp; / &nbsp; WHAT THE SCORES MISS</small><h2>Retrieval is only the first check</h2>
+<p>Suppose the question contains every important keyword, but the reply is simply “I don’t know.” Even an excellent match to the question does not supply an answer. Agora skips a small set of standalone uncertainty phrases. Other unhelpful answers can still rank highly.</p>
+<p>There are 2,414 turns in the seven sources, 1,193 eligible answer turns and 1,403 answer windows. Four dialogues label Socrates explicitly. The other sources are the Dwarkesh and No Priors podcasts and the Stephanie Zhan interview. Narrated speech stays outside this index.</p>
+<p>Mean reciprocal rank averages 1 divided by the target rank. A first-place hit earns 1 point, a second-place hit earns ½. The 28 AI-authored questions each have one provisional target. Other valid answers may exist. The one-hit advantage at 30% is weak evidence. A fresh set of questions is needed before tuning.</p>
+<aside>Try <code>agora search "Can you work remotely?" --conversation --context-weight 0.3</code> in the project. Switch to <code>--strategy combined</code> in place of the two conversation options to compare.</aside>
+</section></main>
+<script>
+const report={"encoder":"intfloat/e5-small-v2@ffb93f3bd4047442299a41ebb6fa998a38507c52:unit-f32-v1:'query: ':'passage: '","turns":1193,"windows":1403,"weight":0.3,"scores":{"answer":{"mrr":0.35266,"hits3":11},"combined":{"mrr":0.49815,"hits3":15},"separate":{"mrr":0.50137,"hits3":16}},"cases":[{"turn_id":"crito:5","question":"Why is Socrates surprised that Crito got into prison so early?","ranks":{"answer":76,"combined":65,"separate":188},"slider":[76,95,128,188,296,400,491,589,696,850,905]},{"turn_id":"crito:23","question":"Who appeared in the vision Socrates describes to Crito?","ranks":{"answer":5,"combined":6,"separate":1},"slider":[5,2,1,1,1,1,1,1,1,1,2]},{"turn_id":"crito:27","question":"Why should Crito disregard what the crowd thinks about his efforts to help Socrates escape?","ranks":{"answer":3,"combined":5,"separate":2},"slider":[3,3,3,2,1,1,1,2,2,5,7]},{"turn_id":"crito:77","question":"Is retaliation for an injury just?","ranks":{"answer":21,"combined":89,"separate":48},"slider":[21,25,31,48,82,149,264,452,646,798,903]},{"turn_id":"euthyphro:6","question":"Does Socrates confirm to Euthyphro that somebody else is prosecuting him?","ranks":{"answer":244,"combined":15,"separate":79},"slider":[244,166,116,79,50,31,18,12,9,8,7]},{"turn_id":"euthyphro:50","question":"Why are examples of pious conduct insufficient as a definition?","ranks":{"answer":1,"combined":1,"separate":1},"slider":[1,1,1,1,1,1,1,1,4,8,25]},{"turn_id":"euthyphro:134","question":"Is divine love the reason something is holy or a consequence of holiness?","ranks":{"answer":5,"combined":13,"separate":5},"slider":[5,5,6,5,5,11,26,61,164,339,496]},{"turn_id":"euthyphro:204","question":"How does Socrates distinguish prayer from sacrifice?","ranks":{"answer":1,"combined":3,"separate":2},"slider":[1,1,2,2,10,35,118,230,321,416,709]},{"turn_id":"gorgias:51","question":"What style of response does Socrates want after Gorgias boasts of his brevity?","ranks":{"answer":39,"combined":8,"separate":25},"slider":[39,36,32,25,20,19,24,28,47,59,91]},{"turn_id":"gorgias:133","question":"Is believing a claim the same as learning it?","ranks":{"answer":1,"combined":1,"separate":1},"slider":[1,1,1,1,1,1,2,12,46,134,298]},{"turn_id":"gorgias:239","question":"Does Socrates classify cooking as an art?","ranks":{"answer":252,"combined":1,"separate":23},"slider":[252,130,55,23,9,4,3,2,1,1,1]},{"turn_id":"gorgias:245","question":"How does Socrates relate cookery and rhetoric when Polus asks whether they are identical?","ranks":{"answer":206,"combined":6,"separate":21},"slider":[206,112,57,21,9,2,1,1,1,1,1]},{"turn_id":"meno:6","question":"Had Socrates actually met Gorgias in Athens?","ranks":{"answer":642,"combined":1,"separate":131},"slider":[642,395,219,131,70,28,9,5,4,4,4]},{"turn_id":"meno:14","question":"What does the bee analogy ask Meno to identify?","ranks":{"answer":14,"combined":3,"separate":3},"slider":[14,7,5,3,2,2,1,1,1,2,2]},{"turn_id":"meno:42","question":"Does Socrates want a single definition covering every virtue?","ranks":{"answer":934,"combined":21,"separate":339},"slider":[934,792,570,339,183,98,45,27,17,10,6]},{"turn_id":"meno:197","question":"Why is asking Socrates to teach recollection paradoxical?","ranks":{"answer":3,"combined":1,"separate":1},"slider":[3,2,1,1,1,1,1,1,1,1,1]},{"turn_id":"interview-zhan:6","question":"How does Karpathy distinguish the different generations of software development?","ranks":{"answer":1,"combined":5,"separate":1},"slider":[1,1,1,1,1,3,4,6,8,14,25]},{"turn_id":"interview-zhan:18","question":"How is agentic engineering different from vibe coding?","ranks":{"answer":1,"combined":1,"separate":1},"slider":[1,1,1,1,1,1,1,1,1,1,1]},{"turn_id":"interview-zhan:22","question":"What human ability becomes more valuable as AI handles more work?","ranks":{"answer":47,"combined":1,"separate":2},"slider":[47,22,5,2,1,1,1,1,1,1,1]},{"turn_id":"interview-zhan:26","question":"Why does Karpathy compare AI systems to ghosts and animals?","ranks":{"answer":62,"combined":2,"separate":9},"slider":[62,43,24,9,4,2,2,2,3,3,3]},{"turn_id":"podcast-dwarkesh:6","question":"How does Karpathy explain his intuition about a decade rather than one or fifty years?","ranks":{"answer":10,"combined":284,"separate":5},"slider":[10,6,4,5,8,7,11,15,31,48,82]},{"turn_id":"podcast-dwarkesh:154","question":"What might a shared culture among language models look like?","ranks":{"answer":27,"combined":2,"separate":2},"slider":[27,9,3,2,2,1,1,1,1,1,1]},{"turn_id":"podcast-dwarkesh:170","question":"Why does Karpathy think self-driving is still unfinished at scale?","ranks":{"answer":1,"combined":1,"separate":1},"slider":[1,1,1,1,1,4,4,5,7,11,30]},{"turn_id":"podcast-dwarkesh:210","question":"Did Karpathy enjoy being in school?","ranks":{"answer":64,"combined":552,"separate":75},"slider":[64,62,65,75,93,117,156,206,279,420,484]},{"turn_id":"podcast-no-priors:20","question":"What personal project did Karpathy build with Claw outside programming?","ranks":{"answer":1,"combined":1,"separate":1},"slider":[1,1,1,1,1,1,1,1,1,1,1]},{"turn_id":"podcast-no-priors:38","question":"What motivated the autoresearch project?","ranks":{"answer":3,"combined":1,"separate":1},"slider":[3,3,2,1,1,1,1,1,1,1,1]},{"turn_id":"podcast-no-priors:66","question":"Which joke about scientists do language models repeatedly tell?","ranks":{"answer":1,"combined":1,"separate":1},"slider":[1,1,1,1,1,1,1,1,1,2,3]},{"turn_id":"podcast-no-priors:114","question":"Which parts of Karpathy's job are difficult to do remotely?","ranks":{"answer":9,"combined":5,"separate":1},"slider":[9,4,2,1,1,1,2,2,4,5,6]}]},el=id=>document.getElementById(id),cases=report.cases;
+const labels=['Answer only','Combined','Separate'];
+cases.forEach((c,i)=>el('case').add(new Option((i+1)+'. '+c.question,i)));
+function draw(){
+const i=+el('case').value,p=+el('weight').value,j=p/10,c=cases[i];
+const ranks=t=>[t.ranks.answer,t.ranks.combined,t.slider[j]];
+el('question').textContent=c.question;
+el('target').textContent='Target turn · '+c.turn_id;
+el('a').textContent=(100-p)+'% answer';el('c').textContent=p+'% context';
+el('formula').textContent=(1-p/100).toFixed(1)+' × answer similarity + '+(p/100).toFixed(1)+' × parent similarity';
+const [a,b,s]=ranks(c);
+el('rank').innerHTML=ranks(c).map((v,k)=>'<div><b>'+labels[k]+'</b><strong>#'+v+'</strong>'+(v<=3?'Top-three hit':'Outside top three')+'</div>').join('');
+el('change').textContent=s===a?'Separate scoring ties the answer-only rank.':'Separate scoring moves the target '+(s<a?'up ':'down ')+Math.abs(a-s)+' places compared with answer-only scoring.';
+el('total').innerHTML=labels.map((l,k)=>{const values=cases.map(x=>ranks(x)[k]),n=values.filter(v=>v<=3).length,mrr=values.reduce((sum,r)=>sum+1/r,0)/values.length;
+return '<div><b>'+l+'</b><strong>'+n+'/28</strong><div class="track"><i style="width:'+100*n/28+'%"></i></div>MRR '+mrr.toFixed(3)+'</div>'}).join('');
+}
+el('weight').oninput=draw;el('case').onchange=draw;
+el('reset').onclick=()=>{el('weight').value=30;draw()};
+el('loss').onclick=()=>{el('case').value=0;el('reset').click()};
+el('case').value=27;draw()
+</script></html>

@@ -37,6 +37,9 @@ append duplicate chunks. See the two-source setup below to add Karpathy.
 
 ## Milestone 5.4 · Search conversations with the previous speaker’s context
 
+Open the [interactive conversation guide](docs/conversation.html) to change the
+context weight and replay the measured rankings.
+
 The ordinary search still defaults to BM25. Build the conversation tables after
 the main index. A replacement from ingest or embed clears the derived tables.
 Only the conversation build requires E5 here. It can also follow a plain ingest.
