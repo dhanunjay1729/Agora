@@ -37,6 +37,9 @@ append duplicate chunks. See the two-source setup below to add Karpathy.
 
 ## Milestone 5.3 · Lectures, podcasts, interviews, talks and X excerpts
 
+Open the [interactive media guide](docs/media.html) locally to compare five searches,
+inspect the 17 new sources and try filtering out host turns.
+
 The full index includes the earlier 19 written sources plus 17 new entries.
 Run these from the repository root to build or expand the collection.
 
