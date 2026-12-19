@@ -1,0 +1,638 @@
+{
+  "encoder": "intfloat/e5-small-v2@ffb93f3bd4047442299a41ebb6fa998a38507c52:unit-f32-v1:'query: ':'passage: '",
+  "turns": 1193,
+  "windows": 1403,
+  "weight": 0.3,
+  "scores": {
+    "answer": {
+      "mrr": 0.35266,
+      "hits3": 11
+    },
+    "combined": {
+      "mrr": 0.49815,
+      "hits3": 15
+    },
+    "separate": {
+      "mrr": 0.50137,
+      "hits3": 16
+    }
+  },
+  "cases": [
+    {
+      "turn_id": "crito:5",
+      "question": "Why is Socrates surprised that Crito got into prison so early?",
+      "ranks": {
+        "answer": 76,
+        "combined": 65,
+        "separate": 188
+      },
+      "slider": [
+        76,
+        95,
+        128,
+        188,
+        296,
+        400,
+        491,
+        589,
+        696,
+        850,
+        905
+      ]
+    },
+    {
+      "turn_id": "crito:23",
+      "question": "Who appeared in the vision Socrates describes to Crito?",
+      "ranks": {
+        "answer": 5,
+        "combined": 6,
+        "separate": 1
+      },
+      "slider": [
+        5,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "turn_id": "crito:27",
+      "question": "Why should Crito disregard what the crowd thinks about his efforts to help Socrates escape?",
+      "ranks": {
+        "answer": 3,
+        "combined": 5,
+        "separate": 2
+      },
+      "slider": [
+        3,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "turn_id": "crito:77",
+      "question": "Is retaliation for an injury just?",
+      "ranks": {
+        "answer": 21,
+        "combined": 89,
+        "separate": 48
+      },
+      "slider": [
+        21,
+        25,
+        31,
+        48,
+        82,
+        149,
+        264,
+        452,
+        646,
+        798,
+        903
+      ]
+    },
+    {
+      "turn_id": "euthyphro:6",
+      "question": "Does Socrates confirm to Euthyphro that somebody else is prosecuting him?",
+      "ranks": {
+        "answer": 244,
+        "combined": 15,
+        "separate": 79
+      },
+      "slider": [
+        244,
+        166,
+        116,
+        79,
+        50,
+        31,
+        18,
+        12,
+        9,
+        8,
+        7
+      ]
+    },
+    {
+      "turn_id": "euthyphro:50",
+      "question": "Why are examples of pious conduct insufficient as a definition?",
+      "ranks": {
+        "answer": 1,
+        "combined": 1,
+        "separate": 1
+      },
+      "slider": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        8,
+        25
+      ]
+    },
+    {
+      "turn_id": "euthyphro:134",
+      "question": "Is divine love the reason something is holy or a consequence of holiness?",
+      "ranks": {
+        "answer": 5,
+        "combined": 13,
+        "separate": 5
+      },
+      "slider": [
+        5,
+        5,
+        6,
+        5,
+        5,
+        11,
+        26,
+        61,
+        164,
+        339,
+        496
+      ]
+    },
+    {
+      "turn_id": "euthyphro:204",
+      "question": "How does Socrates distinguish prayer from sacrifice?",
+      "ranks": {
+        "answer": 1,
+        "combined": 3,
+        "separate": 2
+      },
+      "slider": [
+        1,
+        1,
+        2,
+        2,
+        10,
+        35,
+        118,
+        230,
+        321,
+        416,
+        709
+      ]
+    },
+    {
+      "turn_id": "gorgias:51",
+      "question": "What style of response does Socrates want after Gorgias boasts of his brevity?",
+      "ranks": {
+        "answer": 39,
+        "combined": 8,
+        "separate": 25
+      },
+      "slider": [
+        39,
+        36,
+        32,
+        25,
+        20,
+        19,
+        24,
+        28,
+        47,
+        59,
+        91
+      ]
+    },
+    {
+      "turn_id": "gorgias:133",
+      "question": "Is believing a claim the same as learning it?",
+      "ranks": {
+        "answer": 1,
+        "combined": 1,
+        "separate": 1
+      },
+      "slider": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        12,
+        46,
+        134,
+        298
+      ]
+    },
+    {
+      "turn_id": "gorgias:239",
+      "question": "Does Socrates classify cooking as an art?",
+      "ranks": {
+        "answer": 252,
+        "combined": 1,
+        "separate": 23
+      },
+      "slider": [
+        252,
+        130,
+        55,
+        23,
+        9,
+        4,
+        3,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "turn_id": "gorgias:245",
+      "question": "How does Socrates relate cookery and rhetoric when Polus asks whether they are identical?",
+      "ranks": {
+        "answer": 206,
+        "combined": 6,
+        "separate": 21
+      },
+      "slider": [
+        206,
+        112,
+        57,
+        21,
+        9,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "turn_id": "meno:6",
+      "question": "Had Socrates actually met Gorgias in Athens?",
+      "ranks": {
+        "answer": 642,
+        "combined": 1,
+        "separate": 131
+      },
+      "slider": [
+        642,
+        395,
+        219,
+        131,
+        70,
+        28,
+        9,
+        5,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "turn_id": "meno:14",
+      "question": "What does the bee analogy ask Meno to identify?",
+      "ranks": {
+        "answer": 14,
+        "combined": 3,
+        "separate": 3
+      },
+      "slider": [
+        14,
+        7,
+        5,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "turn_id": "meno:42",
+      "question": "Does Socrates want a single definition covering every virtue?",
+      "ranks": {
+        "answer": 934,
+        "combined": 21,
+        "separate": 339
+      },
+      "slider": [
+        934,
+        792,
+        570,
+        339,
+        183,
+        98,
+        45,
+        27,
+        17,
+        10,
+        6
+      ]
+    },
+    {
+      "turn_id": "meno:197",
+      "question": "Why is asking Socrates to teach recollection paradoxical?",
+      "ranks": {
+        "answer": 3,
+        "combined": 1,
+        "separate": 1
+      },
+      "slider": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "turn_id": "interview-zhan:6",
+      "question": "How does Karpathy distinguish the different generations of software development?",
+      "ranks": {
+        "answer": 1,
+        "combined": 5,
+        "separate": 1
+      },
+      "slider": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        6,
+        8,
+        14,
+        25
+      ]
+    },
+    {
+      "turn_id": "interview-zhan:18",
+      "question": "How is agentic engineering different from vibe coding?",
+      "ranks": {
+        "answer": 1,
+        "combined": 1,
+        "separate": 1
+      },
+      "slider": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "turn_id": "interview-zhan:22",
+      "question": "What human ability becomes more valuable as AI handles more work?",
+      "ranks": {
+        "answer": 47,
+        "combined": 1,
+        "separate": 2
+      },
+      "slider": [
+        47,
+        22,
+        5,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "turn_id": "interview-zhan:26",
+      "question": "Why does Karpathy compare AI systems to ghosts and animals?",
+      "ranks": {
+        "answer": 62,
+        "combined": 2,
+        "separate": 9
+      },
+      "slider": [
+        62,
+        43,
+        24,
+        9,
+        4,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "turn_id": "podcast-dwarkesh:6",
+      "question": "How does Karpathy explain his intuition about a decade rather than one or fifty years?",
+      "ranks": {
+        "answer": 10,
+        "combined": 284,
+        "separate": 5
+      },
+      "slider": [
+        10,
+        6,
+        4,
+        5,
+        8,
+        7,
+        11,
+        15,
+        31,
+        48,
+        82
+      ]
+    },
+    {
+      "turn_id": "podcast-dwarkesh:154",
+      "question": "What might a shared culture among language models look like?",
+      "ranks": {
+        "answer": 27,
+        "combined": 2,
+        "separate": 2
+      },
+      "slider": [
+        27,
+        9,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "turn_id": "podcast-dwarkesh:170",
+      "question": "Why does Karpathy think self-driving is still unfinished at scale?",
+      "ranks": {
+        "answer": 1,
+        "combined": 1,
+        "separate": 1
+      },
+      "slider": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        5,
+        7,
+        11,
+        30
+      ]
+    },
+    {
+      "turn_id": "podcast-dwarkesh:210",
+      "question": "Did Karpathy enjoy being in school?",
+      "ranks": {
+        "answer": 64,
+        "combined": 552,
+        "separate": 75
+      },
+      "slider": [
+        64,
+        62,
+        65,
+        75,
+        93,
+        117,
+        156,
+        206,
+        279,
+        420,
+        484
+      ]
+    },
+    {
+      "turn_id": "podcast-no-priors:20",
+      "question": "What personal project did Karpathy build with Claw outside programming?",
+      "ranks": {
+        "answer": 1,
+        "combined": 1,
+        "separate": 1
+      },
+      "slider": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "turn_id": "podcast-no-priors:38",
+      "question": "What motivated the autoresearch project?",
+      "ranks": {
+        "answer": 3,
+        "combined": 1,
+        "separate": 1
+      },
+      "slider": [
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "turn_id": "podcast-no-priors:66",
+      "question": "Which joke about scientists do language models repeatedly tell?",
+      "ranks": {
+        "answer": 1,
+        "combined": 1,
+        "separate": 1
+      },
+      "slider": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "turn_id": "podcast-no-priors:114",
+      "question": "Which parts of Karpathy's job are difficult to do remotely?",
+      "ranks": {
+        "answer": 9,
+        "combined": 5,
+        "separate": 1
+      },
+      "slider": [
+        9,
+        4,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

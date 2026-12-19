@@ -2,7 +2,7 @@
 
 Conversations across centuries, grounded in sources.
 
-**Milestone 5.3** covers 36 sources across Socrates and Andrej Karpathy in one local SQLite
+**Milestone 5.4** adds speaker-aware conversation search. The main index covers 36 sources across Socrates and Andrej Karpathy in one local SQLite
 collection. Search with BM25, dense embeddings or hybrid retrieval. Each result
 identifies its source, author and position. The CLI retrieves evidence only.
 
@@ -34,6 +34,59 @@ current working directory. `.data/agora.db` contains metadata and chunks.
 `.data/raw/` retains the original download with its attribution and license. These
 generated files are ignored by Git. Reingestion replaces the index; it does not
 append duplicate chunks. See the two-source setup below to add Karpathy.
+
+## Milestone 5.4 · Search conversations with the previous speaker’s context
+
+The ordinary search still defaults to BM25. Build the conversation tables after
+the main index. A replacement from ingest or embed clears the derived tables.
+Only the conversation build requires E5 here. It can also follow a plain ingest.
+
+```bash
+uv sync --locked --extra dense
+.venv/bin/agora ingest --all
+.venv/bin/agora conversations
+.venv/bin/agora search "Can you work remotely?" --conversation --kind podcast
+.venv/bin/agora search "Is cookery an art?" --strategy combined --source gorgias --json
+.venv/bin/agora search "What does virtue mean?" --strategy answer --person socrates
+.venv/bin/python -m agora.evaluate_conversations
+```
+
+The separate tables cover Dwarkesh, No Priors, the Stephanie Zhan interview,
+Crito, Euthyphro, Gorgias and Meno. The four dialogues explicitly label Socrates.
+The index keeps the printed attribution and excludes narrated Phaedo and the
+unlabeled Apology. Each turn has a source-local ordinal, speaker, text, optional
+timestamp and a link to the immediately preceding turn if the speaker changed.
+This is adjacency, not a claim that the preceding statement was a question.
+Each answer window stores its turn ID and word offsets. A continuation paragraph
+belongs to the same turn. Standalone uncertainty phrases such as “I don’t know”
+remain in the transcript but are excluded as search candidates. This narrow
+rule cannot determine whether every other response is factual or useful.
+
+Conversation search uses dense ranking. Each turn competes with its best-scoring
+window. Context is returned separately from the evidence text. Three strategies
+use the same answer windows and the same E5 query vector.
+
+- `--strategy answer` ranks the answer window alone.
+- `--strategy combined` encodes context and answer together per window. When the
+  input is too long, keep the end of the prior turn and preserve the full window.
+  Fall back to the answer alone if even one context word cannot fit.
+- `--conversation` is shorthand for `--strategy separate`. Store one context vector
+  per referenced parent and combine cosine scores at query time. The default
+  is 70% answer and 30% context. Adjust with `--context-weight 0.2` for example.
+  Answers without a parent retain their full answer score.
+
+The build validates the source digests, deduplicates identical encoder inputs
+and publishes all three tables in a transaction. The comparison stores both
+answer and combined vectors for experimentation. Search currently loads the
+filtered conversation matrices into memory. The full-text index is independent.
+
+The [28 provisional questions](evaluation/conversation.tsv) have one AI-selected
+target turn each. On 1,193 candidate turns, answer-only, combined and separate
+scoring respectively found 11, 15 and 16 targets in the top three. MRR was
+0.353, 0.498 and 0.501. These are development diagnostics with no held-out set.
+The [report](evaluation/conversation.json) includes each target rank and a
+weight sweep in increments of 0.1 for the interactive guide. Recheck with
+independent questions and more complete judgments before tuning the weight.
 
 ## Milestone 5.3 · Lectures, podcasts, interviews, talks and X excerpts
 
