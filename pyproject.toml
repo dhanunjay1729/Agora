@@ -1,0 +1,26 @@
+[project]
+name = "agora"
+version = "0.1.0"
+description = "Source-grounded personality conversations, starting with evidence retrieval."
+requires-python = ">=3.11,<3.15"
+dependencies = ["rank-bm25>=0.2.2,<0.3"]
+
+[project.scripts]
+agora = "agora.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.9,<1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
