@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agora · The expanded library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1e9;color:#192941;font:17px/1.55 system-ui}main{max-width:1000px;margin:auto;padding:24px 16px 70px}
+header,section{margin:18px 0;border-radius:22px;background:white;padding:clamp(18px,4vw,42px)}
+header{background:#172b43;color:#fff}small{font-size:13px;letter-spacing:.08em;font-weight:750}header small{color:#9deed3}
+h1,h2{font:normal clamp(32px,5vw,54px)/1.06 Georgia,serif;margin:18px 0}h2{font-size:34px}
+p{max-width:70ch}select,button{font:inherit;border:1px solid #c3cbdd;border-radius:10px;padding:10px;background:white;color:inherit;max-width:100%;cursor:pointer}select{width:100%;margin-top:8px}button{font-size:15px;border-radius:24px;padding:8px 14px}
+button[aria-pressed=true]{background:#192941;color:white}nav{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+.grid>div,.flow span{padding:14px;background:#f0f3fb;border-radius:14px}
+.grid strong{font:normal 26px Georgia,serif;display:block;margin-bottom:8px}
+.socrates{background:#ebe6ff!important;color:#4a329b}.karpathy{background:#d7f6e9!important;color:#115747}
+.grid a{font-size:15px;color:inherit;display:block;font-weight:640;margin-bottom:6px}
+.grid span{font-size:13px}.grid label{font-weight:700}
+aside{background:#fff1cd;padding:17px;border-radius:14px;color:#533a0c;margin:15px 0}
+.flow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:15px;font-weight:bold}
+.row{display:grid;grid-template-columns:1.3fr 1fr 76px;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid #e5eaf0}
+.row a{color:#24374b;font-weight:620;font-size:15px}.row small{display:block;font-size:11px;letter-spacing:.04em;color:#55637a;overflow-wrap:anywhere}
+.row b{text-align:right;font-variant-numeric:tabular-nums}
+.bar{background:#f0f2f7;border-radius:8px}.bar div{border-radius:8px;height:12px;background:#7755cf}.bar .green{background:#139477}
+code{overflow-wrap:anywhere}summary{cursor:pointer;font-weight:bold}
+@media(max-width:640px){main{padding:4px 10px}.grid{grid-template-columns:1fr}.grid>div{padding:10px 14px}.row{grid-template-columns:1fr 68px;gap:6px}.bar{grid-row:2;grid-column:1/3}.grid strong{font-size:22px}h2{font-size:28px}}
+</style>
+<main>
+<header><small>AGORA &nbsp; / &nbsp; 05.2 &nbsp; / &nbsp; CORPUS EXPANSION</small>
+<h1>One question, six dialogues.</h1>
+<p>Ask whether virtue can be taught. When the only book in the library was <i>Apology</i>, search could never return <i>Meno</i>, where that question opens the dialogue. Adding the right book changes what the system can find.</p>
+<p id="growth"></p></header>
+<section><small>01 &nbsp; / &nbsp; TRY A REAL QUESTION</small>
+<h2>Which work rises to the top?</h2>
+<label for="query">Replay a search across the complete collection</label>
+<select id="query"></select>
+<div class="grid" id="ranks" aria-live="polite"></div>
+<aside id="insight"></aside>
+<details><summary>How to read the results</summary>
+<p>Each column shows the three highest-ranked chunks from a recorded search. BM25 rewards matching words. E5 compares the meaning of the question and passage using vectors. Hybrid combines the two rankings using reciprocal rank fusion.</p>
+<p>One work may earn several places. Select a title to open the original source. Block numbers refer to the cleaned index. The eight questions are demonstrations, so agreement between methods does not establish accuracy.</p></details>
+</section>
+<section><small>02 &nbsp; / &nbsp; EXPLORE THE CATALOGUE</small>
+<h2>How much material did we add?</h2>
+<nav aria-label="Personality" id="people"><button data-key="all" aria-pressed="true">All sources</button><button data-key="socrates" aria-pressed="false">Socrates</button><button data-key="karpathy" aria-pressed="false">Karpathy</button></nav>
+<nav aria-label="Measure" id="metric"><button data-key="words" aria-pressed="true">Words</button><button data-key="chunks" aria-pressed="false">Chunks</button></nav>
+<p id="totals" aria-live="polite"></p><div id="list"></div>
+<p>Bars show size relative to the largest work in this view. Word counts use whitespace-separated text before overlap, including code. Chunks are the actual units ranked by search. Short posts with many headings can generate many small chunks.</p></section>
+<section><small>03 &nbsp; / &nbsp; FROM SOURCE TO RESULT</small>
+<h2>Why keep short exchanges together?</h2>
+<p>Imagine finding a passage that says only “Yes.” You need the previous question to understand it. The five new dialogues group nearby turns into blocks, keeping character labels when printed.</p>
+<div class="flow"><span class="socrates">Plato · dialogue turns</span> → <span>Group short turns</span> → <span>Split long blocks</span></div><br>
+<div class="flow"><span class="karpathy">Karpathy · HTML</span> → <span>Remove page furniture</span> → <span>Keep prose and code</span></div>
+<p>Both paths lead to the same SQLite index. Each chunk points back to a source, block and word range. E5 assigns it 384 numbers for semantic search. Overlap repeats some words at boundaries to preserve context.</p>
+<aside>Plato wrote all six works. They contain narration and multiple voices. Selecting Socrates narrows the collection to those works. It cannot establish that Socrates spoke every line.</aside>
+<details><summary>Reproduce locally</summary><p>Run <code>agora catalog</code> to see the slugs. Run <code>agora ingest --all</code> and <code>agora embed</code> to build the collection. Try <code>agora search "Can virtue be taught?" --source meno --method hybrid</code>.</p></details>
+</section></main>
+<script>
+const data={"items":[{"slug":"apology","name":"Apology","person":"socrates","url":"https://www.gutenberg.org/cache/epub/1656/pg1656.txt","date":null,"words":11383,"chunks":120},{"slug":"crito","name":"Crito","person":"socrates","url":"https://www.gutenberg.org/cache/epub/1657/pg1657.txt","date":null,"words":5347,"chunks":49},{"slug":"euthyphro","name":"Euthyphro","person":"socrates","url":"https://www.gutenberg.org/cache/epub/1642/pg1642.txt","date":null,"words":6752,"chunks":66},{"slug":"feature-learning-escapades","name":"Feature Learning Escapades","person":"karpathy","url":"https://karpathy.github.io/2014/07/03/feature-learning-escapades/","date":"2014-07-03","words":2569,"chunks":44},{"slug":"gorgias","name":"Gorgias","person":"socrates","url":"https://www.gutenberg.org/cache/epub/1672/pg1672.txt","date":null,"words":35772,"chunks":330},{"slug":"imagenet","name":"What I learned from competing against a ConvNet on ImageNet","person":"karpathy","url":"https://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/","date":"2014-09-02","words":3043,"chunks":53},{"slug":"lecun1989","name":"Deep Neural Nets: 33 years ago and 33 years from now","person":"karpathy","url":"https://karpathy.github.io/2022/03/14/lecun1989/","date":"2022-03-14","words":2576,"chunks":46},{"slug":"manually-classifying-cifar10","name":"Lessons learned from manually classifying CIFAR-10","person":"karpathy","url":"https://karpathy.github.io/2011/04/27/manually-classifying-cifar10/","date":"2011-04-27","words":720,"chunks":16},{"slug":"meno","name":"Meno","person":"socrates","url":"https://www.gutenberg.org/cache/epub/1643/pg1643.txt","date":null,"words":12782,"chunks":119},{"slug":"microgpt","name":"microgpt","person":"karpathy","url":"https://karpathy.github.io/2026/02/12/microgpt/","date":"2026-02-12","words":5509,"chunks":127},{"slug":"phaedo","name":"Phaedo","person":"socrates","url":"https://www.gutenberg.org/cache/epub/1658/pg1658.txt","date":null,"words":27292,"chunks":247},{"slug":"phd","name":"A Survival Guide to a PhD","person":"karpathy","url":"https://karpathy.github.io/2016/09/07/phd/","date":"2016-09-07","words":8293,"chunks":90},{"slug":"quantifying-hacker-news","name":"Quantifying Hacker News with 50 days of data","person":"karpathy","url":"https://karpathy.github.io/2013/11/27/quantifying-hacker-news/","date":"2013-11-27","words":402,"chunks":11},{"slug":"quantifying-productivity","name":"Quantifying Productivity","person":"karpathy","url":"https://karpathy.github.io/2014/08/03/quantifying-productivity/","date":"2014-08-03","words":1720,"chunks":41},{"slug":"recipe","name":"A Recipe for Training Neural Networks","person":"karpathy","url":"https://karpathy.github.io/2019/04/25/recipe/","date":"2019-04-25","words":3822,"chunks":68},{"slug":"rl","name":"Deep Reinforcement Learning: Pong from Pixels","person":"karpathy","url":"https://karpathy.github.io/2016/05/31/rl/","date":"2016-05-31","words":6942,"chunks":74},{"slug":"rnn-effectiveness","name":"The Unreasonable Effectiveness of Recurrent Neural Networks","person":"karpathy","url":"https://karpathy.github.io/2015/05/21/rnn-effectiveness/","date":"2015-05-21","words":7799,"chunks":145},{"slug":"selfie","name":"What a Deep Neural Network thinks about your #selfie","person":"karpathy","url":"https://karpathy.github.io/2015/10/25/selfie/","date":"2015-10-25","words":4050,"chunks":71},{"slug":"state-of-computer-vision","name":"The state of Computer Vision and AI: we are really, really far away.","person":"karpathy","url":"https://karpathy.github.io/2012/10/22/state-of-computer-vision/","date":"2012-10-22","words":1119,"chunks":18}],"examples":[["Why should I refuse to escape from prison?",{"BM25":[["phaedo",197,1212],["apology",67,103],["crito",9,129]],"E5":[["meno",38,764],["apology",67,103],["gorgias",251,590]],"Hybrid":[["apology",67,103],["meno",38,764],["phaedo",197,1212]]}],["Can virtue be taught?",{"BM25":[["meno",91,822],["meno",63,792],["meno",72,801]],"E5":[["meno",63,792],["meno",64,793],["meno",72,801]],"Hybrid":[["meno",63,792],["meno",72,801],["meno",91,822]]}],["What is piety?",{"BM25":[["euthyphro",14,184],["euthyphro",46,218],["euthyphro",59,231]],"E5":[["euthyphro",54,226],["euthyphro",31,202],["euthyphro",39,211]],"Hybrid":[["euthyphro",54,226],["euthyphro",31,202],["euthyphro",14,184]]}],["What happens to the soul after death?",{"BM25":[["phaedo",107,1095],["phaedo",71,1052],["phaedo",72,1053]],"E5":[["phaedo",47,1028],["phaedo",107,1095],["phaedo",33,1011]],"Hybrid":[["phaedo",107,1095],["phaedo",72,1053],["phaedo",24,999]]}],["How do I train a language model from scratch?",{"BM25":[["rnn-effectiveness",21,1523],["rl",48,1495],["lecun1989",43,708]],"E5":[["rnn-effectiveness",95,1608],["rnn-effectiveness",75,1587],["rnn-effectiveness",46,1549]],"Hybrid":[["rnn-effectiveness",95,1608],["rnn-effectiveness",3,1504],["rnn-effectiveness",21,1523]]}],["How does policy gradient learning work in Pong?",{"BM25":[["rl",19,1451],["rl",34,1479],["rl",8,1437]],"E5":[["rl",19,1451],["rl",32,1477],["rl",48,1495]],"Hybrid":[["rl",19,1451],["rl",32,1477],["rl",21,1454]]}],["How should I choose a PhD advisor?",{"BM25":[["phd",19,1238],["phd",15,1233],["phd",3,1220]],"E5":[["phd",25,1246],["phd",4,1221],["phd",41,1264]],"Hybrid":[["phd",19,1238],["phd",25,1246],["phd",4,1221]]}],["Why fear death?",{"BM25":[["apology",56,74],["phaedo",37,1016],["euthyphro",45,217]],"E5":[["phaedo",107,1096],["phaedo",37,1016],["gorgias",251,590]],"Hybrid":[["phaedo",37,1016],["phaedo",107,1096],["euthyphro",45,217]]}]]};
+const el=id=>document.getElementById(id),fmt=x=>x.toLocaleString('en-US'),sum=(a,k)=>a.reduce((v,x)=>v+x[k],0);
+const catalog=Object.fromEntries(data.items.map(x=>[x.slug,x]));
+el('growth').textContent='2 → 19 sources  ·  188 → '+fmt(sum(data.items,'chunks'))+' indexed passages';
+for(const [i,[q]] of data.examples.entries())el('query').add(new Option(q,i));
+el('query').value=1;
+function replay(){
+const [q,r]=data.examples[el('query').value];
+el('ranks').innerHTML=Object.entries(r).map(([method,hits])=>'<div><strong>'+method+'</strong>'+hits.map(([slug,b,id],i)=>{
+const x=catalog[slug];return '<a class="'+x.person+'" href="'+x.url+'">'+(i+1)+'. '+x.name+'</a><span>Block '+b+' · Chunk '+id+'</span>'}).join('')+'</div>').join('');
+const n=new Set(Object.values(r).map(a=>a[0][0])).size;
+el('insight').textContent=n===1?'All three methods ranked the same work first. Compare the block numbers to see whether they chose the same passage.':'The three top results come from '+n+' different works. Check the sources before treating any result as evidence.';
+}
+function draw(){
+const key=id=>el(id).querySelector('[aria-pressed=true]').dataset.key;
+const p=key('people'),k=key('metric'),a=data.items.filter(x=>p==='all'||p===x.person).sort((x,y)=>y[k]-x[k]);
+el('totals').textContent=a.length+' works · '+fmt(sum(a,'words'))+' words · '+fmt(sum(a,'chunks'))+' chunks';
+el('list').innerHTML=a.map(x=>'<div class="row"><div><a href="'+x.url+'">'+x.name+'</a><small>'+(x.date?'Karpathy · '+x.date:'Plato · Jowett translation')+' · '+x.slug+'</small></div><div class="bar"><div class="'+(x.date?'green':'')+'" style="width:'+100*x[k]/a[0][k]+'%"></div></div><b>'+fmt(x[k])+'</b></div>').join('');
+}
+for(const nav of document.querySelectorAll('nav'))for(const b of nav.children)b.onclick=()=>{for(const other of nav.children)other.setAttribute('aria-pressed',String(other===b));draw()};
+el('query').onchange=replay;replay();draw();
+</script></html>

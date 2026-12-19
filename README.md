@@ -37,6 +37,9 @@ append duplicate chunks. See the two-source setup below to add Karpathy.
 
 ## Milestone 5.2 · Expand both collections
 
+Open the [interactive catalogue](docs/catalog.html) locally to explore 147,892 words,
+1,735 E5 passages and eight recorded questions across all three search methods.
+
 The [catalogue](src/agora/catalog.py) includes Plato’s *Apology*, *Crito*,
 *Euthyphro*, *Meno*, *Phaedo* and *Gorgias* in Benjamin Jowett’s translation.
 These works include other speakers and narration. The Karpathy collection covers
@@ -85,6 +88,9 @@ uv sync --locked --extra dense
 .venv/bin/agora search "How should I debug a neural network?" --person karpathy --method hybrid
 .venv/bin/agora search "Why fear death?" --person socrates --method dense --json
 ```
+
+Open the [interactive catalogue](docs/catalog.html) locally to explore 147,892 words,
+1,735 E5 passages and eight recorded questions across all three search methods.
 
 The [catalogue](src/agora/catalog.py) maps each slug to a reviewed URL and extractor.
 The default source is `apology`. The `recipe` source is Andrej Karpathy’s
