@@ -93,8 +93,8 @@ def make_chunks(
         while start < len(words):
             end = min(start + max_words, len(words))
             if encoder:
-                # Shorten only windows that would otherwise be silently truncated.
-                while end > start and encoder.count(" ".join(words[start:end])) > encoder.limit:
+                # Respect the shared window budget and the model input limit.
+                while end > start and not encoder.fits(" ".join(words[start:end])):
                     end -= 1
                 if end == start:
                     raise ValueError("A single word exceeds the model token budget")

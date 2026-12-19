@@ -1,0 +1,1650 @@
+{
+  "chunks_sha256": "3ffa2f8378735662eed6c61ad1b1b7ff268e3bc0db5a875e7dd2012042471e85",
+  "labels_sha256": "5573be8419ca50dd61ad5f86a1190e8c480d336fb612015ae88a57b2b26546d4",
+  "models": {
+    "minilm": {
+      "version": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41:mean-unit-f32-v1",
+      "scores": {
+        "mrr": 0.44842,
+        "hit3": 0.45,
+        "recall5": 0.525,
+        "ndcg10": 0.48357
+      },
+      "cases": [
+        {
+          "question": "Why should the jury tolerate unfamiliar courtroom language from an elderly newcomer?",
+          "top10": [
+            3,
+            2,
+            94,
+            31,
+            55,
+            28,
+            34,
+            90,
+            112,
+            107
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What makes it difficult to cross-examine anonymous opponents?",
+          "top10": [
+            5,
+            31,
+            25,
+            24,
+            94,
+            3,
+            90,
+            82,
+            4,
+            26
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What does the defendant say about earning a living by teaching?",
+          "top10": [
+            11,
+            55,
+            82,
+            89,
+            24,
+            78,
+            9,
+            28,
+            23,
+            27
+          ],
+          "first": 7,
+          "mrr": 0.14285714285714285,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.3333333333333333
+        },
+        {
+          "question": "What sort of wisdom does he think a human can possess?",
+          "top10": [
+            16,
+            22,
+            24,
+            13,
+            15,
+            17,
+            23,
+            105,
+            12,
+            19
+          ],
+          "first": 4,
+          "mrr": 0.25,
+          "hit3": 0,
+          "recall5": 0.5,
+          "ndcg10": 0.448643819352159
+        },
+        {
+          "question": "Why continue investigating people even when the inquiries make enemies?",
+          "top10": [
+            24,
+            28,
+            22,
+            112,
+            75,
+            54,
+            26,
+            113,
+            90,
+            43
+          ],
+          "first": 38,
+          "mrr": 0.02631578947368421,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "How does the questioning about Meletus\u2019s concern for youth begin?",
+          "top10": [
+            56,
+            35,
+            29,
+            8,
+            64,
+            47,
+            7,
+            27,
+            60,
+            97
+          ],
+          "first": 3,
+          "mrr": 0.3333333333333333,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.5
+        },
+        {
+          "question": "Which other groups besides judges enter the debate over who improves young people?",
+          "top10": [
+            29,
+            35,
+            34,
+            31,
+            90,
+            47,
+            24,
+            78,
+            39,
+            37
+          ],
+          "first": 9,
+          "mrr": 0.1111111111111111,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.14126697285982898
+        },
+        {
+          "question": "Would anybody willingly choose to be harmed by those around them?",
+          "top10": [
+            50,
+            75,
+            48,
+            71,
+            73,
+            84,
+            108,
+            79,
+            96,
+            94
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.9197207891481876
+        },
+        {
+          "question": "How strongly does the accuser deny that Socrates believes in any deity?",
+          "top10": [
+            12,
+            4,
+            64,
+            105,
+            27,
+            7,
+            94,
+            63,
+            98,
+            62
+          ],
+          "first": 8,
+          "mrr": 0.125,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.19342640361727081
+        },
+        {
+          "question": "How are spirits or demigods related to the gods?",
+          "top10": [
+            68,
+            70,
+            91,
+            63,
+            66,
+            58,
+            98,
+            92,
+            62,
+            60
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What does he blame for bringing down many good men before him?",
+          "top10": [
+            75,
+            118,
+            89,
+            88,
+            110,
+            20,
+            73,
+            100,
+            95,
+            47
+          ],
+          "first": 31,
+          "mrr": 0.03225806451612903,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Who suffers the greater harm when one person unjustly kills another?",
+          "top10": [
+            109,
+            50,
+            118,
+            79,
+            108,
+            110,
+            72,
+            48,
+            75,
+            71
+          ],
+          "first": 4,
+          "mrr": 0.25,
+          "hit3": 0,
+          "recall5": 1.0,
+          "ndcg10": 0.43067655807339306
+        },
+        {
+          "question": "Why might defending justice require staying out of public life?",
+          "top10": [
+            110,
+            55,
+            108,
+            111,
+            107,
+            50,
+            28,
+            94,
+            103,
+            112
+          ],
+          "first": 12,
+          "mrr": 0.08333333333333333,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "How many sons could he have brought before the jury?",
+          "top10": [
+            99,
+            28,
+            91,
+            92,
+            34,
+            97,
+            94,
+            112,
+            76,
+            4
+          ],
+          "first": 7,
+          "mrr": 0.14285714285714285,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.20438239758848611
+        },
+        {
+          "question": "What surprised him about the margin of the guilty verdict?",
+          "top10": [
+            99,
+            28,
+            97,
+            55,
+            112,
+            86,
+            107,
+            100,
+            34,
+            61
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why would a monetary penalty effectively keep him behind bars?",
+          "top10": [
+            106,
+            50,
+            103,
+            28,
+            55,
+            109,
+            101,
+            99,
+            86,
+            96
+          ],
+          "first": 3,
+          "mrr": 0.3333333333333333,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.5
+        },
+        {
+          "question": "Which runs faster in the race between death and wrongdoing?",
+          "top10": [
+            109,
+            118,
+            120,
+            107,
+            108,
+            48,
+            71,
+            115,
+            102,
+            6
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why will silencing one critic lead to even more critics?",
+          "top10": [
+            25,
+            31,
+            44,
+            39,
+            43,
+            5,
+            90,
+            1,
+            24,
+            26
+          ],
+          "first": 15,
+          "mrr": 0.06666666666666667,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "What investigation would he continue among the dead?",
+          "top10": [
+            28,
+            114,
+            4,
+            85,
+            113,
+            91,
+            118,
+            67,
+            73,
+            79
+          ],
+          "first": 14,
+          "mrr": 0.07142857142857142,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "How should the city respond if his sons value riches more than goodness?",
+          "top10": [
+            119,
+            101,
+            9,
+            23,
+            48,
+            29,
+            47,
+            96,
+            95,
+            82
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        }
+      ]
+    },
+    "multiqa": {
+      "version": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1@b207367332321f8e44f96e224ef15bc607f4dbf0:unit-f32-v1:'':''",
+      "scores": {
+        "mrr": 0.50517,
+        "hit3": 0.6,
+        "recall5": 0.54167,
+        "ndcg10": 0.51203
+      },
+      "cases": [
+        {
+          "question": "Why should the jury tolerate unfamiliar courtroom language from an elderly newcomer?",
+          "top10": [
+            3,
+            97,
+            55,
+            112,
+            34,
+            31,
+            2,
+            94,
+            25,
+            65
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.8175295903539445
+        },
+        {
+          "question": "What makes it difficult to cross-examine anonymous opponents?",
+          "top10": [
+            5,
+            3,
+            83,
+            24,
+            90,
+            22,
+            25,
+            82,
+            94,
+            112
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What does the defendant say about earning a living by teaching?",
+          "top10": [
+            9,
+            31,
+            89,
+            82,
+            11,
+            55,
+            78,
+            28,
+            24,
+            23
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What sort of wisdom does he think a human can possess?",
+          "top10": [
+            13,
+            77,
+            16,
+            19,
+            89,
+            23,
+            66,
+            105,
+            63,
+            88
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.6131471927654584
+        },
+        {
+          "question": "Why continue investigating people even when the inquiries make enemies?",
+          "top10": [
+            90,
+            24,
+            22,
+            5,
+            83,
+            28,
+            4,
+            54,
+            7,
+            76
+          ],
+          "first": 23,
+          "mrr": 0.043478260869565216,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "How does the questioning about Meletus\u2019s concern for youth begin?",
+          "top10": [
+            35,
+            29,
+            56,
+            8,
+            47,
+            64,
+            7,
+            60,
+            92,
+            27
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Which other groups besides judges enter the debate over who improves young people?",
+          "top10": [
+            35,
+            29,
+            34,
+            39,
+            31,
+            44,
+            42,
+            24,
+            97,
+            56
+          ],
+          "first": 4,
+          "mrr": 0.25,
+          "hit3": 0,
+          "recall5": 0.3333333333333333,
+          "ndcg10": 0.35853358850813305
+        },
+        {
+          "question": "Would anybody willingly choose to be harmed by those around them?",
+          "top10": [
+            96,
+            50,
+            110,
+            86,
+            76,
+            71,
+            75,
+            90,
+            94,
+            111
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.38685280723454163
+        },
+        {
+          "question": "How strongly does the accuser deny that Socrates believes in any deity?",
+          "top10": [
+            27,
+            62,
+            7,
+            12,
+            64,
+            4,
+            94,
+            98,
+            95,
+            63
+          ],
+          "first": 10,
+          "mrr": 0.1,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.17723928678404774
+        },
+        {
+          "question": "How are spirits or demigods related to the gods?",
+          "top10": [
+            68,
+            70,
+            63,
+            66,
+            91,
+            58,
+            98,
+            62,
+            92,
+            60
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What does he blame for bringing down many good men before him?",
+          "top10": [
+            89,
+            100,
+            24,
+            75,
+            95,
+            84,
+            20,
+            72,
+            110,
+            17
+          ],
+          "first": 52,
+          "mrr": 0.019230769230769232,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Who suffers the greater harm when one person unjustly kills another?",
+          "top10": [
+            109,
+            110,
+            118,
+            50,
+            72,
+            71,
+            87,
+            48,
+            86,
+            115
+          ],
+          "first": 16,
+          "mrr": 0.0625,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Why might defending justice require staying out of public life?",
+          "top10": [
+            76,
+            83,
+            97,
+            85,
+            111,
+            55,
+            99,
+            88,
+            84,
+            112
+          ],
+          "first": 9,
+          "mrr": 0.1111111111111111,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.3010299956639812
+        },
+        {
+          "question": "How many sons could he have brought before the jury?",
+          "top10": [
+            91,
+            28,
+            112,
+            97,
+            34,
+            76,
+            92,
+            94,
+            119,
+            99
+          ],
+          "first": 8,
+          "mrr": 0.125,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.19342640361727081
+        },
+        {
+          "question": "What surprised him about the margin of the guilty verdict?",
+          "top10": [
+            28,
+            99,
+            112,
+            76,
+            100,
+            97,
+            17,
+            16,
+            55,
+            106
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Why would a monetary penalty effectively keep him behind bars?",
+          "top10": [
+            106,
+            103,
+            109,
+            101,
+            50,
+            100,
+            76,
+            28,
+            55,
+            99
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Which runs faster in the race between death and wrongdoing?",
+          "top10": [
+            109,
+            115,
+            120,
+            72,
+            116,
+            47,
+            118,
+            74,
+            48,
+            102
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why will silencing one critic lead to even more critics?",
+          "top10": [
+            25,
+            31,
+            24,
+            99,
+            26,
+            90,
+            17,
+            20,
+            109,
+            39
+          ],
+          "first": 17,
+          "mrr": 0.058823529411764705,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "What investigation would he continue among the dead?",
+          "top10": [
+            28,
+            100,
+            116,
+            14,
+            91,
+            94,
+            34,
+            74,
+            73,
+            112
+          ],
+          "first": 3,
+          "mrr": 0.3333333333333333,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.5
+        },
+        {
+          "question": "How should the city respond if his sons value riches more than goodness?",
+          "top10": [
+            119,
+            101,
+            9,
+            77,
+            23,
+            96,
+            78,
+            75,
+            48,
+            10
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        }
+      ]
+    },
+    "e5": {
+      "version": "intfloat/e5-small-v2@ffb93f3bd4047442299a41ebb6fa998a38507c52:unit-f32-v1:'query: ':'passage: '",
+      "scores": {
+        "mrr": 0.67588,
+        "hit3": 0.7,
+        "recall5": 0.75,
+        "ndcg10": 0.66373
+      },
+      "cases": [
+        {
+          "question": "Why should the jury tolerate unfamiliar courtroom language from an elderly newcomer?",
+          "top10": [
+            3,
+            109,
+            2,
+            108,
+            68,
+            93,
+            94,
+            55,
+            31,
+            6
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.9197207891481876
+        },
+        {
+          "question": "What makes it difficult to cross-examine anonymous opponents?",
+          "top10": [
+            5,
+            83,
+            90,
+            8,
+            24,
+            33,
+            94,
+            99,
+            31,
+            93
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What does the defendant say about earning a living by teaching?",
+          "top10": [
+            9,
+            55,
+            27,
+            31,
+            58,
+            78,
+            82,
+            8,
+            54,
+            97
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What sort of wisdom does he think a human can possess?",
+          "top10": [
+            13,
+            22,
+            105,
+            75,
+            81,
+            60,
+            47,
+            54,
+            14,
+            16
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.6131471927654584
+        },
+        {
+          "question": "Why continue investigating people even when the inquiries make enemies?",
+          "top10": [
+            90,
+            116,
+            83,
+            117,
+            24,
+            52,
+            54,
+            8,
+            112,
+            43
+          ],
+          "first": 59,
+          "mrr": 0.01694915254237288,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "How does the questioning about Meletus\u2019s concern for youth begin?",
+          "top10": [
+            29,
+            35,
+            56,
+            62,
+            47,
+            83,
+            27,
+            48,
+            64,
+            8
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Which other groups besides judges enter the debate over who improves young people?",
+          "top10": [
+            35,
+            29,
+            31,
+            24,
+            62,
+            43,
+            47,
+            45,
+            52,
+            39
+          ],
+          "first": 6,
+          "mrr": 0.16666666666666666,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.30281242839865
+        },
+        {
+          "question": "Would anybody willingly choose to be harmed by those around them?",
+          "top10": [
+            50,
+            47,
+            104,
+            105,
+            93,
+            94,
+            8,
+            80,
+            88,
+            37
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.6131471927654584
+        },
+        {
+          "question": "How strongly does the accuser deny that Socrates believes in any deity?",
+          "top10": [
+            27,
+            64,
+            4,
+            7,
+            8,
+            105,
+            76,
+            12,
+            98,
+            1
+          ],
+          "first": 73,
+          "mrr": 0.0136986301369863,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "How are spirits or demigods related to the gods?",
+          "top10": [
+            70,
+            68,
+            66,
+            58,
+            48,
+            47,
+            98,
+            60,
+            37,
+            91
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "What does he blame for bringing down many good men before him?",
+          "top10": [
+            110,
+            24,
+            95,
+            12,
+            75,
+            27,
+            74,
+            4,
+            88,
+            47
+          ],
+          "first": 27,
+          "mrr": 0.037037037037037035,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Who suffers the greater harm when one person unjustly kills another?",
+          "top10": [
+            47,
+            48,
+            109,
+            79,
+            94,
+            54,
+            75,
+            50,
+            116,
+            110
+          ],
+          "first": 4,
+          "mrr": 0.25,
+          "hit3": 0,
+          "recall5": 1.0,
+          "ndcg10": 0.43067655807339306
+        },
+        {
+          "question": "Why might defending justice require staying out of public life?",
+          "top10": [
+            83,
+            6,
+            84,
+            88,
+            105,
+            112,
+            111,
+            54,
+            97,
+            108
+          ],
+          "first": 3,
+          "mrr": 0.3333333333333333,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.5
+        },
+        {
+          "question": "How many sons could he have brought before the jury?",
+          "top10": [
+            93,
+            99,
+            91,
+            94,
+            10,
+            97,
+            119,
+            27,
+            76,
+            71
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.8772153153380493
+        },
+        {
+          "question": "What surprised him about the margin of the guilty verdict?",
+          "top10": [
+            99,
+            97,
+            28,
+            102,
+            8,
+            108,
+            112,
+            113,
+            64,
+            93
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why would a monetary penalty effectively keep him behind bars?",
+          "top10": [
+            103,
+            76,
+            105,
+            106,
+            99,
+            102,
+            109,
+            50,
+            8,
+            101
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Which runs faster in the race between death and wrongdoing?",
+          "top10": [
+            109,
+            116,
+            113,
+            102,
+            72,
+            75,
+            117,
+            48,
+            115,
+            103
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why will silencing one critic lead to even more critics?",
+          "top10": [
+            24,
+            90,
+            7,
+            47,
+            110,
+            94,
+            8,
+            116,
+            102,
+            31
+          ],
+          "first": 5,
+          "mrr": 0.2,
+          "hit3": 0,
+          "recall5": 1.0,
+          "ndcg10": 0.38685280723454163
+        },
+        {
+          "question": "What investigation would he continue among the dead?",
+          "top10": [
+            116,
+            74,
+            115,
+            113,
+            14,
+            94,
+            90,
+            118,
+            110,
+            88
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How should the city respond if his sons value riches more than goodness?",
+          "top10": [
+            119,
+            101,
+            96,
+            77,
+            9,
+            76,
+            47,
+            116,
+            10,
+            24
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        }
+      ]
+    },
+    "bge": {
+      "version": "BAAI/bge-small-en-v1.5@5c38ec7c405ec4b44b94cc5a9bb96e735b38267a:unit-f32-v1:'Represent this sentence for searching relevant passages: ':''",
+      "scores": {
+        "mrr": 0.59318,
+        "hit3": 0.7,
+        "recall5": 0.66667,
+        "ndcg10": 0.59645
+      },
+      "cases": [
+        {
+          "question": "Why should the jury tolerate unfamiliar courtroom language from an elderly newcomer?",
+          "top10": [
+            3,
+            2,
+            108,
+            113,
+            112,
+            97,
+            90,
+            103,
+            102,
+            31
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What makes it difficult to cross-examine anonymous opponents?",
+          "top10": [
+            5,
+            90,
+            83,
+            26,
+            97,
+            113,
+            25,
+            99,
+            7,
+            12
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What does the defendant say about earning a living by teaching?",
+          "top10": [
+            9,
+            78,
+            6,
+            27,
+            28,
+            97,
+            81,
+            54,
+            83,
+            7
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What sort of wisdom does he think a human can possess?",
+          "top10": [
+            13,
+            22,
+            75,
+            15,
+            16,
+            105,
+            66,
+            19,
+            10,
+            94
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.6131471927654584
+        },
+        {
+          "question": "Why continue investigating people even when the inquiries make enemies?",
+          "top10": [
+            90,
+            54,
+            6,
+            83,
+            110,
+            4,
+            117,
+            97,
+            112,
+            113
+          ],
+          "first": 35,
+          "mrr": 0.02857142857142857,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "How does the questioning about Meletus\u2019s concern for youth begin?",
+          "top10": [
+            29,
+            35,
+            56,
+            62,
+            64,
+            7,
+            47,
+            90,
+            92,
+            27
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Which other groups besides judges enter the debate over who improves young people?",
+          "top10": [
+            31,
+            35,
+            29,
+            44,
+            39,
+            34,
+            24,
+            62,
+            43,
+            90
+          ],
+          "first": 5,
+          "mrr": 0.2,
+          "hit3": 0,
+          "recall5": 0.3333333333333333,
+          "ndcg10": 0.3228087653971817
+        },
+        {
+          "question": "Would anybody willingly choose to be harmed by those around them?",
+          "top10": [
+            50,
+            94,
+            79,
+            54,
+            110,
+            119,
+            98,
+            103,
+            47,
+            106
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.6131471927654584
+        },
+        {
+          "question": "How strongly does the accuser deny that Socrates believes in any deity?",
+          "top10": [
+            7,
+            27,
+            64,
+            105,
+            98,
+            4,
+            62,
+            8,
+            97,
+            12
+          ],
+          "first": 56,
+          "mrr": 0.017857142857142856,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "How are spirits or demigods related to the gods?",
+          "top10": [
+            70,
+            68,
+            58,
+            66,
+            98,
+            62,
+            92,
+            91,
+            60,
+            15
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "What does he blame for bringing down many good men before him?",
+          "top10": [
+            12,
+            110,
+            4,
+            16,
+            72,
+            77,
+            100,
+            20,
+            15,
+            54
+          ],
+          "first": 38,
+          "mrr": 0.02631578947368421,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Who suffers the greater harm when one person unjustly kills another?",
+          "top10": [
+            50,
+            109,
+            54,
+            110,
+            72,
+            79,
+            75,
+            108,
+            106,
+            94
+          ],
+          "first": 6,
+          "mrr": 0.16666666666666666,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.3562071871080222
+        },
+        {
+          "question": "Why might defending justice require staying out of public life?",
+          "top10": [
+            6,
+            84,
+            108,
+            97,
+            54,
+            103,
+            111,
+            98,
+            50,
+            82
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "How many sons could he have brought before the jury?",
+          "top10": [
+            119,
+            91,
+            28,
+            110,
+            10,
+            27,
+            100,
+            4,
+            71,
+            98
+          ],
+          "first": 11,
+          "mrr": 0.09090909090909091,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "What surprised him about the margin of the guilty verdict?",
+          "top10": [
+            99,
+            97,
+            16,
+            54,
+            113,
+            28,
+            102,
+            3,
+            85,
+            106
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why would a monetary penalty effectively keep him behind bars?",
+          "top10": [
+            106,
+            103,
+            109,
+            97,
+            110,
+            54,
+            99,
+            81,
+            28,
+            100
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Which runs faster in the race between death and wrongdoing?",
+          "top10": [
+            109,
+            72,
+            73,
+            110,
+            108,
+            102,
+            113,
+            118,
+            54,
+            4
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why will silencing one critic lead to even more critics?",
+          "top10": [
+            90,
+            25,
+            110,
+            39,
+            4,
+            31,
+            97,
+            102,
+            24,
+            17
+          ],
+          "first": 3,
+          "mrr": 0.3333333333333333,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.5
+        },
+        {
+          "question": "What investigation would he continue among the dead?",
+          "top10": [
+            14,
+            116,
+            114,
+            115,
+            28,
+            113,
+            109,
+            100,
+            110,
+            112
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "How should the city respond if his sons value riches more than goodness?",
+          "top10": [
+            119,
+            77,
+            101,
+            48,
+            78,
+            10,
+            97,
+            72,
+            9,
+            104
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        }
+      ]
+    }
+  }
+}

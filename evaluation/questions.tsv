@@ -1,0 +1,56 @@
+split	chunks	question
+dev	1,2	What contrast does the speaker draw between polished rhetoric and truth?
+dev	3	What is the difference between the duty of a judge and a speaker?
+dev	4,5	Why might childhood rumors have more influence than recent charges?
+dev	7	What did the old accusation say he explored beneath the ground?
+dev	8	How could people who previously heard him speak check the allegations about natural philosophy?
+dev	10	Why does Callias hear a comparison between raising sons and training livestock?
+dev	15	How could the claim of being the wisest man be disproved?
+dev	16	Why did questioning a prominent politician create hostility?
+dev	19	Can the authors of poems explain their own best lines?
+dev	21	How can expertise in one trade lead to misplaced confidence elsewhere?
+dev	22,23	What personal cost came with spending all his time examining people?
+dev	24	Why did wealthy young men start copying his questioning habits?
+dev	25	Whose interests did Anytus represent?
+dev	27	What religious wrongdoing appears in the formal charge of corrupting young people?
+dev	31,33	Why does Socrates press his accuser to identify a person who improves the young?
+dev	45	What is absurd about saying everyone in Athens is a good influence except one person?
+dev	47	How does training horses challenge the claim that almost everyone improves children?
+dev	52	What distinction about intent does Socrates ask Meletus to make?
+dev	54	Why would deliberately making your neighbors worse put you at risk?
+dev	58	Does teaching different gods amount to denying every god?
+dev	61	What physical substances were the sun and moon supposedly made of?
+dev	62	Which philosopher was being confused with the defendant over astronomy?
+dev	66	Can someone believe in human activities while denying humans exist?
+dev	70	How does the analogy of mules and their parents expose a contradiction?
+dev	72,73	Why would Achilles risk dying to avenge a friend?
+dev	76,77	What should we care about more than money and social standing?
+dev	78	Which comes first, wealth or virtue?
+dev	82	What evidence does he offer that he never demanded payment?
+dev	83	Does the inner voice tell him what to do or only warn him against actions?
+dev	85	Which public office did he hold and what was his tribe?
+dev	87	What did he do instead of helping fetch Leon from Salamis?
+dev	97	Why is begging a judge for mercy inconsistent with the judicial oath?
+dev	101	Why does he deserve meals at public expense in the Prytaneum?
+dev	106	Who offered to guarantee the larger fine?
+dev	114	How could a night without dreams make death seem desirable?
+test	2,3	Why should the jury tolerate unfamiliar courtroom language from an elderly newcomer?
+test	5	What makes it difficult to cross-examine anonymous opponents?
+test	9	What does the defendant say about earning a living by teaching?
+test	12,13	What sort of wisdom does he think a human can possess?
+test	18	Why continue investigating people even when the inquiries make enemies?
+test	29	How does the questioning about Meletus’s concern for youth begin?
+test	39,42,43	Which other groups besides judges enter the debate over who improves young people?
+test	48,50	Would anybody willingly choose to be harmed by those around them?
+test	59,63	How strongly does the accuser deny that Socrates believes in any deity?
+test	68	How are spirits or demigods related to the gods?
+test	71	What does he blame for bringing down many good men before him?
+test	79	Who suffers the greater harm when one person unjustly kills another?
+test	84	Why might defending justice require staying out of public life?
+test	93,94	How many sons could he have brought before the jury?
+test	99	What surprised him about the margin of the guilty verdict?
+test	103	Why would a monetary penalty effectively keep him behind bars?
+test	109	Which runs faster in the race between death and wrongdoing?
+test	110	Why will silencing one critic lead to even more critics?
+test	116	What investigation would he continue among the dead?
+test	119	How should the city respond if his sons value riches more than goodness?

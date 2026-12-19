@@ -32,11 +32,12 @@ def test_depth_changes_votes_before_final_cutoff():
 
 
 def test_hybrid_cli_returns_traceable_json(tmp_path, edition_bytes, capsys):
-    with patch("agora.dense.MiniLM") as model:
+    with patch("agora.dense.Encoder") as model:
         encoder = model.return_value
         encoder.version = VERSION
         encoder.limit = 256
-        encoder.count.return_value = 50
+        encoder.fits.return_value = True
+        encoder.query.return_value = np.eye(1, DIM, dtype="<f4")[0]
         encoder.encode.side_effect = lambda texts: np.eye(len(texts), DIM, dtype="<f4")
         ingest(edition_bytes, tmp_path, encoder=encoder)
         assert (

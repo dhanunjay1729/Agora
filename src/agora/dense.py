@@ -10,10 +10,47 @@ VERSION = f"{MODEL}@{REVISION}:mean-unit-f32-v1"
 DIM = 384
 
 
-class MiniLM:
-    version = VERSION
+MODELS = {
+    "minilm": (MODEL, REVISION, "", ""),
+    "multiqa": (
+        "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+        "b207367332321f8e44f96e224ef15bc607f4dbf0",
+        "",
+        "",
+    ),
+    "e5": (
+        "intfloat/e5-small-v2",
+        "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+        "query: ",
+        "passage: ",
+    ),
+    "bge": (
+        "BAAI/bge-small-en-v1.5",
+        "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+        "Represent this sentence for searching relevant passages: ",
+        "",
+    ),
+}
 
-    def __init__(self, data_dir: Path, *, download=False):
+
+def version_for(key):
+    name, revision, query, passage = MODELS[key]
+    if key == "minilm":
+        return VERSION
+    return f"{name}@{revision}:unit-f32-v1:{query!r}:{passage!r}"
+
+
+class Encoder:
+    """The checkpoint defines pooling. Each model has its own input convention."""
+
+    key = "minilm"
+    passage_prefix = ""
+    query_prefix = ""
+
+    def __init__(self, data_dir: Path, *, download=False, key="minilm"):
+        self.key = key
+        name, revision, self.query_prefix, self.passage_prefix = MODELS[key]
+        self.version = version_for(key)
         try:
             import torch
             from sentence_transformers import SentenceTransformer
@@ -23,24 +60,40 @@ class MiniLM:
         cache = str(data_dir / "models")
         try:
             self.model = SentenceTransformer(
-                MODEL,
-                revision=REVISION,
+                name,
+                revision=revision,
                 device="cpu",
                 cache_folder=cache,
                 local_files_only=not download,
             )
         except OSError as exc:
             raise ValueError(
-                f"MiniLM unavailable. Run agora embed with network access. {exc}"
+                f"{key} unavailable. Run agora embed with network access. {exc}"
             ) from exc
         self.limit = self.model.max_seq_length
 
+    def fits(self, text):
+        # Preserve the original passage boundaries for comparable rankings.
+        return self._length(text) <= 256 and self.count(text) <= self.limit
+
     def count(self, text):
+        return self._length(self.passage_prefix + text)
+
+    def _length(self, text):
         return len(self.model.tokenizer.encode(text, truncation=False, verbose=False))
 
     def encode(self, texts):
         if any(self.count(t) > self.limit for t in texts):
-            raise ValueError(f"Input exceeds MiniLM's {self.limit} token limit")
+            raise ValueError(f"Input exceeds the encoder's {self.limit} token limit")
+        return self._encode([self.passage_prefix + t for t in texts])
+
+    def query(self, text):
+        value = self.query_prefix + text
+        if self._length(value) > self.limit:
+            raise ValueError(f"Query exceeds the encoder's {self.limit} token limit")
+        return self._encode([value])[0]
+
+    def _encode(self, texts):
         vectors = self.model.encode(
             texts, normalize_embeddings=True, show_progress_bar=False, batch_size=16
         )
@@ -52,7 +105,7 @@ def validate(vectors, count):
     if matrix.shape != (count, DIM) or not np.allclose(
         np.linalg.norm(matrix, axis=1), 1, atol=1e-5
     ):
-        raise ValueError("Invalid MiniLM vector shape or norm. Run agora embed again.")
+        raise ValueError("Invalid embedding vector shape or norm. Run agora embed again.")
     return matrix
 
 
@@ -61,7 +114,7 @@ def dense_search(rows, matrix, encoder, question, limit=3):
         raise ValueError("Result limit must be positive")
     if not question.strip():
         return []
-    scores = matrix @ encoder.encode([question])[0]
+    scores = matrix @ encoder.query(question)
     return [
         {**rows[i], "score": float(scores[i])} for i in np.argsort(-scores, kind="stable")[:limit]
     ]
@@ -73,3 +126,10 @@ def unpack(rows):
     if not blobs or any(not isinstance(b, bytes) or len(b) != DIM * 4 for b in blobs):
         raise ValueError("Missing or damaged vectors. Run agora embed again.")
     return validate(np.frombuffer(b"".join(blobs), dtype="<f4").reshape(-1, DIM), len(rows))
+
+
+def key_for(metadata):
+    for key in MODELS:
+        if metadata.get("encoder") == version_for(key):
+            return key
+    raise ValueError("Missing or incompatible embeddings. Run 'agora embed' first.")

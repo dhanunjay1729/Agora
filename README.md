@@ -126,7 +126,8 @@ uv sync --locked --extra dense
 .venv/bin/python -m agora.compare
 ```
 
-The first embed downloads a pinned all-MiniLM-L6-v2 revision to .data/models.
+The first embed downloads a pinned E5-small-v2 revision to .data/models.
+Use `agora embed --model minilm` to replay the original practice results.
 Search uses local weights. Use HF_HUB_OFFLINE=1 for an offline rebuild with cached weights.
 A plain uv sync removes optional dependencies. Repeat the dense sync to restore them.
 Running ingest replaces the index and clears embeddings. Run embed again afterward.
@@ -162,7 +163,7 @@ the lower chunk ID. The CLI shows both source ranks. A dash indicates no vote.
 Use --depth to change the candidate count per method and --limit to control
 the returned count (at most depth). BM25 remains the default.
 
-On our five practice queries, hybrid found the target paragraph in the first
+On our five practice queries, hybrid with MiniLM found the target paragraph in the first
 three chunks for 3/5, versus BM25 4/5 and MiniLM 1/5. The oracle answer fell
 to fourth. Depth 10 was chosen after seeing these examples. Treat them as
 development diagnostics. The comparison report includes all three rankings,
@@ -170,3 +171,50 @@ candidate IDs and warm median query times.
 
 Open the [interactive hybrid search guide](docs/hybrid.html) locally to replay
 the five questions and vary the candidate depth and displayed result count.
+
+## Milestone 4 · Choosing the embedding model
+
+`agora embed` now selects E5-small-v2. Switch with `--model minilm`, `--model multiqa`,
+`--model e5` or `--model bge`. Each rebuild replaces the local vectors. Dense and
+hybrid search read the stored model version, so existing MiniLM indexes still work.
+BM25 is still the default search method. The comparison below measures dense search.
+
+| Model | Selection MRR | Held-out MRR | Hit@3 | Recall@5 | nDCG@10 |
+|---|---:|---:|---:|---:|---:|
+| E5-small-v2 | .744 | .676 | 14/20 | .750 | .664 |
+| BGE-small-en-v1.5 | .700 | .593 | 14/20 | .667 | .596 |
+| multi-qa-MiniLM-L6-cos-v1 | .672 | .505 | 12/20 | .542 | .512 |
+| all-MiniLM-L6-v2 | .710 | .448 | 9/20 | .525 | .484 |
+
+The last four columns use 20 held-out questions. We chose the highest mean
+reciprocal rank on 35 selection questions, with Hit@3 as a tiebreaker. MRR
+averages 1 / first relevant rank. Hit@3 counts questions with any target in
+the top three. Recall@5 measures the fraction of targets found. nDCG@10
+rewards early placement of all labeled chunks using binary relevance.
+
+The [questions and chunk labels](evaluation/questions.tsv) are AI-authored
+and provisional. The questions differ across splits, but they cover the same
+book and some evidence overlaps. Other valid answers may be missing. Review
+the labels and test fresh questions before generalizing to another corpus.
+
+### Reproduce from the project root on Linux
+
+Use the default ingestion settings and run `agora embed` first. The evaluator
+checks the IDs and text of all 120 passages against a fixed digest. Each worker
+builds its own in-memory vectors using the pinned model and its input prompts.
+The first run needs network access for uncached models. Reports overwrite
+the corresponding JSON files under evaluation.
+
+```bash
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false
+.venv/bin/python -m agora.evaluate dev --download
+.venv/bin/python -m agora.evaluate test
+.venv/bin/python -m agora.evaluate time
+```
+
+Quality runs use four parallel processes. Timing runs use one process at a
+time on an Intel i5-13500H here. Index time covers passage encoding. Query
+times cover encoding and ranking for one pass over 55 questions after warmup,
+excluding startup and disk reads. Peak RSS includes the whole worker. See
+[selection](evaluation/dev.json), [held-out](evaluation/test.json) and
+[timing](evaluation/time.json) for the recorded runs.

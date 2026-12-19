@@ -5,7 +5,7 @@ from pathlib import Path
 from statistics import median
 from time import perf_counter
 
-from agora.dense import MiniLM, dense_search, unpack
+from agora.dense import Encoder, dense_search, key_for, unpack
 from agora.hybrid import CONSTANT, DEPTH, hybrid_search
 from agora.retrieval import search
 from agora.storage import read_index
@@ -23,7 +23,7 @@ def main():
     data = Path(".data")
     meta, rows = read_index(data, dense=True)
     matrix = unpack(rows)
-    model = MiniLM(data)
+    model = Encoder(data, key=key_for(meta))
     methods = {
         "bm25": lambda q: search(rows, q),
         "dense": lambda q: dense_search(rows, matrix, model, q),

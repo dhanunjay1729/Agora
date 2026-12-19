@@ -31,7 +31,10 @@ def main(argv: list[str] | None = None) -> int:
     find = commands.add_parser(
         "search", help="Print ranked source passages, without LLM generation"
     )
-    commands.add_parser("embed", help="Rebuild the local edition with MiniLM embeddings")
+    from agora.dense import MODELS
+
+    embed = commands.add_parser("embed", help="Build local passage embeddings")
+    embed.add_argument("--model", choices=MODELS, default="e5", help="Embedding model (default e5)")
     find.add_argument("--method", choices=["bm25", "dense", "hybrid"], default="bm25")
     find.add_argument(
         "--depth", type=positive_int, help="Candidates per hybrid ranking (default 10)"
@@ -63,12 +66,12 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "embed":
             from hashlib import sha256
 
-            from agora.dense import MiniLM
+            from agora.dense import Encoder
 
             raw = (args.data_dir / metadata["raw_file"]).read_bytes()
             if sha256(raw).hexdigest() != metadata["sha256"]:
                 raise ValueError("Source checksum mismatch. Run agora ingest again.")
-            encoder = MiniLM(args.data_dir, download=True)
+            encoder = Encoder(args.data_dir, download=True, key=args.model)
             saved = ingest(
                 raw, args.data_dir, metadata["max_words"], metadata["overlap"], encoder=encoder
             )
@@ -78,10 +81,10 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps(metadata, indent=2, ensure_ascii=False))
             return 0
         if dense:
-            from agora.dense import MiniLM, dense_search, unpack
+            from agora.dense import Encoder, dense_search, key_for, unpack
 
             matrix = unpack(rows)
-            model = MiniLM(args.data_dir)
+            model = Encoder(args.data_dir, key=key_for(metadata))
             if hybrid:
                 results = hybrid_search(
                     rows, matrix, model, args.question, args.limit, depth=args.depth or DEPTH
@@ -111,7 +114,7 @@ def main(argv: list[str] | None = None) -> int:
             )
             if hybrid:
                 ranks = result["ranks"]
-                print(f"BM25 rank {ranks.get('bm25', '—')} | MiniLM rank {ranks.get('dense', '—')}")
+                print(f"BM25 rank {ranks.get('bm25', '—')} | Dense rank {ranks.get('dense', '—')}")
             if not dense:
                 print("Matched terms: " + ", ".join(result["matched_terms"]))
             print(result["text"])

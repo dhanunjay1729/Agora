@@ -89,10 +89,9 @@ def read_index(data_dir: Path, *, dense=False) -> tuple[dict, list[dict]]:
             raise ValueError("Index version differs; run 'agora ingest' to rebuild it.")
         sql = "SELECT * FROM chunks ORDER BY id"
         if dense:
-            from agora.dense import VERSION
+            from agora.dense import key_for
 
-            if metadata.get("encoder") != VERSION:
-                raise ValueError("Missing or incompatible embeddings. Run 'agora embed' first.")
+            key_for(metadata)
             sql = """SELECT chunks.*, embedding FROM chunks
                      LEFT JOIN vectors ON chunks.id = vectors.chunk_id ORDER BY chunks.id"""
         rows = [dict(row) for row in db.execute(sql)]

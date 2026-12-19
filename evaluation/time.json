@@ -1,0 +1,30 @@
+{
+  "chunks_sha256": "3ffa2f8378735662eed6c61ad1b1b7ff268e3bc0db5a875e7dd2012042471e85",
+  "labels_sha256": "5573be8419ca50dd61ad5f86a1190e8c480d336fb612015ae88a57b2b26546d4",
+  "models": {
+    "minilm": {
+      "index_s": 7.14,
+      "median_ms": 21.93,
+      "p95_ms": 26.65,
+      "peak_mib": 653.5
+    },
+    "multiqa": {
+      "index_s": 7.99,
+      "median_ms": 15.53,
+      "p95_ms": 24.42,
+      "peak_mib": 662.1
+    },
+    "e5": {
+      "index_s": 13.31,
+      "median_ms": 25.55,
+      "p95_ms": 46.83,
+      "peak_mib": 695.1
+    },
+    "bge": {
+      "index_s": 13.0,
+      "median_ms": 29.65,
+      "p95_ms": 52.56,
+      "peak_mib": 701.4
+    }
+  }
+}

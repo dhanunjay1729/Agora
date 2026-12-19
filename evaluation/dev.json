@@ -1,0 +1,2850 @@
+{
+  "chunks_sha256": "3ffa2f8378735662eed6c61ad1b1b7ff268e3bc0db5a875e7dd2012042471e85",
+  "labels_sha256": "5573be8419ca50dd61ad5f86a1190e8c480d336fb612015ae88a57b2b26546d4",
+  "models": {
+    "minilm": {
+      "version": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41:mean-unit-f32-v1",
+      "scores": {
+        "mrr": 0.71044,
+        "hit3": 0.8,
+        "recall5": 0.82857,
+        "ndcg10": 0.74085
+      },
+      "cases": [
+        {
+          "question": "What contrast does the speaker draw between polished rhetoric and truth?",
+          "top10": [
+            25,
+            26,
+            1,
+            2,
+            105,
+            13,
+            19,
+            24,
+            77,
+            82
+          ],
+          "first": 3,
+          "mrr": 0.3333333333333333,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.5706417189553201
+        },
+        {
+          "question": "What is the difference between the duty of a judge and a speaker?",
+          "top10": [
+            34,
+            3,
+            31,
+            2,
+            33,
+            112,
+            76,
+            97,
+            61,
+            93
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Why might childhood rumors have more influence than recent charges?",
+          "top10": [
+            4,
+            119,
+            52,
+            5,
+            90,
+            54,
+            24,
+            82,
+            12,
+            25
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.8772153153380493
+        },
+        {
+          "question": "What did the old accusation say he explored beneath the ground?",
+          "top10": [
+            28,
+            4,
+            7,
+            25,
+            73,
+            5,
+            18,
+            24,
+            76,
+            9
+          ],
+          "first": 3,
+          "mrr": 0.3333333333333333,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.5
+        },
+        {
+          "question": "How could people who previously heard him speak check the allegations about natural philosophy?",
+          "top10": [
+            8,
+            7,
+            4,
+            61,
+            24,
+            25,
+            89,
+            12,
+            1,
+            5
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why does Callias hear a comparison between raising sons and training livestock?",
+          "top10": [
+            10,
+            9,
+            47,
+            70,
+            35,
+            91,
+            119,
+            18,
+            24,
+            72
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How could the claim of being the wisest man be disproved?",
+          "top10": [
+            15,
+            16,
+            23,
+            22,
+            12,
+            17,
+            14,
+            89,
+            64,
+            21
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why did questioning a prominent politician create hostility?",
+          "top10": [
+            83,
+            5,
+            25,
+            26,
+            16,
+            113,
+            86,
+            7,
+            12,
+            28
+          ],
+          "first": 5,
+          "mrr": 0.2,
+          "hit3": 0,
+          "recall5": 1.0,
+          "ndcg10": 0.38685280723454163
+        },
+        {
+          "question": "Can the authors of poems explain their own best lines?",
+          "top10": [
+            19,
+            20,
+            21,
+            18,
+            25,
+            109,
+            108,
+            13,
+            1,
+            73
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How can expertise in one trade lead to misplaced confidence elsewhere?",
+          "top10": [
+            21,
+            16,
+            65,
+            17,
+            20,
+            24,
+            18,
+            22,
+            44,
+            19
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What personal cost came with spending all his time examining people?",
+          "top10": [
+            28,
+            82,
+            9,
+            88,
+            23,
+            81,
+            17,
+            101,
+            24,
+            89
+          ],
+          "first": 5,
+          "mrr": 0.2,
+          "hit3": 0,
+          "recall5": 0.5,
+          "ndcg10": 0.23719771276929622
+        },
+        {
+          "question": "Why did wealthy young men start copying his questioning habits?",
+          "top10": [
+            24,
+            119,
+            28,
+            9,
+            20,
+            29,
+            78,
+            90,
+            88,
+            47
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Whose interests did Anytus represent?",
+          "top10": [
+            79,
+            10,
+            71,
+            100,
+            83,
+            85,
+            9,
+            78,
+            25,
+            75
+          ],
+          "first": 9,
+          "mrr": 0.1111111111111111,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.3010299956639812
+        },
+        {
+          "question": "What religious wrongdoing appears in the formal charge of corrupting young people?",
+          "top10": [
+            52,
+            78,
+            24,
+            56,
+            90,
+            4,
+            77,
+            119,
+            54,
+            27
+          ],
+          "first": 10,
+          "mrr": 0.1,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.2890648263178879
+        },
+        {
+          "question": "Why does Socrates press his accuser to identify a person who improves the young?",
+          "top10": [
+            24,
+            12,
+            95,
+            27,
+            34,
+            94,
+            90,
+            4,
+            7,
+            64
+          ],
+          "first": 40,
+          "mrr": 0.025,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "What is absurd about saying everyone in Athens is a good influence except one person?",
+          "top10": [
+            45,
+            12,
+            95,
+            93,
+            90,
+            65,
+            18,
+            56,
+            100,
+            94
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How does training horses challenge the claim that almost everyone improves children?",
+          "top10": [
+            47,
+            35,
+            44,
+            29,
+            39,
+            10,
+            24,
+            52,
+            43,
+            31
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What distinction about intent does Socrates ask Meletus to make?",
+          "top10": [
+            64,
+            7,
+            8,
+            27,
+            65,
+            56,
+            79,
+            12,
+            62,
+            100
+          ],
+          "first": 100,
+          "mrr": 0.01,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Why would deliberately making your neighbors worse put you at risk?",
+          "top10": [
+            54,
+            96,
+            48,
+            52,
+            108,
+            6,
+            86,
+            111,
+            4,
+            112
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Does teaching different gods amount to denying every god?",
+          "top10": [
+            98,
+            58,
+            63,
+            62,
+            97,
+            70,
+            89,
+            59,
+            68,
+            78
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "What physical substances were the sun and moon supposedly made of?",
+          "top10": [
+            61,
+            60,
+            66,
+            37,
+            63,
+            21,
+            18,
+            12,
+            116,
+            28
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Which philosopher was being confused with the defendant over astronomy?",
+          "top10": [
+            61,
+            8,
+            7,
+            34,
+            94,
+            64,
+            12,
+            28,
+            24,
+            9
+          ],
+          "first": 19,
+          "mrr": 0.05263157894736842,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Can someone believe in human activities while denying humans exist?",
+          "top10": [
+            66,
+            63,
+            68,
+            98,
+            59,
+            70,
+            89,
+            105,
+            60,
+            96
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How does the analogy of mules and their parents expose a contradiction?",
+          "top10": [
+            70,
+            47,
+            10,
+            24,
+            25,
+            75,
+            4,
+            27,
+            90,
+            18
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why would Achilles risk dying to avenge a friend?",
+          "top10": [
+            73,
+            72,
+            109,
+            116,
+            79,
+            108,
+            50,
+            115,
+            87,
+            74
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What should we care about more than money and social standing?",
+          "top10": [
+            77,
+            29,
+            119,
+            9,
+            78,
+            23,
+            101,
+            88,
+            82,
+            45
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.6131471927654584
+        },
+        {
+          "question": "Which comes first, wealth or virtue?",
+          "top10": [
+            23,
+            78,
+            48,
+            82,
+            101,
+            77,
+            17,
+            105,
+            88,
+            119
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "What evidence does he offer that he never demanded payment?",
+          "top10": [
+            82,
+            28,
+            9,
+            81,
+            106,
+            61,
+            101,
+            100,
+            23,
+            67
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Does the inner voice tell him what to do or only warn him against actions?",
+          "top10": [
+            89,
+            83,
+            108,
+            24,
+            93,
+            79,
+            73,
+            75,
+            109,
+            65
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Which public office did he hold and what was his tribe?",
+          "top10": [
+            85,
+            84,
+            100,
+            10,
+            28,
+            101,
+            99,
+            86,
+            14,
+            9
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What did he do instead of helping fetch Leon from Salamis?",
+          "top10": [
+            86,
+            87,
+            72,
+            17,
+            101,
+            28,
+            14,
+            21,
+            67,
+            9
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Why is begging a judge for mercy inconsistent with the judicial oath?",
+          "top10": [
+            97,
+            55,
+            3,
+            102,
+            82,
+            28,
+            81,
+            86,
+            118,
+            2
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why does he deserve meals at public expense in the Prytaneum?",
+          "top10": [
+            101,
+            9,
+            23,
+            100,
+            84,
+            28,
+            115,
+            61,
+            67,
+            95
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Who offered to guarantee the larger fine?",
+          "top10": [
+            106,
+            101,
+            82,
+            28,
+            32,
+            9,
+            99,
+            31,
+            103,
+            4
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How could a night without dreams make death seem desirable?",
+          "top10": [
+            114,
+            115,
+            118,
+            81,
+            120,
+            109,
+            73,
+            113,
+            74,
+            87
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        }
+      ]
+    },
+    "multiqa": {
+      "version": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1@b207367332321f8e44f96e224ef15bc607f4dbf0:unit-f32-v1:'':''",
+      "scores": {
+        "mrr": 0.67207,
+        "hit3": 0.74286,
+        "recall5": 0.78571,
+        "ndcg10": 0.70319
+      },
+      "cases": [
+        {
+          "question": "What contrast does the speaker draw between polished rhetoric and truth?",
+          "top10": [
+            25,
+            26,
+            2,
+            105,
+            19,
+            1,
+            20,
+            24,
+            12,
+            89
+          ],
+          "first": 3,
+          "mrr": 0.3333333333333333,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.5249810332008933
+        },
+        {
+          "question": "What is the difference between the duty of a judge and a speaker?",
+          "top10": [
+            34,
+            97,
+            3,
+            31,
+            33,
+            112,
+            58,
+            55,
+            94,
+            95
+          ],
+          "first": 3,
+          "mrr": 0.3333333333333333,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.5
+        },
+        {
+          "question": "Why might childhood rumors have more influence than recent charges?",
+          "top10": [
+            4,
+            25,
+            5,
+            52,
+            7,
+            91,
+            76,
+            90,
+            1,
+            8
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.9197207891481876
+        },
+        {
+          "question": "What did the old accusation say he explored beneath the ground?",
+          "top10": [
+            28,
+            4,
+            73,
+            7,
+            74,
+            18,
+            5,
+            17,
+            61,
+            89
+          ],
+          "first": 4,
+          "mrr": 0.25,
+          "hit3": 0,
+          "recall5": 1.0,
+          "ndcg10": 0.43067655807339306
+        },
+        {
+          "question": "How could people who previously heard him speak check the allegations about natural philosophy?",
+          "top10": [
+            8,
+            89,
+            7,
+            25,
+            9,
+            24,
+            16,
+            97,
+            3,
+            31
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why does Callias hear a comparison between raising sons and training livestock?",
+          "top10": [
+            10,
+            9,
+            47,
+            44,
+            119,
+            35,
+            46,
+            70,
+            91,
+            11
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How could the claim of being the wisest man be disproved?",
+          "top10": [
+            15,
+            23,
+            12,
+            16,
+            22,
+            17,
+            105,
+            9,
+            13,
+            89
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why did questioning a prominent politician create hostility?",
+          "top10": [
+            83,
+            20,
+            16,
+            26,
+            25,
+            17,
+            86,
+            3,
+            7,
+            5
+          ],
+          "first": 3,
+          "mrr": 0.3333333333333333,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.5
+        },
+        {
+          "question": "Can the authors of poems explain their own best lines?",
+          "top10": [
+            19,
+            20,
+            18,
+            25,
+            1,
+            13,
+            108,
+            21,
+            2,
+            93
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How can expertise in one trade lead to misplaced confidence elsewhere?",
+          "top10": [
+            16,
+            21,
+            17,
+            20,
+            31,
+            89,
+            3,
+            28,
+            19,
+            24
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "What personal cost came with spending all his time examining people?",
+          "top10": [
+            28,
+            9,
+            101,
+            23,
+            18,
+            82,
+            16,
+            17,
+            34,
+            77
+          ],
+          "first": 4,
+          "mrr": 0.25,
+          "hit3": 0,
+          "recall5": 0.5,
+          "ndcg10": 0.2640681225725909
+        },
+        {
+          "question": "Why did wealthy young men start copying his questioning habits?",
+          "top10": [
+            24,
+            9,
+            20,
+            119,
+            28,
+            16,
+            90,
+            78,
+            17,
+            23
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Whose interests did Anytus represent?",
+          "top10": [
+            10,
+            79,
+            81,
+            78,
+            100,
+            9,
+            85,
+            20,
+            116,
+            28
+          ],
+          "first": 26,
+          "mrr": 0.038461538461538464,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "What religious wrongdoing appears in the formal charge of corrupting young people?",
+          "top10": [
+            52,
+            56,
+            4,
+            24,
+            54,
+            90,
+            27,
+            78,
+            76,
+            9
+          ],
+          "first": 7,
+          "mrr": 0.14285714285714285,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.3333333333333333
+        },
+        {
+          "question": "Why does Socrates press his accuser to identify a person who improves the young?",
+          "top10": [
+            24,
+            95,
+            27,
+            12,
+            94,
+            7,
+            4,
+            9,
+            1,
+            90
+          ],
+          "first": 18,
+          "mrr": 0.05555555555555555,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "What is absurd about saying everyone in Athens is a good influence except one person?",
+          "top10": [
+            45,
+            1,
+            12,
+            90,
+            95,
+            65,
+            8,
+            93,
+            56,
+            79
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How does training horses challenge the claim that almost everyone improves children?",
+          "top10": [
+            47,
+            44,
+            35,
+            29,
+            10,
+            39,
+            24,
+            9,
+            42,
+            52
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What distinction about intent does Socrates ask Meletus to make?",
+          "top10": [
+            64,
+            7,
+            8,
+            12,
+            65,
+            95,
+            105,
+            27,
+            79,
+            56
+          ],
+          "first": 106,
+          "mrr": 0.009433962264150943,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Why would deliberately making your neighbors worse put you at risk?",
+          "top10": [
+            54,
+            96,
+            48,
+            84,
+            111,
+            83,
+            110,
+            90,
+            86,
+            103
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Does teaching different gods amount to denying every god?",
+          "top10": [
+            58,
+            98,
+            63,
+            62,
+            70,
+            89,
+            59,
+            68,
+            61,
+            97
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What physical substances were the sun and moon supposedly made of?",
+          "top10": [
+            61,
+            60,
+            37,
+            66,
+            63,
+            38,
+            36,
+            69,
+            41,
+            34
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Which philosopher was being confused with the defendant over astronomy?",
+          "top10": [
+            8,
+            34,
+            17,
+            61,
+            7,
+            16,
+            112,
+            12,
+            97,
+            64
+          ],
+          "first": 20,
+          "mrr": 0.05,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Can someone believe in human activities while denying humans exist?",
+          "top10": [
+            66,
+            63,
+            70,
+            88,
+            62,
+            105,
+            68,
+            64,
+            98,
+            24
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How does the analogy of mules and their parents expose a contradiction?",
+          "top10": [
+            47,
+            70,
+            24,
+            10,
+            90,
+            75,
+            25,
+            91,
+            52,
+            20
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Why would Achilles risk dying to avenge a friend?",
+          "top10": [
+            73,
+            72,
+            116,
+            109,
+            50,
+            100,
+            79,
+            107,
+            118,
+            99
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What should we care about more than money and social standing?",
+          "top10": [
+            77,
+            101,
+            9,
+            23,
+            78,
+            29,
+            119,
+            88,
+            48,
+            83
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.6131471927654584
+        },
+        {
+          "question": "Which comes first, wealth or virtue?",
+          "top10": [
+            78,
+            23,
+            77,
+            82,
+            17,
+            101,
+            48,
+            119,
+            20,
+            28
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What evidence does he offer that he never demanded payment?",
+          "top10": [
+            28,
+            9,
+            100,
+            82,
+            101,
+            81,
+            89,
+            67,
+            23,
+            50
+          ],
+          "first": 4,
+          "mrr": 0.25,
+          "hit3": 0,
+          "recall5": 1.0,
+          "ndcg10": 0.43067655807339306
+        },
+        {
+          "question": "Does the inner voice tell him what to do or only warn him against actions?",
+          "top10": [
+            89,
+            84,
+            83,
+            79,
+            67,
+            24,
+            54,
+            109,
+            96,
+            31
+          ],
+          "first": 3,
+          "mrr": 0.3333333333333333,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.5
+        },
+        {
+          "question": "Which public office did he hold and what was his tribe?",
+          "top10": [
+            85,
+            100,
+            101,
+            84,
+            41,
+            86,
+            16,
+            18,
+            34,
+            83
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What did he do instead of helping fetch Leon from Salamis?",
+          "top10": [
+            86,
+            17,
+            28,
+            101,
+            16,
+            14,
+            87,
+            9,
+            100,
+            92
+          ],
+          "first": 7,
+          "mrr": 0.14285714285714285,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.3333333333333333
+        },
+        {
+          "question": "Why is begging a judge for mercy inconsistent with the judicial oath?",
+          "top10": [
+            97,
+            55,
+            82,
+            3,
+            112,
+            81,
+            102,
+            77,
+            76,
+            31
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why does he deserve meals at public expense in the Prytaneum?",
+          "top10": [
+            101,
+            9,
+            23,
+            100,
+            50,
+            84,
+            67,
+            109,
+            89,
+            61
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Who offered to guarantee the larger fine?",
+          "top10": [
+            106,
+            101,
+            9,
+            33,
+            82,
+            28,
+            87,
+            31,
+            100,
+            32
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How could a night without dreams make death seem desirable?",
+          "top10": [
+            114,
+            115,
+            109,
+            63,
+            117,
+            72,
+            120,
+            116,
+            73,
+            118
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        }
+      ]
+    },
+    "e5": {
+      "version": "intfloat/e5-small-v2@ffb93f3bd4047442299a41ebb6fa998a38507c52:unit-f32-v1:'query: ':'passage: '",
+      "scores": {
+        "mrr": 0.74427,
+        "hit3": 0.82857,
+        "recall5": 0.82857,
+        "ndcg10": 0.75181
+      },
+      "cases": [
+        {
+          "question": "What contrast does the speaker draw between polished rhetoric and truth?",
+          "top10": [
+            25,
+            1,
+            2,
+            8,
+            83,
+            82,
+            54,
+            102,
+            26,
+            90
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6934264036172708
+        },
+        {
+          "question": "What is the difference between the duty of a judge and a speaker?",
+          "top10": [
+            31,
+            3,
+            68,
+            33,
+            32,
+            97,
+            2,
+            83,
+            55,
+            34
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Why might childhood rumors have more influence than recent charges?",
+          "top10": [
+            4,
+            90,
+            52,
+            8,
+            83,
+            119,
+            43,
+            93,
+            12,
+            7
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.6131471927654584
+        },
+        {
+          "question": "What did the old accusation say he explored beneath the ground?",
+          "top10": [
+            4,
+            7,
+            28,
+            108,
+            14,
+            74,
+            89,
+            116,
+            1,
+            8
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "How could people who previously heard him speak check the allegations about natural philosophy?",
+          "top10": [
+            8,
+            7,
+            4,
+            1,
+            90,
+            24,
+            83,
+            18,
+            76,
+            64
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why does Callias hear a comparison between raising sons and training livestock?",
+          "top10": [
+            10,
+            47,
+            9,
+            116,
+            35,
+            24,
+            70,
+            72,
+            81,
+            94
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How could the claim of being the wisest man be disproved?",
+          "top10": [
+            12,
+            15,
+            105,
+            22,
+            8,
+            64,
+            75,
+            94,
+            27,
+            74
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Why did questioning a prominent politician create hostility?",
+          "top10": [
+            83,
+            16,
+            24,
+            90,
+            116,
+            93,
+            12,
+            80,
+            94,
+            8
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Can the authors of poems explain their own best lines?",
+          "top10": [
+            19,
+            20,
+            115,
+            105,
+            102,
+            39,
+            62,
+            15,
+            45,
+            37
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How can expertise in one trade lead to misplaced confidence elsewhere?",
+          "top10": [
+            21,
+            24,
+            47,
+            105,
+            54,
+            60,
+            55,
+            116,
+            17,
+            8
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What personal cost came with spending all his time examining people?",
+          "top10": [
+            77,
+            18,
+            83,
+            90,
+            101,
+            116,
+            88,
+            16,
+            100,
+            76
+          ],
+          "first": 19,
+          "mrr": 0.05263157894736842,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Why did wealthy young men start copying his questioning habits?",
+          "top10": [
+            24,
+            90,
+            20,
+            12,
+            83,
+            117,
+            7,
+            116,
+            47,
+            77
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Whose interests did Anytus represent?",
+          "top10": [
+            47,
+            81,
+            10,
+            78,
+            92,
+            115,
+            91,
+            9,
+            85,
+            76
+          ],
+          "first": 23,
+          "mrr": 0.043478260869565216,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "What religious wrongdoing appears in the formal charge of corrupting young people?",
+          "top10": [
+            52,
+            56,
+            24,
+            27,
+            78,
+            7,
+            54,
+            4,
+            62,
+            43
+          ],
+          "first": 4,
+          "mrr": 0.25,
+          "hit3": 0,
+          "recall5": 1.0,
+          "ndcg10": 0.43067655807339306
+        },
+        {
+          "question": "Why does Socrates press his accuser to identify a person who improves the young?",
+          "top10": [
+            24,
+            27,
+            90,
+            4,
+            7,
+            45,
+            52,
+            47,
+            12,
+            31
+          ],
+          "first": 10,
+          "mrr": 0.1,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.17723928678404774
+        },
+        {
+          "question": "What is absurd about saying everyone in Athens is a good influence except one person?",
+          "top10": [
+            45,
+            47,
+            8,
+            88,
+            93,
+            9,
+            60,
+            102,
+            95,
+            80
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How does training horses challenge the claim that almost everyone improves children?",
+          "top10": [
+            47,
+            35,
+            45,
+            29,
+            44,
+            52,
+            24,
+            10,
+            78,
+            54
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What distinction about intent does Socrates ask Meletus to make?",
+          "top10": [
+            64,
+            27,
+            8,
+            102,
+            56,
+            48,
+            83,
+            47,
+            97,
+            65
+          ],
+          "first": 81,
+          "mrr": 0.012345679012345678,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Why would deliberately making your neighbors worse put you at risk?",
+          "top10": [
+            54,
+            96,
+            106,
+            48,
+            52,
+            103,
+            102,
+            50,
+            110,
+            105
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Does teaching different gods amount to denying every god?",
+          "top10": [
+            58,
+            47,
+            37,
+            56,
+            98,
+            24,
+            62,
+            78,
+            105,
+            68
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What physical substances were the sun and moon supposedly made of?",
+          "top10": [
+            60,
+            61,
+            8,
+            66,
+            7,
+            117,
+            70,
+            64,
+            68,
+            47
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Which philosopher was being confused with the defendant over astronomy?",
+          "top10": [
+            7,
+            8,
+            93,
+            27,
+            61,
+            64,
+            24,
+            4,
+            97,
+            76
+          ],
+          "first": 11,
+          "mrr": 0.09090909090909091,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Can someone believe in human activities while denying humans exist?",
+          "top10": [
+            66,
+            105,
+            60,
+            47,
+            8,
+            70,
+            24,
+            68,
+            116,
+            59
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How does the analogy of mules and their parents expose a contradiction?",
+          "top10": [
+            70,
+            47,
+            24,
+            54,
+            90,
+            52,
+            93,
+            62,
+            77,
+            37
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why would Achilles risk dying to avenge a friend?",
+          "top10": [
+            73,
+            72,
+            116,
+            115,
+            109,
+            106,
+            90,
+            94,
+            112,
+            80
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What should we care about more than money and social standing?",
+          "top10": [
+            77,
+            101,
+            48,
+            78,
+            119,
+            29,
+            47,
+            94,
+            103,
+            84
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.6131471927654584
+        },
+        {
+          "question": "Which comes first, wealth or virtue?",
+          "top10": [
+            78,
+            77,
+            10,
+            48,
+            24,
+            83,
+            47,
+            101,
+            23,
+            9
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What evidence does he offer that he never demanded payment?",
+          "top10": [
+            28,
+            82,
+            81,
+            9,
+            85,
+            89,
+            27,
+            113,
+            83,
+            2
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Does the inner voice tell him what to do or only warn him against actions?",
+          "top10": [
+            83,
+            24,
+            72,
+            47,
+            105,
+            104,
+            89,
+            117,
+            102,
+            79
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Which public office did he hold and what was his tribe?",
+          "top10": [
+            85,
+            86,
+            88,
+            83,
+            18,
+            100,
+            23,
+            14,
+            77,
+            101
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What did he do instead of helping fetch Leon from Salamis?",
+          "top10": [
+            87,
+            86,
+            14,
+            18,
+            102,
+            9,
+            74,
+            65,
+            92,
+            83
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why is begging a judge for mercy inconsistent with the judicial oath?",
+          "top10": [
+            97,
+            83,
+            102,
+            77,
+            61,
+            105,
+            68,
+            54,
+            33,
+            112
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why does he deserve meals at public expense in the Prytaneum?",
+          "top10": [
+            101,
+            83,
+            9,
+            23,
+            88,
+            72,
+            106,
+            85,
+            47,
+            86
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Who offered to guarantee the larger fine?",
+          "top10": [
+            106,
+            99,
+            101,
+            9,
+            76,
+            107,
+            18,
+            100,
+            119,
+            103
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How could a night without dreams make death seem desirable?",
+          "top10": [
+            114,
+            117,
+            113,
+            115,
+            81,
+            105,
+            116,
+            120,
+            60,
+            110
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        }
+      ]
+    },
+    "bge": {
+      "version": "BAAI/bge-small-en-v1.5@5c38ec7c405ec4b44b94cc5a9bb96e735b38267a:unit-f32-v1:'Represent this sentence for searching relevant passages: ':''",
+      "scores": {
+        "mrr": 0.69959,
+        "hit3": 0.74286,
+        "recall5": 0.78571,
+        "ndcg10": 0.71585
+      },
+      "cases": [
+        {
+          "question": "What contrast does the speaker draw between polished rhetoric and truth?",
+          "top10": [
+            2,
+            1,
+            105,
+            25,
+            31,
+            19,
+            3,
+            64,
+            7,
+            12
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What is the difference between the duty of a judge and a speaker?",
+          "top10": [
+            31,
+            3,
+            34,
+            97,
+            32,
+            112,
+            77,
+            13,
+            108,
+            103
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Why might childhood rumors have more influence than recent charges?",
+          "top10": [
+            4,
+            52,
+            5,
+            90,
+            54,
+            7,
+            93,
+            83,
+            110,
+            12
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.9197207891481876
+        },
+        {
+          "question": "What did the old accusation say he explored beneath the ground?",
+          "top10": [
+            4,
+            7,
+            28,
+            5,
+            73,
+            27,
+            18,
+            8,
+            74,
+            64
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "How could people who previously heard him speak check the allegations about natural philosophy?",
+          "top10": [
+            7,
+            8,
+            16,
+            12,
+            4,
+            105,
+            64,
+            24,
+            2,
+            19
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Why does Callias hear a comparison between raising sons and training livestock?",
+          "top10": [
+            10,
+            9,
+            70,
+            47,
+            91,
+            92,
+            119,
+            62,
+            90,
+            35
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How could the claim of being the wisest man be disproved?",
+          "top10": [
+            15,
+            12,
+            22,
+            16,
+            20,
+            64,
+            94,
+            75,
+            89,
+            97
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why did questioning a prominent politician create hostility?",
+          "top10": [
+            16,
+            5,
+            83,
+            26,
+            97,
+            15,
+            93,
+            7,
+            12,
+            99
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Can the authors of poems explain their own best lines?",
+          "top10": [
+            19,
+            20,
+            112,
+            31,
+            21,
+            5,
+            64,
+            13,
+            102,
+            62
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How can expertise in one trade lead to misplaced confidence elsewhere?",
+          "top10": [
+            16,
+            21,
+            17,
+            19,
+            47,
+            54,
+            12,
+            4,
+            20,
+            108
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "What personal cost came with spending all his time examining people?",
+          "top10": [
+            16,
+            77,
+            7,
+            101,
+            4,
+            83,
+            106,
+            28,
+            100,
+            18
+          ],
+          "first": 15,
+          "mrr": 0.06666666666666667,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Why did wealthy young men start copying his questioning habits?",
+          "top10": [
+            24,
+            5,
+            90,
+            20,
+            12,
+            19,
+            16,
+            4,
+            119,
+            105
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Whose interests did Anytus represent?",
+          "top10": [
+            10,
+            66,
+            28,
+            94,
+            83,
+            101,
+            4,
+            92,
+            8,
+            79
+          ],
+          "first": 24,
+          "mrr": 0.041666666666666664,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "What religious wrongdoing appears in the formal charge of corrupting young people?",
+          "top10": [
+            52,
+            54,
+            4,
+            97,
+            56,
+            27,
+            68,
+            98,
+            62,
+            110
+          ],
+          "first": 6,
+          "mrr": 0.16666666666666666,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.3562071871080222
+        },
+        {
+          "question": "Why does Socrates press his accuser to identify a person who improves the young?",
+          "top10": [
+            27,
+            7,
+            4,
+            24,
+            95,
+            12,
+            97,
+            31,
+            93,
+            1
+          ],
+          "first": 8,
+          "mrr": 0.125,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.19342640361727081
+        },
+        {
+          "question": "What is absurd about saying everyone in Athens is a good influence except one person?",
+          "top10": [
+            12,
+            93,
+            94,
+            64,
+            102,
+            90,
+            95,
+            80,
+            79,
+            8
+          ],
+          "first": 15,
+          "mrr": 0.06666666666666667,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "How does training horses challenge the claim that almost everyone improves children?",
+          "top10": [
+            47,
+            44,
+            35,
+            39,
+            10,
+            29,
+            31,
+            24,
+            9,
+            111
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What distinction about intent does Socrates ask Meletus to make?",
+          "top10": [
+            64,
+            7,
+            65,
+            8,
+            56,
+            27,
+            105,
+            97,
+            101,
+            102
+          ],
+          "first": 98,
+          "mrr": 0.01020408163265306,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Why would deliberately making your neighbors worse put you at risk?",
+          "top10": [
+            54,
+            110,
+            52,
+            109,
+            104,
+            108,
+            106,
+            103,
+            96,
+            111
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Does teaching different gods amount to denying every god?",
+          "top10": [
+            58,
+            98,
+            62,
+            70,
+            78,
+            68,
+            15,
+            97,
+            105,
+            64
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What physical substances were the sun and moon supposedly made of?",
+          "top10": [
+            60,
+            61,
+            66,
+            70,
+            68,
+            8,
+            92,
+            7,
+            5,
+            28
+          ],
+          "first": 2,
+          "mrr": 0.5,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 0.6309297535714575
+        },
+        {
+          "question": "Which philosopher was being confused with the defendant over astronomy?",
+          "top10": [
+            7,
+            74,
+            27,
+            4,
+            8,
+            112,
+            97,
+            22,
+            64,
+            93
+          ],
+          "first": 17,
+          "mrr": 0.058823529411764705,
+          "hit3": 0,
+          "recall5": 0.0,
+          "ndcg10": 0.0
+        },
+        {
+          "question": "Can someone believe in human activities while denying humans exist?",
+          "top10": [
+            66,
+            98,
+            70,
+            64,
+            105,
+            54,
+            60,
+            94,
+            47,
+            58
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How does the analogy of mules and their parents expose a contradiction?",
+          "top10": [
+            70,
+            47,
+            10,
+            5,
+            64,
+            54,
+            90,
+            68,
+            56,
+            52
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why would Achilles risk dying to avenge a friend?",
+          "top10": [
+            73,
+            72,
+            109,
+            116,
+            108,
+            79,
+            93,
+            94,
+            115,
+            110
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What should we care about more than money and social standing?",
+          "top10": [
+            77,
+            78,
+            101,
+            48,
+            117,
+            9,
+            29,
+            84,
+            103,
+            87
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 0.5,
+          "ndcg10": 0.6131471927654584
+        },
+        {
+          "question": "Which comes first, wealth or virtue?",
+          "top10": [
+            78,
+            77,
+            72,
+            10,
+            95,
+            101,
+            111,
+            94,
+            2,
+            105
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What evidence does he offer that he never demanded payment?",
+          "top10": [
+            28,
+            97,
+            89,
+            81,
+            82,
+            105,
+            85,
+            64,
+            54,
+            102
+          ],
+          "first": 5,
+          "mrr": 0.2,
+          "hit3": 0,
+          "recall5": 1.0,
+          "ndcg10": 0.38685280723454163
+        },
+        {
+          "question": "Does the inner voice tell him what to do or only warn him against actions?",
+          "top10": [
+            83,
+            108,
+            79,
+            75,
+            74,
+            19,
+            81,
+            15,
+            109,
+            2
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Which public office did he hold and what was his tribe?",
+          "top10": [
+            85,
+            86,
+            83,
+            88,
+            14,
+            94,
+            84,
+            16,
+            18,
+            41
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "What did he do instead of helping fetch Leon from Salamis?",
+          "top10": [
+            86,
+            14,
+            72,
+            87,
+            9,
+            10,
+            97,
+            73,
+            101,
+            116
+          ],
+          "first": 4,
+          "mrr": 0.25,
+          "hit3": 0,
+          "recall5": 1.0,
+          "ndcg10": 0.43067655807339306
+        },
+        {
+          "question": "Why is begging a judge for mercy inconsistent with the judicial oath?",
+          "top10": [
+            97,
+            102,
+            3,
+            77,
+            2,
+            118,
+            78,
+            81,
+            105,
+            108
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Why does he deserve meals at public expense in the Prytaneum?",
+          "top10": [
+            101,
+            97,
+            9,
+            86,
+            100,
+            99,
+            106,
+            83,
+            85,
+            72
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "Who offered to guarantee the larger fine?",
+          "top10": [
+            106,
+            97,
+            103,
+            101,
+            3,
+            86,
+            118,
+            119,
+            100,
+            99
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        },
+        {
+          "question": "How could a night without dreams make death seem desirable?",
+          "top10": [
+            114,
+            113,
+            109,
+            115,
+            117,
+            72,
+            118,
+            108,
+            81,
+            102
+          ],
+          "first": 1,
+          "mrr": 1.0,
+          "hit3": 1,
+          "recall5": 1.0,
+          "ndcg10": 1.0
+        }
+      ]
+    }
+  }
+}

@@ -3,7 +3,7 @@ import sqlite3
 import numpy as np
 import pytest
 
-from agora.dense import DIM, VERSION, MiniLM, dense_search, unpack, validate
+from agora.dense import DIM, VERSION, Encoder, dense_search, unpack, validate
 from agora.ingest import make_chunks
 from agora.storage import ingest, read_index
 
@@ -11,6 +11,12 @@ from agora.storage import ingest, read_index
 class FixtureEncoder:
     version = VERSION
     limit = 256
+
+    def fits(self, text):
+        return self.count(text) <= self.limit
+
+    def query(self, text):
+        return self.encode([text])[0]
 
     def count(self, text):
         return 2 + len(text.split())
@@ -25,7 +31,7 @@ def test_truncation_guard_and_offsets():
     chunks = make_chunks(["a b c d e"], 5, 1, encoder=encoder)
     assert [c.text for c in chunks] == ["a b c", "c d e"]
     with pytest.raises(ValueError, match="token limit"):
-        MiniLM.encode(encoder, ["a b c d"])
+        Encoder.encode(encoder, ["a b c d"])
 
 
 def test_dense_search_and_refresh(tmp_path, edition_bytes):
