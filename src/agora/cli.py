@@ -28,7 +28,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--data-dir", type=Path, default=Path(".data"))
     commands = parser.add_subparsers(dest="command", required=True)
     load = commands.add_parser("ingest", help="Download the reviewed edition and build an index")
-    load.add_argument("--source", choices=SOURCES, default="apology")
+    target = load.add_mutually_exclusive_group()
+    target.add_argument("--source", choices=SOURCES, default="apology")
+    target.add_argument("--all", action="store_true", help="Add all missing catalogue entries")
+    commands.add_parser("catalog", help="List available sources without downloading")
+    find_persons = sorted({s.person_id for s in SOURCES.values()})
     load.add_argument("--file", type=Path, help="Use a previously downloaded complete edition")
     load.add_argument("--max-words", type=positive_int)
     load.add_argument("--overlap", type=int)
@@ -39,7 +43,8 @@ def main(argv: list[str] | None = None) -> int:
 
     embed = commands.add_parser("embed", help="Build local passage embeddings")
     embed.add_argument("--model", choices=MODELS, default="e5", help="Embedding model (default e5)")
-    find.add_argument("--person", choices=sorted({s.person_id for s in SOURCES.values()}))
+    find.add_argument("--person", choices=find_persons)
+    find.add_argument("--source", choices=SOURCES, help="Rank only this work")
     find.add_argument("--method", choices=["bm25", "dense", "hybrid"], default="bm25")
     find.add_argument(
         "--depth", type=positive_int, help="Candidates per hybrid ranking (default 10)"
@@ -50,7 +55,13 @@ def main(argv: list[str] | None = None) -> int:
     commands.add_parser("info", help="Show source provenance and chunking configuration")
     args = parser.parse_args(argv)
     try:
+        if args.command == "catalog":
+            for slug, source in sorted(SOURCES.items()):
+                print(f"{source.person_id} | {slug} | {source.title} | {source.url}")
+            return 0
         if args.command == "ingest":
+            if args.all and args.file:
+                raise ValueError("--file requires a single source")
             previous = {}
             if (args.data_dir / "agora.db").is_file():
                 previous, _ = read_index(args.data_dir)
@@ -58,15 +69,29 @@ def main(argv: list[str] | None = None) -> int:
             overlap = previous.get("overlap", 30) if args.overlap is None else args.overlap
             if not 0 <= overlap < max_words:
                 raise ValueError("Require 0 <= overlap < max_words")
-            raw = cached_sources(args.data_dir, previous, skip=args.source) if previous else {}
-            source = SOURCES[args.source]
-            raw[args.source] = args.file.read_bytes() if args.file else download(source)
+            skip = None if args.all else args.source
+            raw = cached_sources(args.data_dir, previous, skip=skip) if previous else {}
+            if args.all:
+                missing = [slug for slug in SOURCES if slug not in raw]
+                if not missing and (max_words, overlap) == (
+                    previous["max_words"],
+                    previous["overlap"],
+                ):
+                    print("All catalogued sources are already indexed.")
+                    return 0
+                for slug in missing:
+                    print(f"Fetching {slug}...", file=sys.stderr)
+                    raw[slug] = download(SOURCES[slug])
+            else:
+                raw[args.source] = (
+                    args.file.read_bytes() if args.file else download(SOURCES[args.source])
+                )
             metadata = ingest(raw, args.data_dir, max_words, overlap)
             print(
                 f"Indexed {metadata['paragraph_count']} paragraphs as "
                 f"{metadata['chunk_count']} chunks in {args.data_dir / 'agora.db'}"
             )
-            print(f"Updated {source.title} | {source.author}. Run agora embed for dense search.")
+            print(f"{len(raw)} sources indexed. Run agora embed for dense search.")
             return 0
         hybrid = args.command == "search" and args.method == "hybrid"
         if args.command == "search" and args.depth and not hybrid:
@@ -75,7 +100,10 @@ def main(argv: list[str] | None = None) -> int:
             parser.error("Set --depth at least as high as --limit")
         dense = args.command == "search" and args.method != "bm25"
         metadata, rows = read_index(
-            args.data_dir, dense=dense, person=getattr(args, "person", None)
+            args.data_dir,
+            dense=dense,
+            person=getattr(args, "person", None),
+            source_id=getattr(args, "source", None),
         )
         if args.command == "embed":
             from agora.dense import Encoder

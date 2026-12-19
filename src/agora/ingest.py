@@ -19,6 +19,7 @@ class Edition:
     number: int
     start: str
     end: str
+    body_sha256: str | None = None
 
     @property
     def url(self) -> str:
@@ -76,7 +77,12 @@ def extract_paragraphs(raw: bytes, edition: Edition = APOLOGY) -> list[str]:
         raise ValueError("Work boundaries are reversed")
     content = body[start:end]
     # Edition-specific sanity check; not a substitute for completeness verification.
-    if len(content) < 30_000:
+    if edition.body_sha256:
+        from hashlib import sha256
+
+        if sha256(content.encode()).hexdigest() != edition.body_sha256:
+            raise ValueError(f"Changed dialogue text for {edition.title}. Review the edition.")
+    elif len(content) < 30_000:
         raise ValueError("Source appears incomplete")
     return [" ".join(p.split()) for p in re.split(r"\n\s*\n", content) if p.strip()]
 

@@ -38,7 +38,7 @@ def metrics(ids, targets):
 
 
 def corpus():
-    _, rows = read_index(DATA, person="socrates")
+    _, rows = read_index(DATA, source_id="apology")
     items = [(r["id"], r["text"]) for r in rows]
     if hashlib.sha256(json.dumps(items).encode()).hexdigest() != DIGEST:
         raise ValueError("Chunk snapshot differs. Rebuild the original MiniLM index first.")

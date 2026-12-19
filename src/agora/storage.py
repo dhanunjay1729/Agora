@@ -139,7 +139,9 @@ def describe(metadata, sources):
     return {**metadata, "sources": sources}
 
 
-def read_index(data_dir: Path, *, dense=False, person=None) -> tuple[dict, list[dict]]:
+def read_index(
+    data_dir: Path, *, dense=False, person=None, source_id=None
+) -> tuple[dict, list[dict]]:
     path = (data_dir / "agora.db").resolve()
     if not path.is_file():
         raise ValueError("No index found. Run 'agora ingest' first.")
@@ -159,9 +161,14 @@ def read_index(data_dir: Path, *, dense=False, person=None) -> tuple[dict, list[
             select = "chunks.*"
         else:
             raise ValueError("Index version differs. Run 'agora ingest' to rebuild it.")
-        selected = {s["slug"]: s for s in sources if person is None or s["person_id"] == person}
+        selected = {
+            s["slug"]: s
+            for s in sources
+            if (person is None or s["person_id"] == person)
+            and (source_id is None or s["slug"] == source_id)
+        }
         if not selected:
-            raise ValueError(f"No indexed sources for {person}")
+            raise ValueError(f"No indexed sources for {source_id or person}")
         join = ""
         if dense:
             from agora.dense import key_for
@@ -174,6 +181,9 @@ def read_index(data_dir: Path, *, dense=False, person=None) -> tuple[dict, list[
         if version == PIPELINE_VERSION and person:
             sql += " WHERE source_id IN (SELECT slug FROM sources WHERE person_id=?)"
             args = [person]
+        if version == PIPELINE_VERSION and source_id:
+            sql += (" AND" if person else " WHERE") + " source_id=?"
+            args.append(source_id)
         rows = []
         for r in db.execute(sql + " ORDER BY chunks.id", args):
             s = selected[r["source_id"]]
@@ -196,7 +206,7 @@ def read_index(data_dir: Path, *, dense=False, person=None) -> tuple[dict, list[
                 }
             )
     scoped = list(selected.values())
-    if person:
+    if person or source_id:
         meta["chunk_count"] = len(rows)
         meta["paragraph_count"] = sum(s["paragraph_count"] for s in scoped)
     return describe(meta, scoped), rows

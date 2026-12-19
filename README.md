@@ -2,7 +2,7 @@
 
 Conversations across centuries, grounded in sources.
 
-**Milestone 5.1** supports Socrates and Andrej Karpathy in one local SQLite
+**Milestone 5.2** covers six works by Plato and thirteen posts by Andrej Karpathy in one local SQLite
 collection. Search with BM25, dense embeddings or hybrid retrieval. Each result
 identifies its source, author and position. The CLI retrieves evidence only.
 
@@ -34,6 +34,41 @@ current working directory. `.data/agora.db` contains metadata and chunks.
 `.data/raw/` retains the original download with its attribution and license. These
 generated files are ignored by Git. Reingestion replaces the index; it does not
 append duplicate chunks. See the two-source setup below to add Karpathy.
+
+## Milestone 5.2 · Expand both collections
+
+The [catalogue](src/agora/catalog.py) includes Plato’s *Apology*, *Crito*,
+*Euthyphro*, *Meno*, *Phaedo* and *Gorgias* in Benjamin Jowett’s translation.
+These works include other speakers and narration. The Karpathy collection covers
+13 posts from his own blog, from CIFAR-10 in 2011 through microgpt in 2026.
+
+```bash
+uv sync --locked --extra dense
+.venv/bin/agora catalog
+.venv/bin/agora ingest --all
+.venv/bin/agora embed
+.venv/bin/python -m agora.audit
+.venv/bin/agora search "Can virtue be taught?" --person socrates --method hybrid
+.venv/bin/agora search "policy gradient" --source rl --method dense
+.venv/bin/agora search "tokenization" --source microgpt --json
+```
+
+The offline audit verifies cached checksums, matches every chunk to its cleaned
+source block and checks for missing words. It counts words before overlap.
+The catalogue command lists slugs and URLs offline. Bulk ingest reuses originals
+whose checksums match and downloads missing entries. It publishes one replacement
+only after every source passes validation. An unchanged collection keeps its vectors.
+To refresh just one entry, run `agora ingest --source meno`, then embed again.
+Changing an article body or the text of a newly added dialogue requires review
+of its pinned digest. Inputs stay local. Run one writer at a time.
+
+The five additional dialogues group neighboring turns into blocks of up to 130
+words, keeping long paragraphs intact for the window splitter. Printed character
+labels stay in the text. Block IDs refer to these groups. A chunk may contain
+several voices. Article extraction omits styles, scripts, frames and SVG content.
+A source filter restricts ranking before scoring. Combining mismatched person and
+source filters produces an error. The five-question comparison and frozen 55-question
+benchmark select only `apology` so the original evaluation remains reproducible.
 
 ## Milestone 5.1 · Two personalities in one collection
 
@@ -74,7 +109,7 @@ Omit `--person` to rank the entire collection. With it, SQLite scopes candidates
 before ranking. Even a scoped result can be irrelevant. For example, E5 ranked
 a Karpathy passage about weight decay second for “Why fear death?” in the full
 188-passage index. Restricting the query to Socrates removes that distractor.
-The older comparison and embedding evaluation still use the Socrates subset,
+The older comparison and embedding evaluation still use the Apology subset,
 and the latter checks the frozen 120-chunk digest.
 
 ## Understand the original Apology pipeline
