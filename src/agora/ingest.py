@@ -5,7 +5,8 @@ from dataclasses import dataclass
 from urllib.request import urlopen
 
 MAX_DOWNLOAD_BYTES = 2_000_000
-PIPELINE_VERSION = "apology-word-windows-v1"
+LEGACY_VERSION = "apology-word-windows-v1"
+PIPELINE_VERSION = "multi-source-v2"
 
 
 @dataclass(frozen=True)
@@ -44,7 +45,7 @@ class Chunk:
     text: str
 
 
-def download(edition: Edition) -> bytes:
+def download(edition) -> bytes:
     with urlopen(edition.url, timeout=30) as response:
         raw = response.read(MAX_DOWNLOAD_BYTES + 1)
     if len(raw) > MAX_DOWNLOAD_BYTES:

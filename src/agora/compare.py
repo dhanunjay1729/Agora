@@ -21,7 +21,7 @@ CASES = [
 
 def main():
     data = Path(".data")
-    meta, rows = read_index(data, dense=True)
+    meta, rows = read_index(data, dense=True, person="socrates")
     matrix = unpack(rows)
     model = Encoder(data, key=key_for(meta))
     methods = {

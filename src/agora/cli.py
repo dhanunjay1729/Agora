@@ -7,10 +7,11 @@ import sys
 from pathlib import Path
 from urllib.error import URLError
 
+from agora.catalog import SOURCES
 from agora.hybrid import CONSTANT, DEPTH, hybrid_search
-from agora.ingest import APOLOGY, download
+from agora.ingest import download
 from agora.retrieval import search
-from agora.storage import ingest, read_index
+from agora.storage import cached_sources, ingest, read_index
 
 
 def positive_int(value: str) -> int:
@@ -21,13 +22,16 @@ def positive_int(value: str) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Agora: retrieve evidence from Plato's Apology")
+    parser = argparse.ArgumentParser(
+        description="Agora: retrieve evidence from the local collection"
+    )
     parser.add_argument("--data-dir", type=Path, default=Path(".data"))
     commands = parser.add_subparsers(dest="command", required=True)
     load = commands.add_parser("ingest", help="Download the reviewed edition and build an index")
+    load.add_argument("--source", choices=SOURCES, default="apology")
     load.add_argument("--file", type=Path, help="Use a previously downloaded complete edition")
-    load.add_argument("--max-words", type=positive_int, default=180)
-    load.add_argument("--overlap", type=int, default=30)
+    load.add_argument("--max-words", type=positive_int)
+    load.add_argument("--overlap", type=int)
     find = commands.add_parser(
         "search", help="Print ranked source passages, without LLM generation"
     )
@@ -35,6 +39,7 @@ def main(argv: list[str] | None = None) -> int:
 
     embed = commands.add_parser("embed", help="Build local passage embeddings")
     embed.add_argument("--model", choices=MODELS, default="e5", help="Embedding model (default e5)")
+    find.add_argument("--person", choices=sorted({s.person_id for s in SOURCES.values()}))
     find.add_argument("--method", choices=["bm25", "dense", "hybrid"], default="bm25")
     find.add_argument(
         "--depth", type=positive_int, help="Candidates per hybrid ranking (default 10)"
@@ -46,15 +51,22 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         if args.command == "ingest":
-            if not 0 <= args.overlap < args.max_words:
+            previous = {}
+            if (args.data_dir / "agora.db").is_file():
+                previous, _ = read_index(args.data_dir)
+            max_words = args.max_words or previous.get("max_words", 180)
+            overlap = previous.get("overlap", 30) if args.overlap is None else args.overlap
+            if not 0 <= overlap < max_words:
                 raise ValueError("Require 0 <= overlap < max_words")
-            raw = args.file.read_bytes() if args.file else download(APOLOGY)
-            metadata = ingest(raw, args.data_dir, args.max_words, args.overlap)
+            raw = cached_sources(args.data_dir, previous, skip=args.source) if previous else {}
+            source = SOURCES[args.source]
+            raw[args.source] = args.file.read_bytes() if args.file else download(source)
+            metadata = ingest(raw, args.data_dir, max_words, overlap)
             print(
                 f"Indexed {metadata['paragraph_count']} paragraphs as "
                 f"{metadata['chunk_count']} chunks in {args.data_dir / 'agora.db'}"
             )
-            print(f"{APOLOGY.title} | {APOLOGY.author} | translated by {APOLOGY.translator}")
+            print(f"Updated {source.title} | {source.author}. Run agora embed for dense search.")
             return 0
         hybrid = args.command == "search" and args.method == "hybrid"
         if args.command == "search" and args.depth and not hybrid:
@@ -62,15 +74,13 @@ def main(argv: list[str] | None = None) -> int:
         if hybrid and args.limit > (args.depth or DEPTH):
             parser.error("Set --depth at least as high as --limit")
         dense = args.command == "search" and args.method != "bm25"
-        metadata, rows = read_index(args.data_dir, dense=dense)
+        metadata, rows = read_index(
+            args.data_dir, dense=dense, person=getattr(args, "person", None)
+        )
         if args.command == "embed":
-            from hashlib import sha256
-
             from agora.dense import Encoder
 
-            raw = (args.data_dir / metadata["raw_file"]).read_bytes()
-            if sha256(raw).hexdigest() != metadata["sha256"]:
-                raise ValueError("Source checksum mismatch. Run agora ingest again.")
+            raw = cached_sources(args.data_dir, metadata)
             encoder = Encoder(args.data_dir, download=True, key=args.model)
             saved = ingest(
                 raw, args.data_dir, metadata["max_words"], metadata["overlap"], encoder=encoder
@@ -100,10 +110,6 @@ def main(argv: list[str] | None = None) -> int:
                 payload["rrf"] = {"depth": args.depth or DEPTH, "constant": CONSTANT}
             print(json.dumps(payload, ensure_ascii=False, indent=2))
             return 0
-        print(
-            f"{metadata['title']} | {metadata['author']} | translated by {metadata['translator']}"
-        )
-        print(metadata["url"])
         if not results:
             print("No matches. Try different wording.")
         for rank, result in enumerate(results, 1):
@@ -112,6 +118,12 @@ def main(argv: list[str] | None = None) -> int:
                 f"words [{result['word_start']}:{result['word_end']}] | "
                 f"{metric} {result['score']:.4f}"
             )
+            print(f"{result['personality']} | {result['title']} by {result['author']}")
+            if result["translator"]:
+                print("Translated by", result["translator"])
+            if result["published"]:
+                print("Published", result["published"])
+            print(result["url"])
             if hybrid:
                 ranks = result["ranks"]
                 print(f"BM25 rank {ranks.get('bm25', '—')} | Dense rank {ranks.get('dense', '—')}")

@@ -2,10 +2,9 @@
 
 Conversations across centuries, grounded in sources.
 
-**Milestone 1 implemented:** download a reviewed edition of Plato's *Apology*, clean
-and chunk its text, persist it in SQLite, and retrieve evidence with BM25.
-The CLI returns source passages. Personality simulation, autonomous
-research, an API, and a web interface are later milestones.
+**Milestone 5.1** supports Socrates and Andrej Karpathy in one local SQLite
+collection. Search with BM25, dense embeddings or hybrid retrieval. Each result
+identifies its source, author and position. The CLI retrieves evidence only.
 
 ## Run locally
 
@@ -34,9 +33,49 @@ uv run agora search "Who asked the oracle?" --json
 current working directory. `.data/agora.db` contains metadata and chunks.
 `.data/raw/` retains the original download with its attribution and license. These
 generated files are ignored by Git. Reingestion replaces the index; it does not
-append duplicate chunks. This milestone indexes one reviewed book.
+append duplicate chunks. See the two-source setup below to add Karpathy.
 
-## Understand the pipeline
+## Milestone 5.1 · Two personalities in one collection
+
+Run from the repository root. Skip the first ingest if you already have Apology.
+
+```bash
+uv sync --locked --extra dense
+.venv/bin/agora ingest --source apology
+.venv/bin/agora ingest --source recipe
+.venv/bin/agora embed
+.venv/bin/agora info
+.venv/bin/agora search "How should I debug a neural network?" --person karpathy --method hybrid
+.venv/bin/agora search "Why fear death?" --person socrates --method dense --json
+```
+
+The [catalogue](src/agora/catalog.py) maps each slug to a reviewed URL and extractor.
+The default source is `apology`. The `recipe` source is Andrej Karpathy’s
+[A Recipe for Training Neural Networks](https://karpathy.github.io/2019/04/25/recipe/)
+from April 25, 2019. Supply `--source recipe --file page.html` for an offline copy
+of the complete page. A changed article body requires review. The extractor
+keeps article paragraphs, headings, code and list items as numbered blocks.
+Raw sources and the index stay in ignored local storage. Check reuse permissions
+before sharing source material.
+
+Each ingest updates one slug, verifies the other cached originals and builds a
+replacement snapshot using the collection's window settings. Run one writer at
+a time. Ingest clears vectors, so embed again after updates. Legacy Apology
+indexes remain readable and upgrade on the next ingest or embed.
+
+SQLite stores personalities → sources → chunks → vectors. A personality groups
+relevant evidence. The author is recorded separately and the nullable speaker
+field stays empty until verified. Chunk IDs are local to a snapshot. Use the
+source slug, checksum and block/word offsets for traceability across rebuilds.
+
+Omit `--person` to rank the entire collection. With it, SQLite scopes candidates
+before ranking. Even a scoped result can be irrelevant. For example, E5 ranked
+a Karpathy passage about weight decay second for “Why fear death?” in the full
+188-passage index. Restricting the query to Socrates removes that distractor.
+The older comparison and embedding evaluation still use the Socrates subset,
+and the latter checks the frozen 120-chunk digest.
+
+## Understand the original Apology pipeline
 
 ```text
 Reviewed Gutenberg URL
