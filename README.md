@@ -37,6 +37,8 @@ append duplicate chunks. See the two-source setup below to add Karpathy.
 
 ## Milestone 5.1 · Two personalities in one collection
 
+Open the [interactive source guide](docs/collection.html) locally to replay 27 searches.
+
 Run from the repository root. Skip the first ingest if you already have Apology.
 
 ```bash

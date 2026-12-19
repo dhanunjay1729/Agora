@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agora 5.1 • Whose evidence?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4eb;color:#1f2b40;font:17px/1.54 system-ui}
+main{max-width:930px;margin:auto;padding:24px 16px 60px}
+header,section{background:white;border-radius:22px;padding:clamp(18px,4vw,42px);margin:18px 0}
+header{background:#172b43;color:#fff}header small{color:#95efcf}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.08;margin:16px 0}
+h1{font-size:clamp(38px,7vw,68px)}h2{font-size:clamp(28px,4vw,40px)}
+small,label{font-size:13px;font-weight:750;letter-spacing:.08em}
+p{max-width:68ch}a{color:inherit;text-underline-offset:4px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card,.hit,aside{border-radius:14px;padding:16px}
+.socrates{background:#eae5ff;color:#462994}.karpathy{background:#c7f3e3;color:#115446}
+.card strong{display:block;font-size:21px}.card div{border-top:1px solid #24325c33;padding-top:12px;margin-top:12px}
+aside{background:#fff1c9;color:#613e0b;margin-top:18px}select,button{font:inherit;color:inherit;cursor:pointer}
+select{width:100%;padding:10px;background:white;border:1px solid #a3afbd;border-radius:9px;margin:6px 0 15px}
+button{background:#f4f4fd;border:1px solid #ccd3e7;border-radius:20px;padding:7px 14px;font-size:15px}
+button[aria-pressed=true]{background:#172b43;color:white}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 14px}
+.hit{display:flex;align-items:center;gap:18px;margin:8px 0}
+.hit strong{font-size:23px}.hit em{margin-left:auto;font:15px monospace}.hit span{font-size:14px}
+.flow{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.flow b{background:#edf1fb;border-radius:10px;padding:10px 12px}
+summary{cursor:pointer;font-weight:650}details{margin-top:16px}code{overflow-wrap:anywhere}
+@media(max-width:560px){.duo{grid-template-columns:1fr}.hit{gap:9px;padding:12px}.hit em{font-size:12px}main{padding:4px 10px}button{padding:7px 10px}}
+</style>
+<main>
+<header>
+<small>AGORA &nbsp; / &nbsp; 05.1 &nbsp; / &nbsp; SOURCE ATTRIBUTION</small>
+<h1>Why did a question about death find a training tip?</h1>
+<p>Ask “Why fear death?” across both sources. E5 puts a passage from Plato first. In second place comes advice about weight decay, a technique for training neural networks.</p>
+<p>Try switching the search to <b>Socrates</b>. Watch what happens to result #2.</p>
+</header>
+<section>
+<small>01 &nbsp; / &nbsp; REPLAY THE SEARCH</small>
+<h2>Choose the evidence pool</h2>
+<label for="q">Question</label><select id="q"></select>
+<label>Search within</label>
+<nav id="scope" aria-label="Search within">
+<button data-id="all" aria-pressed="true">Both</button>
+<button data-id="socrates" aria-pressed="false">Socrates</button>
+<button data-id="karpathy" aria-pressed="false">Karpathy</button>
+</nav>
+<label>Ranking method</label>
+<nav id="method" aria-label="Ranking method">
+<button data-id="BM25" aria-pressed="false">BM25</button>
+<button data-id="E5" aria-pressed="true">E5</button>
+<button data-id="Hybrid" aria-pressed="false">Hybrid</button>
+</nav>
+<div aria-live="polite"><p id="pool"></p><div id="hits"></div><aside id="note"></aside></div>
+<details><summary>What do the numbers mean?</summary>
+<p>Each row shows the rank, source, chunk ID, cleaned paragraph or article block, and score. BM25 rewards matching words. E5 measures cosine similarity. Hybrid combines the two rankings, giving a passage 1 ÷ (60 + rank) points from each top-ten list it appears in.</p>
+<p>Compare scores within one result list. Each method uses a different scale. A score of 0.84 does not mean an 84% chance of being correct.</p>
+</details>
+<p><small>27 recorded searches · 3 questions × 3 scopes × 3 methods · No live requests</small></p>
+</section>
+<section>
+<small>02 &nbsp; / &nbsp; FOLLOW THE SOURCE</small>
+<h2>Who wrote the passage?</h2>
+<p>If you ask Socrates a question, citing him as the author of <i>Apology</i> would be a mistake. Agora stores the person you selected separately from the author of the text.</p>
+<div class="duo">
+<div class="card socrates"><small>PERSONALITY</small><strong>Socrates</strong>
+<div>↓ &nbsp; Book by Plato<br><a href="https://www.gutenberg.org/ebooks/1656">Apology</a><br>Translated by Benjamin Jowett</div>
+<div>↓ &nbsp; 75 paragraphs<strong>120 passages</strong></div></div>
+<div class="card karpathy"><small>PERSONALITY</small><strong>Andrej Karpathy</strong>
+<div>↓ &nbsp; Article by Andrej Karpathy<br><a href="https://karpathy.github.io/2019/04/25/recipe/">A Recipe for Training Neural Networks</a><br>April 25, 2019</div>
+<div>↓ &nbsp; 67 article blocks<strong>68 passages</strong></div></div>
+</div>
+<p>The speaker field is still empty. A passage can quote someone else or contain both sides of a conversation. Speaker attribution requires a separate check.</p>
+</section>
+<section>
+<small>03 &nbsp; / &nbsp; UNDER THE HOOD</small>
+<h2>Two inputs, one index</h2>
+<div class="flow"><b>Book or HTML</b> → <b>Validate</b> → <b>Extract blocks</b> → <b>Split</b> → <b>Embed</b></div>
+<p>For the book we check the edition and isolate the dialogue. For the article we verify the reviewed body and exclude navigation and comments. Each extractor produces ordered text blocks.</p>
+<p>Long blocks become overlapping windows. Each passage has a source ID, block number and word range. Its E5 vector has 384 numbers. SQLite links each vector to a passage and each passage to one source.</p>
+<div class="flow"><b>Question</b> → <b>Filter by person</b> → <b>Rank passages</b> → <b>Show sources</b></div>
+<p>Filtering first lets each ranking use the full set of eligible passages. Filtering only the final three could leave you with no results even when a good passage ranked fourth.</p>
+<aside><b>What the experiment established</b><br>The original 120 passages still match their benchmark checksum. This replay illustrates ranking behavior. Measuring accuracy on both people requires new labeled questions, including ones that neither source can answer.</aside>
+</section>
+</main>
+<script>
+const data={"How should I debug a neural network?": {"all": {"BM25": [[138, 17, "karpathy", 7.15804], [133, 12, "karpathy", 6.17723], [154, 33, "karpathy", 5.9717]], "E5": [[154, 33, "karpathy", 0.89351], [147, 26, "karpathy", 0.88286], [132, 11, "karpathy", 0.88186]], "Hybrid": [[154, 33, "karpathy", 0.03227], [138, 17, "karpathy", 0.03154], [133, 12, "karpathy", 0.01613]]}, "socrates": {"BM25": [[55, 38, "socrates", 1.81437], [102, 67, "socrates", 1.81134], [103, 67, "socrates", 1.68255]], "E5": [[31, 15, "socrates", 0.80756], [6, 3, "socrates", 0.8007], [106, 68, "socrates", 0.79624]], "Hybrid": [[55, 38, "socrates", 0.03068], [31, 15, "socrates", 0.01639], [6, 3, "socrates", 0.01613]]}, "karpathy": {"BM25": [[128, 8, "karpathy", 3.66905], [138, 17, "karpathy", 3.53384], [154, 33, "karpathy", 3.34851]], "E5": [[154, 33, "karpathy", 0.89351], [147, 26, "karpathy", 0.88286], [132, 11, "karpathy", 0.88186]], "Hybrid": [[154, 33, "karpathy", 0.03227], [138, 17, "karpathy", 0.03128], [128, 8, "karpathy", 0.01639]]}}, "Why fear death?": {"all": {"BM25": [[74, 56, "socrates", 9.43513], [75, 56, "socrates", 5.89796], [85, 60, "socrates", 4.34581]], "E5": [[117, 72, "socrates", 0.84738], [175, 54, "karpathy", 0.84294], [72, 55, "socrates", 0.84096]], "Hybrid": [[117, 72, "socrates", 0.0311], [114, 72, "socrates", 0.03101], [109, 69, "socrates", 0.03055]]}, "socrates": {"BM25": [[74, 56, "socrates", 8.22798], [75, 56, "socrates", 5.3712], [85, 60, "socrates", 3.95635]], "E5": [[117, 72, "socrates", 0.84738], [72, 55, "socrates", 0.84096], [114, 72, "socrates", 0.84048]], "Hybrid": [[114, 72, "socrates", 0.03126], [117, 72, "socrates", 0.0311], [109, 69, "socrates", 0.03078]]}, "karpathy": {"BM25": [], "E5": [[175, 54, "karpathy", 0.84294], [132, 11, "karpathy", 0.81811], [176, 55, "karpathy", 0.81769]], "Hybrid": [[175, 54, "karpathy", 0.01639], [132, 11, "karpathy", 0.01613], [176, 55, "karpathy", 0.01587]]}}, "What should I examine first?": {"all": {"BM25": [[77, 56, "socrates", 5.28879], [5, 2, "socrates", 4.73824], [27, 12, "socrates", 4.05053]], "E5": [[148, 27, "karpathy", 0.84143], [178, 57, "karpathy", 0.83443], [152, 31, "karpathy", 0.83415]], "Hybrid": [[178, 57, "karpathy", 0.03175], [77, 56, "socrates", 0.01639], [148, 27, "karpathy", 0.01639]]}, "socrates": {"BM25": [[77, 56, "socrates", 5.18239], [5, 2, "socrates", 4.82424], [27, 12, "socrates", 4.08162]], "E5": [[101, 66, "socrates", 0.82151], [48, 32, "socrates", 0.8137], [31, 15, "socrates", 0.80945]], "Hybrid": [[77, 56, "socrates", 0.01639], [101, 66, "socrates", 0.01639], [5, 2, "socrates", 0.01613]]}, "karpathy": {"BM25": [[180, 59, "karpathy", 3.00241], [178, 57, "karpathy", 2.73154], [151, 30, "karpathy", 2.61027]], "E5": [[148, 27, "karpathy", 0.84143], [178, 57, "karpathy", 0.83443], [152, 31, "karpathy", 0.83415]], "Hybrid": [[178, 57, "karpathy", 0.03226], [180, 59, "karpathy", 0.0311], [146, 25, "karpathy", 0.03101]]}}};
+const el=id=>document.getElementById(id);
+const questions=Object.keys(data);
+for(const q of [questions[1],questions[0],questions[2]]) el('q').add(new Option(q,q));
+const choice=id=>el(id).querySelector('[aria-pressed=true]').dataset.id;
+function render(){
+ const scope=choice('scope'), method=choice('method'), q=el('q').value;
+ const hits=data[q][scope][method];
+ const n={all:188,socrates:120,karpathy:68}[scope];
+ el('pool').textContent=n+' eligible passages · Top '+hits.length+' by '+method;
+ el('hits').innerHTML=hits.map(([id,block,person,score],i)=>
+ '<div class="hit '+person+'"><strong>#'+(i+1)+'</strong><div><b>'+
+ (person==='socrates'?'Plato · Apology':'Karpathy · Training recipe')+
+ '</b><br><span>Chunk '+id+' · Block '+block+'</span></div><em>'+score.toFixed(4)+'</em></div>').join('');
+ let note='Try the other ranking methods. The same pool can produce different results because the methods reward different signals.';
+ if(q===questions[1] && scope==='all' && method==='E5') note='Chunk 175 is about weight decay. E5 ranked it close to a passage about death. Select Socrates to exclude the article before ranking.';
+ else if((q===questions[0] && scope==='socrates')||(q===questions[1] && scope==='karpathy')) note='Wrong source for this question. Even an unrelated passage can rank first. A future answer system needs to check whether the evidence supports an answer.';
+ else if(scope!=='all') note='Only the selected person’s sources were eligible. The rank tells us which candidate scored highest. It cannot verify who spoke or whether the question was answered.';
+ else if(q===questions[2]) note='“Examine” could refer to a life or a dataset. Compare BM25 with E5, then choose the person you had in mind.';
+ if(!hits.length) note='No matching keywords in this source. Switch to E5 to see why a semantic match can still be unrelated.';
+ el('note').textContent=note;
+}
+for(const nav of document.querySelectorAll('nav'))for(const b of nav.children)b.onclick=()=>{
+ for(const other of nav.children)other.setAttribute('aria-pressed',String(other===b));render()
+};
+el('q').onchange=render;render();
+</script>
+</html>
