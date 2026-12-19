@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agora 03 · How two searches vote</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:920px;padding:clamp(14px,4vw,40px);background:#fbf8ef;color:#192642;font:17px/1.55 system-ui}
+header,section{padding:clamp(16px,4vw,32px);border-radius:22px;margin-bottom:18px;background:white}
+header{background:#172444;color:#fff9ee}small{font:bold 12px monospace;letter-spacing:.1em;color:#6044ae}header small{color:#96e3cf}
+h1,h2{font:normal clamp(32px,5vw,52px)/1.08 Georgia;margin:14px 0}h2{font-size:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px}
+.tile,aside{padding:16px;border-radius:14px;background:#e9e4ff}aside{background:#ffedd3;margin:14px 0}
+.tile+div{background:#c7f1e3}summary{cursor:pointer;font-weight:650;padding:10px 0}
+input,select{width:100%;font:inherit;accent-color:#5842b2}select{border:1px solid #9588bb;background:white;color:inherit;border-radius:8px;padding:10px;margin:5px 0 15px}
+table{border-collapse:collapse;width:100%;font-size:clamp(12px,2vw,16px);font-variant-numeric:tabular-nums}
+td,th{padding:10px 2px;text-align:center;border-bottom:1px solid #eee}tr.target{background:#fff0cf;font-weight:bold}
+.bar{display:flex;height:9px;background:#f0eff3;border-radius:6px;overflow:hidden;margin-top:5px}
+i{background:#7254ca}i+i{background:#00856d}
+code{overflow-wrap:anywhere;font-size:15px}a{color:#5435b4}
+</style>
+<header><small>AGORA &nbsp; / &nbsp; FIELD NOTES &nbsp; 03</small><h1>How two searches vote</h1>Why did combining two search engines push a correct answer down the list?</header>
+<section><small>01 &nbsp; / &nbsp; TRY IT FIRST</small>
+<h2>Who asked the oracle?</h2>
+<p>Imagine two friends help you search Plato’s <i>Apology</i>. One looks for the exact words. The other looks for related ideas. Here is how they rank two passages among 120 chunks.</p>
+<div class="grid"><div class="tile"><b>A · Chunk 14</b><p>Chaerephon went to Delphi and asked whether anyone was wiser than Socrates.</p>Keyword rank <b>1</b><br>Semantic rank <b>8</b></div>
+<div class="tile"><b>B · Chunk 21</b><p>Socrates examines what skilled artisans know and where they overestimate their wisdom.</p>Keyword rank <b>2</b><br>Semantic rank <b>3</b></div></div>
+<p>Which answers the question? Which would you pick if you could see only the rankings?</p>
+<details><summary>Reveal the difference</summary><p>A names the person. B ranks near the top for both friends. Our fusion algorithm sees only positions, so it prefers B. This is the central trade-off. Agreement is useful evidence, but two searches can agree on the wrong passage.</p></details></section>
+<section><small>02 &nbsp; / &nbsp; THE RULE</small><h2>Give each rank a vote</h2>
+<p>BM25 and MiniLM use different scoring scales. Adding a BM25 score of 7.564 to a cosine of 0.387 would give the larger scale an arbitrary advantage. Reciprocal Rank Fusion (RRF) starts with positions instead.</p>
+<aside><b>One appearance earns 1 ÷ (60 + position).</b> Start counting at 1. Add the votes for the same chunk. A missing appearance contributes zero. Sort by total, breaking ties by lower chunk ID.</aside>
+<div class="grid"><div class="tile">A · 1/61 + 1/68<br><b>0.03110</b> · fourth overall</div><div class="tile">B · 1/62 + 1/63<br><b>0.03200</b> · first overall</div></div>
+<p>Why add 60? Without it, first place earns twice as much as second. With it, first earns only about 1.6% more. That makes agreement influential. With our ten-candidate window, even two tenth-place votes beat a single first-place vote.</p>
+<p>Another chunk, #113, gets the same two ranks as B in reverse. The tie goes to #21. Chunk #112 also beats A, putting the answer just outside the first three.</p></section>
+<section><small>03 &nbsp; / &nbsp; REPLAY THE ACTUAL RANKINGS</small><h2>Move the cutoff</h2>
+<label for="q">Practice question</label><select id="q"></select>
+<div class="grid"><div><label for="depth">Candidates per method · <b id="d"></b></label><input id="depth" type="range" min="1" max="10" value="10"></div>
+<div><label for="limit">Displayed results · <b id="l"></b></label><input id="limit" type="range" min="1" max="10" value="3"></div></div>
+<p>Purple shows BM25 votes. Green shows MiniLM votes. Gold marks the target paragraph. A dash means the method gave no vote.</p>
+<div aria-live="polite"><aside id="out"></aside><table><thead><tr><th>Rank</th><th>Chunk</th><th>BM25</th><th>MiniLM</th><th>RRF total</th></tr></thead><tbody id="rows"></tbody></table><p id="all"></p></div>
+<p><b>Try the oracle question.</b> Raise displayed results to four. You can now see the answer without changing its score. Next, reduce candidates per method to four. Chunk 14 loses MiniLM’s eighth-place vote. Watch what happens to its rank.</p>
+<p><b>Try “Why dread mortality?”</b> At depth eight, the intended argument is absent. At nine, it enters the pool. It receives just one vote because BM25 found only the passage about accusers. Finding a candidate and placing it near the top are separate problems.</p>
+<details><summary>How does the replay work?</summary>The two input lists come from our saved local run. Moving the sliders recomputes fusion from those lists in your browser. The app uses the same rule. Results count chunks, so two chunks from one paragraph can use two slots. The replay covers depths 1–10.</details></section>
+<section><small>04 &nbsp; / &nbsp; MEASURED RESULTS</small><h2>What should Agora use?</h2>
+<p>At depth ten with three displayed results, the target paragraph appeared in four of five BM25 searches, one of five MiniLM searches and three of five hybrid searches. BM25 remains the default.</p>
+<div class="grid"><div class="tile"><b>BM25 → 20.26 ms</b><br>MiniLM → 19.66 ms</div><div class="tile"><b>Hybrid → 40.80 ms</b><br>Both searches run sequentially.</div></div>
+<p>Warm medians cover three calls per question per method. They include rebuilding BM25 and encoding the query where applicable. They exclude disk reads and model startup. These five familiar questions have one target each, and we chose the depth after seeing MiniLM’s ranks. Treat this as a debugging exercise. Multiple valid answers and unseen questions would give us a fairer evaluation.</p>
+<details><summary>Trace the Python implementation</summary><p><code>cli.py</code> loads one SQLite snapshot. <code>hybrid_search</code> in <code>hybrid.py</code> requests two rankings. <code>fuse</code> groups votes by chunk ID. The final slice keeps the requested number of results. <code>compare.py</code> checks the paragraph IDs against the labels.</p><code>.venv/bin/agora search "Who asked the oracle?" --method hybrid --depth 10 --limit 4</code></details>
+<details><summary>Interview check · Could a reranker help?</summary>Yes, if the answer is already in the candidate pool. A reranker can read the question alongside each passage and try to distinguish a person’s name from a discussion of the prophecy. If the correct passage is missing entirely, reranking alone cannot recover it.</details>
+<p><a href="minilm.html">← MiniLM lesson</a> · <a href="https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion">RRF reference</a></p></section>
+<script>
+const cases=[{"question": "Why fear death?", "target": 56, "bm25": [{"id": 74, "paragraph": 56, "score": 8.227980288536676}, {"id": 75, "paragraph": 56, "score": 5.371204079361815}, {"id": 85, "paragraph": 60, "score": 3.956349986423266}], "dense": [{"id": 73, "paragraph": 55, "score": 0.42237231135368347}, {"id": 74, "paragraph": 56, "score": 0.41206133365631104}, {"id": 114, "paragraph": 72, "score": 0.36216720938682556}], "hybrid": [{"id": 74, "paragraph": 56, "score": 0.03252247488101534, "ranks": {"bm25": 1, "dense": 2}}, {"id": 73, "paragraph": 55, "score": 0.031544957774465976, "ranks": {"bm25": 6, "dense": 1}}, {"id": 114, "paragraph": 72, "score": 0.03125763125763126, "ranks": {"bm25": 5, "dense": 3}}], "candidates": {"bm25": [74, 75, 85, 109, 114, 73, 71, 117, 86, 108], "dense": [73, 74, 114, 109, 118, 72, 120, 113, 87, 117]}, "targets": [74, 75, 76, 77, 78]}, {"question": "Why dread mortality?", "target": 56, "bm25": [{"id": 4, "paragraph": 2, "score": 3.432633117486145}], "dense": [{"id": 73, "paragraph": 55, "score": 0.39910054206848145}, {"id": 114, "paragraph": 72, "score": 0.38946089148521423}, {"id": 115, "paragraph": 72, "score": 0.37230217456817627}], "hybrid": [{"id": 4, "paragraph": 2, "score": 0.01639344262295082, "ranks": {"bm25": 1}}, {"id": 73, "paragraph": 55, "score": 0.01639344262295082, "ranks": {"dense": 1}}, {"id": 114, "paragraph": 72, "score": 0.016129032258064516, "ranks": {"dense": 2}}], "candidates": {"bm25": [4], "dense": [73, 114, 115, 118, 87, 109, 117, 72, 74, 120]}, "targets": [74, 75, 76, 77, 78]}, {"question": "What is an unexamined life?", "target": 68, "bm25": [{"id": 105, "paragraph": 68, "score": 4.857122965006155}, {"id": 103, "paragraph": 67, "score": 2.0351228155717935}, {"id": 114, "paragraph": 72, "score": 1.9925966152858738}], "dense": [{"id": 24, "paragraph": 11, "score": 0.3286884129047394}, {"id": 109, "paragraph": 69, "score": 0.32296109199523926}, {"id": 74, "paragraph": 56, "score": 0.311008095741272}], "hybrid": [{"id": 114, "paragraph": 72, "score": 0.03149801587301587, "ranks": {"bm25": 3, "dense": 4}}, {"id": 105, "paragraph": 68, "score": 0.030886196246139225, "ranks": {"bm25": 1, "dense": 9}}, {"id": 24, "paragraph": 11, "score": 0.01639344262295082, "ranks": {"dense": 1}}], "candidates": {"bm25": [105, 103, 114, 84, 87, 104, 118, 100, 85, 2], "dense": [24, 109, 74, 114, 28, 111, 22, 72, 105, 117]}, "targets": [105, 106]}, {"question": "Why a gadfly?", "target": 58, "bm25": [{"id": 80, "paragraph": 58, "score": 4.398888721914186}, {"id": 81, "paragraph": 58, "score": 2.8044193860685667}], "dense": [{"id": 28, "paragraph": 12, "score": 0.29909828305244446}, {"id": 53, "paragraph": 37, "score": 0.2711257338523865}, {"id": 46, "paragraph": 30, "score": 0.22903144359588623}], "hybrid": [{"id": 80, "paragraph": 58, "score": 0.030679156908665108, "ranks": {"bm25": 1, "dense": 10}}, {"id": 28, "paragraph": 12, "score": 0.01639344262295082, "ranks": {"dense": 1}}, {"id": 53, "paragraph": 37, "score": 0.016129032258064516, "ranks": {"dense": 2}}], "candidates": {"bm25": [80, 81], "dense": [28, 53, 46, 49, 60, 51, 25, 93, 57, 80]}, "targets": [80, 81, 82]}, {"question": "Who asked the oracle?", "target": 6, "bm25": [{"id": 14, "paragraph": 6, "score": 7.56373564019062}, {"id": 21, "paragraph": 9, "score": 5.764892075636984}, {"id": 113, "paragraph": 71, "score": 3.2890881732673987}], "dense": [{"id": 112, "paragraph": 71, "score": 0.49065473675727844}, {"id": 113, "paragraph": 71, "score": 0.490306556224823}, {"id": 21, "paragraph": 9, "score": 0.4680359363555908}], "hybrid": [{"id": 21, "paragraph": 9, "score": 0.03200204813108039, "ranks": {"bm25": 2, "dense": 3}}, {"id": 113, "paragraph": 71, "score": 0.03200204813108039, "ranks": {"bm25": 3, "dense": 2}}, {"id": 112, "paragraph": 71, "score": 0.031544957774465976, "ranks": {"bm25": 6, "dense": 1}}], "candidates": {"bm25": [14, 21, 113, 23, 18, 112, 19, 118, 9, 10], "dense": [112, 113, 21, 18, 34, 116, 23, 14, 12, 15]}, "targets": [12, 13, 14]}]
+const el=id=>document.getElementById(id)
+cases.forEach(c=>el('q').add(new Option(c.question)))
+el('q').selectedIndex=4
+function rank(c,n){
+ const list=new Map()
+ for(const key of ['bm25','dense'])c.candidates[key].slice(0,n).forEach((id,i)=>{
+ const r=list.get(id)||{id,score:0}
+ r[key]=i+1
+ r.score+=1/(61+i)
+ list.set(id,r)
+ })
+ return [...list.values()].sort((a,b)=>b.score-a.score||a.id-b.id)
+}
+function draw(){
+ const n=+el('depth').value
+ el('limit').max=n
+ const k=+el('limit').value
+ el('d').textContent=n
+ el('l').textContent=k
+ const c=cases[el('q').selectedIndex],list=rank(c,n),position=list.findIndex(r=>c.targets.includes(r.id))+1
+ el('out').textContent='Target ¶'+c.target+' · '+(position?'First appears at rank '+position+(position<=k?' · Hit':' · Outside displayed results'):'Missing from both shortlists')
+ const vote=x=>x?3050/(60+x):0
+ el('rows').innerHTML=list.slice(0,k).map((r,i)=>'<tr class="'+(c.targets.includes(r.id)?'target':'')+'"><td>'+(i+1)+'</td><td>#'+r.id+'</td><td>'+(r.bm25||'—')+'</td><td>'+(r.dense||'—')+'</td><td>'+r.score.toFixed(5)+'<div class="bar"><i style="width:'+vote(r.bm25)+'%"></i><i style="width:'+vote(r.dense)+'%"></i></div></td></tr>').join('')
+ el('all').textContent='Across all five questions · Hit@'+k+' = '+cases.filter(x=>rank(x,n).slice(0,k).some(r=>x.targets.includes(r.id))).length+'/5'
+}
+for(const id of ['depth','limit','q'])el(id).oninput=draw
+draw()
+</script></html>

@@ -167,3 +167,6 @@ three chunks for 3/5, versus BM25 4/5 and MiniLM 1/5. The oracle answer fell
 to fourth. Depth 10 was chosen after seeing these examples. Treat them as
 development diagnostics. The comparison report includes all three rankings,
 candidate IDs and warm median query times.
+
+Open the [interactive hybrid search guide](docs/hybrid.html) locally to replay
+the five questions and vary the candidate depth and displayed result count.
