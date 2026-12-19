@@ -30,6 +30,8 @@ def main(argv: list[str] | None = None) -> int:
     find = commands.add_parser(
         "search", help="Print ranked source passages, without LLM generation"
     )
+    commands.add_parser("embed", help="Rebuild the local edition with MiniLM embeddings")
+    find.add_argument("--method", choices=["bm25", "dense"], default="bm25")
     find.add_argument("question")
     find.add_argument("--limit", type=positive_int, default=3)
     find.add_argument("--json", action="store_true", dest="as_json")
@@ -47,11 +49,34 @@ def main(argv: list[str] | None = None) -> int:
             )
             print(f"{APOLOGY.title} | {APOLOGY.author} | translated by {APOLOGY.translator}")
             return 0
-        metadata, rows = read_index(args.data_dir)
+        dense = args.command == "search" and args.method == "dense"
+        metadata, rows = read_index(args.data_dir, dense=dense)
+        if args.command == "embed":
+            from hashlib import sha256
+
+            from agora.dense import MiniLM
+
+            raw = (args.data_dir / metadata["raw_file"]).read_bytes()
+            if sha256(raw).hexdigest() != metadata["sha256"]:
+                raise ValueError("Source checksum mismatch. Run agora ingest again.")
+            encoder = MiniLM(args.data_dir, download=True)
+            saved = ingest(
+                raw, args.data_dir, metadata["max_words"], metadata["overlap"], encoder=encoder
+            )
+            print(f"Embedded {saved['chunk_count']} passages with {saved['encoder']}")
+            return 0
         if args.command == "info":
             print(json.dumps(metadata, indent=2, ensure_ascii=False))
             return 0
-        results = search(rows, args.question, args.limit)
+        if dense:
+            from agora.dense import MiniLM, dense_search, unpack
+
+            results = dense_search(
+                rows, unpack(rows), MiniLM(args.data_dir), args.question, args.limit
+            )
+        else:
+            results = search(rows, args.question, args.limit)
+        metric = "Cosine" if dense else "BM25"
         if args.as_json:
             print(
                 json.dumps({"source": metadata, "results": results}, ensure_ascii=False, indent=2)
@@ -62,14 +87,15 @@ def main(argv: list[str] | None = None) -> int:
         )
         print(metadata["url"])
         if not results:
-            print("No matching keywords. Try different wording; semantic search comes next.")
+            print("No matches. Try different wording.")
         for rank, result in enumerate(results, 1):
             print(
                 f"\n#{rank} | chunk {result['id']} | paragraph {result['paragraph']} | "
                 f"words [{result['word_start']}:{result['word_end']}] | "
-                f"BM25 {result['score']:.4f}"
+                f"{metric} {result['score']:.4f}"
             )
-            print("Matched terms: " + ", ".join(result["matched_terms"]))
+            if not dense:
+                print("Matched terms: " + ", ".join(result["matched_terms"]))
             print(result["text"])
         return 0
     except (OSError, ValueError, sqlite3.Error, URLError) as exc:

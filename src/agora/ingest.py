@@ -80,7 +80,9 @@ def extract_paragraphs(raw: bytes, edition: Edition = APOLOGY) -> list[str]:
     return [" ".join(p.split()) for p in re.split(r"\n\s*\n", content) if p.strip()]
 
 
-def make_chunks(paragraphs: list[str], max_words: int = 180, overlap: int = 30) -> list[Chunk]:
+def make_chunks(
+    paragraphs: list[str], max_words: int = 180, overlap: int = 30, *, encoder=None
+) -> list[Chunk]:
     """Keep paragraph boundaries; long paragraphs use bounded overlapping windows."""
     if max_words <= 0 or not 0 <= overlap < max_words:
         raise ValueError("Require max_words > 0 and 0 <= overlap < max_words")
@@ -90,8 +92,14 @@ def make_chunks(paragraphs: list[str], max_words: int = 180, overlap: int = 30) 
         start = 0
         while start < len(words):
             end = min(start + max_words, len(words))
+            if encoder:
+                # Shorten only windows that would otherwise be silently truncated.
+                while end > start and encoder.count(" ".join(words[start:end])) > encoder.limit:
+                    end -= 1
+                if end == start:
+                    raise ValueError("A single word exceeds the model token budget")
             chunks.append(Chunk(paragraph, start, end, " ".join(words[start:end])))
             if end == len(words):
                 break
-            start = end - overlap
+            start = max(start + 1, end - overlap)
     return chunks
