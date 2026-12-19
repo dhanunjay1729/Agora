@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agora 02 · Inside MiniLM</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#faf8f1;color:#1a2540;font:17px/1.55 system-ui;max-width:940px;padding:clamp(14px,4vw,48px)}
+header{background:#192547;color:#fff9e8;border-radius:24px;padding:7%;position:relative;overflow:hidden}
+header svg{position:absolute;right:-4%;top:-12%;width:38%;opacity:.68}
+h1,h2{font:normal clamp(32px,5vw,48px)/1.12 Georgia;margin:14px 0}h1{font-size:clamp(40px,7vw,72px);max-width:80%}
+header p{max-width:520px}small,label,b{font-weight:650}small{letter-spacing:.09em;font-size:12px}header small{color:#95efcf}
+section{padding:30px 0;border-bottom:1px solid #cbc9bf}section>small,a{color:#5646b0}
+.flow,.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr))}
+.flow div,.box{padding:18px;border-radius:16px;background:#e5e1ff}.flow div:nth-child(2){background:#ffdfbb}.flow div:nth-child(3),.mint{background:#c8efdf}
+.box{background:white;border:1px solid #dedbd1;margin:12px 0}
+select,input{width:100%;accent-color:#5742be;font:inherit}select{background:white;color:inherit;padding:10px;border-radius:10px;border:1px solid #938bb3}
+code,output{font:600 15px monospace;overflow-wrap:anywhere}span{display:inline-block;padding:5px 9px;margin:3px;background:#e8e3ff;border-radius:6px;font:15px monospace}
+svg{display:block;width:100%}summary{cursor:pointer;font-weight:600;padding:12px 0}
+.bar{background:#ebe9e2;border-radius:6px;overflow:hidden;margin:8px 0;height:14px}.bar div{background:#6245b9;height:100%}#db{background:#087e70}
+ol{padding-left:26px;font-size:15px}li{padding:4px}li.hit{background:#c8efdf;font-weight:650}
+footer{padding:24px 0;font-size:14px}
+</style>
+<header><svg viewBox="0 0 200 200" aria-hidden="true"><g stroke="#ac99ff" fill="none"><circle cx="100" cy="100" r="91"/><circle cx="100" cy="100" r="68"/><circle cx="100" cy="100" r="45"/></g><path d="M25 165L172 46 M25 165L192 108" stroke="#89eacb" stroke-width="3"/><g fill="#ffb35c"><circle cx="172" cy="46" r="7"/><circle cx="192" cy="108" r="7"/></g></svg>
+<small>AGORA &nbsp; / &nbsp; FIELD NOTES &nbsp; 02</small>
+<h1>Inside MiniLM</h1><p>Can “dread mortality” lead us to a passage about the fear of death? Follow one question through our local search engine.</p></header>
+<section><small>01 &nbsp; / &nbsp; TRAINING</small><h2>How a small model learns</h2>
+<p>MiniLM is a family of compact Transformer encoders. An encoder reads text and produces numbers that describe it. Agora uses those numbers to look up passages. Generating a conversation is a separate task.</p>
+<div class="flow"><div><b>1 · Teacher → student</b><p>In the original MiniLM research, a smaller network learned to imitate how a larger network relates tokens through self-attention. This transfer is called distillation.</p></div>
+<div><b>2 · Learn from pairs</b><p>Sentence Transformers fine-tuned a MiniLM encoder on over a billion pairs. Given one sentence, the training objective rewards ranking its partner above competing examples in the batch.</p></div>
+<div><b>3 · Run locally</b><p>Agora loads the trained weights. Each question and passage passes through the same encoder independently. This lets us reuse all the passage vectors.</p></div></div>
+<p><code>all-MiniLM-L6-v2</code> uses mixed training datasets (“all”), six Transformer layers (“L6”) and the second release of this sentence model (“v2”). Each layer updates a 384-number representation for each token. Individual coordinates have no assigned labels like “fear” or “wisdom”.</p>
+<details><summary>What does self-attention actually do?</summary>Imagine “bank” beside “river” or “loan”. Each token produces a query, key and value. A query’s agreement with other keys controls how strongly their values contribute to its updated representation. Several attention heads do this in parallel. MiniLM’s original distillation objective teaches the student both the teacher’s attention patterns and relationships among values.</details></section>
+<section><small>02 &nbsp; / &nbsp; INFERENCE</small><h2>From a question to one vector</h2>
+<label for="q">Choose a real practice question</label><select id="q"></select>
+<div class="box"><b id="count"></b><p id="tokens"></p>
+<small>↓ &nbsp; SIX TRANSFORMER LAYERS</small><p id="shape"></p>
+<small>↓ &nbsp; MEAN POOLING + NORMALIZATION</small><p>Average each coordinate across non-padding tokens. Divide the resulting vector by its length to give it unit length.</p><b>1 query × 384 numbers → compare with 120 stored vectors</b></div>
+<p>Try the gadfly question. The tokenizer splits uncommon words into pieces. A leading <code>##</code> marks a continuation. [CLS] and [SEP] mark the input boundaries. Both count toward the 256-token limit.</p>
+<p>One original window reached 257 tokens. Agora shortened it and carried the remaining text into the next overlapping window. The final maximum was 256. SQLite holds 120 × 384 × 4 bytes, or 180 KiB of vector data before database overhead.</p></section>
+<section><small>03 &nbsp; / &nbsp; GEOMETRY</small><h2>Why direction matters</h2>
+<div class="grid"><div><svg viewBox="0 0 320 200" role="img" aria-label="Two unit vectors with adjustable angle"><path d="M30 165A130 130 0 0 1 290 165" fill="none" stroke="#c7c0dd" stroke-dasharray="4 4"/><path d="M160 165H290" stroke="#6543bc" stroke-width="4"/><path id="vector" stroke="#087e70" stroke-width="4"/><circle id="tip" r="6" fill="#087e70"/><text x="236" y="188" fill="#6543bc">Query</text><text x="12" y="20" fill="#087e70">Passage</text></svg></div>
+<div class="box"><label for="angle">Illustrative angle · <output id="deg"></output></label><input type="range" min="0" max="180" value="60" id="angle"><p>Cosine similarity <output id="cos"></output></p>Move toward 0° for similar directions. At 90° the dot product is zero. At 180° it is −1.</div></div>
+<p>This sketch uses two dimensions. In Agora, NumPy multiplies a 120 × 384 matrix by the question vector. Because all vectors have unit length, each dot product equals cosine similarity. The highest score wins, even if every candidate is weak.</p></section>
+<section><small>04 &nbsp; / &nbsp; EXPERIMENT</small><h2>Did we find the intended passage?</h2>
+<p>Each question has one target paragraph in Plato’s <i>Apology</i>. Hit@K counts a success if any of the first K chunks belongs to that paragraph. Move the cutoff to see how much evidence you would need to read.</p>
+<label for="k">Top <output id="cut"></output> chunks</label><input id="k" type="range" min="1" max="10" value="3">
+<div aria-live="polite"><b id="bm"></b><div class="bar"><div id="bb"></div></div><b id="dm"></b><div class="bar"><div id="db"></div></div>
+<p><label for="question">Inspect one question</label><select id="question"></select></p>
+<b id="target"></b><div class="grid"><div class="box">BM25 · keyword score<ol id="lex"></ol></div><div class="box">MiniLM · cosine<ol id="sem"></ol></div></div>
+<div id="detail"></div></div>
+<p>Compare ranks across columns. The two scores use different scales. Repeated paragraph numbers mean overlapping chunks can occupy multiple slots.</p>
+<details><summary>How fair is this comparison?</summary>Both methods searched the same 120 chunks. These five familiar questions are practice examples, with a single label each. Another relevant paragraph can count as a miss. A larger unseen set with multiple reviewed answers would support stronger conclusions.</details>
+<details><summary>What did we measure for speed?</summary>Warm local medians across 15 calls per method were 26.19 ms for BM25 and 25.69 ms for dense search. BM25 rebuilds its index each call. Dense search reuses passage vectors and encodes each query. Both exclude startup and database reads. The small difference does not establish a speed advantage.</details>
+<details><summary>Interview check · Why keep keyword search?</summary>Rare terms can identify specific passages precisely. MiniLM may return a related theme while missing the intended argument. Our next experiment can combine rankings and test whether that improves results over BM25 alone.</details>
+</section>
+<footer>Agora · Local CPU run · Jowett translation · <a href="https://www.gutenberg.org/ebooks/1656">Apology</a> · <a href="https://arxiv.org/abs/2002.10957">MiniLM paper</a> · <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2">Model card</a><p>Follow the code through <code>ingest.py → storage.py → dense.py → compare.py</code>. Reproduce the top-three check with <code>.venv/bin/python -m agora.compare</code>. This guide contains a snapshot of the measured rankings.</p></footer>
+<script>
+const cases=[{"question": "Why fear death?", "target": 56, "bm25": [[74, 56, 8.228], [75, 56, 5.371], [85, 60, 3.956], [109, 69, 2.775], [114, 72, 2.433], [73, 55, 2.424], [71, 54, 2.341], [117, 72, 2.256], [86, 60, 2.23], [108, 69, 2.141]], "dense": [[73, 55, 0.422], [74, 56, 0.412], [114, 72, 0.362], [109, 69, 0.341], [118, 73, 0.34], [72, 55, 0.324], [120, 75, 0.317], [113, 71, 0.316], [87, 60, 0.312], [117, 72, 0.312]], "rank": 2, "tokens": ["[CLS]", "why", "fear", "death", "?", "[SEP]"]}, {"question": "Why dread mortality?", "target": 56, "bm25": [[4, 2, 3.433]], "dense": [[73, 55, 0.399], [114, 72, 0.389], [115, 72, 0.372], [118, 73, 0.371], [87, 60, 0.367], [109, 69, 0.352], [117, 72, 0.351], [72, 55, 0.344], [74, 56, 0.329], [120, 75, 0.31]], "rank": 9, "tokens": ["[CLS]", "why", "dread", "mortality", "?", "[SEP]"]}, {"question": "What is an unexamined life?", "target": 68, "bm25": [[105, 68, 4.857], [103, 67, 2.035], [114, 72, 1.993], [84, 59, 1.977], [87, 60, 1.771], [104, 67, 1.771], [118, 73, 1.583], [100, 66, 1.35], [85, 60, 1.342], [2, 1, 1.32]], "dense": [[24, 11, 0.329], [109, 69, 0.323], [74, 56, 0.311], [114, 72, 0.311], [28, 12, 0.303], [111, 70, 0.272], [22, 10, 0.257], [72, 55, 0.252], [105, 68, 0.241], [117, 72, 0.228]], "rank": 9, "tokens": ["[CLS]", "what", "is", "an", "une", "##xa", "##mined", "life", "?", "[SEP]"]}, {"question": "Why a gadfly?", "target": 58, "bm25": [[80, 58, 4.399], [81, 58, 2.804]], "dense": [[28, 12, 0.299], [53, 37, 0.271], [46, 30, 0.229], [49, 33, 0.204], [60, 43, 0.196], [51, 35, 0.188], [25, 11, 0.18], [93, 63, 0.179], [57, 40, 0.174], [80, 58, 0.172]], "rank": 10, "tokens": ["[CLS]", "why", "a", "ga", "##df", "##ly", "?", "[SEP]"]}, {"question": "Who asked the oracle?", "target": 6, "bm25": [[14, 6, 7.564], [21, 9, 5.765], [113, 71, 3.289], [23, 10, 2.885], [18, 8, 2.822], [112, 71, 2.81], [19, 8, 2.188], [118, 73, 2.176], [9, 5, 2.176], [10, 5, 2.176]], "dense": [[112, 71, 0.491], [113, 71, 0.49], [21, 9, 0.468], [18, 8, 0.431], [34, 18, 0.417], [116, 72, 0.416], [23, 10, 0.389], [14, 6, 0.387], [12, 6, 0.379], [15, 7, 0.374]], "rank": 8, "tokens": ["[CLS]", "who", "asked", "the", "oracle", "?", "[SEP]"]}]
+const el=id=>document.getElementById(id)
+const notes=[
+'Both find the target. MiniLM first retrieves a story about facing danger and death. The argument about pretending to know the unknown comes second.',
+'BM25 finds “dread” in a passage about accusers. MiniLM retrieves passages about death, but the specific argument about the unknown first appears at rank 9. Topic similarity alone can miss the answer.',
+'The phrase “unexamined life” singles out paragraph 68. MiniLM’s top passage discusses examining people. Related language leads to a different argument.',
+'BM25 finds the rare word “gadfly” directly. MiniLM ranks the target tenth. Splitting the word is visible above, but this experiment cannot establish why the model missed.',
+'The question asks for a person. Paragraph 6 names Chaerephon. A related discussion of the oracle can score well without naming the person who asked.'
+]
+function show(i){
+ const c=cases[i],k=Number(el('k').value)
+ el('q').value=el('question').value=String(i)
+ el('count').textContent=c.tokens.length+' WordPiece tokens including special tokens'
+ el('tokens').innerHTML=c.tokens.map(t=>'<span>'+t+'</span>').join('')
+ el('shape').textContent=c.tokens.length+' token representations × 384 coordinates each'
+ el('cut').textContent=k
+ el('target').textContent='Target ¶'+c.target+' · First dense match at rank '+c.rank
+ el('detail').textContent=notes[i]
+ for(const [method,label,score,bar,list] of [['bm25','BM25','bm','bb','lex'],['dense','MiniLM','dm','db','sem']]){
+ const n=cases.filter(x=>x[method].slice(0,k).some(r=>r[1]===x.target)).length
+ el(score).textContent=label+' · '+n+' of 5 questions'
+ el(bar).style.width=n*20+'%'
+ el(list).innerHTML=c[method].slice(0,k).map(([id,p,s])=>'<li class="'+(p===c.target?'hit':'')+'">¶'+p+' · #'+id+' · '+s.toFixed(3)+(p===c.target?' ✓':'')+'</li>').join('')
+ }
+}
+for(const id of ['q','question']){
+ cases.forEach((c,i)=>el(id).add(new Option(c.question,i)))
+ el(id).onchange=()=>show(+el(id).value)
+}
+el('k').oninput=()=>show(+el('q').value)
+el('angle').oninput=()=>{
+ const d=+el('angle').value,a=d*Math.PI/180,x=160+130*Math.cos(a),y=165-130*Math.sin(a)
+ el('deg').textContent=d+'°'
+ el('cos').textContent=Math.cos(a).toFixed(3)
+ el('vector').setAttribute('d','M160 165L'+x+' '+y)
+ el('tip').setAttribute('cx',x)
+ el('tip').setAttribute('cy',y)
+}
+el('angle').oninput()
+show(1)
+</script></html>

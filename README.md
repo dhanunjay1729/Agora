@@ -4,7 +4,7 @@ Conversations across centuries, grounded in sources.
 
 **Milestone 1 implemented:** download a reviewed edition of Plato's *Apology*, clean
 and chunk its text, persist it in SQLite, and retrieve evidence with BM25.
-The CLI returns source passages. Personality simulation, embeddings, autonomous
+The CLI returns source passages. Personality simulation, autonomous
 research, an API, and a web interface are later milestones.
 
 ## Run locally
@@ -57,7 +57,7 @@ Reviewed Gutenberg URL
    preserve context across boundaries but can also produce repetitive results. Each
    chunk records a 1-based paragraph number and a 0-based, end-exclusive word range.
    These are positions in the cleaned edition, not historical section citations.
-   Word counts are not model token counts; token-aware chunking comes with embeddings.
+   Word counts are not model token counts; the embed command checks the model token limit.
 3. **Storage** (`src/agora/storage.py`): SQLite is the persistent source of truth.
    It records the source URL, download checksum, time, and chunking version/settings.
    A replacement index is built in a temporary directory before publication, keeping
@@ -114,8 +114,34 @@ These are exploratory checks, not an accuracy benchmark. The last query demonstr
 a real lexical-retrieval failure. Full retrieved passages are saved locally in
 `.data/retrieval-smoke.json`; this generated report is ignored by Git.
 
-## Next
+## Milestone 2 · Semantic search
 
-Add local Sentence Transformers embeddings and exact NumPy vector search. Compare
-BM25 and dense retrieval on a reviewed relevance set, then evaluate rank fusion.
-Record quality and latency before deciding which method should be the default.
+After ingesting the edition, run the following from the repository root.
+
+```bash
+uv sync --locked --extra dense
+.venv/bin/agora embed
+.venv/bin/agora search "Why dread mortality?" --method dense
+.venv/bin/agora search "Why dread mortality?" --method bm25
+.venv/bin/python -m agora.compare
+```
+
+The first embed downloads a pinned all-MiniLM-L6-v2 revision to .data/models.
+Search uses local weights. Use HF_HUB_OFFLINE=1 for an offline rebuild with cached weights.
+A plain uv sync removes optional dependencies. Repeat the dense sync to restore them.
+Running ingest replaces the index and clears embeddings. Run embed again afterward.
+
+The embed command rechecks the stored source checksum, shortens any word windows
+exceeding 256 tokens including special tokens, and atomically replaces the SQLite
+index. Both methods then search the same passages. Each chunk has a unit-length
+384-dimensional float32 vector. Dense search checks model revision and vector
+integrity and ranks every passage by dot product with the normalized question.
+BM25 remains the default. A dense result can be unrelated even when ranked first.
+
+The comparison writes .data/comparison.json. A hit means at least one of the
+first three chunks comes from the designated paragraph. The five practice cases
+gave BM25 4/5 and MiniLM 1/5. Each has only one labeled paragraph. This small
+diagnostic cannot establish overall retrieval quality. Timings include BM25
+index construction per query and dense query encoding, excluding disk reads
+and model startup. For an interactive explanation open [the MiniLM guide](docs/minilm.html)
+locally in a browser.
