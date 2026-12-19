@@ -51,47 +51,66 @@ def lecture(text):
     return blocks
 
 
-def conversation(text, format):
-    """Keep only the guest's turns. Unrecognized content is guarded by a pinned digest."""
-    if format == "no":
-        parts = text.split("\n\n")
-    else:
-        parts = re.findall(r"<p\b[^>]*>(.*?)</p>", text, re.S)
-    active = False
-    time = None
-    blocks = []
+@dataclass(frozen=True)
+class Turn:
+    speaker: str
+    start: int | None
+    text: str
+
+
+def transcript(text, fmt):
+    """Emit a boundary for each speaker label, then continuation paragraphs."""
+    parts = text.split("\n\n") if fmt == "no" else re.findall(r"<p\b[^>]*>(.*?)</p>", text, re.S)
     for part in parts:
-        if format == "no":
-            line = " ".join(part.split())
+        if "<h2" in part:
+            continue
+        line = " ".join(part.split()) if fmt == "no" else plain(part)
+        if line == "LATEST POSTS:":
+            break
+        if fmt == "no":
             match = re.match(r"^\*\*([^*]+):\*\*\s*(.*)", line)
             if match:
-                active = match[1] == NAME
-                line = match[2]
-        else:
+                yield Turn(match[1], None, match[2])
+                continue
+        elif fmt == "dw":
+            match = re.fullmatch(r"(Andrej Karpathy|Dwarkesh Patel)(?: (\d\d:\d\d:\d\d))?", line)
+            if match:
+                yield Turn(match[1], seconds(match[2]) if match[2] else None, "")
+                continue
+        elif fmt == "zhan":
+            match = re.match(r"^([A-Z ]+) \((\d\d:\d\d:\d\d) .*?\):\s*(.*)", line)
+            if match:
+                yield Turn(match[1].title(), seconds(match[2]), match[3])
+                continue
+        if line:
+            yield Turn("", None, line)
+
+
+def conversation(text, format):
+    """The ordinary corpus still exposes only guest paragraphs."""
+    if format == "yc":
+        active = False
+        blocks = []
+        for part in re.findall(r"<p\b[^>]*>(.*?)</p>", text, re.S):
             if "<h2" in part:
                 continue
             line = plain(part)
             if line == "LATEST POSTS:":
                 break
-            if format == "dw":
-                match = re.fullmatch(
-                    r"(Andrej Karpathy|Dwarkesh Patel)(?: (\d\d:\d\d:\d\d))?", line
-                )
-                if match:
-                    active = match[1] == NAME
-                    time = seconds(match[2]) if match[2] else None
-                    continue
-            elif format == "zhan":
-                match = re.match(r"^([A-Z ]+) \((\d\d:\d\d:\d\d) .*?\):\s*(.*)", line)
-                if match:
-                    active = match[1] == NAME.upper()
-                    time = seconds(match[2])
-                    line = match[3]
-            elif format == "yc" and line.startswith("ANDREJ KARPATHY:"):
+            if line.startswith("ANDREJ KARPATHY:"):
                 active = True
                 line = line.removeprefix("ANDREJ KARPATHY:").strip()
-        if active and line:
-            blocks.append((time, line))
+            if active and line:
+                blocks.append((None, line))
+        return blocks
+    speaker = None
+    start = None
+    blocks = []
+    for event in transcript(text, format):
+        if event.speaker:
+            speaker, start = event.speaker, event.start
+        if speaker == NAME and event.text:
+            blocks.append((start, event.text))
     return blocks
 
 

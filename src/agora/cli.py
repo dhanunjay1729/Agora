@@ -41,12 +41,30 @@ def main(argv: list[str] | None = None) -> int:
     )
     from agora.dense import MODELS
 
+    conv = commands.add_parser("conversations", help="Build a separate speaker-turn index")
+    conv.add_argument("--model", choices=MODELS, default="e5")
+    mode = find.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--conversation",
+        dest="strategy",
+        action="store_const",
+        const="separate",
+        help="Search labeled turns with separate scoring",
+    )
+    mode.add_argument(
+        "--strategy",
+        choices=["answer", "combined", "separate"],
+        help="Search labeled conversations with dense ranking",
+    )
+    find.add_argument(
+        "--context-weight", type=float, help="Parent weight for separate scoring (0.3)"
+    )
     embed = commands.add_parser("embed", help="Build local passage embeddings")
     embed.add_argument("--model", choices=MODELS, default="e5", help="Embedding model (default e5)")
     find.add_argument("--person", choices=find_persons)
     find.add_argument("--kind", choices=sorted({s.kind for s in SOURCES.values()}))
     find.add_argument("--source", choices=SOURCES, help="Rank only this work")
-    find.add_argument("--method", choices=["bm25", "dense", "hybrid"], default="bm25")
+    find.add_argument("--method", choices=["bm25", "dense", "hybrid"])
     find.add_argument(
         "--depth", type=positive_int, help="Candidates per hybrid ranking (default 10)"
     )
@@ -94,6 +112,32 @@ def main(argv: list[str] | None = None) -> int:
             )
             print(f"{len(raw)} sources indexed. Run agora embed for dense search.")
             return 0
+        if args.command == "conversations":
+            from agora.conversations import build
+            from agora.dense import Encoder
+
+            stats = build(
+                args.data_dir,
+                Encoder(args.data_dir, key=args.model, download=True),
+                lambda done, total: print(f"Encoded {done}/{total}", file=sys.stderr),
+            )
+            print(f"{stats[0]} turns, {stats[1]} answer windows, {stats[2]} parent vectors")
+            return 0
+        if args.command == "search":
+            if args.context_weight is not None and args.strategy != "separate":
+                raise ValueError("--context-weight requires --strategy separate")
+            if args.strategy:
+                from agora.conversations import search_conversations
+
+                if args.method not in (None, "dense") or args.depth:
+                    raise ValueError("Conversation strategies use dense search only")
+                if args.context_weight is None:
+                    args.context_weight = 0.3
+                if not 0 <= args.context_weight <= 1:
+                    raise ValueError("Context weight must be between zero and one")
+                search_conversations(args)
+                return 0
+            args.method = args.method or "bm25"
         hybrid = args.command == "search" and args.method == "hybrid"
         if args.command == "search" and args.depth and not hybrid:
             parser.error("--depth applies only to hybrid search")
