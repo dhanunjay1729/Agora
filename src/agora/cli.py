@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 from urllib.error import URLError
 
+from agora.hybrid import CONSTANT, DEPTH, hybrid_search
 from agora.ingest import APOLOGY, download
 from agora.retrieval import search
 from agora.storage import ingest, read_index
@@ -31,7 +32,10 @@ def main(argv: list[str] | None = None) -> int:
         "search", help="Print ranked source passages, without LLM generation"
     )
     commands.add_parser("embed", help="Rebuild the local edition with MiniLM embeddings")
-    find.add_argument("--method", choices=["bm25", "dense"], default="bm25")
+    find.add_argument("--method", choices=["bm25", "dense", "hybrid"], default="bm25")
+    find.add_argument(
+        "--depth", type=positive_int, help="Candidates per hybrid ranking (default 10)"
+    )
     find.add_argument("question")
     find.add_argument("--limit", type=positive_int, default=3)
     find.add_argument("--json", action="store_true", dest="as_json")
@@ -49,7 +53,12 @@ def main(argv: list[str] | None = None) -> int:
             )
             print(f"{APOLOGY.title} | {APOLOGY.author} | translated by {APOLOGY.translator}")
             return 0
-        dense = args.command == "search" and args.method == "dense"
+        hybrid = args.command == "search" and args.method == "hybrid"
+        if args.command == "search" and args.depth and not hybrid:
+            parser.error("--depth applies only to hybrid search")
+        if hybrid and args.limit > (args.depth or DEPTH):
+            parser.error("Set --depth at least as high as --limit")
+        dense = args.command == "search" and args.method != "bm25"
         metadata, rows = read_index(args.data_dir, dense=dense)
         if args.command == "embed":
             from hashlib import sha256
@@ -71,16 +80,22 @@ def main(argv: list[str] | None = None) -> int:
         if dense:
             from agora.dense import MiniLM, dense_search, unpack
 
-            results = dense_search(
-                rows, unpack(rows), MiniLM(args.data_dir), args.question, args.limit
-            )
+            matrix = unpack(rows)
+            model = MiniLM(args.data_dir)
+            if hybrid:
+                results = hybrid_search(
+                    rows, matrix, model, args.question, args.limit, depth=args.depth or DEPTH
+                )
+            else:
+                results = dense_search(rows, matrix, model, args.question, args.limit)
         else:
             results = search(rows, args.question, args.limit)
-        metric = "Cosine" if dense else "BM25"
+        metric = {"hybrid": "RRF", "dense": "Cosine", "bm25": "BM25"}[args.method]
         if args.as_json:
-            print(
-                json.dumps({"source": metadata, "results": results}, ensure_ascii=False, indent=2)
-            )
+            payload = {"source": metadata, "results": results}
+            if hybrid:
+                payload["rrf"] = {"depth": args.depth or DEPTH, "constant": CONSTANT}
+            print(json.dumps(payload, ensure_ascii=False, indent=2))
             return 0
         print(
             f"{metadata['title']} | {metadata['author']} | translated by {metadata['translator']}"
@@ -94,6 +109,9 @@ def main(argv: list[str] | None = None) -> int:
                 f"words [{result['word_start']}:{result['word_end']}] | "
                 f"{metric} {result['score']:.4f}"
             )
+            if hybrid:
+                ranks = result["ranks"]
+                print(f"BM25 rank {ranks.get('bm25', '—')} | MiniLM rank {ranks.get('dense', '—')}")
             if not dense:
                 print("Matched terms: " + ", ".join(result["matched_terms"]))
             print(result["text"])

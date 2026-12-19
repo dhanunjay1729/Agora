@@ -6,6 +6,7 @@ from statistics import median
 from time import perf_counter
 
 from agora.dense import MiniLM, dense_search, unpack
+from agora.hybrid import CONSTANT, DEPTH, hybrid_search
 from agora.retrieval import search
 from agora.storage import read_index
 
@@ -26,8 +27,14 @@ def main():
     methods = {
         "bm25": lambda q: search(rows, q),
         "dense": lambda q: dense_search(rows, matrix, model, q),
+        "hybrid": lambda q: hybrid_search(rows, matrix, model, q),
     }
-    report = {"source": meta, "cases": [], "median_ms": {}}
+    report = {
+        "source": meta,
+        "cases": [],
+        "median_ms": {},
+        "rrf": {"depth": DEPTH, "constant": CONSTANT},
+    }
     timings = {key: [] for key in methods}
     for run in methods.values():
         run("warm up")
@@ -38,7 +45,19 @@ def main():
                 start = perf_counter()
                 hits = run(q)
                 timings[name].append((perf_counter() - start) * 1000)
-            case[name] = [{k: r[k] for k in ("id", "paragraph", "score")} for r in hits]
+            keys = (
+                ("id", "paragraph", "score", "ranks")
+                if name == "hybrid"
+                else ("id", "paragraph", "score")
+            )
+            case[name] = [{k: r[k] for k in keys} for r in hits]
+        case["candidates"] = {
+            name: [r["id"] for r in ranking]
+            for name, ranking in (
+                ("bm25", search(rows, q, DEPTH)),
+                ("dense", dense_search(rows, matrix, model, q, DEPTH)),
+            )
+        }
         report["cases"].append(case)
     for name, times in timings.items():
         report["median_ms"][name] = round(median(times), 2)

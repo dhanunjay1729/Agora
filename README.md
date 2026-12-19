@@ -145,3 +145,25 @@ diagnostic cannot establish overall retrieval quality. Timings include BM25
 index construction per query and dense query encoding, excluding disk reads
 and model startup. For an interactive explanation open [the MiniLM guide](docs/minilm.html)
 locally in a browser.
+
+## Milestone 3 · Hybrid search
+
+After embedding, run these from the project root.
+
+```bash
+.venv/bin/agora search "Who asked the oracle?" --method hybrid --limit 4
+.venv/bin/agora search "Why dread mortality?" --method hybrid --depth 10 --json
+.venv/bin/python -m agora.compare
+```
+
+Hybrid search combines up to ten chunks from each method by default. Each list
+contributes 1 / (60 + one-based rank) for each chunk it contains. Ties go to
+the lower chunk ID. The CLI shows both source ranks. A dash indicates no vote.
+Use --depth to change the candidate count per method and --limit to control
+the returned count (at most depth). BM25 remains the default.
+
+On our five practice queries, hybrid found the target paragraph in the first
+three chunks for 3/5, versus BM25 4/5 and MiniLM 1/5. The oracle answer fell
+to fourth. Depth 10 was chosen after seeing these examples. Treat them as
+development diagnostics. The comparison report includes all three rankings,
+candidate IDs and warm median query times.
