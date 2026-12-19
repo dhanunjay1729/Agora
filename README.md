@@ -218,3 +218,6 @@ times cover encoding and ranking for one pass over 55 questions after warmup,
 excluding startup and disk reads. Peak RSS includes the whole worker. See
 [selection](evaluation/dev.json), [held-out](evaluation/test.json) and
 [timing](evaluation/time.json) for the recorded runs.
+
+Open the [interactive embedding comparison](docs/embeddings.html) locally to replay
+all 55 questions, adjust the cutoff and inspect the recorded timing and quality scores.
