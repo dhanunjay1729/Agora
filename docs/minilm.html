@@ -17,10 +17,43 @@ svg{display:block;width:100%}summary{cursor:pointer;font-weight:600;padding:12px
 .bar{background:#ebe9e2;border-radius:6px;overflow:hidden;margin:8px 0;height:14px}.bar div{background:#6245b9;height:100%}#db{background:#087e70}
 ol{padding-left:26px;font-size:15px}li{padding:4px}li.hit{background:#c8efdf;font-weight:650}
 footer{padding:24px 0;font-size:14px}
+button{color:inherit;font:inherit;text-align:left;border:2px solid transparent;border-radius:14px;background:#e5e1ff;padding:16px;cursor:pointer}
+button:nth-child(2){background:#ffdfbb}button:nth-child(3){background:#c8efdf}
+button[aria-pressed=true]{border-color:#182645;box-shadow:0 3px #182645}
+.digits{margin:18px 0}.digits span{padding:9px}
+header h1,header p{position:relative}
 </style>
 <header><svg viewBox="0 0 200 200" aria-hidden="true"><g stroke="#ac99ff" fill="none"><circle cx="100" cy="100" r="91"/><circle cx="100" cy="100" r="68"/><circle cx="100" cy="100" r="45"/></g><path d="M25 165L172 46 M25 165L192 108" stroke="#89eacb" stroke-width="3"/><g fill="#ffb35c"><circle cx="172" cy="46" r="7"/><circle cx="192" cy="108" r="7"/></g></svg>
 <small>AGORA &nbsp; / &nbsp; FIELD NOTES &nbsp; 02</small>
 <h1>Inside MiniLM</h1><p>Can “dread mortality” lead us to a passage about the fear of death? Follow one question through our local search engine.</p></header>
+<section><small>START HERE &nbsp; / &nbsp; THINK LIKE A READER</small>
+<h2>Which passage would you choose?</h2>
+<p>Imagine a friend asks <b>“Why dread mortality?”</b> They want Socrates’ argument about whether fearing death makes sense. You have time to show them one passage. Here are three summaries from our copy of <i>Apology</i>.</p>
+<div class="flow" id="choices">
+<button type="button">A · The accusers<br><br>I dread the people who spread false stories about me.</button>
+<button type="button">B · Achilles<br><br>Achilles would sooner face death than live in dishonour.</button>
+<button type="button">C · The unknown<br><br>Fearing death assumes we know it is bad. What if it turns out to be good?</button>
+</div>
+<div class="box" id="feedback" aria-live="polite">Pick a passage to compare your reasoning with Agora’s.</div>
+<p><b>First, try looking for the words.</b> Our keyword search removes “why”. Of the 120 chunks, only A contains “dread” and none contains “mortality”. That leaves BM25 with exactly one candidate. Changing how it scores candidates cannot bring C back into the list.</p>
+<p><b>Now try looking for the idea.</b> You can connect mortality to death and dread to fear without seeing the same words. MiniLM learns patterns that help it make similar connections. It puts B first and C ninth. It has moved from accusers to death, yet a story about courage still outranks the argument we wanted.</p>
+<label for="phrase">Change the wording while keeping the intended answer fixed</label>
+<select id="phrase"><option value="1">Why dread mortality?</option><option value="0">Why fear death?</option></select>
+<div class="box" aria-live="polite" id="trace"></div>
+<p>Both searches use the same book. Only the question changes. The two questions themselves have a cosine similarity of <b>0.703</b> in our run. They point in similar directions, but the small differences matter whenever multiple passages compete for the first few places.</p>
+</section>
+<section><small>INTUITION &nbsp; / &nbsp; A TWO-NUMBER MODEL</small>
+<h2>How do you compare ideas with numbers?</h2>
+<p>Invent two ratings from 0 to 4. How much is the passage about fear? How much is it about death? Write them in that order. A question about both gets <b>[4, 4]</b>. This ordered list is a vector. Using it to represent text gives us a simple embedding.</p>
+<div class="grid"><div><svg viewBox="0 0 300 270" role="img" aria-label="Illustrative fear and death axes with adjustable passage and fixed question">
+<path d="M42 22V222H260" stroke="#182645" fill="none"/><path d="M42 42H222V222 M42 132H132V222" fill="none" stroke="#9d96af" stroke-dasharray="4 4"/>
+<path d="M42 222L222 42" stroke="#6446bc" stroke-width="5"/><text x="146" y="30" fill="#6446bc">Question</text>
+<path id="toyLine" stroke="#007464" stroke-width="4" stroke-dasharray="8 4"/><circle id="toyDot" r="6" fill="#007464"/>
+<text x="4" y="16">Death ↑</text><text x="199" y="257">Fear →</text><text x="24" y="238">0</text><text x="22" y="46">4</text><text x="218" y="239">4</text></svg></div>
+<div class="box"><b>Imaginary passage · green</b><p><label for="fear">Fear</label><input type="range" id="fear" min="0" max="4" value="4"></p><label for="death">Death</label><input type="range" id="death" min="0" max="4" value="0"><p id="toy" aria-live="polite"></p></div></div>
+<p>Start at [4, 0]. The passage shares the fear theme but misses death. Now set both to 2. The green arrow is shorter, yet it points exactly along the purple arrow. Cosine gives that a perfect 1. Even [2, 2] and [4, 4] tie, because cosine measures direction.</p>
+<details><summary>Work through the arithmetic by hand</summary><p>For [4, 4] and [4, 0], multiply corresponding entries and add them. That gives 4 × 4 + 4 × 0 = 16. This is the dot product.</p><p>Find each arrow’s length with Pythagoras. The lengths are √32 and 4. Divide the dot product by their product. You get 16 ÷ (√32 × 4) ≈ 0.707.</p><p>Dividing each vector by its own length first is called normalization. The lengths then equal 1, so only the dot product remains. Agora does this once for each passage to save work on every search.</p></details>
+<p><b>Where this analogy breaks down.</b> We invented the labels and ratings. MiniLM learns 384 coordinates jointly from examples. Coordinates can be negative, and an idea like fear can influence many of them. Our two invented ratings also leave out the difference between telling a story and making an argument.</p></section>
 <section><small>01 &nbsp; / &nbsp; TRAINING</small><h2>How a small model learns</h2>
 <p>MiniLM is a family of compact Transformer encoders. An encoder reads text and produces numbers that describe it. Agora uses those numbers to look up passages. Generating a conversation is a separate task.</p>
 <div class="flow"><div><b>1 · Teacher → student</b><p>In the original MiniLM research, a smaller network learned to imitate how a larger network relates tokens through self-attention. This transfer is called distillation.</p></div>
@@ -35,6 +68,26 @@ footer{padding:24px 0;font-size:14px}
 <small>↓ &nbsp; MEAN POOLING + NORMALIZATION</small><p>Average each coordinate across non-padding tokens. Divide the resulting vector by its length to give it unit length.</p><b>1 query × 384 numbers → compare with 120 stored vectors</b></div>
 <p>Try the gadfly question. The tokenizer splits uncommon words into pieces. A leading <code>##</code> marks a continuation. [CLS] and [SEP] mark the input boundaries. Both count toward the 256-token limit.</p>
 <p>One original window reached 257 tokens. Agora shortened it and carried the remaining text into the next overlapping window. The final maximum was 256. SQLite holds 120 × 384 × 4 bytes, or 180 KiB of vector data before database overhead.</p></section>
+<section><small>WORKED EXAMPLE &nbsp; / &nbsp; REAL MODEL OUTPUT</small>
+<h2>Where did 0.07125 come from?</h2>
+<p>Let’s trace just the first coordinate for “Why dread mortality?” The six tokens each start with a learned vector and information about their position. Across six layers, attention mixes information between tokens, and a small neural network inside each layer transforms the result. By the end, the vector for “dread” already reflects the words around it.</p>
+<p>Here is the first number from each final token vector, rounded for display. Imagine looking down the first column of a spreadsheet with six rows and 384 columns.</p>
+<div class="digits"><span>[CLS] 0.3618</span><span>why 0.0403</span><span>dread 0.6762</span><span>mortality 0.4841</span><span>? 0.5807</span><span>[SEP] 0.8945</span></div>
+<div class="flow"><div><b>Average ↓</b><p>Add these six values and divide by six. We get <b>0.50627</b>. Repeat for each of the other 383 columns.</p></div>
+<div><b>Measure length ↓</b><p>Square all 384 averages, add the squares, then take the square root. The length is <b>7.10507</b>.</p></div>
+<div><b>Normalize ↓</b><p>Divide each average by that length. The first coordinate becomes <b>0.50627 ÷ 7.10507 ≈ 0.07125</b>.</p></div></div>
+<p>We now have one vector for the entire question. The first four coordinates are <code>[0.07125, 0.07904, 0.03852, 0.09790, …]</code>. These values depend on the whole input. The first number alone cannot tell you what the question means.</p>
+<label for="match">Compare that question with a stored passage</label>
+<select id="match"><option value="0">A · Accusers · chunk 4</option><option value="1">B · Achilles · chunk 73</option><option value="2" selected>C · The unknown · chunk 74</option></select>
+<div class="box" id="calc" aria-live="polite"></div>
+<p>Agora repeats this calculation for all 120 passages and sorts the scores from highest to lowest. A score of 0.399 measures alignment between vectors. It cannot tell us the probability that a passage answers the question.</p>
+<details><summary>Where did the model learn to do this?</summary>
+<p>Imagine a training pair consisting of “How do I mend a puncture?” and “Repairing a flat bicycle tyre”. Other examples in the same batch discuss baking or astronomy. At first, the model may score the baking example higher. The training loss grows when it assigns too little weight to the paired text. An optimizer makes small changes to the model’s weights to reduce that loss across many examples.</p>
+<p>This invented example illustrates contrastive training. The published checkpoint already went through that process. Our <code>embed</code> command uses its learned weights to calculate and store vectors. Adding a book changes the searchable data while the model weights stay fixed.</p></details>
+<details><summary>Follow the two paths in the code</summary>
+<p><b>Once per book</b> · <code>agora embed</code> → <code>make_chunks</code> checks token counts → <code>MiniLM.encode</code> produces 120 vectors → SQLite saves them with chunk IDs.</p>
+<p><b>Once per question</b> · <code>agora search --method dense</code> → <code>unpack</code> reads those vectors → <code>dense_search</code> encodes one question → <code>matrix @ query</code> calculates 120 scores → the CLI prints the top matches.</p></details>
+</section>
 <section><small>03 &nbsp; / &nbsp; GEOMETRY</small><h2>Why direction matters</h2>
 <div class="grid"><div><svg viewBox="0 0 320 200" role="img" aria-label="Two unit vectors with adjustable angle"><path d="M30 165A130 130 0 0 1 290 165" fill="none" stroke="#c7c0dd" stroke-dasharray="4 4"/><path d="M160 165H290" stroke="#6543bc" stroke-width="4"/><path id="vector" stroke="#087e70" stroke-width="4"/><circle id="tip" r="6" fill="#087e70"/><text x="236" y="188" fill="#6543bc">Query</text><text x="12" y="20" fill="#087e70">Passage</text></svg></div>
 <div class="box"><label for="angle">Illustrative angle · <output id="deg"></output></label><input type="range" min="0" max="180" value="60" id="angle"><p>Cosine similarity <output id="cos"></output></p>Move toward 0° for similar directions. At 90° the dot product is zero. At 180° it is −1.</div></div>
@@ -51,10 +104,48 @@ footer{padding:24px 0;font-size:14px}
 <details><summary>What did we measure for speed?</summary>Warm local medians across 15 calls per method were 26.19 ms for BM25 and 25.69 ms for dense search. BM25 rebuilds its index each call. Dense search reuses passage vectors and encodes each query. Both exclude startup and database reads. The small difference does not establish a speed advantage.</details>
 <details><summary>Interview check · Why keep keyword search?</summary>Rare terms can identify specific passages precisely. MiniLM may return a related theme while missing the intended argument. Our next experiment can combine rankings and test whether that improves results over BM25 alone.</details>
 </section>
+<section><small>PREVIEW &nbsp; / &nbsp; THE NEXT EXPERIMENT</small><h2>Can two rankings help each other?</h2>
+<p>Suppose two readers each recommend three passages for “Why fear death?” Both recommend C. One puts it first and the other puts it second. B appears on only one shortlist. If you want a passage both readers like, C is a sensible first pick.</p>
+<div class="flow"><div><b>BM25 shortlist</b><p>① C · #74<br>② #75<br>③ #85</p></div><div><b>MiniLM shortlist</b><p>① B · #73<br>② C · #74<br>③ #114</p></div><div><b>Combined winner</b><p>C · #74<br>Two votes<br>0.03252</p></div></div>
+<p><b>Reciprocal Rank Fusion (RRF)</b> gives each appearance a vote worth 1 ÷ (60 + rank). We use 60 here as an example. It keeps the difference between first and second small. An absent passage gets zero from that list. This lets us combine rankings without comparing BM25 points to cosine scores.</p>
+<p>C gets 1/61 + 1/62 ≈ 0.03252. B gets 0 + 1/61 ≈ 0.01639. C wins. BM25 already ranked C first, so this example illustrates the calculation without proving an improvement.</p>
+<details><summary>Would this fix “Why dread mortality?” with three candidates per method?</summary><p>No. BM25 never returns C and MiniLM puts it ninth. Combining only the first three from each list leaves C out entirely. A wider shortlist can bring C into consideration, but still cannot guarantee it wins. That is why we measure candidate coverage separately from final ranking.</p></details></section>
 <footer>Agora · Local CPU run · Jowett translation · <a href="https://www.gutenberg.org/ebooks/1656">Apology</a> · <a href="https://arxiv.org/abs/2002.10957">MiniLM paper</a> · <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2">Model card</a><p>Follow the code through <code>ingest.py → storage.py → dense.py → compare.py</code>. Reproduce the top-three check with <code>.venv/bin/python -m agora.compare</code>. This guide contains a snapshot of the measured rankings.</p></footer>
 <script>
 const cases=[{"question": "Why fear death?", "target": 56, "bm25": [[74, 56, 8.228], [75, 56, 5.371], [85, 60, 3.956], [109, 69, 2.775], [114, 72, 2.433], [73, 55, 2.424], [71, 54, 2.341], [117, 72, 2.256], [86, 60, 2.23], [108, 69, 2.141]], "dense": [[73, 55, 0.422], [74, 56, 0.412], [114, 72, 0.362], [109, 69, 0.341], [118, 73, 0.34], [72, 55, 0.324], [120, 75, 0.317], [113, 71, 0.316], [87, 60, 0.312], [117, 72, 0.312]], "rank": 2, "tokens": ["[CLS]", "why", "fear", "death", "?", "[SEP]"]}, {"question": "Why dread mortality?", "target": 56, "bm25": [[4, 2, 3.433]], "dense": [[73, 55, 0.399], [114, 72, 0.389], [115, 72, 0.372], [118, 73, 0.371], [87, 60, 0.367], [109, 69, 0.352], [117, 72, 0.351], [72, 55, 0.344], [74, 56, 0.329], [120, 75, 0.31]], "rank": 9, "tokens": ["[CLS]", "why", "dread", "mortality", "?", "[SEP]"]}, {"question": "What is an unexamined life?", "target": 68, "bm25": [[105, 68, 4.857], [103, 67, 2.035], [114, 72, 1.993], [84, 59, 1.977], [87, 60, 1.771], [104, 67, 1.771], [118, 73, 1.583], [100, 66, 1.35], [85, 60, 1.342], [2, 1, 1.32]], "dense": [[24, 11, 0.329], [109, 69, 0.323], [74, 56, 0.311], [114, 72, 0.311], [28, 12, 0.303], [111, 70, 0.272], [22, 10, 0.257], [72, 55, 0.252], [105, 68, 0.241], [117, 72, 0.228]], "rank": 9, "tokens": ["[CLS]", "what", "is", "an", "une", "##xa", "##mined", "life", "?", "[SEP]"]}, {"question": "Why a gadfly?", "target": 58, "bm25": [[80, 58, 4.399], [81, 58, 2.804]], "dense": [[28, 12, 0.299], [53, 37, 0.271], [46, 30, 0.229], [49, 33, 0.204], [60, 43, 0.196], [51, 35, 0.188], [25, 11, 0.18], [93, 63, 0.179], [57, 40, 0.174], [80, 58, 0.172]], "rank": 10, "tokens": ["[CLS]", "why", "a", "ga", "##df", "##ly", "?", "[SEP]"]}, {"question": "Who asked the oracle?", "target": 6, "bm25": [[14, 6, 7.564], [21, 9, 5.765], [113, 71, 3.289], [23, 10, 2.885], [18, 8, 2.822], [112, 71, 2.81], [19, 8, 2.188], [118, 73, 2.176], [9, 5, 2.176], [10, 5, 2.176]], "dense": [[112, 71, 0.491], [113, 71, 0.49], [21, 9, 0.468], [18, 8, 0.431], [34, 18, 0.417], [116, 72, 0.416], [23, 10, 0.389], [14, 6, 0.387], [12, 6, 0.379], [15, 7, 0.374]], "rank": 8, "tokens": ["[CLS]", "who", "asked", "the", "oracle", "?", "[SEP]"]}]
 const el=id=>document.getElementById(id)
+const replies=[
+'A shares the word “dread”. Read what the speaker fears, though. The object of fear is the accusers.',
+'B discusses death and courage. It gives an example of someone willing to die, but leaves the question of what we know about death open.',
+'C gives the argument. If we do not know whether death is bad, why treat it as a certain evil? This is our designated paragraph 56.'
+]
+const buttons=document.querySelectorAll('#choices button')
+buttons.forEach((b,i)=>b.onclick=()=>{
+ buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)))
+ el('feedback').textContent=replies[i]
+})
+function trace(){
+ const c=cases[+el('phrase').value]
+ el('trace').innerHTML='<b>Where did C appear?</b><p>BM25 → '+(c.bm25[0][0]===74?'first place':'no matching words in C')+'</p><p>MiniLM → rank '+c.rank+' of 120 · cosine '+c.dense[c.rank-1][2]+'</p>'+(c.rank>3?'A reader seeing only three results misses C.':'Both methods show C in the first three results.')
+}
+el('phrase').onchange=trace
+trace()
+function toy(){
+ const x=+el('fear').value,y=+el('death').value,w=42+45*x,h=222-45*y
+ el('toyLine').setAttribute('d','M42 222L'+w+' '+h)
+ el('toyDot').setAttribute('cx',w)
+ el('toyDot').setAttribute('cy',h)
+ el('toy').textContent='['+x+', '+y+'] · '+(x+y?'Cosine '+((x+y)/Math.hypot(x,y)/Math.sqrt(2)).toFixed(3):'Zero length. The direction is undefined.')
+}
+el('fear').oninput=el('death').oninput=toy
+toy()
+function calculate(){
+ const [v,total]=[[-0.04691182,0.13992395],[0.0439078,0.39910054],[0.02342707,0.32903573]][+el('match').value]
+ const first=0.07125416*v
+ el('calc').innerHTML='<b>First coordinate</b><p>0.07125 × ('+v.toFixed(5)+') ≈ '+first.toFixed(5)+'</p><b>Sum of the other 383 products</b><p>'+ (total-first).toFixed(5)+'</p><b>Full cosine similarity ≈ '+total.toFixed(5)+'</b>'
+}
+el('match').onchange=calculate
+calculate()
 const notes=[
 'Both find the target. MiniLM first retrieves a story about facing danger and death. The argument about pretending to know the unknown comes second.',
 'BM25 finds “dread” in a passage about accusers. MiniLM retrieves passages about death, but the specific argument about the unknown first appears at rank 9. Topic similarity alone can miss the answer.',
