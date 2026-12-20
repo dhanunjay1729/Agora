@@ -137,8 +137,14 @@ class Media:
 
     def segments(self, raw: bytes) -> list[Segment]:
         text = raw.decode("utf-8-sig").replace("\r\n", "\n")
-        if self.format == "tsv":
+        if self.format == "startalk":
+            blocks = list(startalk(text))
+        elif self.format in INTERVIEWS:
+            blocks = list(interview(text, self.format))
+        elif self.format == "tsv":
             blocks = lecture(text)
+        elif self.format == "post":
+            blocks = attributed_post(text, self.original)
         elif self.format == "x":
             blocks = excerpt(text, self.original.rsplit("/", 1)[1])
         else:
@@ -149,3 +155,75 @@ class Media:
 
     def __call__(self, raw):
         return [body for _, body in self.segments(raw)]
+
+
+def startalk(text):
+    """Resolve the episode-local voice label before selecting timed cues."""
+    cues = re.findall(r"(?m)^(\d\d:\d\d:\d\d)\.\d+ --> [^\n]+\n<v (SPEAKER_\d+)>([^\n]+)", text)
+    voices = {
+        voice
+        for _, voice, line in cues
+        if re.search(r"\bI['’]m (?:your host, (?:astrophysicist, )?)?Neil deGrasse Tyson\b", line)
+    }
+    if len(voices) != 1:
+        raise ValueError("Missing or ambiguous StarTalk introduction")
+    first = last = None
+    words = []
+    for clock, voice, line in cues:
+        if voice not in voices or re.search(
+            r"sponsored by|promo code|brought to you by", line, re.I
+        ):
+            continue
+        now = seconds(clock)
+        cue = plain(line).split()
+        if words and (now - last > 30 or len(words) + len(cue) > 125):
+            yield first, " ".join(words)
+            words = []
+        if not words:
+            first = now
+        words.extend(cue)
+        last = now
+    if words:
+        yield first, " ".join(words)
+
+
+# Speaker labels and the first non-transcript paragraph on each publisher's page.
+INTERVIEWS = {
+    "cowen": ({"GRAHAM", "PAUL GRAHAM"}, {"COWEN", "TYLER COWEN"}, "Get the latest #cowenconvos"),
+    "radio": (
+        {"Paul", "Paul Graham"},
+        {"Aaron", "Aaron Harris", "Kat", "Kat Manalac"},
+        "Subscribe to Startup School",
+    ),
+    "ferriss": ({"Neil deGrasse Tyson"}, {"Tim Ferriss"}, "Δ"),
+}
+
+
+def interview(text, fmt):
+    guests, hosts, end = INTERVIEWS[fmt]
+    active = False
+    for part in re.findall(r"<p\b[^>]*>(.*?)</p>", text, re.S):
+        line = plain(part)
+        if line.startswith(end):
+            break
+        name, sep, rest = line.partition(":")
+        if sep and name.strip() in guests | hosts:
+            active = name.strip() in guests
+            line = rest.strip()
+        if active and line:
+            yield None, line
+
+
+def attributed_post(text, original):
+    """Match a specific author and post ID, never the surrounding article."""
+    handle, _, post = original.split("/")[-3:]
+    link = rf"https://(?:twitter|x)\.com/{re.escape(handle)}/status/{re.escape(post)}"
+    matches = []
+    for attrs, body in re.findall(r"<blockquote\b([^>]*)>(.*?)</blockquote>", text, re.S):
+        if re.search(rf'cite="{link}"', attrs):
+            matches.append(plain(body))
+        elif re.search(rf'\(@{re.escape(handle)}\)\s*<a href="{link}[?"]', body):
+            matches.append(plain(body.partition("</p>")[0]))
+    if len(matches) != 1 or not matches[0]:
+        raise ValueError("Ambiguous or missing post")
+    return [(None, matches[0])]

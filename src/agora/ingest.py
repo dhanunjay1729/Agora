@@ -2,7 +2,7 @@
 
 import re
 from dataclasses import dataclass
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 MAX_DOWNLOAD_BYTES = 2_000_000
 LEGACY_VERSION = "apology-word-windows-v1"
@@ -47,7 +47,8 @@ class Chunk:
 
 
 def download(edition) -> bytes:
-    with urlopen(edition.url, timeout=30) as response:
+    request = Request(edition.url, headers={"User-Agent": "Agora/0.1 (local research index)"})
+    with urlopen(request, timeout=30) as response:
         raw = response.read(MAX_DOWNLOAD_BYTES + 1)
     if len(raw) > MAX_DOWNLOAD_BYTES:
         raise ValueError("Source exceeds the 2 MB download limit")

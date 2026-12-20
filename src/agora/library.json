@@ -1,0 +1,3159 @@
+{
+  "fronto": {
+    "person": "aurelius",
+    "kind": "letter",
+    "title": "Four letters to Fronto",
+    "url": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "adapter": "letters",
+    "digest": "84e1953a24c7f0e3b072ef1e4cde1833838c1c09a2d91f2da2a4d53a05aec61d"
+  },
+  "graham-cowen": {
+    "person": "graham",
+    "kind": "interview",
+    "title": "Conversations with Tyler — Paul Graham",
+    "url": "https://conversationswithtyler.com/episodes/paul-graham/",
+    "adapter": "cowen",
+    "digest": "c07b07839e5cfda71e2dd836f058382b3b97a53e3c28c1f864ffc390380d0a4d",
+    "original": "https://conversationswithtyler.com/episodes/paul-graham/"
+  },
+  "graham-radio": {
+    "person": "graham",
+    "kind": "interview",
+    "title": "Startup School Radio — Paul Graham",
+    "url": "https://www.ycombinator.com/blog/paul-graham-startup-school-radio-interview/",
+    "adapter": "radio",
+    "published": "2016-02-17",
+    "digest": "9082a49e92327ce604952dbdc4fc398f2d32c9eefa91dab595f9530ccfac6e99",
+    "original": "https://www.ycombinator.com/blog/paul-graham-startup-school-radio-interview/"
+  },
+  "graham-x-2058844147092488401": {
+    "person": "graham",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @paulg · 2058844147092488401",
+    "adapter": "post",
+    "url": "https://simonwillison.net/2026/May/26/paul-graham/",
+    "original": "https://x.com/paulg/status/2058844147092488401",
+    "digest": "50739dd7c3eb409c0df64b2cba827b1da20f0ab50e3c7a893097fdd78e8e643a",
+    "published": "2026-05-25"
+  },
+  "meditations": {
+    "person": "aurelius",
+    "kind": "book",
+    "title": "Meditations",
+    "url": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "adapter": "casaubon",
+    "translator": "Meric Casaubon",
+    "digest": "5ae3466727203184b66265e2296c2ca29a2097fd2433fd7843c3bbcaee1787f9"
+  },
+  "meditations-long": {
+    "person": "aurelius",
+    "kind": "book",
+    "title": "Meditations (alternate translation)",
+    "url": "https://www.gutenberg.org/cache/epub/15877/pg15877.txt",
+    "adapter": "long",
+    "translator": "George Long",
+    "digest": "5cdfa3c970e20777eb477b0a194e6edc9f4fae03afe84ee399e176c0570159d8"
+  },
+  "on-lisp": {
+    "person": "graham",
+    "kind": "book",
+    "title": "On Lisp",
+    "url": "https://www.paulgraham.com/lib/paulgraham/onlisp.pdf",
+    "adapter": "lisp",
+    "digest": "6b686d473531fd25899602767e25f257f95f2b8133cb3275ffb08609e72cf410"
+  },
+  "pg-13sentences": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Startups in 13 Sentences",
+    "url": "https://paulgraham.com/13sentences.html",
+    "adapter": "graham",
+    "published": "2009-02",
+    "digest": "4e531e345047f770585695d38d57867244770265a10640f509364b3ca3a41cd7"
+  },
+  "pg-5founders": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Five Founders",
+    "url": "https://paulgraham.com/5founders.html",
+    "adapter": "graham",
+    "published": "2009-04",
+    "digest": "a5becabf165eec695dad042f1d091e8e86e404e29efdbc15ac6fcbb9bd30942a"
+  },
+  "pg-6631327": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "6,631,372",
+    "url": "https://paulgraham.com/6631327.html",
+    "adapter": "graham",
+    "published": "2006-03",
+    "digest": "834e29b883ea297ba8cf47d60409494b7bf77acf75435a899f07517602f0232a"
+  },
+  "pg-95": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Let the Other 95% of Great Programmers In",
+    "url": "https://www.paulgraham.com/95.html",
+    "adapter": "graham",
+    "published": "2014-12",
+    "digest": "43449b450ecc9873b770d55d6fad646692eb953b967692763ee1eaeab3ab4ae1"
+  },
+  "pg-ace": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Billionaires Build",
+    "url": "https://www.paulgraham.com/ace.html",
+    "adapter": "graham",
+    "published": "2020-12",
+    "digest": "21c843cda290af8bec42ad126ae478a45a28b50b7bb1b0b40b0c1a54dd444b85"
+  },
+  "pg-addiction": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Acceleration of Addictiveness",
+    "url": "https://paulgraham.com/addiction.html",
+    "adapter": "graham",
+    "published": "2010-07",
+    "digest": "b98da962cd80edae0f6864e62b888c87d887cc3354e552df496f2fcdab837dac"
+  },
+  "pg-airbnb": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Subject: Airbnb",
+    "url": "https://www.paulgraham.com/airbnb.html",
+    "adapter": "graham",
+    "published": "2011-03",
+    "digest": "329b7ec5bbf23680b46ec10ad05cef1967943f22bd91261c1e312cbf7c05e954"
+  },
+  "pg-airbnbs": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Airbnbs",
+    "url": "https://www.paulgraham.com/airbnbs.html",
+    "adapter": "graham",
+    "published": "2020-12",
+    "digest": "dc6355fe4d64f8ec2ea612c9f3ad42bfd24cc2c98b5f01084413bbec834b8038"
+  },
+  "pg-alien": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Alien Truth",
+    "url": "https://paulgraham.com/alien.html",
+    "adapter": "graham",
+    "published": "2022-10",
+    "digest": "880f4a36eace96fb3120ee339c3652f447cfc4a9077ad90e7862f0b7c25c7194"
+  },
+  "pg-altair": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What Microsoft Is this the Altair Basic of?",
+    "url": "https://www.paulgraham.com/altair.html",
+    "adapter": "graham",
+    "published": "2015-02",
+    "digest": "f84f1c27b18ec6f09adc684f65b02592e456d0f42c8499d58e4bbc5e460593f6"
+  },
+  "pg-ambitious": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Frighteningly Ambitious Startup Ideas",
+    "url": "https://www.paulgraham.com/ambitious.html",
+    "adapter": "graham",
+    "published": "2012-03",
+    "digest": "edf624ad8b9b4f87bd78b9d6374f74c1a87baaa0868604ce55e9fd5087129be5"
+  },
+  "pg-america": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why Startups Condense in America",
+    "url": "https://paulgraham.com/america.html",
+    "adapter": "graham",
+    "published": "2006-05",
+    "digest": "45fc84757b2f1a1dd39bc95ac62bcdf56802195b12e2c227fceb607daf63c167"
+  },
+  "pg-angelinvesting": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Be an Angel Investor",
+    "url": "https://paulgraham.com/angelinvesting.html",
+    "adapter": "graham",
+    "published": "2009-03",
+    "digest": "7d18a4c955927d7ed9c985f109c563352db7ba3f1d9d73f07512e769f380de00"
+  },
+  "pg-aord": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Default Alive or Default Dead?",
+    "url": "https://www.paulgraham.com/aord.html",
+    "adapter": "graham",
+    "published": "2015-10",
+    "digest": "01d2bc3fa39d587c8c94bf14404b2f56f88541e61dcb2b7867b16397819b6d30"
+  },
+  "pg-apple": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Apple's Mistake",
+    "url": "https://paulgraham.com/apple.html",
+    "adapter": "graham",
+    "published": "2009-11",
+    "digest": "c28520c49e662c68dc75e4fc36851dc9784416ad290d43b93e4299c8785ee368"
+  },
+  "pg-artistsship": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Other Half of \"Artists Ship\"",
+    "url": "https://paulgraham.com/artistsship.html",
+    "adapter": "graham",
+    "published": "2008-11",
+    "digest": "3de75a32213eab172816730199ce9b3d7b81270df1be8dafd075feffec9bc27f"
+  },
+  "pg-avg": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Beating the Averages",
+    "url": "https://paulgraham.com/avg.html",
+    "adapter": "graham",
+    "published": "2001-04",
+    "digest": "9c2fc23fa9262a43f7c4919bec94ddb308125fcc4aef61a6a4e7af521fed04f3"
+  },
+  "pg-badeconomy": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why to Start a Startup in a Bad Economy",
+    "url": "https://paulgraham.com/badeconomy.html",
+    "adapter": "graham",
+    "published": "2008-10",
+    "digest": "838728b73bd0f2e5ccf5c6c0e3a7fcf4f7b2500e3fe7b481ffc32645a7d6dae9"
+  },
+  "pg-before": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Before the Startup",
+    "url": "https://www.paulgraham.com/before.html",
+    "adapter": "graham",
+    "published": "2014-10",
+    "digest": "c59739906d6d2149604aa3e1cc9ef0b007d90aef13527e9dde1df8283b515a75"
+  },
+  "pg-best": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Best Essay",
+    "url": "https://www.paulgraham.com/best.html",
+    "adapter": "graham",
+    "published": "2024-03",
+    "digest": "a2116a31e0dcb317860d9e747ee228f9622bcb5b1e1db73cfcd56d2682624546"
+  },
+  "pg-better": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Better Bayesian Filtering",
+    "url": "https://paulgraham.com/better.html",
+    "adapter": "graham",
+    "published": "2003-01",
+    "digest": "57427204ad59e13516af007808fafc73367e5759b42a7399edfbbabea392c5e7"
+  },
+  "pg-bias": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "A Way to Detect Bias",
+    "url": "https://www.paulgraham.com/bias.html",
+    "adapter": "graham",
+    "published": "2015-10",
+    "digest": "0d019eaa1e1427dc07b2f1356e5ac12454f5dd3613baf3bd4e700bc30d9971b7"
+  },
+  "pg-boss": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "You Weren't Meant to Have a Boss",
+    "url": "https://paulgraham.com/boss.html",
+    "adapter": "graham",
+    "published": "2008-03",
+    "digest": "92cc03f10b368b24a26f40582ded7b2029599cee28f88c06b69dda063b234391"
+  },
+  "pg-brandage": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Brand Age",
+    "url": "https://www.paulgraham.com/brandage.html",
+    "adapter": "graham",
+    "published": "2026-03",
+    "digest": "e59bf12033c9d2d6a47b1aa8f871d3d9904ca442567e50476c423f0aa727fa35"
+  },
+  "pg-bronze": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why Smart People Have Bad Ideas",
+    "url": "https://paulgraham.com/bronze.html",
+    "adapter": "graham",
+    "published": "2005-04",
+    "digest": "eae0ace8b37620e5abeb061c7bf54301f57f0fabc5b447fa0418c82b5fd969fe"
+  },
+  "pg-bubble": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What the Bubble Got Right",
+    "url": "https://paulgraham.com/bubble.html",
+    "adapter": "graham",
+    "published": "2004-09",
+    "digest": "1db8c743675ba577aac13e948f1ea214475680320750c87dbcebf01b1e5cd6bb"
+  },
+  "pg-charisma": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "It's Charisma, Stupid",
+    "url": "https://paulgraham.com/charisma.html",
+    "adapter": "graham",
+    "published": "2004-11",
+    "digest": "233047b02e97b252283f373ffcbca93ec4c0c4e31d3f82c7e4109d84ab7a6366"
+  },
+  "pg-cities": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Cities and Ambition",
+    "url": "https://paulgraham.com/cities.html",
+    "adapter": "graham",
+    "published": "2008-05",
+    "digest": "1e3ab896c5b9ffd33b80aeb1a1b10677c1cf49d779e39289fdf2f89e8b0f277f"
+  },
+  "pg-college": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Undergraduation",
+    "url": "https://paulgraham.com/college.html",
+    "adapter": "graham",
+    "published": "2005-03",
+    "digest": "9442ef4f3075bd70d56e04fbc6e54178529bdf67640261118cd38f6a761ea205"
+  },
+  "pg-colleges": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "News from the Front",
+    "url": "https://paulgraham.com/colleges.html",
+    "adapter": "graham",
+    "published": "2007-09",
+    "digest": "0bff9849783ce9bd6313d4de2400a093f46121ccfde78d883953b0d04a544675"
+  },
+  "pg-conformism": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Four Quadrants of Conformism",
+    "url": "https://www.paulgraham.com/conformism.html",
+    "adapter": "graham",
+    "published": "2020-07",
+    "digest": "150e50cd2a8834769c6962619a9335026e962ef3c95ca58c45120e166056da36"
+  },
+  "pg-control": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Founder Control",
+    "url": "https://paulgraham.com/control.html",
+    "adapter": "graham",
+    "published": "2010-12",
+    "digest": "69a37ab7133db91f6453f147e06e8e5aee66942f9dcc61ffbfa55e5fff854c89"
+  },
+  "pg-convergence": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why TV Lost",
+    "url": "https://paulgraham.com/convergence.html",
+    "adapter": "graham",
+    "published": "2009-03",
+    "digest": "c80c4d03ad29529a76f71e956e1e1de0d9729f1317fbc0e78452efbe123a685f"
+  },
+  "pg-convince": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Convince Investors",
+    "url": "https://www.paulgraham.com/convince.html",
+    "adapter": "graham",
+    "published": "2013-08",
+    "digest": "f77df151fefe6de9d62a13f5dbb34765d5993dc8a67f4016a2f29f1f91cab7a6"
+  },
+  "pg-copy": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Copy What You Like",
+    "url": "https://paulgraham.com/copy.html",
+    "adapter": "graham",
+    "published": "2006-07",
+    "digest": "0bd9d5409616090780f2c012cc77d24d38e6fc104faabb08815126023975ccdf"
+  },
+  "pg-corpdev": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Don't Talk to Corp Dev",
+    "url": "https://www.paulgraham.com/corpdev.html",
+    "adapter": "graham",
+    "published": "2015-01",
+    "digest": "3f12a4a18aec783e2a3fe3179c8aaf71a31b838c2dffe58409ac3c6ac1d9204e"
+  },
+  "pg-cred": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Coronavirus and Credibility",
+    "url": "https://www.paulgraham.com/cred.html",
+    "adapter": "graham",
+    "published": "2020-04",
+    "digest": "0c8d7853406d3406d28542aed889a45ffb87b409221b136955bf319382b6d26c"
+  },
+  "pg-credentials": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "After Credentials",
+    "url": "https://paulgraham.com/credentials.html",
+    "adapter": "graham",
+    "published": "2008-12",
+    "digest": "b7d92bc5d23b3890757529d43c8ffb48fb3b35319f8897db1311871b5133b6de"
+  },
+  "pg-desres": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Design and Research",
+    "url": "https://paulgraham.com/desres.html",
+    "adapter": "graham",
+    "published": "2003-01",
+    "digest": "e57fee1431dd5117f24e03c2fcbac9e87aeb71eff68b8186f2fc0d06c997b3af"
+  },
+  "pg-determination": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Anatomy of Determination",
+    "url": "https://paulgraham.com/determination.html",
+    "adapter": "graham",
+    "published": "2009-09",
+    "digest": "f99e21771ac2bcaaa38acb22b1f593a0d0c681c952fc46aa09d36097bfbf8b2d"
+  },
+  "pg-die": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How Not to Die",
+    "url": "https://paulgraham.com/die.html",
+    "adapter": "graham",
+    "published": "2007-08",
+    "digest": "03e4cd3ca910e65b95fe3bfc50f69b8871a206267057f33b7e211990e86f22ee"
+  },
+  "pg-diff": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What Made Lisp Different",
+    "url": "https://paulgraham.com/diff.html",
+    "adapter": "graham",
+    "published": "2001-12",
+    "digest": "b16e1886f11e66e792126b9bcc6617ada9fb8af315ff50902ec5310c4a3fe799"
+  },
+  "pg-disagree": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Disagree",
+    "url": "https://paulgraham.com/disagree.html",
+    "adapter": "graham",
+    "published": "2008-03",
+    "digest": "00cd06c8a819a9069f7da0353d20f5582d807e84dfcd39c955a26d04f22fbb5b"
+  },
+  "pg-disc": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Risk of Discovery",
+    "url": "https://www.paulgraham.com/disc.html",
+    "adapter": "graham",
+    "published": "2017-01",
+    "digest": "75a3a50e3777f3360e7459c5d8084e958ef9956b5e24a0ecb58c8411e8b763e6"
+  },
+  "pg-discover": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Persuade xor Discover",
+    "url": "https://paulgraham.com/discover.html",
+    "adapter": "graham",
+    "published": "2009-09",
+    "digest": "e98e5b88c5de068eb187eda0afc837e5b7227fab445501cbe648cf1e86179db3"
+  },
+  "pg-distraction": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Disconnecting Distraction",
+    "url": "https://paulgraham.com/distraction.html",
+    "adapter": "graham",
+    "digest": "ffee91da5a28d326ba60044f0e07fa85f06be7555bb71c77b9728154d95aefcf"
+  },
+  "pg-divergence": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Could VC be a Casualty of the Recession?",
+    "url": "https://paulgraham.com/divergence.html",
+    "adapter": "graham",
+    "published": "2008-12",
+    "digest": "530bed7782b3c862464048b59dab7e76f1430144574a191b624c005411727d2c"
+  },
+  "pg-do": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What to Do",
+    "url": "https://www.paulgraham.com/do.html",
+    "adapter": "graham",
+    "published": "2025-03",
+    "digest": "4123472136106d71a7b6d26e1d56c109ea199a5d9ffbce93934d22e2e20dc44a"
+  },
+  "pg-donate": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Donate Unrestricted",
+    "url": "https://www.paulgraham.com/donate.html",
+    "adapter": "graham",
+    "published": "2021-03",
+    "digest": "6dda1dc436f6b2693c89d12054c8e349619f751607946e61cb175447e556bb66"
+  },
+  "pg-ds": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Do Things that Don't Scale",
+    "url": "https://www.paulgraham.com/ds.html",
+    "adapter": "graham",
+    "published": "2013-07",
+    "digest": "5fa9f5ab194961f17fbb8476edc853d3b1947cae3271a072641b3c2f30a5a278"
+  },
+  "pg-early": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Early Work",
+    "url": "https://www.paulgraham.com/early.html",
+    "adapter": "graham",
+    "published": "2020-10",
+    "digest": "9ac245d322f2dccc3174ab1ac9d478797853221183d121b8534f63a8b7cead9e"
+  },
+  "pg-earn": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Earn a Billion Dollars",
+    "url": "https://www.paulgraham.com/earn.html",
+    "adapter": "graham",
+    "published": "2026-06",
+    "digest": "20db1f19d0e262524930b28c57ff9aecf979012c577a2d7741f5c7f0c0478de5"
+  },
+  "pg-earnest": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Earnestness",
+    "url": "https://www.paulgraham.com/earnest.html",
+    "adapter": "graham",
+    "published": "2020-12",
+    "digest": "5ba3bdc08fa7a7fcaff311fe0434fe811c126afc9a53d9e2bd904b1e62a3f85c"
+  },
+  "pg-ecw": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Be an Expert in a Changing World",
+    "url": "https://www.paulgraham.com/ecw.html",
+    "adapter": "graham",
+    "published": "2014-12",
+    "digest": "34567886b4e408187fd51a1fe0558450e1ff1fd114b96a617c84621afba85f74"
+  },
+  "pg-equity": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Equity Equation",
+    "url": "https://paulgraham.com/equity.html",
+    "adapter": "graham",
+    "published": "2007-07",
+    "digest": "9fd04caee35b71f62a6c4be3a6c786c67c098aba21851b842b10323838e07dfa"
+  },
+  "pg-essay": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Age of the Essay",
+    "url": "https://paulgraham.com/essay.html",
+    "adapter": "graham",
+    "published": "2004-09",
+    "digest": "cafad65ff4ea8b6cec887e3e7b54c270092375ecc547023b2d2b7dfb2922c0cf"
+  },
+  "pg-ffb": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Filters that Fight Back",
+    "url": "https://paulgraham.com/ffb.html",
+    "adapter": "graham",
+    "published": "2003-08",
+    "digest": "65da1b350a4f9eae4d5dd7164a5902a971441291d5bea0cb541874e48f5a35d4"
+  },
+  "pg-fh": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Haters",
+    "url": "https://www.paulgraham.com/fh.html",
+    "adapter": "graham",
+    "published": "2020-01",
+    "digest": "ce67bfa45753dfd6340dfe67da19f61ec57ac81c42701118ab340f1ca1c061e8"
+  },
+  "pg-field": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Shape of the Essay Field",
+    "url": "https://www.paulgraham.com/field.html",
+    "adapter": "graham",
+    "published": "2025-06",
+    "digest": "c63dabdde7fb1240d2a2e7af24f54c730f2ea5a99aa29de114db5d3ffe0023e2"
+  },
+  "pg-fix": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What Languages Fix",
+    "url": "https://paulgraham.com/fix.html",
+    "adapter": "graham",
+    "digest": "3b1f4fd1dbf5cf49cfa8bd92c032c95ff9d48959b8b8a8096b2bfaeb341f356d"
+  },
+  "pg-fn": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Fierce Nerds",
+    "url": "https://www.paulgraham.com/fn.html",
+    "adapter": "graham",
+    "published": "2021-05",
+    "digest": "1a3d31cb5e649ddc2ea323a9e72eacdb2748c24688c804cdf75f1f50e6f05a00"
+  },
+  "pg-foundermode": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Founder Mode",
+    "url": "https://www.paulgraham.com/foundermode.html",
+    "adapter": "graham",
+    "published": "2024-09",
+    "digest": "6e28ef4bb3c0068613079a9efc73939ea54bd00a9bdabf0918157b862af47867"
+  },
+  "pg-founders": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What We Look for in Founders",
+    "url": "https://paulgraham.com/founders.html",
+    "adapter": "graham",
+    "published": "2010-10",
+    "digest": "1309470887e50a14858c39d00038ae101a9c1b51592f4c409e4ef837a085f2a7"
+  },
+  "pg-foundersatwork": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Learning from Founders",
+    "url": "https://paulgraham.com/foundersatwork.html",
+    "adapter": "graham",
+    "published": "2007-01",
+    "digest": "d083da4861343e2bc82b2bfc9fe50451ba4647e55011e702232dab773501a62f"
+  },
+  "pg-foundervisa": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Founder Visa",
+    "url": "https://paulgraham.com/foundervisa.html",
+    "adapter": "graham",
+    "published": "2009-04",
+    "digest": "aec50cd6a3e6dea1ee63dc4bee04b9897b340297f0f2afdcdc951fd818546a14"
+  },
+  "pg-fp": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Fashionable Problems",
+    "url": "https://paulgraham.com/fp.html",
+    "adapter": "graham",
+    "published": "2019-12",
+    "digest": "38895a7bc4d750a29aca74041ebf09fa199000af571fca8c4d7c50f177545f95"
+  },
+  "pg-fr": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Raise Money",
+    "url": "https://www.paulgraham.com/fr.html",
+    "adapter": "graham",
+    "published": "2013-09",
+    "digest": "e400e9bdb18837c68ca92d9d6d26a8cc7abdb8cb4b8ae3c2a9f6a8e0dde4fe37"
+  },
+  "pg-fundraising": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "A Fundraising Survival Guide",
+    "url": "https://paulgraham.com/fundraising.html",
+    "adapter": "graham",
+    "published": "2008-08",
+    "digest": "5351b15ae744f12a86ae8c2a949fceb86938f9ee64580be2823ca8dd20e36925"
+  },
+  "pg-future": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Future of Startup Funding",
+    "url": "https://www.paulgraham.com/future.html",
+    "adapter": "graham",
+    "published": "2010-08",
+    "digest": "6efcfd7a0f1ca90e77d90dceb486dc8084a0c6040245dc0b67562246fef76085"
+  },
+  "pg-gap": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Mind the Gap",
+    "url": "https://paulgraham.com/gap.html",
+    "adapter": "graham",
+    "published": "2004-05",
+    "digest": "b78b3b7fa9b767638e5790bcf9a4f6aaf124402bbeb90a595a4cedcb2486c64f"
+  },
+  "pg-gba": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Word \"Hacker\"",
+    "url": "https://paulgraham.com/gba.html",
+    "adapter": "graham",
+    "published": "2004-04",
+    "digest": "9a321082a6d86d26e143a335c30da156e74fb202529183dfb1fb12b3e91ad498"
+  },
+  "pg-genius": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Bus Ticket Theory of Genius",
+    "url": "https://www.paulgraham.com/genius.html",
+    "adapter": "graham",
+    "published": "2019-11",
+    "digest": "e0e7a37d58c654d0ab35dcccdaec607078a511ea3d2a4d01d6206132553d8dbf"
+  },
+  "pg-getideas": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Get New Ideas",
+    "url": "https://www.paulgraham.com/getideas.html",
+    "adapter": "graham",
+    "published": "2023-01",
+    "digest": "4973eca120907ac28b0cf942429647354d30a29537e9a51a6c787c74c71b58b2"
+  },
+  "pg-gh": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Great Hackers",
+    "url": "https://paulgraham.com/gh.html",
+    "adapter": "graham",
+    "published": "2004-07",
+    "digest": "8413a862371285e9a586ef99548b7a3ffb5a1accde805aa77a251a52d3331d9d"
+  },
+  "pg-good": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Be Good",
+    "url": "https://paulgraham.com/good.html",
+    "adapter": "graham",
+    "published": "2008-04",
+    "digest": "77431e4a758aeb57290aa653573a2752042564daa1056c2db3aa99bd1b56d47e"
+  },
+  "pg-goodart": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How Art Can Be Good",
+    "url": "https://paulgraham.com/goodart.html",
+    "adapter": "graham",
+    "published": "2006-12",
+    "digest": "10de715862d9161137dea2c43f428e15a97eddd805cc225eff9c2f45c50022f5"
+  },
+  "pg-goodtaste": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Is There Such a Thing as Good Taste?",
+    "url": "https://www.paulgraham.com/goodtaste.html",
+    "adapter": "graham",
+    "published": "2021-11",
+    "digest": "d701168b0f5fb959758eb9afc158420a424a1818979daaf926c59614330814ea"
+  },
+  "pg-goodwriting": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Good Writing",
+    "url": "https://www.paulgraham.com/goodwriting.html",
+    "adapter": "graham",
+    "published": "2025-05",
+    "digest": "76ae39afd26a54922b31f955e36c60e39efc378d363e9d41315837d516ded44f"
+  },
+  "pg-google": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Start Google",
+    "url": "https://www.paulgraham.com/google.html",
+    "adapter": "graham",
+    "published": "2024-03",
+    "digest": "e5d5c04dcba8c5b6c18a7831b851d7cab76387aef6e4abf01de5affc2712575b"
+  },
+  "pg-googles": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why There Aren't More Googles",
+    "url": "https://paulgraham.com/googles.html",
+    "adapter": "graham",
+    "published": "2008-04",
+    "digest": "ddb86d8979ba39a79db963b1df61f13a0f4f1c4e23a876e1f6c5cfb359cc3180"
+  },
+  "pg-greatwork": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Do Great Work",
+    "url": "https://www.paulgraham.com/greatwork.html",
+    "adapter": "graham",
+    "published": "2023-07",
+    "digest": "096a0db3f44c5002166b26882efd038293ac0641b254106de0325ab50cbd49d4"
+  },
+  "pg-growth": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Startup = Growth",
+    "url": "https://www.paulgraham.com/growth.html",
+    "adapter": "graham",
+    "published": "2012-09",
+    "digest": "71e80c446c17e95f4f779a477c6f368d1773585317a9a6ca7789e4d3db3ea9e1"
+  },
+  "pg-guidetoinvestors": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Hacker's Guide to Investors",
+    "url": "https://paulgraham.com/guidetoinvestors.html",
+    "adapter": "graham",
+    "published": "2007-04",
+    "digest": "5c9ba2b4176e1e9e2a6d60e470e7286822059cc6479d10f770440c7e28382a06"
+  },
+  "pg-hackernews": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What I've Learned from Hacker News",
+    "url": "https://www.paulgraham.com/hackernews.html",
+    "adapter": "graham",
+    "published": "2009-02",
+    "digest": "80d77c755d12c8cfc9a8b6805575668ce8c5c73b8c55ed4862a8838d5eb1e37d"
+  },
+  "pg-head": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Holding a Program in One's Head",
+    "url": "https://paulgraham.com/head.html",
+    "adapter": "graham",
+    "published": "2007-08",
+    "digest": "695ff7bbb76568bdb38a51df993b383b45ac29756fea230736ec53fd1c2b3a73"
+  },
+  "pg-herd": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Investor Herd Dynamics",
+    "url": "https://www.paulgraham.com/herd.html",
+    "adapter": "graham",
+    "published": "2013-08",
+    "digest": "e228f27289a2a17f473871055d3653944d4cc7f4e3959d80c3cd3ce16d4d0958"
+  },
+  "pg-heresy": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Heresy",
+    "url": "https://www.paulgraham.com/heresy.html",
+    "adapter": "graham",
+    "published": "2022-04",
+    "digest": "728246e0490d5c2da1d922dfdb17d8e0e9cbdfbd873a3f2f100974961ef71aee"
+  },
+  "pg-heroes": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Some Heroes",
+    "url": "https://paulgraham.com/heroes.html",
+    "adapter": "graham",
+    "published": "2008-04",
+    "digest": "1b24a11a8a15329c26ade0143a9db696524d99c0b4b265980ca18be18f8289f0"
+  },
+  "pg-highres": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The High-Res Society",
+    "url": "https://www.paulgraham.com/highres.html",
+    "adapter": "graham",
+    "published": "2008-12",
+    "digest": "dc6d5af63f767c7100071ddf8cedef11d33fd11967a4d68a6558f576c5e341c3"
+  },
+  "pg-hiresfund": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "High Resolution Fundraising",
+    "url": "https://paulgraham.com/hiresfund.html",
+    "adapter": "graham",
+    "published": "2010-09",
+    "digest": "6ba331889872ea35122a59baa54bd0c9b66ca19c711a171459cc1454a77e40ff"
+  },
+  "pg-hiring": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Hiring is Obsolete",
+    "url": "https://paulgraham.com/hiring.html",
+    "adapter": "graham",
+    "published": "2005-05",
+    "digest": "317446092d13d509178b80c6432e7133d2f463fc4b016e6425f3326891ac1305"
+  },
+  "pg-hp": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Hackers and Painters",
+    "url": "https://paulgraham.com/hp.html",
+    "adapter": "graham",
+    "published": "2003-05",
+    "digest": "1f40632f821cb21c6ca981c03694eaecd443bfd93619929862a92e19118f89d0"
+  },
+  "pg-hs": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What You'll Wish You'd Known",
+    "url": "https://www.paulgraham.com/hs.html",
+    "adapter": "graham",
+    "published": "2005-01",
+    "digest": "f894e89a404d6fdb7ac586cf3a26c94236b83472e3d52e6d497fa6a1998a5261"
+  },
+  "pg-hubs": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why Startup Hubs Work",
+    "url": "https://www.paulgraham.com/hubs.html",
+    "adapter": "graham",
+    "published": "2011-10",
+    "digest": "65b3f3c412eb282079e10bb9bf173c2dbdeb3a4252ce5fe12af03dc110b3798f"
+  },
+  "pg-hundred": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Hundred-Year Language",
+    "url": "https://paulgraham.com/hundred.html",
+    "adapter": "graham",
+    "published": "2003-04",
+    "digest": "df399da3144a343e2374019280fed6c54c45bf8d503ed1aff24e34dbeee65527"
+  },
+  "pg-hw": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Hardware Renaissance",
+    "url": "https://www.paulgraham.com/hw.html",
+    "adapter": "graham",
+    "published": "2012-10",
+    "digest": "802a329d371ff554097287ca0b19ec6b7780fabaa8c6b4f8bab91cb0b905ac72"
+  },
+  "pg-hwh": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Work Hard",
+    "url": "https://www.paulgraham.com/hwh.html",
+    "adapter": "graham",
+    "published": "2021-06",
+    "digest": "f28a145751b8b0f3cff81cebc1764d260d283c83c1bb25b64d6793d4e91271c4"
+  },
+  "pg-icad": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Revenge of the Nerds",
+    "url": "https://paulgraham.com/icad.html",
+    "adapter": "graham",
+    "published": "2002-05",
+    "digest": "0f6f48adf64d3bdbcf2e0786c0c079bd4c113f2307112560f6cb658ad1c1b6e0"
+  },
+  "pg-ideas": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Ideas for Startups",
+    "url": "https://paulgraham.com/ideas.html",
+    "adapter": "graham",
+    "published": "2005-10",
+    "digest": "b5671deff8a4d788ade14f2fb26f1ee3e13f6f66981a5683b282aa793667be07"
+  },
+  "pg-identity": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Keep Your Identity Small",
+    "url": "https://paulgraham.com/identity.html",
+    "adapter": "graham",
+    "published": "2009-02",
+    "digest": "3822d5af0141e563e1801c24283d8b51a7b5b6622dc9965608bdc872fd5913b8"
+  },
+  "pg-iflisp": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "If Lisp is So Great",
+    "url": "https://www.paulgraham.com/iflisp.html",
+    "adapter": "graham",
+    "published": "2003-05",
+    "digest": "f7bedd8aa41ac561ab88b051147d98327de4e21323c7539e8fcbd095d8dff767"
+  },
+  "pg-ineq": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Economic Inequality",
+    "url": "https://www.paulgraham.com/ineq.html",
+    "adapter": "graham",
+    "published": "2016-01",
+    "digest": "79f0c7bb0c64f07ef1cf4a2ded74dc742bbeb1ecb37eff427b69383c132316ab"
+  },
+  "pg-inequality": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Inequality and Risk",
+    "url": "https://paulgraham.com/inequality.html",
+    "adapter": "graham",
+    "published": "2005-08",
+    "digest": "1a6863c7d07b3b53e24ac6eedebb37303b100ebe75b51c7859f7cd38639b0095"
+  },
+  "pg-investors": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Present to Investors",
+    "url": "https://paulgraham.com/investors.html",
+    "adapter": "graham",
+    "published": "2006-08",
+    "digest": "a64586db19db16a7b90fdf4968b5d93fb53440cd3a78a0e89ea12d27dacadeb2"
+  },
+  "pg-invtrend": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Startup Investing Trends",
+    "url": "https://www.paulgraham.com/invtrend.html",
+    "adapter": "graham",
+    "published": "2013-06",
+    "digest": "de523ee78ca29151018f6b7799ea238be333228ab3b2627499439ebdef35baa2"
+  },
+  "pg-island": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Island Test",
+    "url": "https://paulgraham.com/island.html",
+    "adapter": "graham",
+    "published": "2006-07",
+    "digest": "439c22d3e2cedea91d6094e0e8db1bc3c87e5c54be34b07353a02ef6e975e892"
+  },
+  "pg-javacover": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Java's Cover",
+    "url": "https://paulgraham.com/javacover.html",
+    "adapter": "graham",
+    "published": "2001-04",
+    "digest": "1bb2bd89d54bab154ea84cf34cdc7548199e5a6af1e2e38ad3ba60332143d623"
+  },
+  "pg-jessica": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Jessica Livingston",
+    "url": "https://www.paulgraham.com/jessica.html",
+    "adapter": "graham",
+    "published": "2015-11",
+    "digest": "79f7cc9b09117b22add617fc1a8210bbc5225e0de4e236c62db5e9d7f85b9185"
+  },
+  "pg-judgement": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Two Kinds of Judgement",
+    "url": "https://paulgraham.com/judgement.html",
+    "adapter": "graham",
+    "published": "2007-04",
+    "digest": "7529f57a3626d3117d0e76dc92c09711967f9fcf4fa5c59a10dbeeabda1d060c"
+  },
+  "pg-kate": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What Kate Saw in Silicon Valley",
+    "url": "https://paulgraham.com/kate.html",
+    "adapter": "graham",
+    "published": "2009-08",
+    "digest": "bd05f042a2f74c455c37d4a70dd5fcd9e267ea2d49e19322a440f7ea26801e89"
+  },
+  "pg-kids": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Having Kids",
+    "url": "https://www.paulgraham.com/kids.html",
+    "adapter": "graham",
+    "published": "2019-12",
+    "digest": "18061d93da8e0a62b7e50b590a433410ba740e6a47ac65ab26043ed38c5e0a7c"
+  },
+  "pg-know": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How You Know",
+    "url": "https://www.paulgraham.com/know.html",
+    "adapter": "graham",
+    "published": "2014-12",
+    "digest": "1100cb4faa6a4ed0ef2618be0ef1ff1a3946d31dbfceba167a2056475fd9cec5"
+  },
+  "pg-ladder": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "After the Ladder",
+    "url": "https://www.paulgraham.com/ladder.html",
+    "adapter": "graham",
+    "published": "2005-08",
+    "digest": "83d1d05e01aa1887ae973a23a6c37c8f08dc18e83b4ee873c8ea6aacd5b170ee"
+  },
+  "pg-langdes": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Five Questions about Language Design",
+    "url": "https://paulgraham.com/langdes.html",
+    "adapter": "graham",
+    "published": "2001-05",
+    "digest": "db0c92be91a6d57c44df734a88cbf7691ac04b040b33c8bb6eb9d48a7708ed2f"
+  },
+  "pg-laundry": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "A Version 1.0",
+    "url": "https://www.paulgraham.com/laundry.html",
+    "adapter": "graham",
+    "published": "2004-10",
+    "digest": "e620366402d6406dd2b6e184215b37f3fc1fe8123d1db59e0b847e00e141068d"
+  },
+  "pg-lesson": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Lesson to Unlearn",
+    "url": "https://www.paulgraham.com/lesson.html",
+    "adapter": "graham",
+    "published": "2019-12",
+    "digest": "37121e592a42339b306857cf4ec338445ccf92a2ff6ce93f28133ca59b02bffa"
+  },
+  "pg-lies": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Lies We Tell Kids",
+    "url": "https://www.paulgraham.com/lies.html",
+    "adapter": "graham",
+    "published": "2008-05",
+    "digest": "a593f9984d7f748c74f63c1edf68b6075a33925ed4d6eb24da7b3a8409e175a0"
+  },
+  "pg-love": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Do What You Love",
+    "url": "https://paulgraham.com/love.html",
+    "adapter": "graham",
+    "published": "2006-01",
+    "digest": "5767f00e44fc2bf2169826b016770799b15e34e99eae5a958e7c14c1828946f3"
+  },
+  "pg-mac": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Return of the Mac",
+    "url": "https://paulgraham.com/mac.html",
+    "adapter": "graham",
+    "published": "2005-03",
+    "digest": "25c4b776e40b0fe15fc029caa9b09341016a24f0a485be88292e7fc67f32895a"
+  },
+  "pg-makersschedule": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Maker's Schedule, Manager's Schedule",
+    "url": "https://paulgraham.com/makersschedule.html",
+    "adapter": "graham",
+    "published": "2009-07",
+    "digest": "0a17f81256b858d6e5e38528d615b817d2f3df9fd993242e3ef9832d5ea698a3"
+  },
+  "pg-marginal": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Power of the Marginal",
+    "url": "https://paulgraham.com/marginal.html",
+    "adapter": "graham",
+    "published": "2006-06",
+    "digest": "d0464e0b6d2c8b88285b8e6d15cb3dd4d5415a5e2578916c05d03470d202c915"
+  },
+  "pg-maybe": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Can You Buy a Silicon Valley? Maybe.",
+    "url": "https://paulgraham.com/maybe.html",
+    "adapter": "graham",
+    "published": "2009-02",
+    "digest": "9f02d3af996b78086f74588e101d4fd3296e1c98171cf1301a62968aa3931544"
+  },
+  "pg-mean": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Mean People Fail",
+    "url": "https://www.paulgraham.com/mean.html",
+    "adapter": "graham",
+    "published": "2014-11",
+    "digest": "8adea483a46e3fed5b68753305aedd34b4d6bd36cb94b59e2c980ba83a8f4389"
+  },
+  "pg-microsoft": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Microsoft is Dead",
+    "url": "https://paulgraham.com/microsoft.html",
+    "adapter": "graham",
+    "published": "2007-04",
+    "digest": "44c5ee8e59a2189c4fb5d4f0039382a2947df9b17ca2a064340fcdfcba45c9ea"
+  },
+  "pg-mit": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "A Student's Guide to Startups",
+    "url": "https://paulgraham.com/mit.html",
+    "adapter": "graham",
+    "published": "2006-10",
+    "digest": "153e5f2ae33a7a09a244ffeb212f1d182744a4fca8eee503ee597d0485095774"
+  },
+  "pg-mod": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Two Kinds of Moderate",
+    "url": "https://www.paulgraham.com/mod.html",
+    "adapter": "graham",
+    "published": "2019-12",
+    "digest": "78ce05d3574301307e9bc3de8a7e18846267a370359399fb9336056a694818a0"
+  },
+  "pg-name": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Change Your Name",
+    "url": "https://www.paulgraham.com/name.html",
+    "adapter": "graham",
+    "published": "2015-08",
+    "digest": "bd502c18064cc96ffa478d9a91f11de4109669205d8618944d61fd96bef8339c"
+  },
+  "pg-nerds": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why Nerds are Unpopular",
+    "url": "https://paulgraham.com/nerds.html",
+    "adapter": "graham",
+    "published": "2003-02",
+    "digest": "4b07ad33e59111e6bf6b99b362c074025f7e1203c9640b70418abeb05ba6147b"
+  },
+  "pg-newideas": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Crazy New Ideas",
+    "url": "https://www.paulgraham.com/newideas.html",
+    "adapter": "graham",
+    "published": "2021-05",
+    "digest": "bd3612a3e1b406ddd124808fd8a2453cdc6a31847021b37aaddeba54ee4790b9"
+  },
+  "pg-newthings": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Six Principles for Making New Things",
+    "url": "https://paulgraham.com/newthings.html",
+    "adapter": "graham",
+    "published": "2008-02",
+    "digest": "562c3a4481cc301952e5dd278598f162f3dc544dadc160ff111c2bc432337828"
+  },
+  "pg-nft": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "An NFT That Saves Lives",
+    "url": "https://www.paulgraham.com/nft.html",
+    "adapter": "graham",
+    "published": "2021-05",
+    "digest": "e3de8f58c022620fdd0f369437b4336b4e492762de0ca7325d067ed0ae63a7ca"
+  },
+  "pg-noob": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Being a Noob",
+    "url": "https://www.paulgraham.com/noob.html",
+    "adapter": "graham",
+    "published": "2020-01",
+    "digest": "8870c4a19637d67bd7c430e7727ff24d0ef0b74cbe9bd5fe34ae3ce9ff125b98"
+  },
+  "pg-noop": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why Arc Isn't Especially Object-Oriented",
+    "url": "https://paulgraham.com/noop.html",
+    "adapter": "graham",
+    "digest": "b21051d37c27a3fd9e209b8d82942e22ff569fe6b8b4d941bf9a58b0db7684af"
+  },
+  "pg-notnot": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why to Not Not Start a Startup",
+    "url": "https://paulgraham.com/notnot.html",
+    "adapter": "graham",
+    "published": "2007-03",
+    "digest": "9d86cd7806034d2dae444380c3dce0c9434b10b702b84820eeb5915566d8f148"
+  },
+  "pg-nov": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Novelty and Heresy",
+    "url": "https://www.paulgraham.com/nov.html",
+    "adapter": "graham",
+    "published": "2019-11",
+    "digest": "a0cb1fb8e1b848cc64833842e64ae9dcc294a447d07d26cc97e8b971b2eb85f1"
+  },
+  "pg-nthings": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The List of N Things",
+    "url": "https://paulgraham.com/nthings.html",
+    "adapter": "graham",
+    "published": "2009-09",
+    "digest": "655c31046fb64f98dd744ac5c455164ab7a6aa1eee800d4a4ac1d3c270c62843"
+  },
+  "pg-opensource": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What Business Can Learn from Open Source",
+    "url": "https://paulgraham.com/opensource.html",
+    "adapter": "graham",
+    "published": "2005-08",
+    "digest": "c04165a473a3b2f5488bb64566e95dd735277993e8644214420bc2abdf833a24"
+  },
+  "pg-organic": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Organic Startup Ideas",
+    "url": "https://paulgraham.com/organic.html",
+    "adapter": "graham",
+    "published": "2010-04",
+    "digest": "157eddfe706e9dd3eced85d95526c3179a80210cf2349c516556fc98990005b5"
+  },
+  "pg-orth": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Orthodox Privilege",
+    "url": "https://paulgraham.com/orth.html",
+    "adapter": "graham",
+    "published": "2020-07",
+    "digest": "a29031827153f1c675c4442f643ac7b73f2beb45bc5a6d57400625d3396e118b"
+  },
+  "pg-own": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "A Project of One's Own",
+    "url": "https://www.paulgraham.com/own.html",
+    "adapter": "graham",
+    "published": "2021-06",
+    "digest": "5b02bed231ee46a2f69b52f4b7e48a87f27905896c40bde68ea6da8292bacefd"
+  },
+  "pg-patentpledge": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Patent Pledge",
+    "url": "https://www.paulgraham.com/patentpledge.html",
+    "adapter": "graham",
+    "published": "2011-08",
+    "digest": "b5ea2b3060681b4fee9c40d81b51b007795f761b5b048bdd8b3acfd3e70727ff"
+  },
+  "pg-persistence": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Right Kind of Stubborn",
+    "url": "https://www.paulgraham.com/persistence.html",
+    "adapter": "graham",
+    "published": "2024-07",
+    "digest": "34053fbd3811984007cfdb6ade820fa3bfd755e624c04f5e5f573858f5963ff4"
+  },
+  "pg-pgh": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Make Pittsburgh a Startup Hub",
+    "url": "https://www.paulgraham.com/pgh.html",
+    "adapter": "graham",
+    "published": "2016-04",
+    "digest": "9dfc85c98a1215b208b349cceb5a4523493cb8ba91b24f10f4def20f2f46df7f"
+  },
+  "pg-philosophy": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Do Philosophy",
+    "url": "https://paulgraham.com/philosophy.html",
+    "adapter": "graham",
+    "published": "2007-09",
+    "digest": "8ca08967e0eb062d7fcce60ecb03976ee44b303466325db35411ba01bf749d5b"
+  },
+  "pg-pinch": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Fatal Pinch",
+    "url": "https://www.paulgraham.com/pinch.html",
+    "adapter": "graham",
+    "published": "2014-12",
+    "digest": "50914ac1891f18a9cf13d141f4ecbfcf9c3858c417407e3b75292dd2419fbdbb"
+  },
+  "pg-polls": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Bradley's Ghost",
+    "url": "https://paulgraham.com/polls.html",
+    "adapter": "graham",
+    "published": "2004-11",
+    "digest": "4e942fdb2cd5a660a920d7282465b575bff0ffda38f50abb1dec504bd966d28d"
+  },
+  "pg-popular": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Being Popular",
+    "url": "https://paulgraham.com/popular.html",
+    "adapter": "graham",
+    "published": "2001-05",
+    "digest": "e8bd95bce1803304118a7c57f58b841fe1e4b20c131cad7f26227071b7d277e4"
+  },
+  "pg-pow": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Charisma / Power",
+    "url": "https://www.paulgraham.com/pow.html",
+    "adapter": "graham",
+    "published": "2017-01",
+    "digest": "96573eecf700784a34439ca2e3fc0281801d06adb4ab4fc1bea9ec98d8c6bbac"
+  },
+  "pg-power": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Succinctness is Power",
+    "url": "https://paulgraham.com/power.html",
+    "adapter": "graham",
+    "published": "2002-05",
+    "digest": "53c555555193c89d3a0425cc9b23073fee622c89b9be8adebfd1027fecdd5bfb"
+  },
+  "pg-powerful": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Making Startups Powerful",
+    "url": "https://www.paulgraham.com/powerful.html",
+    "adapter": "graham",
+    "published": "2026-09",
+    "digest": "fa3d288db0efd47a9c43a5b151bd441b3de55bf31c846e8a32f66860d7745908"
+  },
+  "pg-prcmc": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Pooled-Risk Company Management Company",
+    "url": "https://www.paulgraham.com/prcmc.html",
+    "adapter": "graham",
+    "published": "2008-07",
+    "digest": "0d79d6d7359a5034418d5fb996d9c27d883ff3e2903f5b52deda37305aa64c3e"
+  },
+  "pg-prepare": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How Universities Should Prepare Founders",
+    "url": "https://www.paulgraham.com/prepare.html",
+    "adapter": "graham",
+    "published": "2026-08",
+    "digest": "6f31a044029b622bfb2bdda5c3158507b4c581af28693a86373cb5e8d1f958c8"
+  },
+  "pg-procrastination": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Good and Bad Procrastination",
+    "url": "https://paulgraham.com/procrastination.html",
+    "adapter": "graham",
+    "published": "2005-12",
+    "digest": "ef7fddf5c0ae50a1a8dd494a077a55be253594de845a383c0846270e8b3b3878"
+  },
+  "pg-prop62": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "This Year We Can End the Death Penalty in California",
+    "url": "https://paulgraham.com/prop62.html",
+    "adapter": "graham",
+    "published": "2016-11",
+    "digest": "c0e17a02aa104d4310c41ca3429e3af8792d7ed8ca76b64386d4328112a2c66f"
+  },
+  "pg-property": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Defining Property",
+    "url": "https://www.paulgraham.com/property.html",
+    "adapter": "graham",
+    "published": "2012-03",
+    "digest": "d7d001586bcfb73d0bbb7e12a3bcbc6cae16d28c988466515aff472099498578"
+  },
+  "pg-publishing": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Post-Medium Publishing",
+    "url": "https://paulgraham.com/publishing.html",
+    "adapter": "graham",
+    "published": "2009-09",
+    "digest": "039a381c1d8463d008491e8deac11c22bc2d6e13ad445ff2d10a7ef070341a02"
+  },
+  "pg-pypar": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Python Paradox",
+    "url": "https://paulgraham.com/pypar.html",
+    "adapter": "graham",
+    "published": "2004-08",
+    "digest": "0fb9425ac5c88ea4875b8bf8d81268479930de30d78c34ba6b713207b97ed2d9"
+  },
+  "pg-ramenprofitable": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Ramen Profitable",
+    "url": "https://paulgraham.com/ramenprofitable.html",
+    "adapter": "graham",
+    "published": "2009-07",
+    "digest": "b94917ede51d32887442636a17cddfe3b3577f781833fe3bba39c053a1ebe8da"
+  },
+  "pg-randomness": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "See Randomness",
+    "url": "https://www.paulgraham.com/randomness.html",
+    "adapter": "graham",
+    "published": "2006-04",
+    "digest": "59659dc49bbc531a230350cdf5b99e6f88a52d2d9208bf97415e912408ab60f4"
+  },
+  "pg-re": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Refragmentation",
+    "url": "https://www.paulgraham.com/re.html",
+    "adapter": "graham",
+    "published": "2016-01",
+    "digest": "ef1a06eebd517b3ef0cdd91ca12359cd9d8e6d254e4ed171505684ab3a718ceb"
+  },
+  "pg-read": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Need to Read",
+    "url": "https://www.paulgraham.com/read.html",
+    "adapter": "graham",
+    "published": "2022-11",
+    "digest": "331454b1d0b9b9a058153903c6525cb98304305afd0f539ff3ff96a820947338"
+  },
+  "pg-real": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Real Reason to End the Death Penalty",
+    "url": "https://www.paulgraham.com/real.html",
+    "adapter": "graham",
+    "published": "2021-04",
+    "digest": "bf5cef07c19339757189287ebc7fc36bd4d3a94cff64ef496c28fa2d576b04c6"
+  },
+  "pg-really": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What Startups Are Really Like",
+    "url": "https://paulgraham.com/really.html",
+    "adapter": "graham",
+    "published": "2009-10",
+    "digest": "b7354e9c8bf88ce42e027f748afadf2adc542f499104d794cf436be57ba40f92"
+  },
+  "pg-reddits": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Reddits",
+    "url": "https://www.paulgraham.com/reddits.html",
+    "adapter": "graham",
+    "published": "2024-03",
+    "digest": "f0b088fe08ad6c3b554abec0c2026d5c62ff5a7ba30c61c38b0fb72b2bc77208"
+  },
+  "pg-relres": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Relentlessly Resourceful",
+    "url": "https://paulgraham.com/relres.html",
+    "adapter": "graham",
+    "published": "2009-03",
+    "digest": "64f51808299f6a782905e3b57e10a5a9262c040dde073685d7b190c4d1fabb0b"
+  },
+  "pg-revolution": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "A Local Revolution?",
+    "url": "https://paulgraham.com/revolution.html",
+    "adapter": "graham",
+    "published": "2009-04",
+    "digest": "9150dcc627787ff2836b53776260c79df44b36d578ea5b40865ec7e7368f6f0b"
+  },
+  "pg-richnow": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How People Get Rich Now",
+    "url": "https://www.paulgraham.com/richnow.html",
+    "adapter": "graham",
+    "published": "2021-04",
+    "digest": "c4c4822e5d47a930e0fcf8746162b0d68bfe509d22cd4c22fd7a2d7c2b08d012"
+  },
+  "pg-road": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Other Road Ahead",
+    "url": "https://paulgraham.com/road.html",
+    "adapter": "graham",
+    "published": "2001-09",
+    "digest": "b61be6547b441bf73bca0712f874e235364c079512411d4053eee94a6d4bcc7c"
+  },
+  "pg-ronco": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Ronco Principle",
+    "url": "https://www.paulgraham.com/ronco.html",
+    "adapter": "graham",
+    "published": "2015-01",
+    "digest": "1a75e92656bcd0468ce3534e484d3f071d87493e86b0e0c17f313d78d0018520"
+  },
+  "pg-rootsoflisp": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Roots of Lisp",
+    "url": "https://paulgraham.com/rootsoflisp.html",
+    "adapter": "graham",
+    "published": "2001-05",
+    "digest": "ff4a2e0b099c8c5f96a586149f0b57a457b00e34fedfc2e910b5677809d98427"
+  },
+  "pg-safe": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why It's Safe for Founders to Be Nice",
+    "url": "https://www.paulgraham.com/safe.html",
+    "adapter": "graham",
+    "published": "2015-08",
+    "digest": "542581486f3bbe669bc47ffad2366ba7cf091b418f01d0f00b62528e47eea31f"
+  },
+  "pg-say": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What You Can't Say",
+    "url": "https://paulgraham.com/say.html",
+    "adapter": "graham",
+    "published": "2004-01",
+    "digest": "1fcf1d0369b6a9e944f13c5788deae4015a40959dbb70d87e3f74eda9909e581"
+  },
+  "pg-schlep": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Schlep Blindness",
+    "url": "https://www.paulgraham.com/schlep.html",
+    "adapter": "graham",
+    "published": "2012-01",
+    "digest": "b9024c2efe6e2b7ba0491757b4c0b07f7664411246c6a35810da3565ba3d8140"
+  },
+  "pg-seesv": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Where to See Silicon Valley",
+    "url": "https://paulgraham.com/seesv.html",
+    "adapter": "graham",
+    "published": "2010-10",
+    "digest": "79e4ef931660845f35aa352069f58fbabb2c4c3e84530ee2f40b34eeb2d034c5"
+  },
+  "pg-segway": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Trouble with the Segway",
+    "url": "https://paulgraham.com/segway.html",
+    "adapter": "graham",
+    "published": "2009-07",
+    "digest": "86e327e9b498b5a090bbf50ea4dbb58a85706245bca2260812ed97edb7213407"
+  },
+  "pg-selfindulgence": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Lose Time and Money",
+    "url": "https://www.paulgraham.com/selfindulgence.html",
+    "adapter": "graham",
+    "published": "2010-07",
+    "digest": "45fedd90eb78706e6c9204725b6731dbb3e9bdc873a7e9cb3fe6ffd139de4a0c"
+  },
+  "pg-sfp": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What I Did this Summer",
+    "url": "https://paulgraham.com/sfp.html",
+    "adapter": "graham",
+    "published": "2005-10",
+    "digest": "f5bf87cbd2a151379b9fbc924ced25e6946570c884b6a9da064a20527387cb0d"
+  },
+  "pg-siliconvalley": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Be Silicon Valley",
+    "url": "https://paulgraham.com/siliconvalley.html",
+    "adapter": "graham",
+    "published": "2006-05",
+    "digest": "3bfd6232824b78f35d19049cd999da26c3cb14ad875e88f4ba9290737322a1c4"
+  },
+  "pg-simply": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Write Simply",
+    "url": "https://www.paulgraham.com/simply.html",
+    "adapter": "graham",
+    "published": "2021-03",
+    "digest": "e5bbb87f9e1d504605bf81c65d361ff6f7506d971d4c4e53b82c25db58bff801"
+  },
+  "pg-smart": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Beyond Smart",
+    "url": "https://www.paulgraham.com/smart.html",
+    "adapter": "graham",
+    "published": "2021-10",
+    "digest": "61f6daa31bc63b33400aaf7623c4325d1082cbe5189211fdf1e45e453ceb140e"
+  },
+  "pg-softwarepatents": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Are Software Patents Evil?",
+    "url": "https://paulgraham.com/softwarepatents.html",
+    "adapter": "graham",
+    "published": "2006-03",
+    "digest": "ebed7ca0e3818f7f91c6b72afaca28a97497be5ce4781412c2735e1c7657b3d0"
+  },
+  "pg-spam": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "A Plan for Spam",
+    "url": "https://paulgraham.com/spam.html",
+    "adapter": "graham",
+    "published": "2002-08",
+    "digest": "53601dd63c3242418ec0eb4b7114ebbd5f895eb7dfc3e57619f01e009c829fad"
+  },
+  "pg-speak": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Writing and Speaking",
+    "url": "https://www.paulgraham.com/speak.html",
+    "adapter": "graham",
+    "published": "2012-03",
+    "digest": "712e1bc2e91a3c7a925924dd14f6b1821122f7927fcf81b3bb3eb86d2a4c6a05"
+  },
+  "pg-start": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Start a Startup",
+    "url": "https://paulgraham.com/start.html",
+    "adapter": "graham",
+    "published": "2005-03",
+    "digest": "8c9a804ce149a25af8d37aa2bef3845c510e83d4685a3961c150e2fba2824c62"
+  },
+  "pg-startupfunding": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Fund a Startup",
+    "url": "https://paulgraham.com/startupfunding.html",
+    "adapter": "graham",
+    "published": "2005-11",
+    "digest": "abcc72f6c91064f5658dbe027dc85ffeda942502d5c38b1614f5f46e245f9ae6"
+  },
+  "pg-startuphubs": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why to Move to a Startup Hub",
+    "url": "https://paulgraham.com/startuphubs.html",
+    "adapter": "graham",
+    "published": "2007-10",
+    "digest": "28d7859b8f98de934cf852b739d8a4e9e2bc50a64d4ed4f296cb3075ad3f3439"
+  },
+  "pg-startupideas": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Get Startup Ideas",
+    "url": "https://www.paulgraham.com/startupideas.html",
+    "adapter": "graham",
+    "published": "2012-11",
+    "digest": "11476c6b4fbf37434ab719fb1adf22ad8cd9486db73457d02cd56e0d82abcb00"
+  },
+  "pg-startuplessons": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Hardest Lessons for Startups to Learn",
+    "url": "https://paulgraham.com/startuplessons.html",
+    "adapter": "graham",
+    "published": "2006-04",
+    "digest": "85f9f6aedd01388573ef21ed659f73c0267706eb9a8ab4969e2ff6ed2fe3e3f2"
+  },
+  "pg-startupmistakes": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The 18 Mistakes That Kill Startups",
+    "url": "https://paulgraham.com/startupmistakes.html",
+    "adapter": "graham",
+    "published": "2006-10",
+    "digest": "59f8a97bade604f7b2932de8e0b3ff32aa0196e2e63737d9bda7d7f6c466ccc7"
+  },
+  "pg-stuff": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Stuff",
+    "url": "https://paulgraham.com/stuff.html",
+    "adapter": "graham",
+    "published": "2007-07",
+    "digest": "55f9826a950c23129eca80e4fe71bc86ec587e7e12680a6429753b6a1568a5e0"
+  },
+  "pg-submarine": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Submarine",
+    "url": "https://paulgraham.com/submarine.html",
+    "adapter": "graham",
+    "published": "2005-04",
+    "digest": "999c3276001ab245a6a573c645e916aa40579d69a81cdc4afd5e6ceca6de9eb9"
+  },
+  "pg-sun": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "General and Surprising",
+    "url": "https://www.paulgraham.com/sun.html",
+    "adapter": "graham",
+    "published": "2017-09",
+    "digest": "d3c9b7788e572fec6d25f0b9c03812d96fa3d371095a13f498bf7ff3e6088aed"
+  },
+  "pg-superangels": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The New Funding Landscape",
+    "url": "https://paulgraham.com/superangels.html",
+    "adapter": "graham",
+    "published": "2010-10",
+    "digest": "3b1733fd0e079f6f10bc24a851eecb9ccd753f988d51ec406e4629ad818440eb"
+  },
+  "pg-superlinear": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Superlinear Returns",
+    "url": "https://www.paulgraham.com/superlinear.html",
+    "adapter": "graham",
+    "published": "2023-10",
+    "digest": "5128c3a99eefc0889dfed09aa13e4b87a017f03c3c743627b50ffdd897256e9a"
+  },
+  "pg-swan": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Black Swan Farming",
+    "url": "https://www.paulgraham.com/swan.html",
+    "adapter": "graham",
+    "published": "2012-09",
+    "digest": "ad42b33b010bd9604ca15ea09d3ed71a1cb9e4d25e19c548a654b28886b4d1ec"
+  },
+  "pg-tablets": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Tablets",
+    "url": "https://paulgraham.com/tablets.html",
+    "adapter": "graham",
+    "published": "2010-12",
+    "digest": "e54bccb2db1d064d35b6ed6a2aee289279c74fff1d48eff181538a4475aef0fd"
+  },
+  "pg-talk": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Write Like You Talk",
+    "url": "https://www.paulgraham.com/talk.html",
+    "adapter": "graham",
+    "published": "2015-10",
+    "digest": "44540680b73316aa2ee42b768a8a249e358623404131c53b2d0ea281ab222844"
+  },
+  "pg-taste": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Taste for Makers",
+    "url": "https://paulgraham.com/taste.html",
+    "adapter": "graham",
+    "published": "2002-02",
+    "digest": "5b5a98f5d35d78e03cc41f0b8c3d10fe476191c81842ea5410b914b7a88e2197"
+  },
+  "pg-think": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Think for Yourself",
+    "url": "https://www.paulgraham.com/think.html",
+    "adapter": "graham",
+    "published": "2020-11",
+    "digest": "0d2d4bc5b4f9e590b072ae2d153707bbbcfd439df428c23de81fd68dcc6f0a09"
+  },
+  "pg-todo": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Top of My Todo List",
+    "url": "https://www.paulgraham.com/todo.html",
+    "adapter": "graham",
+    "published": "2012-04",
+    "digest": "643f6ab7b2b0e11d13a5622b88c5618d54ca2b12f8f4a2d5515d4c9e1494b269"
+  },
+  "pg-top": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Top Idea in Your Mind",
+    "url": "https://paulgraham.com/top.html",
+    "adapter": "graham",
+    "published": "2010-07",
+    "digest": "a8e0e1d2ad0b777b0ed7cb62f2fa9bedb65f77dedda18477d9e8930d16606b50"
+  },
+  "pg-trolls": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Trolls",
+    "url": "https://paulgraham.com/trolls.html",
+    "adapter": "graham",
+    "published": "2008-02",
+    "digest": "518d5cfa622782f2dfeba1c6fc737a5d543effef73787efcd3f8edcda896b580"
+  },
+  "pg-twitter": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why Twitter is a Big Deal",
+    "url": "https://paulgraham.com/twitter.html",
+    "adapter": "graham",
+    "published": "2009-04",
+    "digest": "d701f7aa9c61c161666c689062d1a6403f752a8de5740be84982099308f6b8a7"
+  },
+  "pg-unions": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "An Alternative Theory of Unions",
+    "url": "https://paulgraham.com/unions.html",
+    "adapter": "graham",
+    "published": "2007-05",
+    "digest": "a04afab0885a0ae6698d2c18ec9f64c4251dd02ccaca852edb943ff2725bb301"
+  },
+  "pg-usa": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Made in USA",
+    "url": "https://paulgraham.com/usa.html",
+    "adapter": "graham",
+    "published": "2004-11",
+    "digest": "378453e05f65a3dd60405ad0e5c47ca2caf94935cd0c58a6f19633dd31a28ea3"
+  },
+  "pg-useful": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Write Usefully",
+    "url": "https://www.paulgraham.com/useful.html",
+    "adapter": "graham",
+    "published": "2020-02",
+    "digest": "dbccd61b04a62ab196c285e5b176f2c8ec3ba10c329c611ca80b4f66e64373e7"
+  },
+  "pg-users": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What I've Learned from Users",
+    "url": "https://www.paulgraham.com/users.html",
+    "adapter": "graham",
+    "published": "2022-09",
+    "digest": "40db3fcad1b7a3065b4eb1f961ee7c80c555f29a8602686f9649f6be7fc5456c"
+  },
+  "pg-vb": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Life is Short",
+    "url": "https://www.paulgraham.com/vb.html",
+    "adapter": "graham",
+    "published": "2016-01",
+    "digest": "4d48b9b724c9b27a41199722cd3f9ca514b7b7bd4cb6b8c03d87e4c1133bf951"
+  },
+  "pg-vcsqueeze": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Venture Capital Squeeze",
+    "url": "https://paulgraham.com/vcsqueeze.html",
+    "adapter": "graham",
+    "published": "2005-11",
+    "digest": "b28bab625df380ef7d6c481d7d8c30d5d9ecfffdd206315ddea6f79dfaf0e263"
+  },
+  "pg-venturecapital": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "A Unified Theory of VC Suckage",
+    "url": "https://paulgraham.com/venturecapital.html",
+    "adapter": "graham",
+    "published": "2005-03",
+    "digest": "5cabef58fd94c199496178d8e42a6f23c63680840acba4d4be97374edddf640d"
+  },
+  "pg-vw": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Snapshot: Viaweb, June 1998",
+    "url": "https://www.paulgraham.com/vw.html",
+    "adapter": "graham",
+    "published": "2012-01",
+    "digest": "13d24505f9bfa3c2f5a912730d0a5349efbe5a3e7ee47b8835ab316a3f57134e"
+  },
+  "pg-want": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What You (Want to)* Want",
+    "url": "https://www.paulgraham.com/want.html",
+    "adapter": "graham",
+    "published": "2022-11",
+    "digest": "3b3687213b578ada5f71299db5aaeb960eb9717fd5fa222304f0c421dfdb1894"
+  },
+  "pg-wealth": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Make Wealth",
+    "url": "https://paulgraham.com/wealth.html",
+    "adapter": "graham",
+    "published": "2004-05",
+    "digest": "a140363dc4801d46448c6d1656dfe6a558bc8eb5a4c8cfdc1b0ba1f64d37ca6a"
+  },
+  "pg-web20": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Web 2.0",
+    "url": "https://paulgraham.com/web20.html",
+    "adapter": "graham",
+    "published": "2005-11",
+    "digest": "99b57d4952775afbe9ecf306942148dcb6e0633ae41ca283439030b018f11bdf"
+  },
+  "pg-webstartups": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Future of Web Startups",
+    "url": "https://paulgraham.com/webstartups.html",
+    "adapter": "graham",
+    "published": "2007-10",
+    "digest": "3bfac294390e982bb7bc00717db5666eb1487aa28f6e790b220941c646230446"
+  },
+  "pg-weird": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Weird Languages",
+    "url": "https://www.paulgraham.com/weird.html",
+    "adapter": "graham",
+    "published": "2021-08",
+    "digest": "9b941987cd26a47568d79ad2d776b22931fa78956e617b6c9c2faaa71f3048d5"
+  },
+  "pg-when": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "When To Do What You Love",
+    "url": "https://www.paulgraham.com/when.html",
+    "adapter": "graham",
+    "published": "2024-09",
+    "digest": "dab7f8c7e3bdd21efc6a4fdbd8c674e01e29513d9aadc1e7e7d48ba2614db0f4"
+  },
+  "pg-whyyc": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Why YC",
+    "url": "https://paulgraham.com/whyyc.html",
+    "adapter": "graham",
+    "published": "2006-03",
+    "digest": "b3f4c1977de173dd83ebd7f3686412ce98cab04aa39026e451dd342a59ac1d99"
+  },
+  "pg-winc": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How to Convert Between Wealth and Income Tax",
+    "url": "https://www.paulgraham.com/winc.html",
+    "adapter": "graham",
+    "published": "2026-05",
+    "digest": "535514c8825acba8566101863ae833dadac628fcb8c8232ac5595bb6e29fb356"
+  },
+  "pg-wisdom": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Is It Worth Being Wise?",
+    "url": "https://paulgraham.com/wisdom.html",
+    "adapter": "graham",
+    "published": "2007-02",
+    "digest": "eb6c3350d100da9f4e1a885420e8a764a54ee4d784f7209a4cf5a430a2dbe213"
+  },
+  "pg-woke": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "The Origins of Wokeness",
+    "url": "https://www.paulgraham.com/woke.html",
+    "adapter": "graham",
+    "published": "2025-01",
+    "digest": "b04eb6d6382df32cf6cc854af4f2a2af6ac06c9e24a1cee0d99922c28e80415c"
+  },
+  "pg-word": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "A Word to the Resourceful",
+    "url": "https://www.paulgraham.com/word.html",
+    "adapter": "graham",
+    "published": "2012-01",
+    "digest": "f21a002f592d97129cd20c6df8be35a90d757c2b28d0a4fe3cd4045c7cc59019"
+  },
+  "pg-words": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Putting Ideas into Words",
+    "url": "https://www.paulgraham.com/words.html",
+    "adapter": "graham",
+    "published": "2022-02",
+    "digest": "fa74a7f44d0e08e93cfa54243ac486a7a67f7e5b41a4d59656fc2f1dfa9eb043"
+  },
+  "pg-work": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What Doesn't Seem Like Work?",
+    "url": "https://www.paulgraham.com/work.html",
+    "adapter": "graham",
+    "published": "2015-01",
+    "digest": "828f58b0d10f5b18a5cc7dd6178c333984aa7bbbb77430939b34ff8d715acd0a"
+  },
+  "pg-worked": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What I Worked On",
+    "url": "https://www.paulgraham.com/worked.html",
+    "adapter": "graham",
+    "published": "2021-02",
+    "digest": "368c9a38305531d0c74d8e083ddaa867082406b5e26b569c3d78ff096ce76011"
+  },
+  "pg-writes": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Writes and Write-Nots",
+    "url": "https://www.paulgraham.com/writes.html",
+    "adapter": "graham",
+    "published": "2024-10",
+    "digest": "e286c64e75b3ad0d9e745d6984a84bd313f35d84f26092d606071cc28c014cf3"
+  },
+  "pg-writing44": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Writing, Briefly",
+    "url": "https://paulgraham.com/writing44.html",
+    "adapter": "graham",
+    "published": "2005-03",
+    "digest": "6bd4c61d98ff04b1b496e8a7a4711d1ed0b07b371d74f555e76cde488e54695a"
+  },
+  "pg-wtax": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "Modeling a Wealth Tax",
+    "url": "https://paulgraham.com/wtax.html",
+    "adapter": "graham",
+    "published": "2020-08",
+    "digest": "0a6468d1610dc54c5d884e6038a0125013e4fedc9767383af8c22f1be00dc97d"
+  },
+  "pg-yahoo": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "What Happened to Yahoo",
+    "url": "https://paulgraham.com/yahoo.html",
+    "adapter": "graham",
+    "published": "2010-08",
+    "digest": "8bcc73c1afad3a8643103d802199132ad75b4eb6406d72586a63b03593aed3bc"
+  },
+  "pg-ycombinator": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "A New Venture Animal",
+    "url": "https://paulgraham.com/ycombinator.html",
+    "adapter": "graham",
+    "published": "2008-03",
+    "digest": "0e2905d2653e8aeb857e30d15037abb48ded526eb7cbfb1bbd3609f68a5a3f34"
+  },
+  "pg-ycstart": {
+    "person": "graham",
+    "kind": "essay",
+    "title": "How Y Combinator Started",
+    "url": "https://www.paulgraham.com/ycstart.html",
+    "adapter": "graham",
+    "published": "2012-03",
+    "digest": "99b9154da90fb6e546f476baee858ac986b3f97c0601cb5123e1a239dcc4ed61"
+  },
+  "star-a-tribute-to-neil-armstrong-startalk-radio-cosmic-queries": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "A Tribute to Neil Armstrong – StarTalk Radio Cosmic Queries",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-03/S03E14.vtt",
+    "adapter": "startalk",
+    "published": "2012-09-10",
+    "digest": "f32cf0739780acd7f0c0c4b4cb376ff0420179e848c246db86eb7d7425491ad5",
+    "original": "https://startalkmedia.com/show/a-tribute-to-neil-armstrong-startalk-radio-cosmic-queries/"
+  },
+  "star-cosmic-queries-a-powerful-potpourri": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: A Powerful Potpourri",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E05.vtt",
+    "adapter": "startalk",
+    "published": "2014-02-10",
+    "digest": "d8c199717e243a81dfb71b64f0862007a566e1f3327472f03898f2900d04f0cb",
+    "original": "https://startalkmedia.com/show/cosmic-queries-a-powerful-potpourri/"
+  },
+  "star-cosmic-queries-a-stellar-sampling": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: A Stellar Sampling",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E13.vtt",
+    "adapter": "startalk",
+    "published": "2014-04-13",
+    "digest": "814112c6d8e1f703013ac2e893ebe32aa6e3c045c4cf644ef6a86c0db2f70d16",
+    "original": "https://startalkmedia.com/show/cosmic-queries-a-stellar-sampling/"
+  },
+  "star-cosmic-queries-aliens": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Aliens",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E06.vtt",
+    "adapter": "startalk",
+    "published": "2013-03-31",
+    "digest": "764d4d7aefe107c15c20deeafcc1baef2bc97e85206fdd26d23c587981b4fe60",
+    "original": "https://startalkmedia.com/show/cosmic-queries-aliens/"
+  },
+  "star-cosmic-queries-answers-at-the-speed-of-light": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Answers at the Speed of Light",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E15.vtt",
+    "adapter": "startalk",
+    "published": "2013-06-16",
+    "digest": "cf12763f95e195bffdbdea5490d131f7312f68065a544d6127418bb889cd5270",
+    "original": "https://startalkmedia.com/show/cosmic-queries-answers-at-the-speed-of-light/"
+  },
+  "star-cosmic-queries-art-and-science": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Art and Science",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E01.vtt",
+    "adapter": "startalk",
+    "published": "2014-01-13",
+    "digest": "4f556cf9ac91e0c09216c07424f03cb9a8175818af9af54352cc6546e148eeeb",
+    "original": "https://startalkmedia.com/show/cosmic-queries-art-and-science/"
+  },
+  "star-cosmic-queries-asteroids-comets-and-meteor-storms": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Asteroids, Comets and Meteor Storms",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E10.vtt",
+    "adapter": "startalk",
+    "published": "2013-05-05",
+    "digest": "74c4f6271a630c6b30539a939d66297f28d916ed6e3b3d12c58687e5b5652779",
+    "original": "https://startalkmedia.com/show/cosmic-queries-asteroids-comets-and-meteor-storms/"
+  },
+  "star-cosmic-queries-dark-matter-and-dark-energy": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Dark Matter and Dark Energy",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E22.vtt",
+    "adapter": "startalk",
+    "published": "2013-08-04",
+    "digest": "340813992a286f682c2316df47d0660c05d4121a9275dd2338d11c6edb1d6640",
+    "original": "https://startalkmedia.com/show/cosmic-queries-dark-matter-and-dark-energy/"
+  },
+  "star-cosmic-queries-dark-mysteries-of-the-universe": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Dark Mysteries of the Universe",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E31.vtt",
+    "adapter": "startalk",
+    "published": "2013-10-13",
+    "digest": "d7a7d5709de9a8eacc9a6ba7681816241cbdf56798f1c8f2d03135338375c7c7",
+    "original": "https://startalkmedia.com/show/cosmic-queries-dark-mysteries-of-the-universe/"
+  },
+  "star-cosmic-queries-exploration": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Exploration",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-03/S03E27.vtt",
+    "adapter": "startalk",
+    "published": "2013-01-28",
+    "digest": "060f4a7d046b530f3d312b582a58f3407a492b6a9ab8b4b7d4e9969c4f885639",
+    "original": "https://startalkmedia.com/show/cosmic-queries-exploration/"
+  },
+  "star-cosmic-queries-general-astrophysics-101": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: General Astrophysics 101",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E33.vtt",
+    "adapter": "startalk",
+    "published": "2014-08-31",
+    "digest": "72ba801c64d802e46350cb5fd03636f2861d246f50b6c9740cf5859ada6d507f",
+    "original": "https://startalkmedia.com/show/cosmic-queries-general-astrophysics-101/"
+  },
+  "star-cosmic-queries-grab-bag": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Grab Bag",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E16.vtt",
+    "adapter": "startalk",
+    "published": "2013-06-23",
+    "digest": "7d0151ff95ccdbe99146fd57398c944dbca7e673aab00e93dc45491214773fb4",
+    "original": "https://startalkmedia.com/show/cosmic-queries-grab-bag/"
+  },
+  "star-cosmic-queries-gravity": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Gravity",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E43.vtt",
+    "adapter": "startalk",
+    "published": "2014-11-10",
+    "digest": "64f006f1865f927bf16c64215783ebed26cb64afb4fcedfb5f192e23e618f65d",
+    "original": "https://startalkmedia.com/show/cosmic-queries-gravity/"
+  },
+  "star-cosmic-queries-gravity-the-movie": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Gravity, the Movie",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E35.vtt",
+    "adapter": "startalk",
+    "published": "2013-11-11",
+    "digest": "0e3d491ff9576a74153c2e9081c25cb452bf534b6c6386f1533db59a7cc1c912",
+    "original": "https://startalkmedia.com/show/cosmic-queries-gravity-the-movie/"
+  },
+  "star-cosmic-queries-holiday-edition": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Holiday Edition",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-03/S03E24.vtt",
+    "adapter": "startalk",
+    "published": "2012-12-23",
+    "digest": "8d4d514da74a77febac39db0deb23c3f6539c6a8a07f0059c4c97c0030f4786b",
+    "original": "https://startalkmedia.com/show/cosmic-queries-holiday-edition/"
+  },
+  "star-cosmic-queries-human-endurance-in-space": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Human Endurance in Space",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E29.vtt",
+    "adapter": "startalk",
+    "published": "2013-09-29",
+    "digest": "d2a3911895a2278ca78251a85c7924c8260a4b5a8fe33eeea91140ba8de689cc",
+    "original": "https://startalkmedia.com/show/cosmic-queries-human-endurance-in-space/"
+  },
+  "star-cosmic-queries-mayan-apocalypse-and-other-disasters": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Mayan Apocalypse and Other Disasters",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-03/S03E23.vtt",
+    "adapter": "startalk",
+    "published": "2012-12-16",
+    "digest": "ad566528f7a51156639c4ba3bcbcfe5d40f81dd68ff0e8457f1a3613afbb173d",
+    "original": "https://startalkmedia.com/show/cosmic-queries-mayan-apocalypse-and-other-disasters/"
+  },
+  "star-cosmic-queries-new-discoveries": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: New Discoveries",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E15.vtt",
+    "adapter": "startalk",
+    "published": "2014-04-27",
+    "digest": "9792fa5910042dbc93121a12fa1d8fd934646c2f833d5c812b3057202621b9fb",
+    "original": "https://startalkmedia.com/show/cosmic-queries-new-discoveries/"
+  },
+  "star-cosmic-queries-planet-earth": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Planet Earth",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E19.vtt",
+    "adapter": "startalk",
+    "published": "2013-07-14",
+    "digest": "2482ddb0bb808806557b58328f3b6eedf023cf9d26ad47db1ab532bfbab58e59",
+    "original": "https://startalkmedia.com/show/cosmic-queries-planet-earth/"
+  },
+  "star-cosmic-queries-primate-evolution": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Primate Evolution",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E40.vtt",
+    "adapter": "startalk",
+    "published": "2014-10-19",
+    "digest": "8803bc77e97fefa0d6e48c6c34835ab8fe5975649259f11808474eb7826d5308",
+    "original": "https://startalkmedia.com/show/cosmic-queries-primate-evolution/"
+  },
+  "star-cosmic-queries-pseudoscience": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Pseudoscience",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E38.vtt",
+    "adapter": "startalk",
+    "published": "2014-10-05",
+    "digest": "5ed4152b2ab3b9011ec9fdc3d4adb89f954de7a8e3ae6f2986da387e897daf8d",
+    "original": "https://startalkmedia.com/show/cosmic-queries-pseudoscience/"
+  },
+  "star-cosmic-queries-science-fiction": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Science Fiction",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E38.vtt",
+    "adapter": "startalk",
+    "published": "2013-12-09",
+    "digest": "765a2a901e6a833101539834dc4f99749f42f7d17e65bb96240245b0cbfd418f",
+    "original": "https://startalkmedia.com/show/cosmic-queries-science-fiction/"
+  },
+  "star-cosmic-queries-science-fiction-the-sequel": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Science Fiction - The Sequel",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E03.vtt",
+    "adapter": "startalk",
+    "published": "2014-01-27",
+    "digest": "3752c89486493171462961dec4bb8fd828977fc218204160ffe2119afac0eab7",
+    "original": "https://startalkmedia.com/show/cosmic-queries-science-fiction-the-sequel/"
+  },
+  "star-cosmic-queries-science-in-movies-and-tv": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Science in Movies and TV",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E10.vtt",
+    "adapter": "startalk",
+    "published": "2014-03-16",
+    "digest": "3cb83ef5c782529cc9e3b201bd01e63819208d64fdac5eaae383049a3a1d6196",
+    "original": "https://startalkmedia.com/show/cosmic-queries-science-in-movies-and-tv/"
+  },
+  "star-cosmic-queries-space-tourism": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Space Tourism",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E02.vtt",
+    "adapter": "startalk",
+    "published": "2014-01-20",
+    "digest": "1e68071efa354593d0aae02c0901b839cf4c901b1d126e5aab0e6b29f3036a86",
+    "original": "https://startalkmedia.com/show/cosmic-queries-space-tourism/"
+  },
+  "star-cosmic-queries-superheroes": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Superheroes",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E41.vtt",
+    "adapter": "startalk",
+    "published": "2014-10-26",
+    "digest": "20ec15d6fea4ee0eabed7c252f5846d7e870721c6beb9baa4af634322aed5e99",
+    "original": "https://startalkmedia.com/show/cosmic-queries-superheroes/"
+  },
+  "star-cosmic-queries-telescopes": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Telescopes",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-03/S03E20.vtt",
+    "adapter": "startalk",
+    "published": "2012-11-20",
+    "digest": "d4b96ea30b349ed3deec32fad9558fe0120775f2002de868103159ef39bcca65",
+    "original": "https://startalkmedia.com/show/cosmic-queries-telescopes/"
+  },
+  "star-cosmic-queries-the-sun-and-other-stars": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: The Sun and other Stars",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E26.vtt",
+    "adapter": "startalk",
+    "published": "2013-09-08",
+    "digest": "665fd63cd0a697cbc20b1ec91ed7ed183328b0d251732a4664fb3d5796aae5d7",
+    "original": "https://startalkmedia.com/show/cosmic-queries-the-sun-and-other-stars/"
+  },
+  "star-cosmic-queries-time-keeping": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Time-Keeping",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E03.vtt",
+    "adapter": "startalk",
+    "published": "2013-03-04",
+    "digest": "7f2bc255d78f5797a83eef88f000f8ccf96cbf08ebd289ea3d3ce383c32d5abf",
+    "original": "https://startalkmedia.com/show/cosmic-queries-time-keeping/"
+  },
+  "star-cosmic-queries-time-travel": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Time Travel",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E08.vtt",
+    "adapter": "startalk",
+    "published": "2014-03-03",
+    "digest": "ef510b5f23fdfd72bdc44780af3bad37af686c6ae977bf4168f56aac0441f3ce",
+    "original": "https://startalkmedia.com/show/cosmic-queries-time-travel/"
+  },
+  "star-cosmic-queries-tour-of-the-solar-system": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Tour of the Solar System",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-03/S03E17.vtt",
+    "adapter": "startalk",
+    "published": "2012-10-21",
+    "digest": "0302b699096ccca226c5f3e58c05ecab09661757320ea2244c1817d0ef156df7",
+    "original": "https://startalkmedia.com/show/cosmic-queries-tour-of-the-solar-system/"
+  },
+  "star-cosmic-queries-ufos": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: UFOs",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E34.vtt",
+    "adapter": "startalk",
+    "published": "2013-11-04",
+    "digest": "1b7a8c2a64faf29e886f41802348fa4c7b7167c5e087f7bbecaef6eeb5833afe",
+    "original": "https://startalkmedia.com/show/cosmic-queries-ufos/"
+  },
+  "star-cosmic-queries-viruses-outbreaks-and-pandemics": {
+    "person": "tyson",
+    "kind": "podcast",
+    "title": "Cosmic Queries: Viruses, Outbreaks and Pandemics",
+    "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-04/S04E23.vtt",
+    "adapter": "startalk",
+    "published": "2013-08-11",
+    "digest": "ffab0edcd7dfdceff09dbb06fdab5bcc16439ed277f6d43c06ad7bed8965ae38",
+    "original": "https://startalkmedia.com/show/cosmic-queries-viruses-outbreaks-and-pandemics/"
+  },
+  "tyson-1991-05-14-phd-convocation-address": {
+    "person": "tyson",
+    "kind": "speech",
+    "title": "Ph.D. Convocation Address",
+    "url": "https://neildegrassetyson.com/speeches/1991-05-14-phd-convocation-address/",
+    "adapter": "tyson",
+    "published": "1991-05",
+    "digest": "87b5f1a7bd2228befb30e3a1f98d75f523c2a88b197be8a5c2018c0696e097c8"
+  },
+  "tyson-1994-07-15-dedication-of-the-center-for-space-education": {
+    "person": "tyson",
+    "kind": "speech",
+    "title": "Dedication of the Center for Space Education",
+    "url": "https://neildegrassetyson.com/speeches/1994-07-15-dedication-of-the-center-for-space-education/",
+    "adapter": "tyson",
+    "published": "1994-07",
+    "digest": "fca1321250307bd9edd4f89f795cc1cabcab64599e30ff7cbe9b477001ea57d5"
+  },
+  "tyson-1995-03-the-coriolis-force": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Coriolis Force",
+    "url": "https://neildegrassetyson.com/essays/1995-03-the-coriolis-force/",
+    "adapter": "tyson",
+    "published": "1995-03",
+    "digest": "dfa211889af13e34c43a585dd9902a79c017ce945f7db7f4b0ab8955df5493ec"
+  },
+  "tyson-1995-11-the-tidal-force": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Tidal Force",
+    "url": "https://neildegrassetyson.com/essays/1995-11-the-tidal-force/",
+    "adapter": "tyson",
+    "published": "1995-11",
+    "digest": "df47d4b3be0145a12dd569041865aac71c839c829027bf6bafcaafd009c32a50"
+  },
+  "tyson-1996-06-ends-of-the-world": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Ends of the World",
+    "url": "https://neildegrassetyson.com/essays/1996-06-ends-of-the-world/",
+    "adapter": "tyson",
+    "published": "1996-06",
+    "digest": "87bca76300373fc39dbf045fe9bd5f47161bb8b321d5aa5ccee0c5bf1742a790"
+  },
+  "tyson-1996-07-onward-to-the-edge": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Onward to the Edge",
+    "url": "https://neildegrassetyson.com/essays/1996-07-onward-to-the-edge/",
+    "adapter": "tyson",
+    "published": "1996-07",
+    "digest": "bf19ba2cf3a759ff7bf257b9aec12d19f18bda815a5e29331c7c6ecdad8ce283"
+  },
+  "tyson-1996-08-forged-in-the-stars": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Forged in the Stars",
+    "url": "https://neildegrassetyson.com/essays/1996-08-forged-in-the-stars/",
+    "adapter": "tyson",
+    "published": "1996-08",
+    "digest": "48017619a37c5e04b44778b4826b6e5d28c3ee8dd3505c04d8dd959ed49119c9"
+  },
+  "tyson-1996-09-the-search-for-life-in-the-universe": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Search for Life in the Universe",
+    "url": "https://neildegrassetyson.com/essays/1996-09-the-search-for-life-in-the-universe/",
+    "adapter": "tyson",
+    "published": "1996-09",
+    "digest": "a8c35fbf2297c5899761ccbdddc0e0a8a6c4bf465b5b1ba17f9fb9247056740c"
+  },
+  "tyson-1996-11-outward-bound": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Outward Bound",
+    "url": "https://neildegrassetyson.com/essays/1996-11-outward-bound/",
+    "adapter": "tyson",
+    "published": "1996-11",
+    "digest": "110baee3c234138a7569b60fa868d1fcab532632283617ee7d0ce936cd5c3257"
+  },
+  "tyson-1996-12-in-defense-of-the-big-bang": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "In Defense of the Big Bang",
+    "url": "https://neildegrassetyson.com/essays/1996-12-in-defense-of-the-big-bang/",
+    "adapter": "tyson",
+    "published": "1996-12",
+    "digest": "989c0f9dd2f3bd89f8236414c97d9a0f0ce8c675cd0797a687ec81dd773caab8"
+  },
+  "tyson-1997-02-27-reminisces-of-carl-sagan": {
+    "person": "tyson",
+    "kind": "speech",
+    "title": "Reminisces of Carl Sagan",
+    "url": "https://neildegrassetyson.com/speeches/1997-02-27-reminisces-of-carl-sagan/",
+    "adapter": "tyson",
+    "published": "1997-02",
+    "digest": "e104ab5420ff3f1f0c8dcc3341d12dcfa267f3728443976522787cb47e556cb0"
+  },
+  "tyson-1997-03-on-being-round": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "On Being Round",
+    "url": "https://neildegrassetyson.com/essays/1997-03-on-being-round/",
+    "adapter": "tyson",
+    "published": "1997-03",
+    "digest": "7496730133dd96ef8700406cf1a4f03154c2f94f0e7bde137d6afb7267bd9e57"
+  },
+  "tyson-1997-09-coming-attractions": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Coming Attractions",
+    "url": "https://neildegrassetyson.com/essays/1997-09-coming-attractions/",
+    "adapter": "tyson",
+    "published": "1997-09",
+    "digest": "14ef44dccbd41f0986f8c9dd059389308099601093e87faf2b96c6619b03f222"
+  },
+  "tyson-1997-10-the-search-for-planets": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Search for Planets",
+    "url": "https://neildegrassetyson.com/essays/1997-10-the-search-for-planets/",
+    "adapter": "tyson",
+    "published": "1997-10",
+    "digest": "ad6e6bb6e8bc1071cf464020afdb3709ff514319553e2bf6afba52e872b2f82e"
+  },
+  "tyson-1998-03-the-greatest-story-ever-told": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Greatest Story Ever Told",
+    "url": "https://neildegrassetyson.com/essays/1998-03-the-greatest-story-ever-told/",
+    "adapter": "tyson",
+    "published": "1998-03",
+    "digest": "63f43150661db26755a6506519c0f3ff977f9c2ef65e4c68958d43c110804435"
+  },
+  "tyson-1998-04-to-fly": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "To Fly",
+    "url": "https://neildegrassetyson.com/essays/1998-04-to-fly/",
+    "adapter": "tyson",
+    "published": "1998-04",
+    "digest": "d8b3bd636229a0f49941f39bcc156c66d37d1db53d7f06bf72782636c2570ec7"
+  },
+  "tyson-1998-05-water-water": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Water, Water",
+    "url": "https://neildegrassetyson.com/essays/1998-05-water-water/",
+    "adapter": "tyson",
+    "published": "1998-05",
+    "digest": "9408ab6e92fe6f9c7366ed904776d0f9652b568c7ce0ff2e55c94dc4433501a0"
+  },
+  "tyson-1998-09-space-travel-troubles": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Space Travel Troubles",
+    "url": "https://neildegrassetyson.com/essays/1998-09-space-travel-troubles/",
+    "adapter": "tyson",
+    "published": "1998-09",
+    "digest": "fd3870d1dedb331ca17e043d1d1d2fa20707f9c6737e9162e84f1c875c1060aa"
+  },
+  "tyson-1998-10-certain-uncertainties-part-1": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Certain Uncertainties, Part I",
+    "url": "https://neildegrassetyson.com/essays/1998-10-certain-uncertainties-part-1/",
+    "adapter": "tyson",
+    "published": "1998-10",
+    "digest": "24fac7357c7e6aede18baf9edac6c279786cc0e412072dce36c36e69a9dc0fca"
+  },
+  "tyson-1998-11-certain-uncertainties-part-2": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Certain Uncertainties, Part II",
+    "url": "https://neildegrassetyson.com/essays/1998-11-certain-uncertainties-part-2/",
+    "adapter": "tyson",
+    "published": "1998-11",
+    "digest": "6bc9d311636809bbb6d72da3ef9d3489ec27f5441a089cfed33d0335eabe53b0"
+  },
+  "tyson-1999-02-plutos-honor": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Pluto’s Honor",
+    "url": "https://neildegrassetyson.com/essays/1999-02-plutos-honor/",
+    "adapter": "tyson",
+    "published": "1999-02",
+    "digest": "9784f3e3d80b9aab533116ecab5ee742ed94b525bec899cdf94d945ab2bee7bf"
+  },
+  "tyson-1999-05-goldilocks-and-the-three-planets": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Goldilocks and the Three Planets",
+    "url": "https://neildegrassetyson.com/essays/1999-05-goldilocks-and-the-three-planets/",
+    "adapter": "tyson",
+    "published": "1999-05",
+    "digest": "9f143e2560626023df67d510ea0d3a13fc8d70765da2606ff79c3b14645e7d43"
+  },
+  "tyson-1999-06-10-keynote-presidential-awards-for-math-and-science-teaching": {
+    "person": "tyson",
+    "kind": "speech",
+    "title": "Keynote: Presidential Awards for Mathematics and Science Teaching",
+    "url": "https://neildegrassetyson.com/speeches/1999-06-10-keynote-presidential-awards-for-math-and-science-teaching/",
+    "adapter": "tyson",
+    "published": "1999-06",
+    "digest": "ffaa25bb830095beabb1af90e07b910f6468ff06a419196066b4caf7a2fe3e68"
+  },
+  "tyson-1999-10-holy-wars": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Holy Wars",
+    "url": "https://neildegrassetyson.com/essays/1999-10-holy-wars/",
+    "adapter": "tyson",
+    "published": "1999-10",
+    "digest": "f028ce52c05877dfe5a09f23122c3aedf6f93e1f6c29adb59a74dddd6064b319"
+  },
+  "tyson-2000-10-doubling-time": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Doubling Time",
+    "url": "https://neildegrassetyson.com/essays/2000-10-doubling-time/",
+    "adapter": "tyson",
+    "published": "2000-10",
+    "digest": "4cd804d6e00786362e33bb9f0937fed5fa8f690f9c5b86988b24eb9ee0f2c35e"
+  },
+  "tyson-2000-11-on-earth-as-in-the-heavens": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "On Earth As in the Heavens",
+    "url": "https://neildegrassetyson.com/essays/2000-11-on-earth-as-in-the-heavens/",
+    "adapter": "tyson",
+    "published": "2000-11",
+    "digest": "e2c9e2921cc0ac7282fca15e7513eaf0f975a1a10bd5f4c5a8b8855dd9d4f3f9"
+  },
+  "tyson-2000-12-the-universe-as-a-muse": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Universe as a Muse",
+    "url": "https://neildegrassetyson.com/essays/2000-12-the-universe-as-a-muse/",
+    "adapter": "tyson",
+    "published": "2000-12",
+    "digest": "154f664f26be4ad7c538dabdcb4d8cd931f960dfd85aac6eeea0a444c05865dc"
+  },
+  "tyson-2001-02-the-beginning-of-science": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Beginning of Science",
+    "url": "https://neildegrassetyson.com/essays/2001-02-the-beginning-of-science/",
+    "adapter": "tyson",
+    "published": "2001-02",
+    "digest": "2c8d547e7c081392a402d6cec88f8f79749ef57ad929f58df58a6b607a18225f"
+  },
+  "tyson-2001-03-coming-to-our-senses": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Coming to Our Senses",
+    "url": "https://neildegrassetyson.com/essays/2001-03-coming-to-our-senses/",
+    "adapter": "tyson",
+    "published": "2001-03",
+    "digest": "bf6fd941902373dbff30a7b6e04109547fa4f479f357848e0ca39ea4fe006a13"
+  },
+  "tyson-2001-07-by-any-other-name": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "By Any Other Name",
+    "url": "https://neildegrassetyson.com/essays/2001-07-by-any-other-name/",
+    "adapter": "tyson",
+    "published": "2001-07",
+    "digest": "3e81f2813e7da58dcc229287eb300adbd1858a662f0ff2b745f387674bf61795"
+  },
+  "tyson-2001-09-12-the-horror-the-horror": {
+    "person": "tyson",
+    "kind": "letter",
+    "title": "The Horror, The Horror",
+    "url": "https://neildegrassetyson.com/letters/2001-09-12-the-horror-the-horror/",
+    "adapter": "tyson",
+    "published": "2001-09",
+    "digest": "c078ae80c3692f4d24687a95d31412157673dc1781e6ab65f159c08e2f8a6715"
+  },
+  "tyson-2001-09-over-the-rainbow": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Over the Rainbow",
+    "url": "https://neildegrassetyson.com/essays/2001-09-over-the-rainbow/",
+    "adapter": "tyson",
+    "published": "2001-09",
+    "digest": "9450035e013922797d8278eb5851c1a9dfe5dbd80a5461a1a833fa0c5f8b6c9d"
+  },
+  "tyson-2001-12-11-the-worst-of-times-the-best-of-times": {
+    "person": "tyson",
+    "kind": "letter",
+    "title": "The Worst of Times, The Best of Times",
+    "url": "https://neildegrassetyson.com/letters/2001-12-11-the-worst-of-times-the-best-of-times/",
+    "adapter": "tyson",
+    "published": "2001-12",
+    "digest": "0945b1995486747eaab547d8d38c7e2ed61fc41e8e6b88e500c08a4642cee315"
+  },
+  "tyson-2001-12-fear-of-numbers": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Fear of Numbers",
+    "url": "https://neildegrassetyson.com/essays/2001-12-fear-of-numbers/",
+    "adapter": "tyson",
+    "published": "2001-12",
+    "digest": "d8419ae4f97f8a74b0d28198c83f8393e0ad45618fae175d4b2a1596ece814ed"
+  },
+  "tyson-2002-03-colors-of-the-cosmos": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Colors of the Cosmos",
+    "url": "https://neildegrassetyson.com/essays/2002-03-colors-of-the-cosmos/",
+    "adapter": "tyson",
+    "published": "2002-03",
+    "digest": "7728ccfff457c6d7cd07011eb28c722d961819f3c748eafc3fd42d5d945da550"
+  },
+  "tyson-2002-04-the-five-points-of-lagrange": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Five Points of Lagrange",
+    "url": "https://neildegrassetyson.com/essays/2002-04-the-five-points-of-lagrange/",
+    "adapter": "tyson",
+    "published": "2002-04",
+    "digest": "b7ad2c5bc8fe451843e76ca18aa37642401079765fc6047ce8100c76f46361da"
+  },
+  "tyson-2002-05-on-being-baffled": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "On Being Baffled",
+    "url": "https://neildegrassetyson.com/essays/2002-05-on-being-baffled/",
+    "adapter": "tyson",
+    "published": "2002-05",
+    "digest": "1cbab20723b64282535706c1cdfdccd494ac5d5e47ed6ed38e5481f563c70459"
+  },
+  "tyson-2002-06-hollywood-nights": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Hollywood Nights",
+    "url": "https://neildegrassetyson.com/essays/2002-06-hollywood-nights/",
+    "adapter": "tyson",
+    "published": "2002-06",
+    "digest": "75ab85650d0f4525cf805165f4946d120d29d0b29462736e5a2cfbd2aa8afa21"
+  },
+  "tyson-2002-07-the-periodic-table-of-the-cosmos": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Periodic Table of the Cosmos",
+    "url": "https://neildegrassetyson.com/essays/2002-07-the-periodic-table-of-the-cosmos/",
+    "adapter": "tyson",
+    "published": "2002-07",
+    "digest": "e0ecdd5b41f747df5185cf2aa437b084fe1d5267d919736b1b85f919f539a681"
+  },
+  "tyson-2002-10-let-there-be-dark": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Let There Be Dark",
+    "url": "https://neildegrassetyson.com/essays/2002-10-let-there-be-dark/",
+    "adapter": "tyson",
+    "published": "2002-10",
+    "digest": "6542854f5872b6e60beed865540ab72045ff84f0a37219b29d2432fc8404de75"
+  },
+  "tyson-2002-11-going-ballistic": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Going Ballistic",
+    "url": "https://neildegrassetyson.com/essays/2002-11-going-ballistic/",
+    "adapter": "tyson",
+    "published": "2002-11",
+    "digest": "3d7f1fc7ed0e9800bcdcc172e0427f195b9e4980feebfda60a768b8f55357c13"
+  },
+  "tyson-2003-02-footprints-in-the-sands-of-science": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Footprints in the Sands of Science",
+    "url": "https://neildegrassetyson.com/essays/2003-02-footprints-in-the-sands-of-science/",
+    "adapter": "tyson",
+    "published": "2003-02",
+    "digest": "390f803f83847dc83ee9319529a5cddcc5f77d7cf9d7fc679ffcb2bcc8c5177c"
+  },
+  "tyson-2003-03-stick-in-the-mud-astronomy": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Stick-in-the-Mud Astronomy",
+    "url": "https://neildegrassetyson.com/essays/2003-03-stick-in-the-mud-astronomy/",
+    "adapter": "tyson",
+    "published": "2003-03",
+    "digest": "9d816bcb67ccfba218cc3dcc5ae33dc3ce60d584fcb31e30e97a17b273408d7a"
+  },
+  "tyson-2003-04-30-a-perfect-world": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "A Perfect World",
+    "url": "https://neildegrassetyson.com/essays/2003-04-30-a-perfect-world/",
+    "adapter": "tyson",
+    "published": "2003-04",
+    "digest": "0ecd680c07bd01c96d4bcbd6d00ad2026b9ee37cab0af7391ff6b701c7809dae"
+  },
+  "tyson-2003-04-reaching-for-the-stars-americas-choice": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Reaching for the Stars: America’s Choice",
+    "url": "https://neildegrassetyson.com/essays/2003-04-reaching-for-the-stars-americas-choice/",
+    "adapter": "tyson",
+    "published": "2003-04",
+    "digest": "74a150d33648978c2a12229b757a3eed657e96550f5707d5741bc6db09470968"
+  },
+  "tyson-2003-09-in-the-beginning": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "In the Beginning",
+    "url": "https://neildegrassetyson.com/essays/2003-09-in-the-beginning/",
+    "adapter": "tyson",
+    "published": "2003-09",
+    "digest": "7c54d102c454817576dcee3736360e204bdaaed0cdc13513021b8794a0f88be6"
+  },
+  "tyson-2003-10-let-there-be-light": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Let There Be Light",
+    "url": "https://neildegrassetyson.com/essays/2003-10-let-there-be-light/",
+    "adapter": "tyson",
+    "published": "2003-10",
+    "digest": "10b9674ce58acf9675dcbbd2d0da24b8ee27ffc427cee61706b8291cebc0f921"
+  },
+  "tyson-2004-04-launching-the-right-stuff": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Launching the Right Stuff",
+    "url": "https://neildegrassetyson.com/essays/2004-04-launching-the-right-stuff/",
+    "adapter": "tyson",
+    "published": "2004-04",
+    "digest": "7d2f0a3b0f176fa38b7137dce5cfc87671b2da8f4fdec73c980b6c51bc08c6a5"
+  },
+  "tyson-2004-11-the-importance-of-being-constant": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Importance of Being Constant",
+    "url": "https://neildegrassetyson.com/essays/2004-11-the-importance-of-being-constant/",
+    "adapter": "tyson",
+    "published": "2004-11",
+    "digest": "6efada6bb37a768497f55282fa81ec4654247afe244414d42f2b1d1b5e3a1d1e"
+  },
+  "tyson-2005-06-fueling-up": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Fueling Up",
+    "url": "https://neildegrassetyson.com/essays/2005-06-fueling-up/",
+    "adapter": "tyson",
+    "published": "2005-06",
+    "digest": "15aadcb8674356372a1ff2a7679c0d7d2a58b7cc6f803522033d60e7f3fdfb3e"
+  },
+  "tyson-2005-07-heading-out": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Heading Out",
+    "url": "https://neildegrassetyson.com/essays/2005-07-heading-out/",
+    "adapter": "tyson",
+    "published": "2005-07",
+    "digest": "a6279c7dc2337d425138beec99999f99a9417612b88a21e4df46bbd8c3520205"
+  },
+  "tyson-2005-11-the-perimeter-of-ignorance": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Perimeter of Ignorance",
+    "url": "https://neildegrassetyson.com/essays/2005-11-the-perimeter-of-ignorance/",
+    "adapter": "tyson",
+    "published": "2005-11",
+    "digest": "6ab8e4ffdf797c6e70cf63238a28d90e2f697fcfac9aa99f4be4b8bcaa9bc12a"
+  },
+  "tyson-2006-11-delusions-of-space-enthusiasts": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Delusions of Space Enthusiasts",
+    "url": "https://neildegrassetyson.com/essays/2006-11-delusions-of-space-enthusiasts/",
+    "adapter": "tyson",
+    "published": "2006-11",
+    "digest": "f46dcbf42ba5b9967663070853f467c00c36d3dc610395998dc47d40fe78d81c"
+  },
+  "tyson-2007-04-the-cosmic-perspective": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Cosmic Perspective",
+    "url": "https://neildegrassetyson.com/essays/2007-04-the-cosmic-perspective/",
+    "adapter": "tyson",
+    "published": "2007-04",
+    "digest": "db4a62924082ad7a30248d12e97aa57d60813de0884ff08c2c814c011a3571f6"
+  },
+  "tyson-2007-06-plutos-requiem": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Pluto’s Requiem",
+    "url": "https://neildegrassetyson.com/essays/2007-06-plutos-requiem/",
+    "adapter": "tyson",
+    "published": "2007-06",
+    "digest": "8d51c75c23a36686106274002e3ebabb7cbc7263162494fb76ce849268ad22a5"
+  },
+  "tyson-2008-04-spacecraft-behaving-badly": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "Spacecraft Behaving Badly",
+    "url": "https://neildegrassetyson.com/essays/2008-04-spacecraft-behaving-badly/",
+    "adapter": "tyson",
+    "published": "2008-04",
+    "digest": "759b9b67b95876e5e26c1a45c5032fea38d42f9bfcfc5df5f7256d6afb989cba"
+  },
+  "tyson-2010-08-24-no-apocalypse-in-2012": {
+    "person": "tyson",
+    "kind": "letter",
+    "title": "No Apocalypse in 2012",
+    "url": "https://neildegrassetyson.com/letters/2010-08-24-no-apocalypse-in-2012/",
+    "adapter": "tyson",
+    "published": "2010-08",
+    "digest": "698885afbcfa25f4e9989232adfeb95e60bc7d49f0ce3d25900b110fc3b4ea3c"
+  },
+  "tyson-2010-12-16-remembering-holbrooke": {
+    "person": "tyson",
+    "kind": "letter",
+    "title": "Remembering Holbrooke",
+    "url": "https://neildegrassetyson.com/letters/2010-12-16-remembering-holbrooke/",
+    "adapter": "tyson",
+    "published": "2010-12",
+    "digest": "d9d1b8f6cc8a4d50f82d07c873f156c957d1c175e8251c2bb93106f7e385a6ac"
+  },
+  "tyson-2017-01-21-letter-to-dad": {
+    "person": "tyson",
+    "kind": "letter",
+    "title": "Letter to Dad",
+    "url": "https://neildegrassetyson.com/letters/2017-01-21-letter-to-dad/",
+    "adapter": "tyson",
+    "published": "2017-01",
+    "digest": "6e94d9ceb744c6d64a094dcaea0fa42eb372c881c8d86b8c55c431b80cc18c3b"
+  },
+  "tyson-2018-10-happy-birthday-nasa": {
+    "person": "tyson",
+    "kind": "letter",
+    "title": "Happy Birthday, NASA",
+    "url": "https://neildegrassetyson.com/letters/2018-10-happy-birthday-nasa/",
+    "adapter": "tyson",
+    "published": "2018-10",
+    "digest": "36f5818017cba2c756f0800b08ff367617ecec72edf0016aa97dcdfc8727fe91"
+  },
+  "tyson-2022-09-power-of-cosmic-perspective": {
+    "person": "tyson",
+    "kind": "essay",
+    "title": "The Power of a Cosmic Perspective",
+    "url": "https://neildegrassetyson.com/essays/2022-09-power-of-cosmic-perspective/",
+    "adapter": "tyson",
+    "published": "2022-09",
+    "digest": "5662be79a033efa84f76a2e5c80b9fc75ec22fe3721ebb41980c757542a7b2f2"
+  },
+  "tyson-cbs": {
+    "person": "tyson",
+    "kind": "book-excerpt",
+    "title": "Astrophysics for People in a Hurry (two excerpts)",
+    "url": "https://www.cbsnews.com/news/book-excerpt-neil-degrasse-tyson-astrophysics-for-people-in-a-hurry/",
+    "adapter": "cbs",
+    "published": "2017-04-29",
+    "digest": "b106f52dc4fc1a7a86cdb1ec609af7b997589f0b38449a88afcace29d44b6250"
+  },
+  "tyson-ferriss": {
+    "person": "tyson",
+    "kind": "interview",
+    "title": "The Tim Ferriss Show — Neil deGrasse Tyson",
+    "url": "https://tim.blog/2019/10/15/neil-degrasse-tyson-transcript/",
+    "adapter": "ferriss",
+    "published": "2019-10-15",
+    "digest": "83de8f8aa9e5861741a59551281f0f2583418aed12fb03e79c6833a1dcd8163e",
+    "original": "https://tim.blog/2019/10/15/neil-degrasse-tyson-transcript/"
+  },
+  "tyson-x-678995133191184384": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 678995133191184384",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/678995133191184384",
+    "digest": "5ea2df56d27bd986880fed5d45b93007d6895846209dadfa2ff40000d7dd3987",
+    "published": "2015-12-21"
+  },
+  "tyson-x-678997122801266688": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 678997122801266688",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/678997122801266688",
+    "digest": "a446fd749304ad15ef0b72085edd58dd505122aa331793b6f8f4896db1a90f68",
+    "published": "2015-12-21"
+  },
+  "tyson-x-678998733632081920": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 678998733632081920",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/678998733632081920",
+    "digest": "927e23bd665afc8020cea7f912efbe0037bf884226cd3a06566fa2f32a3b0768",
+    "published": "2015-12-21"
+  },
+  "tyson-x-678999135203143680": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 678999135203143680",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/678999135203143680",
+    "digest": "ecfebbce1a8ff33720fa3b387af814a5e46f684228e77be492cc9591f66aeafa",
+    "published": "2015-12-21"
+  },
+  "tyson-x-679000395218202624": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 679000395218202624",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/679000395218202624",
+    "digest": "3ec108b633051fb4dfa5210c51fadc1f256ac45941cf4b164a177d4ac6289f7b",
+    "published": "2015-12-21"
+  },
+  "tyson-x-679001666138431488": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 679001666138431488",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/679001666138431488",
+    "digest": "fbf53dcfe9252c89c39cbdd71bd2a7e441da4145c532d77a91958bd1de9523b5",
+    "published": "2015-12-21"
+  },
+  "tyson-x-679002925226528769": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 679002925226528769",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/679002925226528769",
+    "digest": "227c355c5dc99cd78f8463852bba85fdde0d768af337fd5113d7c8642e3b8d16",
+    "published": "2015-12-21"
+  },
+  "tyson-x-679007702509477888": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 679007702509477888",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/679007702509477888",
+    "digest": "34202a4e1ce10fd2e2207d4a734225c83044b847187ce6e4bf6d1eb5eba4a6b1",
+    "published": "2015-12-21"
+  },
+  "tyson-x-679009203034296320": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 679009203034296320",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/679009203034296320",
+    "digest": "962caf62b6765aa9550a785e20cc9e1b769011f7e4c6eb88c68ae49d146818e0",
+    "published": "2015-12-21"
+  },
+  "tyson-x-679010706868449280": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 679010706868449280",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/679010706868449280",
+    "digest": "8b9a6d2fc64aa9cd6b8b48c332d22671d784c2949740a867770929961ac40bdf",
+    "published": "2015-12-21"
+  },
+  "tyson-x-679012240591159299": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 679012240591159299",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/679012240591159299",
+    "digest": "2b80d11a713cdda8ea04ce88553af3a8b9e785a9638cbcfc409d7d2b73b02c2f",
+    "published": "2015-12-21"
+  },
+  "tyson-x-679012723728904192": {
+    "person": "tyson",
+    "kind": "x-excerpt",
+    "title": "X excerpt — @neiltyson · 679012723728904192",
+    "adapter": "post",
+    "url": "https://globalnews.ca/news/2413576/astrophysicist-neil-degrasse-tyson-fact-checks-star-wars-the-force-awakens/",
+    "original": "https://x.com/neiltyson/status/679012723728904192",
+    "digest": "838b0ee65e1eeff669b216793e0c67ea4b3a5df2ae69c8145573f9cf3ef7e9bd",
+    "published": "2015-12-21"
+  }
+}

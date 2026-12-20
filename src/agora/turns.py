@@ -5,7 +5,7 @@ from dataclasses import astuple
 
 from agora.catalog import DIALOGUES, SOURCES
 from agora.ingest import extract_paragraphs
-from agora.media import Turn, signature, transcript
+from agora.media import Media, Turn, signature, transcript
 
 BOOKS = {e.slug: e for e in DIALOGUES if e.slug in {"crito", "euthyphro", "meno", "gorgias"}}
 # Pin host text and boundaries too. The original media digest covers guest text only.
@@ -34,7 +34,7 @@ def parse(slug, raw):
     source = SOURCES[slug]
     if slug in BOOKS:
         events = dialogue(raw, BOOKS[slug])
-    elif source.kind in {"podcast", "interview"}:
+    elif isinstance(source.extract, Media) and source.extract.format in {"dw", "zhan", "no"}:
         source.extract.segments(raw)
         events = transcript(raw.decode("utf-8-sig").replace("\r\n", "\n"), source.extract.format)
     else:

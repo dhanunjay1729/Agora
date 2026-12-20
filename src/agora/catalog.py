@@ -1,11 +1,14 @@
 """Reviewed sources. A personality groups evidence, it does not assert who spoke."""
 
+import json
 from collections.abc import Callable
 from dataclasses import dataclass
 from functools import partial
 from hashlib import sha256
 from html.parser import HTMLParser
+from pathlib import Path
 
+from agora.editions import EditionText
 from agora.ingest import APOLOGY, Edition, extract_paragraphs
 from agora.media import Media
 
@@ -489,3 +492,37 @@ for slug, (kind, title, published, url, extractor) in MEDIA.items():
         extractor,
         published=published,
     )
+
+
+def library():
+    names = {"graham": "Paul Graham", "tyson": "Neil deGrasse Tyson", "aurelius": "Marcus Aurelius"}
+    data = json.loads(Path(__file__).with_name("library.json").read_text(encoding="utf-8"))
+    for slug, record in data.items():
+        person = record["person"]
+        adapter = record["adapter"]
+        digest = record["digest"]
+        extractor = (
+            Media(adapter, record["original"], digest)
+            if "original" in record
+            else EditionText(adapter, digest)
+        )
+        yield (
+            slug,
+            Source(
+                person,
+                names[person],
+                record["kind"],
+                record["title"],
+                names[person],
+                record["url"],
+                extractor,
+                record.get("translator"),
+                record.get("published"),
+            ),
+        )
+
+
+for slug, source in library():
+    if slug in SOURCES:
+        raise ValueError(f"Duplicate source {slug}")
+    SOURCES[slug] = source

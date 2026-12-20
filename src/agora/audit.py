@@ -21,7 +21,7 @@ def audit(data_dir: Path) -> list[dict]:
         if isinstance(extract, Media):
             segments = extract.segments(raw[slug])
             blocks = [text.split() for _, text in segments]
-            speaker = None if extract.format == "x" else source["personality"]
+            speaker = None if source["kind"] == "x-excerpt" else source["personality"]
         else:
             blocks = [p.split() for p in extract(raw[slug])]
         if len(blocks) != source["paragraph_count"] or len(groups[slug]) != source["chunk_count"]:

@@ -62,9 +62,11 @@ def ingest(
         chunks.extend((slug, c) for c in windows)
         people[source.person_id] = source.personality
         digest = sha256(content).hexdigest()
-        ext = "txt" if source.kind == "book" else "html"
+        ext = (
+            Path(source.url).suffix.lstrip(".") if source.url.endswith((".pdf", ".txt")) else "html"
+        )
         if media:
-            ext = {"tsv": "tsv", "no": "md"}.get(media.format, "html")
+            ext = {"tsv": "tsv", "no": "md", "startalk": "vtt"}.get(media.format, "html")
         sources.append(
             dict(
                 slug=slug,
