@@ -137,7 +137,10 @@ def test_bulk_and_work_scope(tmp_path, edition_bytes, article, monkeypatch, caps
     from agora import cli
 
     second = replace(
-        catalog.SOURCES["recipe"], title="Other", extract=lambda raw: ["neural second"]
+        catalog.SOURCES["recipe"],
+        title="Other",
+        url="https://example.org/other",
+        extract=lambda raw: ["neural second"],
     )
     monkeypatch.setitem(catalog.SOURCES, "other", second)
     subset = {k: catalog.SOURCES[k] for k in ["apology", "recipe", "other"]}

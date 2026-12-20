@@ -29,10 +29,11 @@ def main(argv: list[str] | None = None) -> int:
     commands = parser.add_subparsers(dest="command", required=True)
     load = commands.add_parser("ingest", help="Download the reviewed edition and build an index")
     target = load.add_mutually_exclusive_group()
-    target.add_argument("--source", choices=SOURCES, default="apology")
+    target.add_argument("--source", choices=SOURCES, metavar="SLUG", default="apology")
     target.add_argument("--all", action="store_true", help="Add all missing catalogue entries")
     commands.add_parser("catalog", help="List available sources without downloading")
     find_persons = sorted({s.person_id for s in SOURCES.values()})
+    target.add_argument("--person", choices=find_persons, help="Add missing sources for one person")
     load.add_argument("--file", type=Path, help="Use a previously downloaded complete edition")
     load.add_argument("--max-words", type=positive_int)
     load.add_argument("--overlap", type=int)
@@ -63,7 +64,7 @@ def main(argv: list[str] | None = None) -> int:
     embed.add_argument("--model", choices=MODELS, default="e5", help="Embedding model (default e5)")
     find.add_argument("--person", choices=find_persons)
     find.add_argument("--kind", choices=sorted({s.kind for s in SOURCES.values()}))
-    find.add_argument("--source", choices=SOURCES, help="Rank only this work")
+    find.add_argument("--source", choices=SOURCES, metavar="SLUG", help="Rank only this work")
     find.add_argument("--method", choices=["bm25", "dense", "hybrid"])
     find.add_argument(
         "--depth", type=positive_int, help="Candidates per hybrid ranking (default 10)"
@@ -79,7 +80,8 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"{source.person_id} | {slug} | {source.title} | {source.url}")
             return 0
         if args.command == "ingest":
-            if args.all and args.file:
+            bulk = args.all or args.person
+            if bulk and args.file:
                 raise ValueError("--file requires a single source")
             previous = {}
             if (args.data_dir / "agora.db").is_file():
@@ -88,19 +90,27 @@ def main(argv: list[str] | None = None) -> int:
             overlap = previous.get("overlap", 30) if args.overlap is None else args.overlap
             if not 0 <= overlap < max_words:
                 raise ValueError("Require 0 <= overlap < max_words")
-            skip = None if args.all else args.source
+            skip = None if bulk else args.source
             raw = cached_sources(args.data_dir, previous, skip=skip) if previous else {}
-            if args.all:
-                missing = [slug for slug in SOURCES if slug not in raw]
+            if bulk:
+                missing = [
+                    slug
+                    for slug, source in SOURCES.items()
+                    if slug not in raw and (not args.person or source.person_id == args.person)
+                ]
                 if not missing and (max_words, overlap) == (
                     previous["max_words"],
                     previous["overlap"],
                 ):
-                    print("All catalogued sources are already indexed.")
+                    print("All selected sources are already indexed.")
                     return 0
+                downloads = {}
                 for slug in missing:
                     print(f"Fetching {slug}...", file=sys.stderr)
-                    raw[slug] = download(SOURCES[slug])
+                    source = SOURCES[slug]
+                    if source.url not in downloads:
+                        downloads[source.url] = download(source)
+                    raw[slug] = downloads[source.url]
             else:
                 raw[args.source] = (
                     args.file.read_bytes() if args.file else download(SOURCES[args.source])
@@ -164,6 +174,9 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "info":
             print(json.dumps(metadata, indent=2, ensure_ascii=False))
             return 0
+        # Keep parallel translations from competing in broad searches.
+        if not args.source and any(r["source_id"] == "meditations" for r in rows):
+            rows = [r for r in rows if r["source_id"] != "meditations-long"]
         if dense:
             from agora.dense import Encoder, dense_search, key_for, unpack
 
