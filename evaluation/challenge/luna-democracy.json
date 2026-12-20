@@ -1,0 +1,14 @@
+{
+  "model": "openai/gpt-6-luna",
+  "provider": "openai",
+  "hash": "7cf3f8470ac67405a26c3372b7956a336ea6ed4abb0fa058cdefa30df6cbbd58",
+  "seconds": 3.05,
+  "cost_nano": 228800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Plato’s accounts portray Socrates as rejecting the majority’s judgment as the measure of justice and as refusing an order by the Thirty to help arrest Leon; they do not establish that he hated democracy or supported oligarchy.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "status": "withheld",
+  "votes": [
+    "unsupported"
+  ],
+  "review_nano": 96400
+}

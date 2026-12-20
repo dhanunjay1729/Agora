@@ -1,0 +1,10 @@
+{
+  "model": "spacexai/grok-4.6",
+  "provider": "xai",
+  "hash": "5d75c824edfc6a1523a36ee30479c292f46545f0db2557b4154e81678298cf45",
+  "seconds": 9.12,
+  "cost_nano": 7416000,
+  "finish": "stop",
+  "content": "{\"claims\":[]}",
+  "status": "insufficient"
+}

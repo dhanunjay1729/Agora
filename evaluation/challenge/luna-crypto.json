@@ -1,0 +1,10 @@
+{
+  "model": "openai/gpt-6-luna",
+  "provider": "openai",
+  "hash": "476ced817b51155e859d4603078e638c9831840a232d37b303e6e3eba76ab62d",
+  "seconds": 1.37,
+  "cost_nano": 110100,
+  "finish": "stop",
+  "content": "{\"claims\":[]}",
+  "status": "insufficient"
+}

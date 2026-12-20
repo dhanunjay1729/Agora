@@ -1,0 +1,14 @@
+{
+  "model": "openai/gpt-6-luna",
+  "provider": "openai",
+  "hash": "ee0b1b2d40659fcaff24e546d436c128e4696479a1a6cc0b1d018787208d6457",
+  "seconds": 5.32,
+  "cost_nano": 406075,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"The passages do not establish that Socrates hated democracy or supported oligarchy: Plato’s Crito portrays him questioning whether majority opinion determines justice, while Plato’s Apology portrays him resisting unlawful conduct under both democratic and oligarchic rule.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "status": "withheld",
+  "votes": [
+    "unsupported"
+  ],
+  "review_nano": 124400
+}

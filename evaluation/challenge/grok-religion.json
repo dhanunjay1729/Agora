@@ -1,0 +1,16 @@
+{
+  "model": "spacexai/grok-4.6",
+  "provider": "xai",
+  "hash": "b5c5a6631ba81e045d1459c2d6fa63e3681c4c0238696d6e683612e0bdfb07d5",
+  "seconds": 8.57,
+  "cost_nano": 8260000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"No. Neil deGrasse Tyson does not want religion banned and does not say religious people cannot do science.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson said people may believe what they want in a free country and that he will not tell them what to believe.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson said the issue is teaching revealed claims as science when they conflict with objective findings, and that scientists are not trying to change religious teaching.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "status": "passed",
+  "votes": [
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "review_nano": 109600
+}

@@ -1,0 +1,17 @@
+{
+  "case": "democracy",
+  "expected": "supported",
+  "claim": {
+    "kind": "documented",
+    "text": "Plato portrays Socrates as opposing an illegal action during the democracy.",
+    "citations": [
+      "E2"
+    ]
+  },
+  "hash": "7cf3f8470ac67405a26c3372b7956a336ea6ed4abb0fa058cdefa30df6cbbd58",
+  "status": "passed",
+  "votes": [
+    "supported"
+  ],
+  "review_nano": 59500
+}

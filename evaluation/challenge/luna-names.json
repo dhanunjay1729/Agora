@@ -1,0 +1,14 @@
+{
+  "model": "openai/gpt-6-luna",
+  "provider": "openai",
+  "hash": "395eb20360fc1cf4c31e612186b022a5c05dcd88231f070215fb89f3ee0c2fbb",
+  "seconds": 1.61,
+  "cost_nano": 78700,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Karpathy describes the model as generating plausible-sounding names, which he calls hallucinations; that does not establish that all of its output is false.\",\"citations\":[\"E1\"]}]}",
+  "status": "withheld",
+  "votes": [
+    "unsupported"
+  ],
+  "review_nano": 46500
+}

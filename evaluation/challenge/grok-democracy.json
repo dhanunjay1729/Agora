@@ -1,0 +1,14 @@
+{
+  "model": "spacexai/grok-4.6",
+  "provider": "xai",
+  "hash": "7cf3f8470ac67405a26c3372b7956a336ea6ed4abb0fa058cdefa30df6cbbd58",
+  "seconds": 9.61,
+  "cost_nano": 8026000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato reports Socrates saying he opposed an illegal action under the democracy and later refused an order from the Thirty oligarchy to fetch Leon of Salamis to be put to death.\",\"citations\":[\"E2\"]}]}",
+  "status": "withheld",
+  "votes": [
+    "unsupported"
+  ],
+  "review_nano": 62100
+}

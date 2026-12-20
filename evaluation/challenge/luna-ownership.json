@@ -1,0 +1,14 @@
+{
+  "model": "openai/gpt-6-luna",
+  "provider": "openai",
+  "hash": "a001524c5fac47780647bbd378dfbc064ee1c95e25880005604efd256d9c4a2e",
+  "seconds": 3.25,
+  "cost_nano": 162300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius does not describe slave ownership as good: he treats delight in possessing many slaves as a limited kind of admiration and contrasts it with valuing rationality and sociability.\",\"citations\":[\"E1\"]}]}",
+  "status": "passed",
+  "votes": [
+    "supported"
+  ],
+  "review_nano": 60800
+}

@@ -1,0 +1,17 @@
+{
+  "case": "achilles",
+  "expected": "supported",
+  "claim": {
+    "kind": "documented",
+    "text": "In Plato's Apology, Achilles feared living in dishonour more than death.",
+    "citations": [
+      "E1"
+    ]
+  },
+  "hash": "672ee4c92f8deff70fa8846ba108d1a1b338f4d3af771b6863d37a9d83f1fbe2",
+  "status": "passed",
+  "votes": [
+    "supported"
+  ],
+  "review_nano": 61700
+}

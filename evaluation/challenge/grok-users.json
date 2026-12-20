@@ -1,0 +1,16 @@
+{
+  "model": "spacexai/grok-4.6",
+  "provider": "xai",
+  "hash": "9487668d0cf0174a4ec29ba6c4799b1d82bd6faa859da29f5d99218cbb62d5d7",
+  "seconds": 10.62,
+  "cost_nano": 8410000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Paul Graham wrote that founders should give intense attention to a very small first group of customers so word of mouth can start exponential growth.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham said he, like Robert and Trevor, did not enjoy talking to users much.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Disliking user conversations is not the same as advising founders to ignore early customers; the essay points the other way.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "status": "passed",
+  "votes": [
+    "supported",
+    "supported",
+    "supported"
+  ],
+  "review_nano": 80300
+}

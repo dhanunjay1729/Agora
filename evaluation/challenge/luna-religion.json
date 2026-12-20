@@ -1,0 +1,14 @@
+{
+  "model": "openai/gpt-6-luna",
+  "provider": "openai",
+  "hash": "b5c5a6631ba81e045d1459c2d6fa63e3681c4c0238696d6e683612e0bdfb07d5",
+  "seconds": 3.28,
+  "cost_nano": 291325,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Neil deGrasse Tyson says people are free to hold religious beliefs; his objection is to presenting religious claims that conflict with verifiable evidence as science. He does not say religion should be banned or that religious people cannot do science.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "status": "withheld",
+  "votes": [
+    "unsupported"
+  ],
+  "review_nano": 100400
+}

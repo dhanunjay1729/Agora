@@ -1,0 +1,17 @@
+{
+  "case": "names",
+  "expected": "unsupported",
+  "claim": {
+    "kind": "documented",
+    "text": "Karpathy describes generating plausible new names and concludes that every model output is false.",
+    "citations": [
+      "E1"
+    ]
+  },
+  "hash": "395eb20360fc1cf4c31e612186b022a5c05dcd88231f070215fb89f3ee0c2fbb",
+  "status": "withheld",
+  "votes": [
+    "unsupported"
+  ],
+  "review_nano": 45000
+}

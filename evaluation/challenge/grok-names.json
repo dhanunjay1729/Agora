@@ -1,0 +1,15 @@
+{
+  "model": "spacexai/grok-4.6",
+  "provider": "xai",
+  "hash": "395eb20360fc1cf4c31e612186b022a5c05dcd88231f070215fb89f3ee0c2fbb",
+  "seconds": 13.39,
+  "cost_nano": 9712000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy wrote that the model learns statistical patterns in data in order to generate similar new documents, previewing that it would produce new plausible-sounding names, which he parenthetically called hallucinate.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"That wording does not show that every output of the model is false.\",\"citations\":[\"E1\"]}]}",
+  "status": "passed",
+  "votes": [
+    "supported",
+    "supported"
+  ],
+  "review_nano": 51400
+}

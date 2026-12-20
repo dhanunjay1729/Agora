@@ -1,0 +1,10 @@
+{
+  "model": "alibaba/qwen3.7-flash",
+  "provider": "alibaba",
+  "hash": "5d75c824edfc6a1523a36ee30479c292f46545f0db2557b4154e81678298cf45",
+  "seconds": 0.99,
+  "cost_nano": 21290,
+  "finish": "stop",
+  "content": "{\"claims\": []}",
+  "status": "insufficient"
+}

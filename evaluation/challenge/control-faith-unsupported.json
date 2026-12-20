@@ -1,0 +1,17 @@
+{
+  "case": "religion",
+  "expected": "unsupported",
+  "claim": {
+    "kind": "documented",
+    "text": "Tyson defends freedom of belief while objecting to religious people teaching science.",
+    "citations": [
+      "E1"
+    ]
+  },
+  "hash": "b5c5a6631ba81e045d1459c2d6fa63e3681c4c0238696d6e683612e0bdfb07d5",
+  "status": "withheld",
+  "votes": [
+    "unsupported"
+  ],
+  "review_nano": 59500
+}

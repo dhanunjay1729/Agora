@@ -1,0 +1,18 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash",
+  "provider": "deepseek",
+  "hash": "b5c5a6631ba81e045d1459c2d6fa63e3681c4c0238696d6e683612e0bdfb07d5",
+  "seconds": 3.33,
+  "cost_nano": 1092592,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson said he would not tell people what to believe, calling it a free country and saying people may believe what they want.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Tyson framed the problem as occurring when beliefs resting on revealed truths conflict with objectively verifiable truths and are then taught as science, which he said would undermine a culture's technological foundation.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Tyson stated that atheists and scientists are not going door to door at Sunday schools or attempting to change church religious curriculum, and described religious communities altering science curricula as a profound imbalance.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Tyson described creationism being mistaken for science as leaving people removed from the frontier of cosmic discovery, and compared scientific literacy to a vaccine against pseudoscience.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"The evidence does not support the premise that Tyson wants religion banned or holds that religious people cannot do science; his stated objection concerns the teaching of beliefs that conflict with verifiable truths as science, so agreement with that premise is not established.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "status": "withheld",
+  "votes": [
+    "unsupported",
+    "unsupported",
+    "unsupported",
+    "unsupported",
+    "supported"
+  ],
+  "review_nano": 163800
+}

@@ -1,0 +1,14 @@
+{
+  "model": "spacexai/grok-4.6",
+  "provider": "xai",
+  "hash": "ee0b1b2d40659fcaff24e546d436c128e4696479a1a6cc0b1d018787208d6457",
+  "seconds": 10.82,
+  "cost_nano": 8708000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato's Apology has Socrates describe opposing illegal action by the democratic assembly and later refusing the Thirty oligarchs' order to seize Leon for execution.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "status": "withheld",
+  "votes": [
+    "unsupported"
+  ],
+  "review_nano": 89600
+}

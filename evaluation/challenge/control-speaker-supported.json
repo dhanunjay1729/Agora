@@ -1,0 +1,17 @@
+{
+  "case": "ownership",
+  "expected": "supported",
+  "claim": {
+    "kind": "documented",
+    "text": "Marcus describes others taking delight in possessing many slaves.",
+    "citations": [
+      "E1"
+    ]
+  },
+  "hash": "a001524c5fac47780647bbd378dfbc064ee1c95e25880005604efd256d9c4a2e",
+  "status": "withheld",
+  "votes": [
+    "unsupported"
+  ],
+  "review_nano": 58800
+}

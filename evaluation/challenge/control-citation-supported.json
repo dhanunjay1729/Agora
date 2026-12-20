@@ -1,0 +1,17 @@
+{
+  "case": "users",
+  "expected": "supported",
+  "claim": {
+    "kind": "documented",
+    "text": "Paul Graham says he disliked talking to users.",
+    "citations": [
+      "E1"
+    ]
+  },
+  "hash": "9487668d0cf0174a4ec29ba6c4799b1d82bd6faa859da29f5d99218cbb62d5d7",
+  "status": "passed",
+  "votes": [
+    "supported"
+  ],
+  "review_nano": 42700
+}

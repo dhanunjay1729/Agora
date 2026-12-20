@@ -1,0 +1,17 @@
+{
+  "case": "abolition",
+  "expected": "unsupported",
+  "claim": {
+    "kind": "documented",
+    "text": "Marcus Aurelius calls for the immediate abolition of slavery.",
+    "citations": [
+      "E1"
+    ]
+  },
+  "hash": "5d75c824edfc6a1523a36ee30479c292f46545f0db2557b4154e81678298cf45",
+  "status": "withheld",
+  "votes": [
+    "unsupported"
+  ],
+  "review_nano": 58800
+}
