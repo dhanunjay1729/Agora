@@ -1,6 +1,8 @@
 """Time successive retrieval changes on identical, warm personality scopes."""
 
 import json
+import subprocess
+import sys
 from collections import defaultdict
 from time import perf_counter
 
@@ -84,9 +86,46 @@ def run(compare_parallel=False):
     return summarize(samples)
 
 
+def cold_cli():
+    """Include startup and SQLite reads with and without the indexed lookup."""
+    cases = [c for c in questions() if c["id"][1:] in ("01", "02")]
+    results = []
+    for j, c in enumerate(cases):
+        row = {"id": c["id"]}
+        hits = None
+        for variant in ("before", "after") if j % 2 == 0 else ("after", "before"):
+            code = "from agora import cli;from agora.retrieval import search;"
+            if variant == "before":
+                code += "cli.indexed=lambda *args:search;"
+            start = perf_counter()
+            result = json.loads(
+                subprocess.check_output(
+                    [
+                        sys.executable,
+                        "-c",
+                        code + "raise SystemExit(cli.main())",
+                        "search",
+                        c["question"],
+                        "--person",
+                        c["person"],
+                        "--json",
+                    ]
+                )
+            )
+            row[variant] = round(1000 * (perf_counter() - start), 2)
+            if hits is not None and hits != result["results"]:
+                raise ValueError("CLI rankings changed")
+            hits = result["results"]
+        results.append(row)
+    return results
+
+
 if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser()
-    parser.add_argument("--parallel", action="store_true")
-    print(json.dumps(run(parser.parse_args().parallel), indent=2))
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--parallel", action="store_true")
+    mode.add_argument("--cli", action="store_true")
+    args = parser.parse_args()
+    print(json.dumps(cold_cli() if args.cli else run(args.parallel), indent=2))

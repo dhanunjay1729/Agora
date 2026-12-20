@@ -35,6 +35,14 @@ current working directory. `.data/agora.db` contains metadata and chunks.
 generated files are ignored by Git. Reingestion replaces the index; it does not
 append duplicate chunks. See the two-source setup below to add Karpathy.
 
+## Milestone 5.7 · Indexed retrieval and GPU benchmarks
+
+[Performance report and reproduction](evaluation/performance/README.md)
+
+New builds persist BM25 postings. To upgrade an existing multi-source snapshot
+without re-embedding, run `.venv/bin/agora lexical`. Hybrid search accepts
+`--parallel`, `--depth 20` and `--dense-weight 1.5` as optional controls.
+
 ## Milestone 5.6.3 · Candidate depth and reranking
 
 [Shortlist analysis](evaluation/depth/README.md) · [Cross-encoder experiment](evaluation/rerank/README.md)
