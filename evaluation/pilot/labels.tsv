@@ -1,0 +1,307 @@
+id	chunk	supports	evidence
+a01	1932	1	Humans are natural fellow-workers; anger puts us in opposition.
+a01	2037	0	-
+a01	2134	1	Others err through false opinions, like sick people perceiving things differently.
+a01	2377	0	-
+a01	280	0	-
+a01	281	0	-
+a02	2037	1	Humans are born for action and natural work, beyond comfort.
+a02	2248	0	-
+a02	280	0	-
+a02	284	0	-
+a02	287	0	-
+a02	288	0	-
+a03	1913	0	-
+a03	1968	0	-
+a03	2173	0	-
+a03	2256	0	-
+a03	2384	0	-
+a03	284	0	-
+a04	1958	0	-
+a04	2141	1	Both praised people and their admirers eventually die.
+a04	2206	1	Life is short; those remembered and remembering become dust.
+a04	2227	1	Future admirers are mortal and their opinions cannot benefit you.
+a04	2230	0	-
+a04	2273	0	-
+a05	1926	0	-
+a05	1972	0	-
+a05	2075	1	Reasonably admonish the offender; correction can remove anger.
+a05	2088	1	The best revenge is refusing to become like the offender.
+a05	2236	1	Keep the mind prudent, temperate and just despite curses.
+a05	280	0	-
+a06	1972	0	-
+a06	2070	0	-
+a06	2084	0	-
+a06	2104	1	Gladly retract errors when shown; seek truth over ignorance.
+a06	2122	0	-
+a06	2342	0	-
+a06	289	0	-
+a07	1932	1	Humans are born to cooperate, like mutually supporting body parts.
+a07	2245	0	-
+a07	2285	0	-
+a07	2335	0	-
+a07	2367	0	-
+a07	2373	0	-
+a08	1980	0	-
+a08	1993	1	Disturbance comes from opinions about external things, which soon change.
+a08	2183	1	Right judgment and constructive use of events preserve tranquillity.
+a08	2263	0	-
+a08	280	0	-
+a08	287	0	-
+a09	1905	1	Grandfather Verus taught gentleness and restraint of anger.
+a09	1925	0	-
+a09	1940	0	-
+a09	2262	0	-
+a09	285	0	-
+a10	1950	1	Only the present can be lost, however long one lives.
+a10	2012	1	Life is short; use the present with discretion and justice.
+a10	2118	0	-
+a10	2134	0	-
+a10	2330	1	Value living virtuously through whatever time is allotted.
+a10	2391	0	-
+a10	289	0	-
+g01	5818	1	Extra customer attention helps product companies; paid consulting creates broader expectations.
+g01	6027	0	-
+g01	6944	0	-
+g01	8212	0	-
+g01	8603	0	-
+g01	9734	1	Intense attention to initial customers can trigger exponential word-of-mouth growth.
+g02	6828	1	Interruptions scramble code in memory; anticipated meetings discourage starting hard work.
+g02	764	0	-
+g02	7752	1	Meetings split afternoons into unusably short blocks and disrupt work mode.
+g02	7753	1	A meeting fragments the afternoon and discourages ambitious morning work.
+g03	6688	1	Local constraints define small businesses; startups need novel ideas for large markets.
+g03	6756	0	-
+g03	7089	0	-
+g03	7451	0	-
+g03	7827	0	-
+g03	9349	1	Startups sell one product to many people; custom services do not scale.
+g04	5142	0	-
+g04	5571	1	A small market can grow or lead into a large capturable market.
+g04	6788	0	-
+g04	9052	0	-
+g04	9246	0	-
+g04	9489	1	A small-looking market can grow big; crowded markets also indicate demand.
+g04	9734	0	-
+g05	6194	1	Ramen profitability covers living expenses and removes immediate funding pressure.
+g05	6195	1	Ramen profitability demonstrates cost discipline and reduces dependence on investors.
+g05	8584	1	Ramen profitability covers founders’ living expenses and buys time.
+g05	8592	1	Avoiding fundraising preserves productivity and time for the company.
+g05	8599	1	Ramen profitability keeps startups alive while pursuing growth.
+g06	5469	0	-
+g06	6059	1	Explore apparently exhausted fields for new approaches to important problems.
+g06	8036	1	Look for overlooked problems and obsolete conventions; launch to learn from users.
+g06	8304	0	-
+g06	8330	0	-
+g06	8457	0	-
+g07	3969	1	Macros access unevaluated arguments and can compute argument counts at expansion.
+g07	3970	1	Macro expansion can move computation to compile time, reducing runtime work.
+g07	3971	1	Macros enable compile-time work, Lisp integration and avoiding function calls.
+g07	4048	1	Macros can insert expansions into lexical scope and recursively generate expansions.
+g07	4249	0	-
+g07	4655	1	Macros can change evaluation rules, requiring benefits sufficient to justify readability costs.
+g08	10070	0	-
+g08	10327	0	-
+g08	10500	0	-
+g08	5723	0	-
+g08	685	0	-
+g08	9950	0	-
+g09	10330	1	Writing exposes imprecision and incompleteness, generating new ideas during revision.
+g09	5737	1	Writing to discover surprising things avoids spending effort persuading readers.
+g09	5942	1	Reader questions force clearer explanations and sometimes changes in ideas.
+g09	6004	1	Writing the essay revealed an unexpected connection between intended audience and age.
+g09	6507	1	Rewriting awkward passages improves the truth and precision of ideas.
+g09	7590	0	-
+g10	10198	0	-
+g10	4707	1	Ideas change easily; cofounders are hard to replace and strongly determine success.
+g10	6375	0	-
+g10	8076	1	A startup burdens one person heavily; investors favor committed cofounders.
+g10	8695	1	Failed founders wished they had prioritized cofounder character and commitment.
+g10	8697	1	Cofounder relationships face intense stress and underpin the whole company.
+k01	11369	0	-
+k01	11383	1	Decode and visualize input tensors and labels immediately before the network
+k01	11391	0	-
+k01	11409	0	-
+k01	1366	1	Inspect sample names, character vocabulary and integer mappings
+k01	1836	0	-
+k01	2974	0	-
+k02	11002	0	-
+k02	3306	0	-
+k02	3308	0	-
+k02	3309	0	-
+k02	3363	0	-
+k02	3475	0	-
+k02	3478	0	-
+k03	11381	1	Check near-zero loss and aligned predictions to detect bugs
+k03	11402	0	-
+k03	11407	0	-
+k03	1430	0	-
+k03	1577	0	-
+k03	1735	0	-
+k03	1903	0	-
+k04	10974	0	-
+k04	1622	0	-
+k04	1625	0	-
+k04	1758	0	-
+k04	2994	1	Gradients measure direction and magnitude of loss change per parameter
+k04	3018	1	Gradient sign and magnitude indicate how nudging changes loss locally
+k05	11495	0	-
+k05	11496	0	-
+k05	11515	1	Predict next-character probabilities from preceding characters
+k05	11517	1	Feed one-hot characters sequentially; output scores for possible next characters
+k05	1314	0	-
+k06	11431	0	-
+k06	11437	0	-
+k06	11439	0	-
+k06	11440	0	-
+k06	11455	0	-
+k06	3531	0	-
+k07	10814	1	Advisors vary in flexibility over student schedules
+k07	10827	1	Advisors influence PhDs and have distinct incentives and constraints
+k07	10839	1	Advisors develop research judgment and help evaluate problems
+k07	10846	0	-
+k07	10847	0	-
+k08	1483	1	Tanh flat tails increasingly squash gradients
+k08	1485	1	White activation plots indicate flat tanh tails and suppressed gradients
+k08	1491	0	-
+k08	1523	1	Large activations saturate tanh and impede gradient flow
+k08	1619	1	Activation plots and gradient histograms reveal excessive saturation
+k08	1715	0	-
+k08	3187	0	-
+k09	10955	1	Autocomplete retains human architecture; vibe coding delegates implementation to agents
+k09	1112	1	Professional agent users remain responsible for quality and vulnerabilities
+k09	11176	0	-
+k09	11177	0	-
+k10	1044	1	Choosing five labels among 1000 categories challenged even experienced labelers
+k10	1051	1	Multiple objects make the intended single label ambiguous
+k10	1054	0	-
+k10	1072	0	-
+k10	1088	0	-
+k10	11648	0	-
+s01	107	0	-
+s01	18	1	Investigating reputed wise men exposed their foolishness.
+s01	215	0	-
+s01	22	1	The wisest recognizes their wisdom is worth nothing.
+s01	2910	0	-
+s01	498	0	-
+s02	103	0	-
+s02	111	0	-
+s02	129	0	-
+s02	130	0	-
+s02	163	1	Escaping would forsake agreements with the city.
+s02	165	1	Escape would violate sacred laws for a little more life.
+s02	2894	0	-
+s03	138	0	-
+s03	189	0	-
+s03	202	0	-
+s03	207	1	The gods love holiness because it is holy.
+s03	211	1	Divine approval does not explain the nature of holiness.
+s03	222	0	-
+s04	10645	0	-
+s04	10729	0	-
+s04	119	0	-
+s04	2857	0	-
+s04	2897	0	-
+s04	2941	0	-
+s05	353	1	Cookery produces gratification; rhetoric belongs to the same profession.
+s05	364	1	Rhetoric relates to the soul as cookery relates to the body.
+s05	365	0	-
+s05	510	0	-
+s05	519	1	Public speakers may seek pleasure while neglecting citizens’ improvement.
+s05	569	0	-
+s05	78	0	-
+s06	379	1	Socrates would rather suffer injustice than commit it.
+s06	407	1	Socrates concludes doing injustice is the greater evil.
+s06	422	1	Wrongdoing harms the wrongdoer; punishment releases that evil.
+s06	430	0	-
+s06	437	0	-
+s06	545	1	Doing injustice is greater evil than suffering it.
+s07	2904	1	Questions expose the boy’s mistaken confidence.
+s07	2906	0	-
+s07	2909	1	Recognizing ignorance improves on confidently believing a false answer.
+s07	2912	0	-
+s07	2913	1	The boy identifies the diagonal through questioning and his own answers.
+s07	305	0	-
+s08	10574	0	-
+s08	10586	1	Philosophers practice dying throughout life.
+s08	10589	0	-
+s08	10602	1	Philosophers anticipate wisdom and release from bodily distractions.
+s08	10603	1	Philosophers expect pure wisdom after death and need not fear it.
+s09	10693	0	-
+s09	10774	0	-
+s09	136	1	Value informed, disinterested opinions over those of others.
+s09	339	1	An ignorant speaker can persuade ignorant listeners more than a physician.
+s09	478	0	-
+s09	99	0	-
+s10	126	0	-
+s10	214	0	-
+s10	530	0	-
+s10	552	0	-
+s10	566	0	-
+s10	597	0	-
+s10	84	0	-
+t01	12040	1	Dark matter is inferred through measured gravity despite weak interactions
+t01	12054	0	-
+t01	13304	0	-
+t01	13663	0	-
+t01	13725	0	-
+t01	14043	1	CMB temperature patterns constrain gravity, matter accumulation and dark matter abundance
+t02	12013	1	Mysterious vacuum pressure drives acceleration against gravitational slowing
+t02	12038	0	-
+t02	12057	0	-
+t02	12182	0	-
+t02	13681	1	Dark energy fills vacuum and drives accelerating cosmic expansion
+t02	14043	0	-
+t02	14285	0	-
+t03	11736	0	-
+t03	12153	1	Sideways motion keeps freely falling astronauts in orbit
+t03	12737	1	Orbiting astronauts continually free-fall toward Earth along its curvature
+t03	12738	1	Free fall produces weightlessness like a falling elevator
+t03	13909	1	Astronaut and scale fall together, so scale reads zero
+t03	13985	0	-
+t04	11791	1	Gravity pulls near side most, far side least
+t04	11792	1	Tidal stretching creates a persistent bulge Earth rotates through
+t04	13201	1	Near side feels stronger lunar gravity than far side
+t04	13202	0	-
+t04	13207	0	-
+t04	13212	0	-
+t04	13449	0	-
+t04	13793	0	-
+t04	13895	0	-
+t05	11821	0	-
+t05	13303	0	-
+t05	13502	0	-
+t05	13659	0	-
+t05	14085	0	-
+t05	14455	1	Parsec measures distance, equal to approximately 3.26 light-years
+t06	12033	0	-
+t06	12640	0	-
+t06	13175	0	-
+t06	13376	1	Cataloging kilometer-sized asteroids enables early warning and defense
+t06	13380	1	Early small rocket nudges could divert predicted asteroid collisions
+t06	13497	0	-
+t07	12197	0	-
+t07	12503	0	-
+t07	13182	1	Eastward surface speed decreases toward either pole
+t07	13183	1	Latitude-dependent eastward speeds curve clouds approaching low pressure
+t07	13184	1	Low-pressure cyclones spiral counterclockwise north and clockwise south
+t07	13949	0	-
+t07	13950	0	-
+t08	12638	0	-
+t08	13022	0	-
+t08	13409	0	-
+t08	13614	1	Unique spectral bands identify elements; spectra also indicate temperature
+t08	13663	0	-
+t08	13724	1	X-ray and visible spectra reveal heavy elements in dying stars
+t09	12004	0	-
+t09	12396	1	Unidentified sightings reflect limited knowledge; avoid jumping to conclusions
+t09	13019	0	-
+t09	13022	0	-
+t09	13023	0	-
+t09	13285	0	-
+t10	11792	0	-
+t10	12817	0	-
+t10	12991	0	-
+t10	13231	1	Space photographs reveal no political borders and Earth's shared fragility
+t10	13383	0	-
+t10	13588	0	-

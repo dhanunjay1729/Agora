@@ -35,6 +35,14 @@ current working directory. `.data/agora.db` contains metadata and chunks.
 generated files are ignored by Git. Reingestion replaces the index; it does not
 append duplicate chunks. See the two-source setup below to add Karpathy.
 
+## Milestone 5.6 · Retrieval evaluation pilot
+
+[Methods, limitations and reproduction](evaluation/pilot/README.md) · [Results](evaluation/pilot/report.json)
+
+Across 50 development questions, at least one supporting passage appeared in the
+top three for 38 questions with E5, 37 with hybrid and 32 with BM25. These are
+AI-reviewed pilot results. The default remains BM25.
+
 ## Milestone 5.5 · Search five people
 
 The [source manifest](src/agora/library.json) adds 346 entries to the original 36.

@@ -1,0 +1,136 @@
+{
+  "paired_hit3": {
+    "bm25_vs_e5": {
+      "first_only": 5,
+      "second_only": 11,
+      "both": 27,
+      "neither": 7
+    },
+    "bm25_vs_hybrid": {
+      "first_only": 5,
+      "second_only": 10,
+      "both": 27,
+      "neither": 8
+    },
+    "e5_vs_hybrid": {
+      "first_only": 5,
+      "second_only": 4,
+      "both": 33,
+      "neither": 8
+    }
+  },
+  "missed_by_all": [
+    "a03",
+    "g08",
+    "k02",
+    "k06",
+    "s04",
+    "s10"
+  ],
+  "questions": 50,
+  "judgments": 306,
+  "overall": {
+    "bm25": {
+      "hit1": 0.4,
+      "hit3": 0.64,
+      "precision3": 0.3067
+    },
+    "e5": {
+      "hit1": 0.52,
+      "hit3": 0.76,
+      "precision3": 0.4467
+    },
+    "hybrid": {
+      "hit1": 0.5,
+      "hit3": 0.74,
+      "precision3": 0.3733
+    }
+  },
+  "by_person": {
+    "aurelius": {
+      "bm25": {
+        "hit1": 0.3,
+        "hit3": 0.5,
+        "precision3": 0.2333
+      },
+      "e5": {
+        "hit1": 0.3,
+        "hit3": 0.7,
+        "precision3": 0.3333
+      },
+      "hybrid": {
+        "hit1": 0.5,
+        "hit3": 0.8,
+        "precision3": 0.3
+      }
+    },
+    "graham": {
+      "bm25": {
+        "hit1": 0.5,
+        "hit3": 0.6,
+        "precision3": 0.4
+      },
+      "e5": {
+        "hit1": 0.7,
+        "hit3": 0.9,
+        "precision3": 0.7
+      },
+      "hybrid": {
+        "hit1": 0.6,
+        "hit3": 0.8,
+        "precision3": 0.5
+      }
+    },
+    "karpathy": {
+      "bm25": {
+        "hit1": 0.7,
+        "hit3": 0.7,
+        "precision3": 0.2667
+      },
+      "e5": {
+        "hit1": 0.6,
+        "hit3": 0.8,
+        "precision3": 0.4
+      },
+      "hybrid": {
+        "hit1": 0.4,
+        "hit3": 0.8,
+        "precision3": 0.5
+      }
+    },
+    "socrates": {
+      "bm25": {
+        "hit1": 0.1,
+        "hit3": 0.6,
+        "precision3": 0.2333
+      },
+      "e5": {
+        "hit1": 0.5,
+        "hit3": 0.8,
+        "precision3": 0.4667
+      },
+      "hybrid": {
+        "hit1": 0.4,
+        "hit3": 0.6,
+        "precision3": 0.3333
+      }
+    },
+    "tyson": {
+      "bm25": {
+        "hit1": 0.4,
+        "hit3": 0.8,
+        "precision3": 0.4
+      },
+      "e5": {
+        "hit1": 0.5,
+        "hit3": 0.6,
+        "precision3": 0.3333
+      },
+      "hybrid": {
+        "hit1": 0.6,
+        "hit3": 0.7,
+        "precision3": 0.2333
+      }
+    }
+  }
+}
