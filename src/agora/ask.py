@@ -99,6 +99,12 @@ def answer(request, provider: Generator):
     if not evidence:
         return {"status": "insufficient", "claims": [], "sources": {}}
     result = provider.generate(system=SYSTEM, data=json.dumps(request, ensure_ascii=False))
+    return validate_draft(request, result, provider)
+
+
+def validate_draft(request, result, provider=None):
+    """Omit semantic review only for offline draft comparisons."""
+    evidence = request["evidence"]
     if (
         not isinstance(result, dict)
         or set(result) != {"claims"}
@@ -135,7 +141,7 @@ def answer(request, provider: Generator):
             ):
                 raise ValueError("Unverified quotation")
             sources[ref] = source
-    if sources:
+    if sources and provider is not None:
         verdicts = review(provider, request["question"], result["claims"], sources)
         if any(v != "supported" for v in verdicts):
             return {"status": "withheld", "claims": [], "sources": {}, "verdicts": verdicts}

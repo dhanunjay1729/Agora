@@ -92,3 +92,20 @@ def test_two_call_total(tmp_path, monkeypatch):
         gateway.generate(system="instructions", data="{}")
     assert gateway.billing["charged_nano_usd"] == 28000
     assert len(gateway.billing["calls"]) == 2
+
+
+def test_pilot_rates_and_output_limit(tmp_path):
+    path = tmp_path / "ledger"
+    usage = {"prompt_tokens": 1000, "completion_tokens": 1500}
+    ticket = g.reserve(path)
+    with pytest.raises(ValueError):
+        g.settle(path, ticket, usage)
+    assert g.settle(path, ticket, usage, rates=(2000, 6000), output_limit=2048) == 11000000
+    with pytest.raises(ValueError):
+        g.settle(
+            path,
+            g.reserve(path),
+            dict(usage, prompt_tokens=100000),
+            rates=(2000, 6000),
+            output_limit=2048,
+        )

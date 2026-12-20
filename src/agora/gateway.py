@@ -28,16 +28,18 @@ def reserve(path):
         return db.execute("INSERT INTO calls(amount) VALUES(?)", (HOLD,)).lastrowid
 
 
-def settle(path, ticket, usage):
+def settle(path, ticket, usage, *, rates=(100, 400), output_limit=OUTPUT):
     prompt, output = usage.get("prompt_tokens"), usage.get("completion_tokens")
     if not (
         type(prompt) is int
         and 0 < prompt <= WINDOW
         and type(output) is int
-        and 0 <= output <= OUTPUT
+        and 0 <= output <= output_limit
     ):
         raise ValueError("Invalid token usage; reservation retained")
-    amount = prompt * 100 + output * 400
+    amount = prompt * rates[0] + output * rates[1]
+    if not 0 < amount <= HOLD:
+        raise ValueError("Unexpected usage; reservation retained")
     if "cost" in usage:
         cost = Decimal(str(usage["cost"])) * LIMIT
         if not cost.is_finite() or not 0 <= cost <= HOLD:
