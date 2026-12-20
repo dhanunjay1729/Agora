@@ -81,6 +81,7 @@ def main(argv: list[str] | None = None) -> int:
     ask = commands.add_parser("ask", help="Preview the evidence for a question offline")
     ask.add_argument("--person", required=True, choices=find_persons)
     ask.add_argument("--rerank", action="store_true")
+    ask.add_argument("--live", action="store_true", help="Send evidence to paid Gateway")
     ask.add_argument("question")
     args = parser.parse_args(argv)
     try:
@@ -88,7 +89,15 @@ def main(argv: list[str] | None = None) -> int:
             from agora.ask import retrieve
 
             request = retrieve(args.data_dir, args.person, args.question, rerank=args.rerank)
-            print(json.dumps({"status": "preview", **request}, indent=2, ensure_ascii=False))
+            if args.live:
+                from agora.ask import answer
+                from agora.gateway import Gateway
+
+                gateway = Gateway()
+                payload = {**answer(request, gateway), "billing": gateway.billing}
+            else:
+                payload = {"status": "preview", **request}
+            print(json.dumps(payload, indent=2, ensure_ascii=False))
             return 0
         if args.command == "lexical":
             rebuild(args.data_dir)

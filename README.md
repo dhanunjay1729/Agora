@@ -498,10 +498,25 @@ for provenance. A source account such as Plato's dialogue is indirect evidence.
 The Python generator interface accepts separate instructions and JSON data.
 An empty claims list means insufficient evidence. Citation lookup and exact
 quote checks cannot establish that prose follows from a passage or detect every
-embedded quotation. No hosted generator is enabled.
+embedded quotation. Hosted generation requires explicit opt-in.
 
 For local Gateway authentication, link the intended project and run
 `vercel env pull .env.agora.local --environment=development` to refresh the
-temporary OIDC token. Keep this file private. The offline CLI does not load it.
-The initial cumulative Agora inference budget is USD 1.00. Keep paid requests
-disabled until the adapter can reserve worst-case costs across runs before sending.
+temporary OIDC token. Keep this file private. Offline previews never load it.
+
+### Hosted answers (6.2)
+
+From the editable checkout root, run
+`.venv/bin/agora ask --live --person graham "Why do things that don't scale?"`.
+This sends the question and three passages with metadata to Gemini 2.5 Flash-Lite
+via Vercel Gateway. The JSON includes claims, request-local source references,
+passages, and billing. Check cited passages before relying on a claim.
+
+The cumulative USD 1 budget lives in `.data/gateway.sqlite3` in this checkout,
+independent of --data-dir. Preserve this file across runs. Other checkouts
+and clients do not share it. Vercel's project budget is a second, soft limit.
+Before each POST, check catalog rates and reserve the entire input window
+plus 1,024 output tokens ($0.1052672). This deliberately stops early near
+the cap. Settle at the higher of list-price usage or reported cost, rounded
+up to nanodollars. Missing usage, timeouts and HTTP failures leave the hold
+in place. No automatic retries. A malformed answer can still incur charges.
