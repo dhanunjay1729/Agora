@@ -22,6 +22,8 @@ class Fake:
 
     def generate(self, *, system, data):
         assert ROW["text"] not in system
+        if "passages" in json.loads(data):
+            return {"verdicts": getattr(self, "verdicts", ["supported"] * len(self.claims))}
         assert json.loads(data)["evidence"]["E1"]["text"] == ROW["text"]
         return {"claims": self.claims}
 
@@ -39,6 +41,7 @@ def test_sources_are_local():
     assert result["sources"] == request()["evidence"]
     assert result["sources"]["E1"]["attribution"] == "source account"
     assert result["status"] == "answered"
+    assert result["claims"][0]["reported_by"] == {"E1": "Plato"}
 
 
 @pytest.mark.parametrize(
@@ -48,6 +51,9 @@ def test_sources_are_local():
         claim(refs=[]),
         claim(refs=["E2"]),
         claim("guess"),
+        claim(text="Plato [E1]"),
+        claim(text="Plato https://fake.com"),
+        claim(refs=["E1", "E1"]),
         claim(text=" "),
         {**claim(), "url": "fake"},
         None,
@@ -82,3 +88,20 @@ def test_abstention():
 def test_cli_requires_person():
     with pytest.raises(SystemExit):
         main(["ask", "Why?"])
+
+
+@pytest.mark.parametrize("verdict", ["unsupported", "irrelevant"])
+def test_withhold_whole_answer(verdict):
+    fake = Fake([claim(), claim("interpretation")])
+    fake.verdicts = ["supported", verdict]
+    result = answer(request(), fake)
+    assert result["status"] == "withheld"
+    assert not result["claims"] and not result["sources"]
+
+
+@pytest.mark.parametrize("bad", [[], ["yes"], ["supported", "supported"], None])
+def test_malformed_review(bad):
+    fake = Fake([claim()])
+    fake.verdicts = bad
+    with pytest.raises(ValueError, match="review"):
+        answer(request(), fake)

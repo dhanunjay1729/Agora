@@ -520,3 +520,15 @@ plus 1,024 output tokens ($0.1052672). This deliberately stops early near
 the cap. Settle at the higher of list-price usage or reported cost, rounded
 up to nanodollars. Missing usage, timeouts and HTTP failures leave the hold
 in place. No automatic retries. A malformed answer can still incur charges.
+
+### Claim review (6.3)
+
+A live answer with claims now uses two separately metered requests. After
+local citation and quote checks, the same model reviews the draft against
+the cited passages. An unsupported or irrelevant verdict withholds the
+whole answer (status `withheld`). An empty draft remains `insufficient`.
+Malformed reviews fail closed. An indirect claim includes `reported_by`
+from the local catalog. Billing includes the total and a per-call breakdown.
+The second call can fail for insufficient budget after a paid draft.
+This review can miss errors or reject useful answers. It cannot recover
+missing passages or independently verify the historical record.
