@@ -4,6 +4,7 @@ import argparse
 import csv
 import json
 from pathlib import Path
+from time import perf_counter
 
 import numpy as np
 
@@ -55,25 +56,32 @@ def rank(key):
         raise ValueError("Questions changed")
     model = Encoder(DATA, key=key)
     results = {}
+    timings = []
     for person, expected in baseline["corpus"].items():
         print(key, person, flush=True)
         rows = passages(person, expected, key == "e5")
         matrix = unpack(rows) if key == "e5" else encode_cached(model, rows, CACHE / key)
+        # Warm the search path outside timed samples for each scope.
+        dense_search(rows, matrix, model, "warmup", K)
         for c in cases:
             if c["person"] == person:
+                start = perf_counter()
                 hits = dense_search(rows, matrix, model, c["question"], K)
+                timings.append((perf_counter() - start) * 1000)
                 results[c["id"]] = [r["id"] for r in hits]
-        (CACHE / key).mkdir(parents=True, exist_ok=True)
-        (CACHE / key / "runs.json").write_text(
-            json.dumps(
-                dict(
-                    encoder=model.version,
-                    questions=baseline["questions"],
-                    corpus=baseline["corpus"],
-                    runs=results,
-                )
+    (CACHE / key).mkdir(parents=True, exist_ok=True)
+    (CACHE / key / "runs.json").write_text(
+        json.dumps(
+            dict(
+                encoder=model.version,
+                median_ms=round(float(np.median(timings)), 2),
+                p95_ms=round(float(np.percentile(timings, 95)), 2),
+                questions=baseline["questions"],
+                corpus=baseline["corpus"],
+                runs=results,
             )
         )
+    )
 
 
 def pairs(runs):
@@ -107,6 +115,7 @@ def collect(baseline, cases, prior):
         data = json.loads((CACHE / key / "runs.json").read_text())
         if data["corpus"] != baseline["corpus"] or data["questions"] != digest(cases):
             raise ValueError(f"Stale inputs for {key}")
+        print(key, "warm median/p95 ms", data["median_ms"], data["p95_ms"])
         versions[key] = data["encoder"]
         for qid, methods in runs.items():
             methods[key] = data["runs"][qid]

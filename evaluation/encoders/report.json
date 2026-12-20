@@ -1,0 +1,185 @@
+{
+  "paired_hit3": {
+    "bge_vs_e5": {
+      "first_only": 6,
+      "second_only": 5,
+      "both": 33,
+      "neither": 6
+    },
+    "bge_vs_minilm": {
+      "first_only": 3,
+      "second_only": 2,
+      "both": 36,
+      "neither": 9
+    },
+    "bge_vs_multiqa": {
+      "first_only": 5,
+      "second_only": 4,
+      "both": 34,
+      "neither": 7
+    },
+    "e5_vs_minilm": {
+      "first_only": 4,
+      "second_only": 4,
+      "both": 34,
+      "neither": 8
+    },
+    "e5_vs_multiqa": {
+      "first_only": 5,
+      "second_only": 5,
+      "both": 33,
+      "neither": 7
+    },
+    "minilm_vs_multiqa": {
+      "first_only": 5,
+      "second_only": 5,
+      "both": 33,
+      "neither": 7
+    }
+  },
+  "missed_by_all": [
+    "a02",
+    "g08",
+    "k02",
+    "k06",
+    "s04",
+    "s10"
+  ],
+  "questions": 50,
+  "judgments": 381,
+  "overall": {
+    "bge": {
+      "hit1": 0.58,
+      "hit3": 0.78,
+      "precision3": 0.4667
+    },
+    "e5": {
+      "hit1": 0.52,
+      "hit3": 0.76,
+      "precision3": 0.4467
+    },
+    "minilm": {
+      "hit1": 0.52,
+      "hit3": 0.76,
+      "precision3": 0.46
+    },
+    "multiqa": {
+      "hit1": 0.46,
+      "hit3": 0.76,
+      "precision3": 0.4267
+    }
+  },
+  "by_person": {
+    "aurelius": {
+      "bge": {
+        "hit1": 0.4,
+        "hit3": 0.6,
+        "precision3": 0.4
+      },
+      "e5": {
+        "hit1": 0.3,
+        "hit3": 0.7,
+        "precision3": 0.3333
+      },
+      "minilm": {
+        "hit1": 0.4,
+        "hit3": 0.6,
+        "precision3": 0.3333
+      },
+      "multiqa": {
+        "hit1": 0.3,
+        "hit3": 0.8,
+        "precision3": 0.4333
+      }
+    },
+    "graham": {
+      "bge": {
+        "hit1": 0.8,
+        "hit3": 0.9,
+        "precision3": 0.6667
+      },
+      "e5": {
+        "hit1": 0.7,
+        "hit3": 0.9,
+        "precision3": 0.7
+      },
+      "minilm": {
+        "hit1": 0.7,
+        "hit3": 0.9,
+        "precision3": 0.7
+      },
+      "multiqa": {
+        "hit1": 0.6,
+        "hit3": 0.7,
+        "precision3": 0.5667
+      }
+    },
+    "karpathy": {
+      "bge": {
+        "hit1": 0.6,
+        "hit3": 0.7,
+        "precision3": 0.4
+      },
+      "e5": {
+        "hit1": 0.6,
+        "hit3": 0.8,
+        "precision3": 0.4
+      },
+      "minilm": {
+        "hit1": 0.6,
+        "hit3": 0.7,
+        "precision3": 0.3333
+      },
+      "multiqa": {
+        "hit1": 0.4,
+        "hit3": 0.8,
+        "precision3": 0.4
+      }
+    },
+    "socrates": {
+      "bge": {
+        "hit1": 0.3,
+        "hit3": 0.7,
+        "precision3": 0.3667
+      },
+      "e5": {
+        "hit1": 0.5,
+        "hit3": 0.8,
+        "precision3": 0.4667
+      },
+      "minilm": {
+        "hit1": 0.4,
+        "hit3": 0.7,
+        "precision3": 0.4333
+      },
+      "multiqa": {
+        "hit1": 0.4,
+        "hit3": 0.6,
+        "precision3": 0.3
+      }
+    },
+    "tyson": {
+      "bge": {
+        "hit1": 0.8,
+        "hit3": 1.0,
+        "precision3": 0.5
+      },
+      "e5": {
+        "hit1": 0.5,
+        "hit3": 0.6,
+        "precision3": 0.3333
+      },
+      "minilm": {
+        "hit1": 0.5,
+        "hit3": 0.9,
+        "precision3": 0.5
+      },
+      "multiqa": {
+        "hit1": 0.6,
+        "hit3": 0.9,
+        "precision3": 0.4333
+      }
+    }
+  },
+  "new_judgments": 204
+}

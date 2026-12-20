@@ -1,0 +1,205 @@
+id	chunk	supports	evidence
+a01	1929	0	-
+a01	1931	1	Anticipate difficult people; remember their ignorance and shared reason.
+a01	2141	0	-
+a01	2159	0	-
+a01	285	0	-
+a02	1940	0	-
+a02	2040	0	-
+a02	2185	0	-
+a02	281	0	-
+a03	1940	0	-
+a03	2040	1	Dismiss disturbing thoughts to regain tranquility.
+a03	2076	1	Live here as you would in a peaceful retreat; remain free.
+a03	2248	0	-
+a03	286	0	-
+a04	1954	1	Fame is doubtful and equivalent to oblivion after death.
+a05	1911	0	-
+a05	1914	1	Correct others civilly and indirectly without reproaching them.
+a05	1931	1	Remember shared reason and that others cannot make you shameful.
+a05	2103	1	Avoid harm gently without suspicion, hatred or indignation.
+a05	2328	1	Reflect on your own similar faults and their ignorance; relinquish anger.
+a05	283	0	-
+a06	1998	0	-
+a06	2001	1	Readily change your mind when corrected on just grounds.
+a06	2103	0	-
+a06	2271	0	-
+a06	2289	0	-
+a07	1955	0	-
+a07	2197	0	-
+a07	2364	0	-
+a08	1991	1	Reconsider judgments about pain, pleasure and reputation.
+a08	2070	1	Reconsider personal grievance if the community is unharmed.
+a08	2103	0	-
+a08	2170	0	-
+a08	2202	0	-
+a08	2226	0	-
+a08	2228	1	Question whether the event warrants distressing your soul.
+a09	1908	0	-
+a09	1916	0	-
+a09	1922	0	-
+a09	1923	0	-
+a09	1927	0	-
+a10	1949	1	Only the present moment can be lost; past and future are unavailable.
+a10	1957	1	Hasten right living because mental faculties may decline.
+a10	2321	1	Take comfort that death ends your charge.
+a10	2340	1	Remain kind to friends while accepting eventual separation.
+a10	2384	1	Fear never living according to nature more than death.
+g01	10074	0	-
+g01	4984	1	Premature scaling makes broken businesses harder to fix
+g01	6723	0	-
+g01	6774	0	-
+g01	8476	0	-
+g01	8672	0	-
+g01	9454	0	-
+g02	7750	1	Programmers use maker schedules; meetings cost them more
+g02	8154	1	Meetings fragment days into intervals too small for useful work
+g03	10168	0	-
+g03	4707	0	-
+g03	4897	0	-
+g03	6683	1	Startups are designed for rapid growth; most local businesses are not
+g03	8913	0	-
+g03	9517	0	-
+g04	4759	1	A small group urgently wanting the product can seed growth
+g04	6086	0	-
+g04	6236	0	-
+g05	8586	1	Revenue covering founders living costs removes need to raise money
+g05	8587	1	Covering expenses removes pressure to raise money or shut down
+g05	8588	1	Profitability improves bargaining terms and attracts investors
+g05	8590	1	Covering living expenses improves morale and makes survival default
+g05	8598	0	-
+g06	5113	1	Pursue genuinely interesting problems energetically
+g06	6840	0	-
+g06	6936	0	-
+g06	7420	1	Look at founders complaints for unsatisfied demand
+g06	8184	1	Fix broken things without first judging company potential
+g06	9949	0	-
+g07	3718	1	Macros define more general operators than functions
+g07	3899	1	Macros generate expressions that subsequently evaluate to results
+g07	3954	0	-
+g07	3973	1	Macros shift computation to compile time; functions can be passed around
+g08	10325	0	-
+g08	5089	0	-
+g08	5795	0	-
+g08	6026	0	-
+g08	6031	0	-
+g08	9573	0	-
+g09	5945	1	Expressing ideas in writing helps form new thoughts
+g09	5951	1	Editing a train of thought clarifies its central thread
+g09	6001	1	Essays help writers figure something out
+g09	6003	0	-
+g09	9124	1	Writing revealed a more important distinction and changed the essay
+g10	1013	1	Close cofounders can trust each other to anticipate actions
+g10	8505	1	Working together reveals whether prospective cofounders collaborate well
+k01	11368	1	Inspect duplicates, corrupted labels, imbalance, bias, variation and useful features
+k01	11400	0	-
+k02	3085	0	-
+k02	3302	0	-
+k02	3312	0	-
+k02	3366	0	-
+k02	3518	0	-
+k03	11387	0	-
+k03	11404	0	-
+k03	1437	0	-
+k03	1827	0	-
+k04	11519	1	Chain rule gives gradient directions for improving target scores
+k04	1640	0	-
+k04	3175	1	Gradients indicate how to influence the final outcome
+k04	3262	1	Negative weight gradient means increasing weight slightly lowers loss
+k04	3264	0	-
+k05	11497	0	-
+k05	1830	0	-
+k06	11430	0	-
+k06	1331	0	-
+k06	1339	0	-
+k06	3015	0	-
+k06	3017	0	-
+k06	3233	0	-
+k07	10817	0	-
+k07	10834	0	-
+k07	10835	1	Lab peers and postdocs shape daily collaboration and mentorship
+k07	10848	1	Advisor choice shapes years of expertise and valuable skills
+k08	1482	1	Saturated tanh outputs lie in flat regions with near-zero gradients
+k08	1493	1	Preactivations far from zero saturate neurons and reduce updates
+k08	1594	1	Activation histograms reveal saturation rates and distribution tails
+k08	3290	0	-
+k09	1079	1	Agents sometimes produce errors requiring human edits
+k09	10956	1	Responsible agent use requires knowing strengths and limits; boilerplate works well
+k09	11175	0	-
+k10	1031	0	-
+k10	1038	1	ImageNet annotation was binary filtering; classification requires choosing among 1000 classes
+k10	1065	0	-
+k10	1066	0	-
+k10	11664	0	-
+k10	1898	0	-
+s01	12	1	Socrates claims a limited wisdom attainable by humans
+s01	2856	0	-
+s01	2859	0	-
+s01	2948	0	-
+s01	2969	0	-
+s02	109	1	Avoiding wrongdoing matters more than avoiding death
+s02	143	1	Escape must be just regardless of death or other consequences
+s03	188	0	-
+s03	199	0	-
+s03	204	0	-
+s03	226	0	-
+s04	10625	0	-
+s04	10718	0	-
+s04	24	0	-
+s04	2876	0	-
+s05	361	1	Cookery and rhetoric flatter by pleasing without considering the best
+s06	400	1	Doing injustice is worse than suffering it or escaping punishment
+s06	405	1	Doing injustice exceeds suffering in evil rather than pain
+s06	408	0	-
+s06	601	1	A soul full of injustice is described as the worst evil
+s07	2911	1	Socrates elicits the boy’s opinions through questions alone
+s07	2915	1	Untaught boy possesses geometrical knowledge, suggesting prior possession
+s07	2921	0	-
+s08	10575	0	-
+s08	10576	0	-
+s08	10588	0	-
+s09	10564	0	-
+s09	10729	0	-
+s09	11	0	-
+s09	31	0	-
+s09	334	0	-
+s09	83	0	-
+s10	10574	0	-
+s10	10575	0	-
+s10	10576	0	-
+s10	10664	0	-
+s10	10671	0	-
+s10	2910	0	-
+s10	2914	0	-
+t01	12012	1	Known matter and energy cannot explain all observed gravity
+t01	12035	1	Hypothetical particles exert gravity without interacting with light
+t01	13653	1	Most cosmic gravity remains attributable to an undetected source
+t01	13781	0	-
+t01	14039	0	-
+t03	13910	0	-
+t04	11790	0	-
+t04	13557	0	-
+t05	13503	0	-
+t05	13504	0	-
+t05	13522	0	-
+t05	13941	0	-
+t06	11985	0	-
+t06	11999	0	-
+t06	12005	0	-
+t06	13382	0	-
+t07	12196	0	-
+t07	13188	1	Coriolis forces move air along pressure contours around pressure systems
+t08	12688	0	-
+t08	13718	0	-
+t08	13726	0	-
+t08	13764	0	-
+t09	13385	0	-
+t09	13807	0	-
+t09	13808	1	The mysterious object was eventually identified as an unusual galaxy
+t09	13813	0	-
+t10	14199	0	-
+t10	14203	0	-
+t10	14217	1	Cosmic knowledge can counter national prejudices and self-centered thinking
+t10	14283	0	-
+t10	14291	1	Cosmic perspective highlights Earth as humanitys precious shared home
+t10	14294	1	Cosmic knowledge can counter national prejudices and self-centered thinking

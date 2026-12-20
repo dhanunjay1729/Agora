@@ -35,6 +35,14 @@ current working directory. `.data/agora.db` contains metadata and chunks.
 generated files are ignored by Git. Reingestion replaces the index; it does not
 append duplicate chunks. See the two-source setup below to add Karpathy.
 
+## Milestone 5.6.2 · Dense encoder comparison
+
+[Four-model benchmark](evaluation/encoders/README.md) · [Per-person results](evaluation/encoders/report.json)
+
+BGE found supporting evidence in the top three for 39 of 50 questions. E5 and
+both MiniLM variants each hit 38. E5 remains the dense encoder and BM25 remains
+the default search method.
+
 ## Milestone 5.6 · Retrieval evaluation pilot
 
 [Methods, limitations and reproduction](evaluation/pilot/README.md) · [Results](evaluation/pilot/report.json)

@@ -39,3 +39,20 @@ def test_no_backfilling_or_overwriting():
     runs["a01"]["e5"] = [1, 2, 3]
     with pytest.raises(ValueError, match="E5 ranking"):
         evaluate(snapshot, baseline, cases, prior, extra)
+
+
+def test_published_model_comparison():
+    from agora.encoder_pilot import OUT
+
+    baseline = json.loads((ROOT / "runs.json").read_text())
+    snapshot = json.loads((OUT / "runs.json").read_text())
+    result = evaluate(
+        snapshot,
+        baseline,
+        questions(),
+        read_labels(ROOT / "labels.tsv"),
+        read_labels(OUT / "labels.tsv"),
+    )
+    assert result == json.loads((OUT / "report.json").read_text())
+    pilot = json.loads((ROOT / "report.json").read_text())
+    assert result["overall"]["e5"] == pilot["overall"]["e5"]
