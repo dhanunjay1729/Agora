@@ -1,0 +1,26 @@
+{
+  "torch": "2.13.0+cu130",
+  "device": "NVIDIA GeForce RTX 2050",
+  "questions": 50,
+  "cpu": {
+    "query": {
+      "median_ms": 32.91,
+      "p95_ms": 58.02
+    },
+    "rerank20": {
+      "median_ms": 939.52,
+      "p95_ms": 2185.15
+    }
+  },
+  "cuda": {
+    "query": {
+      "median_ms": 16.48,
+      "p95_ms": 24.28
+    },
+    "rerank20": {
+      "median_ms": 80.28,
+      "p95_ms": 92.97
+    }
+  },
+  "same_top20": 50
+}
