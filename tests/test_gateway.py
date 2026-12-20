@@ -1,0 +1,65 @@
+from concurrent.futures import ThreadPoolExecutor
+
+import pytest
+
+from agora import gateway as g
+
+
+def test_concurrent_budget(tmp_path):
+    path = tmp_path / "ledger"
+
+    def attempt(_):
+        try:
+            return g.reserve(path)
+        except ValueError:
+            return None
+
+    with ThreadPoolExecutor(6) as pool:
+        tickets = list(filter(None, pool.map(attempt, range(15))))
+    assert len(tickets) == g.LIMIT // g.HOLD
+    usage = {"prompt_tokens": 100, "completion_tokens": 10, "cost": "0.0000140001"}
+    assert g.settle(path, tickets[0], usage) == 14001
+    with pytest.raises(ValueError):
+        g.settle(path, tickets[0], usage)
+    g.reserve(path)
+    with pytest.raises(ValueError):
+        g.reserve(path)
+
+
+def test_unknown_usage_keeps_hold(tmp_path, monkeypatch):
+    monkeypatch.setattr(g, "LIMIT", g.HOLD)
+    path = tmp_path / "ledger"
+    ticket = g.reserve(path)
+    with pytest.raises(ValueError):
+        g.settle(path, ticket, {})
+    with pytest.raises(ValueError):
+        g.reserve(path)
+
+
+def test_live_timeout_never_retries(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(g, "LEDGER", tmp_path / "ledger")
+    monkeypatch.setattr(g, "LIMIT", g.HOLD)
+    (tmp_path / ".env.agora.local").write_text("VERCEL_OIDC_TOKEN=test")
+    posts = []
+
+    def exchange(path, body=None, token=None):
+        if not body:
+            return {
+                "data": [
+                    {
+                        "id": g.MODEL,
+                        "context_window": g.WINDOW,
+                        "pricing": {"input": "0.0000001", "output": "0.0000004"},
+                    }
+                ]
+            }
+        posts.append(path)
+        raise TimeoutError
+
+    monkeypatch.setattr(g, "exchange", exchange)
+    with pytest.raises(TimeoutError):
+        g.Gateway().generate(system="instructions", data="{}")
+    with pytest.raises(ValueError, match="budget"):
+        g.Gateway().generate(system="instructions", data="{}")
+    assert posts == ["/v1/chat/completions"]
