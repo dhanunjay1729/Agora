@@ -63,3 +63,32 @@ def test_live_timeout_never_retries(tmp_path, monkeypatch):
     with pytest.raises(ValueError, match="budget"):
         g.Gateway().generate(system="instructions", data="{}")
     assert posts == ["/v1/chat/completions"]
+
+
+def test_two_call_total(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(g, "LEDGER", tmp_path / "ledger")
+    (tmp_path / ".env.agora.local").write_text("VERCEL_OIDC_TOKEN=test")
+
+    def exchange(path, body=None, token=None):
+        if not body:
+            return {
+                "data": [
+                    {
+                        "id": g.MODEL,
+                        "context_window": g.WINDOW,
+                        "pricing": {"input": "0.0000001", "output": "0.0000004"},
+                    }
+                ]
+            }
+        return {
+            "usage": {"prompt_tokens": 100, "completion_tokens": 10},
+            "choices": [{"finish_reason": "stop", "message": {"content": "{}"}}],
+        }
+
+    monkeypatch.setattr(g, "exchange", exchange)
+    gateway = g.Gateway()
+    for _ in range(2):
+        gateway.generate(system="instructions", data="{}")
+    assert gateway.billing["charged_nano_usd"] == 28000
+    assert len(gateway.billing["calls"]) == 2

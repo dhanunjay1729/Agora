@@ -67,7 +67,8 @@ def exchange(path, body=None, token=None):
 
 
 class Gateway:
-    billing = None
+    def __init__(self):
+        self.billing = {"model": MODEL, "charged_nano_usd": 0, "calls": []}
 
     def generate(self, *, system, data):
         lines = Path(".env.agora.local").read_text().splitlines()
@@ -102,13 +103,17 @@ class Gateway:
         response = exchange("/v1/chat/completions", body, token)
         usage = response["usage"]
         amount = settle(LEDGER, ticket, usage)
-        self.billing = {
-            "model": MODEL,
-            "charged_nano_usd": amount,
-            "usage": {
-                k: usage[k] for k in ("prompt_tokens", "completion_tokens", "cost") if k in usage
-            },
-        }
+        self.billing["charged_nano_usd"] += amount
+        self.billing["calls"].append(
+            {
+                "charged_nano_usd": amount,
+                "usage": {
+                    k: usage[k]
+                    for k in ("prompt_tokens", "completion_tokens", "cost")
+                    if k in usage
+                },
+            }
+        )
         choice = response["choices"][0]
         if choice["finish_reason"] != "stop":
             raise ValueError("Incomplete answer")
