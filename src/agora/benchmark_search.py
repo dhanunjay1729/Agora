@@ -25,7 +25,7 @@ def summarize(samples):
     }
 
 
-def run():
+def run(compare_parallel=False):
     baseline = json.loads((ROOT / "runs.json").read_text())
     cases = questions()
     model = Encoder(DATA, key="e5")
@@ -54,6 +54,21 @@ def run():
                 samples[name].append((perf_counter() - start) * 1000)
                 return result
 
+            if compare_parallel:
+                args = (rows, matrix, model, q)
+                for repeat in range(4):
+                    runs = []
+                    for parallel in (False, True) if (j + repeat) % 2 == 0 else (True, False):
+                        name = "parallel" if parallel else "sequential"
+                        runs.append(
+                            measure(name, hybrid_search, *args, lexical=fast, parallel=parallel)
+                        )
+                    if (
+                        runs[0] != runs[1]
+                        or [h["id"] for h in runs[0]] != baseline["runs"][c["id"]]["hybrid"]
+                    ):
+                        raise ValueError("Parallel search changed ranking")
+                continue
             original = measure("bm25_baseline", search, rows, q, 10)
             matches = measure("bm25_indexed", fast, rows, q, 10)
             if matches != original:
@@ -70,4 +85,8 @@ def run():
 
 
 if __name__ == "__main__":
-    print(json.dumps(run(), indent=2))
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--parallel", action="store_true")
+    print(json.dumps(run(parser.parse_args().parallel), indent=2))

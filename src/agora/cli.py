@@ -67,6 +67,7 @@ def main(argv: list[str] | None = None) -> int:
     find.add_argument("--kind", choices=sorted({s.kind for s in SOURCES.values()}))
     find.add_argument("--source", choices=SOURCES, metavar="SLUG", help="Rank only this work")
     find.add_argument("--method", choices=["bm25", "dense", "hybrid"])
+    find.add_argument("--parallel", action="store_true", help="Overlap hybrid search branches")
     find.add_argument(
         "--depth", type=positive_int, help="Candidates per hybrid ranking (default 10)"
     )
@@ -139,6 +140,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{stats[0]} turns, {stats[1]} answer windows, {stats[2]} parent vectors")
             return 0
         if args.command == "search":
+            if args.parallel and args.method != "hybrid":
+                parser.error("--parallel requires --method hybrid")
             if args.context_weight is not None and args.strategy != "separate":
                 raise ValueError("--context-weight requires --strategy separate")
             if args.strategy:
@@ -195,6 +198,7 @@ def main(argv: list[str] | None = None) -> int:
                     args.limit,
                     depth=args.depth or DEPTH,
                     lexical=lexical,
+                    parallel=args.parallel,
                 )
             else:
                 results = dense_search(rows, matrix, model, args.question, args.limit)

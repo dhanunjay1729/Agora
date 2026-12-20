@@ -1,0 +1,12 @@
+{
+  "sequential": {
+    "median_ms": 45.036,
+    "p95_ms": 75.489,
+    "samples": 200
+  },
+  "parallel": {
+    "median_ms": 49.565,
+    "p95_ms": 75.467,
+    "samples": 200
+  }
+}

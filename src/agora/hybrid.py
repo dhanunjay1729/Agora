@@ -1,5 +1,7 @@
 """Equal-weight reciprocal rank fusion over two rankings of the same chunks."""
 
+from concurrent.futures import ThreadPoolExecutor
+
 from agora.dense import dense_search
 from agora.retrieval import search
 
@@ -19,11 +21,20 @@ def fuse(bm25, dense):
     return sorted(by_id.values(), key=lambda hit: (-hit["score"], hit["id"]))
 
 
-def hybrid_search(rows, matrix, encoder, question, limit=3, *, depth=DEPTH, lexical=search):
+def hybrid_search(
+    rows, matrix, encoder, question, limit=3, *, depth=DEPTH, lexical=search, parallel=False
+):
     if not 0 < limit <= depth:
         raise ValueError("Hybrid search requires 0 < limit <= depth")
     if not question.strip():
         return []
-    matches = lexical(rows, question, depth)
-    semantic = dense_search(rows, matrix, encoder, question, depth)
+    if parallel:
+        # Keep the encoder on its caller thread, and give SQLite its own connection.
+        with ThreadPoolExecutor(max_workers=1) as pool:
+            pending = pool.submit(lexical, rows, question, depth)
+            semantic = dense_search(rows, matrix, encoder, question, depth)
+            matches = pending.result()
+    else:
+        matches = lexical(rows, question, depth)
+        semantic = dense_search(rows, matrix, encoder, question, depth)
     return fuse(matches, semantic)[:limit]

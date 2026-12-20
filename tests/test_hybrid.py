@@ -1,5 +1,5 @@
 import json
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 import numpy as np
 import pytest
@@ -48,3 +48,33 @@ def test_hybrid_cli_returns_traceable_json(tmp_path, edition_bytes, capsys):
         assert data["results"][0]["ranks"] == {"bm25": 1, "dense": 2}
         assert data["rrf"] == {"constant": 60, "depth": 10}
         assert "embedding" not in data["results"][0]
+
+
+def test_parallel_overlap_and_error_propagation():
+    from threading import Event
+
+    started = Event()
+    release = Event()
+
+    def keyword(*args):
+        started.set()
+        assert release.wait(3)
+        return [{"id": 1}]
+
+    def semantic(*args):
+        assert started.wait(3)
+        release.set()
+        return [{"id": 2}]
+
+    with patch("agora.hybrid.dense_search", side_effect=semantic):
+        actual = hybrid_search([], None, None, "a", lexical=keyword, parallel=True)
+        assert actual == fuse([{"id": 1}], [{"id": 2}])
+        with pytest.raises(RuntimeError, match="keyword"):
+            hybrid_search(
+                [],
+                None,
+                None,
+                "a",
+                lexical=Mock(side_effect=RuntimeError("keyword")),
+                parallel=True,
+            )
