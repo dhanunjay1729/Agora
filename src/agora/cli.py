@@ -14,6 +14,13 @@ from agora.retrieval import search
 from agora.storage import cached_sources, ingest, read_index
 
 
+def search_scope(rows, source=None):
+    """Avoid competing translations unless an edition was explicitly requested."""
+    if not source and any(r["source_id"] == "meditations" for r in rows):
+        return [r for r in rows if r["source_id"] != "meditations-long"]
+    return rows
+
+
 def positive_int(value: str) -> int:
     number = int(value)
     if number <= 0:
@@ -174,9 +181,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "info":
             print(json.dumps(metadata, indent=2, ensure_ascii=False))
             return 0
-        # Keep parallel translations from competing in broad searches.
-        if not args.source and any(r["source_id"] == "meditations" for r in rows):
-            rows = [r for r in rows if r["source_id"] != "meditations-long"]
+        rows = search_scope(rows, args.source)
         if dense:
             from agora.dense import Encoder, dense_search, key_for, unpack
 

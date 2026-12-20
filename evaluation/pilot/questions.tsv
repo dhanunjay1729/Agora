@@ -1,0 +1,51 @@
+id	person	question
+s01	socrates	Why did the oracle call Socrates wise if he claimed to know so little?
+s02	socrates	Why refuse the chance to escape from prison?
+s03	socrates	Does divine approval make an act pious or does its piety explain the approval?
+s04	socrates	How could someone search for something they know nothing about?
+s05	socrates	Why compare public speaking to cooking?
+s06	socrates	Is it worse to suffer an injustice or to commit one, and why?
+s07	socrates	What does the example of a boy solving a geometry problem show about learning?
+s08	socrates	Why should a philosopher be prepared to die?
+s09	socrates	Why should I listen to an expert instead of the majority?
+s10	socrates	Would Socrates give up questioning people if it would save his life?
+k01	karpathy	What should I inspect before training a neural network on a new dataset?
+k02	karpathy	How does a tokenizer make arithmetic harder for language models?
+k03	karpathy	Why try to overfit a tiny batch during debugging?
+k04	karpathy	What does backpropagation tell us about changing a weight?
+k05	karpathy	How does a recurrent network generate new text one character at a time?
+k06	karpathy	Why subtract one Pong frame from the next?
+k07	karpathy	What makes picking a PhD advisor so important?
+k08	karpathy	How can I tell if my tanh neurons are saturated?
+k09	karpathy	How does vibe coding differ from responsible use of coding agents?
+k10	karpathy	Why is it hard for a person to classify ImageNet pictures correctly?
+g01	graham	Why would a startup do work that cannot scale?
+g02	graham	How does a single afternoon meeting hurt a programmer's productivity?
+g03	graham	What separates a startup from a newly opened local business?
+g04	graham	Why can a tiny initial market be a good sign?
+g05	graham	What is the point of becoming ramen profitable?
+g06	graham	How can I discover problems worth building a company around?
+g07	graham	When is a Lisp macro more useful than a function?
+g08	graham	Why might a founder need to talk directly to employees several levels down?
+g09	graham	How can writing an essay change what I think?
+g10	graham	Why is choosing a cofounder such a consequential decision?
+t01	tyson	How do we infer the presence of matter we can't see?
+t02	tyson	What is dark energy doing to the expansion of the universe?
+t03	tyson	Why do astronauts appear weightless if Earth still attracts them?
+t04	tyson	What causes the ocean to bulge on the side opposite the Moon?
+t05	tyson	What does a parsec actually measure?
+t06	tyson	How could we prevent an asteroid from hitting Earth?
+t07	tyson	Why do storms rotate differently north and south of the equator?
+t08	tyson	What can a star's spectrum tell us about its composition?
+t09	tyson	Why isn't an unidentified flying object evidence of aliens?
+t10	tyson	How does viewing Earth from space change our sense of national boundaries?
+a01	aurelius	How should I prepare myself in the morning for dealing with difficult people?
+a02	aurelius	Why get out of a warm bed when I could stay comfortable?
+a03	aurelius	How can I retreat from the noise of daily life without leaving town?
+a04	aurelius	Why is chasing fame after death a waste of effort?
+a05	aurelius	How can I respond to an insult without becoming like the person who insulted me?
+a06	aurelius	What should I do if someone convincingly shows me I am wrong?
+a07	aurelius	Why is acting against other people contrary to our nature?
+a08	aurelius	How can changing my judgment about an event relieve my distress?
+a09	aurelius	What did Marcus learn from his grandfather?
+a10	aurelius	How should I think about the limited time I have left to live?
