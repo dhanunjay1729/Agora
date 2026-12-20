@@ -67,6 +67,9 @@ def main(argv: list[str] | None = None) -> int:
     find.add_argument("--kind", choices=sorted({s.kind for s in SOURCES.values()}))
     find.add_argument("--source", choices=SOURCES, metavar="SLUG", help="Rank only this work")
     find.add_argument("--method", choices=["bm25", "dense", "hybrid"])
+    find.add_argument(
+        "--dense-weight", type=float, help="Dense vote weight in hybrid search (default 1)"
+    )
     find.add_argument("--parallel", action="store_true", help="Overlap hybrid search branches")
     find.add_argument(
         "--depth", type=positive_int, help="Candidates per hybrid ranking (default 10)"
@@ -140,6 +143,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{stats[0]} turns, {stats[1]} answer windows, {stats[2]} parent vectors")
             return 0
         if args.command == "search":
+            if args.dense_weight is not None and args.method != "hybrid":
+                parser.error("--dense-weight requires --method hybrid")
             if args.parallel and args.method != "hybrid":
                 parser.error("--parallel requires --method hybrid")
             if args.context_weight is not None and args.strategy != "separate":
@@ -199,6 +204,7 @@ def main(argv: list[str] | None = None) -> int:
                     depth=args.depth or DEPTH,
                     lexical=lexical,
                     parallel=args.parallel,
+                    dense_weight=1.0 if args.dense_weight is None else args.dense_weight,
                 )
             else:
                 results = dense_search(rows, matrix, model, args.question, args.limit)
@@ -209,6 +215,8 @@ def main(argv: list[str] | None = None) -> int:
             payload = {"source": metadata, "results": results}
             if hybrid:
                 payload["rrf"] = {"depth": args.depth or DEPTH, "constant": CONSTANT}
+                if args.dense_weight is not None:
+                    payload["rrf"]["dense_weight"] = args.dense_weight
             print(json.dumps(payload, ensure_ascii=False, indent=2))
             return 0
         if not results:

@@ -1,0 +1,434 @@
+{
+  "paired_hit3": {
+    "d10_w1_vs_d10_w1.5": {
+      "first_only": 2,
+      "second_only": 2,
+      "both": 35,
+      "neither": 11
+    },
+    "d10_w1_vs_d20_w1": {
+      "first_only": 3,
+      "second_only": 4,
+      "both": 34,
+      "neither": 9
+    },
+    "d10_w1_vs_d20_w1.5": {
+      "first_only": 4,
+      "second_only": 6,
+      "both": 33,
+      "neither": 7
+    },
+    "d10_w1_vs_d50_w1": {
+      "first_only": 5,
+      "second_only": 5,
+      "both": 32,
+      "neither": 8
+    },
+    "d10_w1_vs_d50_w1.5": {
+      "first_only": 6,
+      "second_only": 6,
+      "both": 31,
+      "neither": 7
+    },
+    "d10_w1_vs_d5_w1": {
+      "first_only": 1,
+      "second_only": 3,
+      "both": 36,
+      "neither": 10
+    },
+    "d10_w1_vs_d5_w1.5": {
+      "first_only": 4,
+      "second_only": 5,
+      "both": 33,
+      "neither": 8
+    },
+    "d10_w1.5_vs_d20_w1": {
+      "first_only": 4,
+      "second_only": 5,
+      "both": 33,
+      "neither": 8
+    },
+    "d10_w1.5_vs_d20_w1.5": {
+      "first_only": 2,
+      "second_only": 4,
+      "both": 35,
+      "neither": 9
+    },
+    "d10_w1.5_vs_d50_w1": {
+      "first_only": 4,
+      "second_only": 4,
+      "both": 33,
+      "neither": 9
+    },
+    "d10_w1.5_vs_d50_w1.5": {
+      "first_only": 4,
+      "second_only": 4,
+      "both": 33,
+      "neither": 9
+    },
+    "d10_w1.5_vs_d5_w1": {
+      "first_only": 2,
+      "second_only": 4,
+      "both": 35,
+      "neither": 9
+    },
+    "d10_w1.5_vs_d5_w1.5": {
+      "first_only": 2,
+      "second_only": 3,
+      "both": 35,
+      "neither": 10
+    },
+    "d20_w1_vs_d20_w1.5": {
+      "first_only": 2,
+      "second_only": 3,
+      "both": 36,
+      "neither": 9
+    },
+    "d20_w1_vs_d50_w1": {
+      "first_only": 2,
+      "second_only": 1,
+      "both": 36,
+      "neither": 11
+    },
+    "d20_w1_vs_d50_w1.5": {
+      "first_only": 3,
+      "second_only": 2,
+      "both": 35,
+      "neither": 10
+    },
+    "d20_w1_vs_d5_w1": {
+      "first_only": 4,
+      "second_only": 5,
+      "both": 34,
+      "neither": 7
+    },
+    "d20_w1_vs_d5_w1.5": {
+      "first_only": 7,
+      "second_only": 7,
+      "both": 31,
+      "neither": 5
+    },
+    "d20_w1.5_vs_d50_w1": {
+      "first_only": 3,
+      "second_only": 1,
+      "both": 36,
+      "neither": 10
+    },
+    "d20_w1.5_vs_d50_w1.5": {
+      "first_only": 2,
+      "second_only": 0,
+      "both": 37,
+      "neither": 11
+    },
+    "d20_w1.5_vs_d5_w1": {
+      "first_only": 5,
+      "second_only": 5,
+      "both": 34,
+      "neither": 6
+    },
+    "d20_w1.5_vs_d5_w1.5": {
+      "first_only": 5,
+      "second_only": 4,
+      "both": 34,
+      "neither": 7
+    },
+    "d50_w1_vs_d50_w1.5": {
+      "first_only": 1,
+      "second_only": 1,
+      "both": 36,
+      "neither": 12
+    },
+    "d50_w1_vs_d5_w1": {
+      "first_only": 5,
+      "second_only": 7,
+      "both": 32,
+      "neither": 6
+    },
+    "d50_w1_vs_d5_w1.5": {
+      "first_only": 6,
+      "second_only": 7,
+      "both": 31,
+      "neither": 6
+    },
+    "d50_w1.5_vs_d5_w1": {
+      "first_only": 5,
+      "second_only": 7,
+      "both": 32,
+      "neither": 6
+    },
+    "d50_w1.5_vs_d5_w1.5": {
+      "first_only": 5,
+      "second_only": 6,
+      "both": 32,
+      "neither": 7
+    },
+    "d5_w1_vs_d5_w1.5": {
+      "first_only": 4,
+      "second_only": 3,
+      "both": 35,
+      "neither": 8
+    }
+  },
+  "missed_by_all": [
+    "g08",
+    "k02",
+    "s10",
+    "t10"
+  ],
+  "questions": 50,
+  "judgments": 307,
+  "overall": {
+    "d10_w1": {
+      "hit1": 0.5,
+      "hit3": 0.74,
+      "precision3": 0.3733
+    },
+    "d10_w1.5": {
+      "hit1": 0.5,
+      "hit3": 0.74,
+      "precision3": 0.4333
+    },
+    "d20_w1": {
+      "hit1": 0.46,
+      "hit3": 0.76,
+      "precision3": 0.4133
+    },
+    "d20_w1.5": {
+      "hit1": 0.44,
+      "hit3": 0.78,
+      "precision3": 0.4133
+    },
+    "d50_w1": {
+      "hit1": 0.44,
+      "hit3": 0.74,
+      "precision3": 0.42
+    },
+    "d50_w1.5": {
+      "hit1": 0.4,
+      "hit3": 0.74,
+      "precision3": 0.4133
+    },
+    "d5_w1": {
+      "hit1": 0.48,
+      "hit3": 0.78,
+      "precision3": 0.3933
+    },
+    "d5_w1.5": {
+      "hit1": 0.46,
+      "hit3": 0.76,
+      "precision3": 0.46
+    }
+  },
+  "by_person": {
+    "aurelius": {
+      "d10_w1": {
+        "hit1": 0.5,
+        "hit3": 0.8,
+        "precision3": 0.3
+      },
+      "d10_w1.5": {
+        "hit1": 0.5,
+        "hit3": 0.7,
+        "precision3": 0.3
+      },
+      "d20_w1": {
+        "hit1": 0.4,
+        "hit3": 0.9,
+        "precision3": 0.4
+      },
+      "d20_w1.5": {
+        "hit1": 0.3,
+        "hit3": 0.8,
+        "precision3": 0.3333
+      },
+      "d50_w1": {
+        "hit1": 0.4,
+        "hit3": 0.8,
+        "precision3": 0.3667
+      },
+      "d50_w1.5": {
+        "hit1": 0.3,
+        "hit3": 0.8,
+        "precision3": 0.3667
+      },
+      "d5_w1": {
+        "hit1": 0.3,
+        "hit3": 0.7,
+        "precision3": 0.2333
+      },
+      "d5_w1.5": {
+        "hit1": 0.3,
+        "hit3": 0.7,
+        "precision3": 0.3
+      }
+    },
+    "graham": {
+      "d10_w1": {
+        "hit1": 0.6,
+        "hit3": 0.8,
+        "precision3": 0.5
+      },
+      "d10_w1.5": {
+        "hit1": 0.6,
+        "hit3": 0.9,
+        "precision3": 0.7
+      },
+      "d20_w1": {
+        "hit1": 0.6,
+        "hit3": 0.8,
+        "precision3": 0.6
+      },
+      "d20_w1.5": {
+        "hit1": 0.6,
+        "hit3": 0.9,
+        "precision3": 0.6
+      },
+      "d50_w1": {
+        "hit1": 0.6,
+        "hit3": 0.9,
+        "precision3": 0.6667
+      },
+      "d50_w1.5": {
+        "hit1": 0.5,
+        "hit3": 0.9,
+        "precision3": 0.6333
+      },
+      "d5_w1": {
+        "hit1": 0.6,
+        "hit3": 0.8,
+        "precision3": 0.5333
+      },
+      "d5_w1.5": {
+        "hit1": 0.6,
+        "hit3": 0.9,
+        "precision3": 0.7333
+      }
+    },
+    "karpathy": {
+      "d10_w1": {
+        "hit1": 0.4,
+        "hit3": 0.8,
+        "precision3": 0.5
+      },
+      "d10_w1.5": {
+        "hit1": 0.4,
+        "hit3": 0.8,
+        "precision3": 0.4667
+      },
+      "d20_w1": {
+        "hit1": 0.4,
+        "hit3": 0.7,
+        "precision3": 0.3667
+      },
+      "d20_w1.5": {
+        "hit1": 0.4,
+        "hit3": 0.7,
+        "precision3": 0.3667
+      },
+      "d50_w1": {
+        "hit1": 0.4,
+        "hit3": 0.7,
+        "precision3": 0.3667
+      },
+      "d50_w1.5": {
+        "hit1": 0.4,
+        "hit3": 0.7,
+        "precision3": 0.3667
+      },
+      "d5_w1": {
+        "hit1": 0.6,
+        "hit3": 0.8,
+        "precision3": 0.5
+      },
+      "d5_w1.5": {
+        "hit1": 0.5,
+        "hit3": 0.8,
+        "precision3": 0.4667
+      }
+    },
+    "socrates": {
+      "d10_w1": {
+        "hit1": 0.4,
+        "hit3": 0.6,
+        "precision3": 0.3333
+      },
+      "d10_w1.5": {
+        "hit1": 0.4,
+        "hit3": 0.6,
+        "precision3": 0.4
+      },
+      "d20_w1": {
+        "hit1": 0.4,
+        "hit3": 0.7,
+        "precision3": 0.3667
+      },
+      "d20_w1.5": {
+        "hit1": 0.4,
+        "hit3": 0.8,
+        "precision3": 0.4667
+      },
+      "d50_w1": {
+        "hit1": 0.3,
+        "hit3": 0.6,
+        "precision3": 0.3333
+      },
+      "d50_w1.5": {
+        "hit1": 0.3,
+        "hit3": 0.7,
+        "precision3": 0.4
+      },
+      "d5_w1": {
+        "hit1": 0.5,
+        "hit3": 0.7,
+        "precision3": 0.3333
+      },
+      "d5_w1.5": {
+        "hit1": 0.5,
+        "hit3": 0.8,
+        "precision3": 0.4667
+      }
+    },
+    "tyson": {
+      "d10_w1": {
+        "hit1": 0.6,
+        "hit3": 0.7,
+        "precision3": 0.2333
+      },
+      "d10_w1.5": {
+        "hit1": 0.6,
+        "hit3": 0.7,
+        "precision3": 0.3
+      },
+      "d20_w1": {
+        "hit1": 0.5,
+        "hit3": 0.7,
+        "precision3": 0.3333
+      },
+      "d20_w1.5": {
+        "hit1": 0.5,
+        "hit3": 0.7,
+        "precision3": 0.3
+      },
+      "d50_w1": {
+        "hit1": 0.5,
+        "hit3": 0.7,
+        "precision3": 0.3667
+      },
+      "d50_w1.5": {
+        "hit1": 0.5,
+        "hit3": 0.6,
+        "precision3": 0.3
+      },
+      "d5_w1": {
+        "hit1": 0.4,
+        "hit3": 0.9,
+        "precision3": 0.3667
+      },
+      "d5_w1.5": {
+        "hit1": 0.4,
+        "hit3": 0.6,
+        "precision3": 0.3333
+      }
+    }
+  }
+}

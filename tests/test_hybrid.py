@@ -78,3 +78,20 @@ def test_parallel_overlap_and_error_propagation():
                 lexical=Mock(side_effect=RuntimeError("keyword")),
                 parallel=True,
             )
+
+
+def test_weighted_votes():
+    a, b = {"id": 1}, {"id": 2}
+    assert fuse([a], [b], dense_weight=1.5)[0]["id"] == 2
+    assert fuse([a], [a], dense_weight=1.5)[0]["score"] == pytest.approx(2.5 / 61)
+    for invalid in (0, -1, np.inf, np.nan):
+        with pytest.raises(ValueError, match="weight"):
+            fuse([a], [b], dense_weight=invalid)
+
+
+def test_fusion_scores_replay():
+    from agora.tune import OUT, evaluate
+
+    report = evaluate()
+    assert report == json.loads((OUT / "fusion_scores.json").read_text())
+    assert report["overall"]["d10_w1"]["hit3"] == 0.74
