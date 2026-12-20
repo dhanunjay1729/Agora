@@ -10,15 +10,8 @@ from urllib.error import URLError
 from agora.catalog import SOURCES
 from agora.hybrid import CONSTANT, DEPTH, hybrid_search
 from agora.ingest import download
-from agora.retrieval import search
+from agora.lexical import indexed, rebuild, search_scope
 from agora.storage import cached_sources, ingest, read_index
-
-
-def search_scope(rows, source=None):
-    """Avoid competing translations unless an edition was explicitly requested."""
-    if not source and any(r["source_id"] == "meditations" for r in rows):
-        return [r for r in rows if r["source_id"] != "meditations-long"]
-    return rows
 
 
 def positive_int(value: str) -> int:
@@ -38,6 +31,7 @@ def main(argv: list[str] | None = None) -> int:
     target = load.add_mutually_exclusive_group()
     target.add_argument("--source", choices=SOURCES, metavar="SLUG", default="apology")
     target.add_argument("--all", action="store_true", help="Add all missing catalogue entries")
+    commands.add_parser("lexical", help="Build BM25 postings for an existing index")
     commands.add_parser("catalog", help="List available sources without downloading")
     find_persons = sorted({s.person_id for s in SOURCES.values()})
     target.add_argument("--person", choices=find_persons, help="Add missing sources for one person")
@@ -82,6 +76,10 @@ def main(argv: list[str] | None = None) -> int:
     commands.add_parser("info", help="Show source provenance and chunking configuration")
     args = parser.parse_args(argv)
     try:
+        if args.command == "lexical":
+            rebuild(args.data_dir)
+            print("Built BM25 index.")
+            return 0
         if args.command == "catalog":
             for slug, source in sorted(SOURCES.items()):
                 print(f"{source.person_id} | {slug} | {source.title} | {source.url}")
@@ -182,6 +180,7 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps(metadata, indent=2, ensure_ascii=False))
             return 0
         rows = search_scope(rows, args.source)
+        lexical = indexed(args.data_dir, metadata, args.person, args.source, args.kind)
         if dense:
             from agora.dense import Encoder, dense_search, key_for, unpack
 
@@ -189,12 +188,18 @@ def main(argv: list[str] | None = None) -> int:
             model = Encoder(args.data_dir, key=key_for(metadata))
             if hybrid:
                 results = hybrid_search(
-                    rows, matrix, model, args.question, args.limit, depth=args.depth or DEPTH
+                    rows,
+                    matrix,
+                    model,
+                    args.question,
+                    args.limit,
+                    depth=args.depth or DEPTH,
+                    lexical=lexical,
                 )
             else:
                 results = dense_search(rows, matrix, model, args.question, args.limit)
         else:
-            results = search(rows, args.question, args.limit)
+            results = lexical(rows, args.question, args.limit)
         metric = {"hybrid": "RRF", "dense": "Cosine", "bm25": "BM25"}[args.method]
         if args.as_json:
             payload = {"source": metadata, "results": results}

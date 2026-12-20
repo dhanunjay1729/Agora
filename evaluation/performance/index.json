@@ -1,0 +1,22 @@
+{
+  "bm25_baseline": {
+    "median_ms": 299.596,
+    "p95_ms": 951.965,
+    "samples": 50
+  },
+  "bm25_indexed": {
+    "median_ms": 5.997,
+    "p95_ms": 19.905,
+    "samples": 50
+  },
+  "hybrid_baseline": {
+    "median_ms": 297.686,
+    "p95_ms": 1019.232,
+    "samples": 50
+  },
+  "hybrid_indexed": {
+    "median_ms": 50.631,
+    "p95_ms": 73.741,
+    "samples": 50
+  }
+}

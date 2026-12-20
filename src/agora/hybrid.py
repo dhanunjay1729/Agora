@@ -19,11 +19,11 @@ def fuse(bm25, dense):
     return sorted(by_id.values(), key=lambda hit: (-hit["score"], hit["id"]))
 
 
-def hybrid_search(rows, matrix, encoder, question, limit=3, *, depth=DEPTH):
+def hybrid_search(rows, matrix, encoder, question, limit=3, *, depth=DEPTH, lexical=search):
     if not 0 < limit <= depth:
         raise ValueError("Hybrid search requires 0 < limit <= depth")
     if not question.strip():
         return []
-    lexical = search(rows, question, depth)
+    matches = lexical(rows, question, depth)
     semantic = dense_search(rows, matrix, encoder, question, depth)
-    return fuse(lexical, semantic)[:limit]
+    return fuse(matches, semantic)[:limit]

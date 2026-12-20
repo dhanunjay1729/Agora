@@ -11,6 +11,7 @@ from pathlib import Path
 
 from agora.catalog import SOURCES
 from agora.ingest import LEGACY_VERSION, MAX_DOWNLOAD_BYTES, PIPELINE_VERSION, make_chunks
+from agora.lexical import build
 from agora.media import Media
 
 
@@ -144,6 +145,7 @@ def ingest(
                     for slug, c in chunks
                 ],
             )
+            metadata["lexical"] = build(db)
             if encoder:
                 db.execute("""CREATE TABLE vectors(
                   chunk_id INTEGER PRIMARY KEY REFERENCES chunks(id), embedding BLOB NOT NULL)""")
