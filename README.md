@@ -2,7 +2,7 @@
 
 Conversations across centuries, grounded in sources.
 
-**Milestone 5.4** adds speaker-aware conversation search. The main index covers 36 sources across Socrates and Andrej Karpathy in one local SQLite
+**Milestone 5.5** covers 382 sources across five people in one local SQLite
 collection. Search with BM25, dense embeddings or hybrid retrieval. Each result
 identifies its source, author and position. The CLI retrieves evidence only.
 
@@ -34,6 +34,52 @@ current working directory. `.data/agora.db` contains metadata and chunks.
 `.data/raw/` retains the original download with its attribution and license. These
 generated files are ignored by Git. Reingestion replaces the index; it does not
 append duplicate chunks. See the two-source setup below to add Karpathy.
+
+## Milestone 5.5 · Search five people
+
+The [source manifest](src/agora/library.json) adds 346 entries to the original 36.
+An entry can represent a book, an episode or one quoted post. See the
+[local audit totals](evaluation/corpus55.json) for passage counts by person.
+
+| Person | Added material |
+| --- | --- |
+| Marcus Aurelius | All 12 books of *Meditations* in the [Casaubon](https://www.gutenberg.org/ebooks/2680) and [Long](https://www.gutenberg.org/ebooks/15877) translations, plus four letters to Fronto grouped as one source |
+| Paul Graham | 231 [essays](https://www.paulgraham.com/articles.html), [On Lisp](https://www.paulgraham.com/lib/paulgraham/onlisp.pdf), two interviews and one X excerpt |
+| Neil deGrasse Tyson | 51 essays, six letters, four speeches, 33 StarTalk episodes, one interview, two [book excerpts](https://www.cbsnews.com/news/book-excerpt-neil-degrasse-tyson-astrophysics-for-people-in-a-hurry/) in one source and 12 X excerpts from one film thread |
+
+Use a single source for a quick trial. For a full build, install
+`pdftotext` (Ubuntu package `poppler-utils`) to read the pinned *On Lisp* PDF.
+The parser checks the PDF hash before invoking Poppler. Text extraction can
+vary across Poppler versions. Downloaded pages and vectors stay in `.data/`.
+
+```bash
+uv sync --locked --extra dense
+.venv/bin/agora ingest --person aurelius
+.venv/bin/agora search "virtue" --source meditations-long
+.venv/bin/agora ingest --all
+.venv/bin/agora embed
+.venv/bin/python -m agora.audit
+.venv/bin/agora conversations
+.venv/bin/agora search "How do founders find startup ideas?" --person graham --method hybrid
+.venv/bin/agora search "dark energy" --person tyson --kind podcast --method dense
+```
+
+Bulk ingest fetches missing entries, sharing one download per URL within a run.
+An unavailable page or changed passage can stop a build. The prior snapshot
+stays intact. Use `ingest --source SLUG --file PATH` for a matching local edition.
+Run embed and then conversations after changing the collection.
+
+- When both translations are indexed, broad searches use Casaubon to avoid
+  returning one thought twice. Select `--source meditations-long` for Long.
+- StarTalk speaker numbers vary by episode. The parser finds Tyson’s spoken
+  introduction and groups his captions with block start times. Automated speaker
+  labels can be wrong. Check the linked recording before quoting a passage.
+- The three new interviews retain guest passages only. Conversation mode still
+  covers the seven sources listed below. The X excerpts have original post links
+  and are a small convenience sample.
+- The audit checks extracted text, offsets and attribution metadata. It cannot
+  establish completeness, speaker accuracy or retrieval quality. The older
+  evaluation scores apply only to their original datasets.
 
 ## Milestone 5.4 · Search conversations with the previous speaker’s context
 
@@ -96,7 +142,7 @@ independent questions and more complete judgments before tuning the weight.
 Open the [interactive media guide](docs/media.html) locally to compare five searches,
 inspect the 17 new sources and try filtering out host turns.
 
-The full index includes the earlier 19 written sources plus 17 new entries.
+The 5.3 snapshot included the earlier 19 written sources plus 17 new entries.
 Run these from the repository root to build or expand the collection.
 
 ```bash

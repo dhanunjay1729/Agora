@@ -1,0 +1,62 @@
+{
+  "encoder": "intfloat/e5-small-v2@ffb93f3bd4047442299a41ebb6fa998a38507c52:unit-f32-v1:'query: ':'passage: '",
+  "sources": 382,
+  "chunks": 14461,
+  "people": {
+    "aurelius": {
+      "sources": 3,
+      "kinds": {
+        "letter": 1,
+        "book": 2
+      },
+      "words": 106135,
+      "chunks": 961
+    },
+    "graham": {
+      "sources": 235,
+      "kinds": {
+        "interview": 2,
+        "x-excerpt": 1,
+        "book": 1,
+        "essay": 231
+      },
+      "words": 702559,
+      "chunks": 7284
+    },
+    "karpathy": {
+      "sources": 30,
+      "kinds": {
+        "article": 13,
+        "interview": 1,
+        "lecture": 8,
+        "podcast": 2,
+        "talk": 1,
+        "x-excerpt": 5
+      },
+      "words": 245169,
+      "chunks": 2636
+    },
+    "socrates": {
+      "sources": 6,
+      "kinds": {
+        "book": 6
+      },
+      "words": 99328,
+      "chunks": 931
+    },
+    "tyson": {
+      "sources": 108,
+      "kinds": {
+        "podcast": 33,
+        "speech": 4,
+        "essay": 51,
+        "letter": 6,
+        "book-excerpt": 1,
+        "interview": 1,
+        "x-excerpt": 12
+      },
+      "words": 285197,
+      "chunks": 2649
+    }
+  }
+}
