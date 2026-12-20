@@ -1,0 +1,511 @@
+{
+  "questions": 50,
+  "known_hits": {
+    "minilm": {
+      "3": 38,
+      "10": 45,
+      "20": 46,
+      "50": 47
+    },
+    "multiqa": {
+      "3": 38,
+      "10": 43,
+      "20": 44,
+      "50": 46
+    },
+    "e5": {
+      "3": 38,
+      "10": 43,
+      "20": 45,
+      "50": 48
+    },
+    "bge": {
+      "3": 39,
+      "10": 45,
+      "20": 45,
+      "50": 46
+    },
+    "bm25": {
+      "3": 32,
+      "10": 36,
+      "20": 40,
+      "50": 44
+    },
+    "rrf50": {
+      "3": 33,
+      "10": 45,
+      "20": 46,
+      "50": 47
+    }
+  },
+  "probes": {
+    "a03": {
+      "chunk": 1989,
+      "ranks": {
+        "minilm": 30,
+        "multiqa": 10,
+        "e5": 54,
+        "bge": 16,
+        "bm25": null,
+        "rrf50": null
+      }
+    },
+    "g08": {
+      "chunk": 6032,
+      "ranks": {
+        "minilm": 6,
+        "multiqa": 23,
+        "e5": 27,
+        "bge": 7,
+        "bm25": 657,
+        "rrf50": null
+      }
+    },
+    "k02": {
+      "chunk": 3477,
+      "ranks": {
+        "minilm": 59,
+        "multiqa": 59,
+        "e5": 18,
+        "bge": 26,
+        "bm25": 91,
+        "rrf50": 35
+      }
+    },
+    "k06": {
+      "chunk": 11438,
+      "ranks": {
+        "minilm": 94,
+        "multiqa": 119,
+        "e5": 10,
+        "bge": 56,
+        "bm25": 17,
+        "rrf50": 2
+      }
+    },
+    "s04": {
+      "chunk": 2900,
+      "ranks": {
+        "minilm": 25,
+        "multiqa": 65,
+        "e5": 191,
+        "bge": 217,
+        "bm25": null,
+        "rrf50": null
+      }
+    },
+    "s10": {
+      "chunk": 76,
+      "ranks": {
+        "minilm": 279,
+        "multiqa": 310,
+        "e5": 45,
+        "bge": 91,
+        "bm25": 117,
+        "rrf50": null
+      }
+    }
+  },
+  "first": {
+    "a01": {
+      "minilm": 4,
+      "multiqa": 2,
+      "e5": 2,
+      "bge": 8,
+      "bm25": 16,
+      "rrf50": 9
+    },
+    "a02": {
+      "minilm": 7,
+      "multiqa": 10,
+      "e5": 46,
+      "bge": 165,
+      "bm25": 1,
+      "rrf50": 4
+    },
+    "a03": {
+      "minilm": 4,
+      "multiqa": 3,
+      "e5": 5,
+      "bge": 3,
+      "bm25": 224,
+      "rrf50": 17
+    },
+    "a04": {
+      "minilm": 2,
+      "multiqa": 2,
+      "e5": 2,
+      "bge": 2,
+      "bm25": 2,
+      "rrf50": 1
+    },
+    "a05": {
+      "minilm": 2,
+      "multiqa": 1,
+      "e5": 3,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "a06": {
+      "minilm": 1,
+      "multiqa": 4,
+      "e5": 8,
+      "bge": 1,
+      "bm25": 6,
+      "rrf50": 1
+    },
+    "a07": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 5,
+      "bm25": 31,
+      "rrf50": 3
+    },
+    "a08": {
+      "minilm": 1,
+      "multiqa": 2,
+      "e5": 2,
+      "bge": 4,
+      "bm25": 2,
+      "rrf50": 10
+    },
+    "a09": {
+      "minilm": 18,
+      "multiqa": 2,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "a10": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 17,
+      "rrf50": 3
+    },
+    "g01": {
+      "minilm": 3,
+      "multiqa": 10,
+      "e5": 2,
+      "bge": 1,
+      "bm25": 36,
+      "rrf50": 2
+    },
+    "g02": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "g03": {
+      "minilm": 2,
+      "multiqa": 34,
+      "e5": 3,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 4
+    },
+    "g04": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 4,
+      "rrf50": 2
+    },
+    "g05": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "g06": {
+      "minilm": 1,
+      "multiqa": 2,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 45,
+      "rrf50": 3
+    },
+    "g07": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "g08": {
+      "minilm": 6,
+      "multiqa": 23,
+      "e5": 27,
+      "bge": 7,
+      "bm25": 657,
+      "rrf50": null
+    },
+    "g09": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 2,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "g10": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 2,
+      "rrf50": 1
+    },
+    "k01": {
+      "minilm": 1,
+      "multiqa": 2,
+      "e5": 2,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 9
+    },
+    "k02": {
+      "minilm": 59,
+      "multiqa": 59,
+      "e5": 18,
+      "bge": 26,
+      "bm25": 91,
+      "rrf50": 35
+    },
+    "k03": {
+      "minilm": 1,
+      "multiqa": 2,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "k04": {
+      "minilm": 1,
+      "multiqa": 2,
+      "e5": 1,
+      "bge": 2,
+      "bm25": 1,
+      "rrf50": 3
+    },
+    "k05": {
+      "minilm": 3,
+      "multiqa": 1,
+      "e5": 2,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 2
+    },
+    "k06": {
+      "minilm": 94,
+      "multiqa": 119,
+      "e5": 10,
+      "bge": 56,
+      "bm25": 17,
+      "rrf50": 2
+    },
+    "k07": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "k08": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "k09": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "k10": {
+      "minilm": 5,
+      "multiqa": 3,
+      "e5": 1,
+      "bge": 4,
+      "bm25": 19,
+      "rrf50": 4
+    },
+    "s01": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 2,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "s02": {
+      "minilm": 2,
+      "multiqa": 3,
+      "e5": 2,
+      "bge": 2,
+      "bm25": 3,
+      "rrf50": 6
+    },
+    "s03": {
+      "minilm": 7,
+      "multiqa": 8,
+      "e5": 3,
+      "bge": 4,
+      "bm25": 2,
+      "rrf50": 4
+    },
+    "s04": {
+      "minilm": 25,
+      "multiqa": 65,
+      "e5": 191,
+      "bge": 217,
+      "bm25": null,
+      "rrf50": null
+    },
+    "s05": {
+      "minilm": 2,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 2,
+      "bm25": 3,
+      "rrf50": 2
+    },
+    "s06": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 2,
+      "rrf50": 1
+    },
+    "s07": {
+      "minilm": 1,
+      "multiqa": 2,
+      "e5": 1,
+      "bge": 2,
+      "bm25": 4,
+      "rrf50": 3
+    },
+    "s08": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 2,
+      "rrf50": 1
+    },
+    "s09": {
+      "minilm": 3,
+      "multiqa": 13,
+      "e5": 1,
+      "bge": 2,
+      "bm25": null,
+      "rrf50": 4
+    },
+    "s10": {
+      "minilm": 279,
+      "multiqa": 310,
+      "e5": 45,
+      "bge": 91,
+      "bm25": 117,
+      "rrf50": null
+    },
+    "t01": {
+      "minilm": 10,
+      "multiqa": 2,
+      "e5": 8,
+      "bge": 1,
+      "bm25": 2,
+      "rrf50": 1
+    },
+    "t02": {
+      "minilm": 3,
+      "multiqa": 3,
+      "e5": 17,
+      "bge": 3,
+      "bm25": 1,
+      "rrf50": 5
+    },
+    "t03": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "t04": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 2,
+      "rrf50": 1
+    },
+    "t05": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 1
+    },
+    "t06": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 48,
+      "rrf50": 6
+    },
+    "t07": {
+      "minilm": 2,
+      "multiqa": 2,
+      "e5": 2,
+      "bge": 3,
+      "bm25": 2,
+      "rrf50": 3
+    },
+    "t08": {
+      "minilm": 3,
+      "multiqa": 5,
+      "e5": 1,
+      "bge": 1,
+      "bm25": 4,
+      "rrf50": 1
+    },
+    "t09": {
+      "minilm": 2,
+      "multiqa": 1,
+      "e5": 9,
+      "bge": 1,
+      "bm25": 1,
+      "rrf50": 3
+    },
+    "t10": {
+      "minilm": 1,
+      "multiqa": 1,
+      "e5": 56,
+      "bge": 1,
+      "bm25": 3,
+      "rrf50": 9
+    }
+  }
+}
