@@ -1,0 +1,11 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "max_output": 2048,
+  "provider": "anthropic",
+  "question": "Why does Socrates think fearing death is unwise?",
+  "input_sha256": "d9ee512558366a163229e512bfad7b04fafb1096d2eee5b3f6c451c4c718a8b0",
+  "seconds": 5.19,
+  "charged_nano_usd": 660600,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In Plato's Apology, as translated by Benjamin Jowett, Socrates says a good man should ask whether his action is right or wrong, not calculate his chances of living or dying.\",\"citations\":[\"E3\"]},{\"kind\":\"documented\",\"text\":\"In Plato's Apology, Socrates cites Achilles as an example of someone who despised danger and death and preferred disgrace to death, which Plato presents as the admirable choice.\",\"citations\":[\"E3\"]},{\"kind\":\"documented\",\"text\":\"In Plato's Crito, Socrates says that although the many can kill us, a good life, not life itself, is what should be chiefly valued.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Plato's Socrates appears to reason that fear of death is unwise because it puts bodily survival above moral goodness. The passages do not use the word 'unwise' about fear of death, so this is an inference from the stated priorities.\",\"citations\":[\"E2\",\"E3\"]}]}"
+}

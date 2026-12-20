@@ -1,0 +1,10 @@
+{
+  "model": "openai/gpt-6-luna",
+  "provider": "openai",
+  "question": "Why should startups do things that do not scale?",
+  "input_sha256": "32c88a94be2f6bcd1fa9205e05cbe02065a42734f7e768a55a03fe76cf52288f",
+  "seconds": 2.24,
+  "charged_nano_usd": 173800,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham argues that startups should give exceptional attention to their first few customers because their satisfaction can generate word-of-mouth growth that compounds.\",\"citations\":[\"E1\"]}]}"
+}

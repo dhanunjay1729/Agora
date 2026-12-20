@@ -1,0 +1,10 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "anthropic",
+  "question": "Why should startups do things that do not scale?",
+  "input_sha256": "32c88a94be2f6bcd1fa9205e05cbe02065a42734f7e768a55a03fe76cf52288f",
+  "seconds": 5.1,
+  "charged_nano_usd": 590700,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In a 2013 essay, Paul Graham says Y Combinator often advises founders to do things that don't scale, and he describes this as a response to the belief that startups either take off on their own or fail.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham argues that giving extreme attention to a tiny initial group of customers may start exponential growth through word of mouth.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham says the same principle applies to anything that grows exponentially, and he uses learning as an example: early effort feels discouraging, but it makes later learning easier.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"The passages suggest Graham's reasoning is that early, unscalable effort compounds over time. They do not show that this works for every startup, and the evidence is his argument rather than measured outcomes.\",\"citations\":[\"E1\",\"E2\"]}]}"
+}

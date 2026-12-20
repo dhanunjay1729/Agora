@@ -1,0 +1,11 @@
+{
+  "model": "openai/gpt-5.4-nano",
+  "max_output": 2048,
+  "provider": "openai",
+  "question": "Why does Socrates think fearing death is unwise?",
+  "input_sha256": "d9ee512558366a163229e512bfad7b04fafb1096d2eee5b3f6c451c4c718a8b0",
+  "seconds": 1.48,
+  "charged_nano_usd": 332050,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Socrates (as presented by Plato in the Apology) thinks fearing death is unwise because a good person should not weigh life versus death, but should instead focus on whether actions are right or wrong.\",\"citations\":[\"E3\"]}]}"
+}

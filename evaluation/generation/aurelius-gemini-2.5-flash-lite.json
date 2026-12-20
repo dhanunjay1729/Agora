@@ -1,0 +1,10 @@
+{
+  "model": "google/gemini-2.5-flash-lite",
+  "provider": "google",
+  "question": "How should we respond to people who wrong us?",
+  "input_sha256": "836837387f7d3d3731d8b2efdfed1d004945ae02f13055f03417fd307178799d",
+  "seconds": 1.6,
+  "charged_nano_usd": 199100,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The most valuable pursuit in life is to interact with those who are dishonest and unjust in a manner that is gentle and loving, while remaining true to oneself.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Anger or hatred towards others arises from the mistaken belief that external events or other people are capable of causing harm.\",\"citations\":[\"E3\"]},{\"kind\":\"documented\",\"text\":\"One should not be angry with individuals who err or hold false beliefs, recognizing that their transgressions stem from the power of their own erroneous judgments, similar to how illness or poison affects the body.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"If one focuses solely on what is within their control, such as their own will and judgments, they will have no reason to complain about the gods or be hostile towards anyone.\",\"citations\":[\"E3\"]}]}"
+}

@@ -1,0 +1,10 @@
+{
+  "model": "google/gemini-2.5-flash-lite",
+  "provider": "google",
+  "question": "Why does Socrates think fearing death is unwise?",
+  "input_sha256": "d9ee512558366a163229e512bfad7b04fafb1096d2eee5b3f6c451c4c718a8b0",
+  "seconds": 1.24,
+  "charged_nano_usd": 167300,
+  "status": "Unknown citation",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Socrates believes that one should not consider the possibility of living or dying when acting. Instead, he contends that a person of any worth should only focus on whether their actions are morally right or wrong, and whether they are behaving as a good or bad person. Socrates cites Achilles as an example of someone who prioritized avoiding disgrace over fearing death.\",\"citations\":[{\"source_id\":\"apology\",\"id\":\"E3\"}]}]}"
+}

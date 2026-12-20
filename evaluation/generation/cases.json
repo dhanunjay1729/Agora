@@ -1,0 +1,56 @@
+{
+  "socrates": {
+    "question": "Why does Socrates think fearing death is unwise?",
+    "hits": [
+      [
+        217,
+        0.8850783109664917
+      ],
+      [
+        141,
+        0.8830779790878296
+      ],
+      [
+        72,
+        0.8830376863479614
+      ]
+    ],
+    "hash": "d9ee512558366a163229e512bfad7b04fafb1096d2eee5b3f6c451c4c718a8b0"
+  },
+  "graham": {
+    "question": "Why should startups do things that do not scale?",
+    "hits": [
+      [
+        9734,
+        0.8993104696273804
+      ],
+      [
+        5791,
+        0.8932881951332092
+      ],
+      [
+        6027,
+        0.8881262540817261
+      ]
+    ],
+    "hash": "32c88a94be2f6bcd1fa9205e05cbe02065a42734f7e768a55a03fe76cf52288f"
+  },
+  "aurelius": {
+    "question": "How should we respond to people who wrong us?",
+    "hits": [
+      [
+        2134,
+        0.8417259454727173
+      ],
+      [
+        2128,
+        0.8371121883392334
+      ],
+      [
+        2119,
+        0.8355949521064758
+      ]
+    ],
+    "hash": "836837387f7d3d3731d8b2efdfed1d004945ae02f13055f03417fd307178799d"
+  }
+}

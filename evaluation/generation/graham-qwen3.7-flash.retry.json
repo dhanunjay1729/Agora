@@ -1,0 +1,11 @@
+{
+  "model": "alibaba/qwen3.7-flash",
+  "max_output": 2048,
+  "provider": "alibaba",
+  "question": "Why should startups do things that do not scale?",
+  "input_sha256": "32c88a94be2f6bcd1fa9205e05cbe02065a42734f7e768a55a03fe76cf52288f",
+  "seconds": 1.82,
+  "charged_nano_usd": 44240,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham argues that startups should perform manual, non-scalable tasks to provide intense attention to early customers, which can trigger exponential growth through word of mouth.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"According to Paul Graham, this advice counters the mistaken belief among founders that success is automatic or that a lack of immediate traction proves the market does not exist.\",\"citations\":[\"E2\"]}]}"
+}

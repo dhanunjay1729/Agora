@@ -1,0 +1,10 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "anthropic",
+  "question": "How should we respond to people who wrong us?",
+  "input_sha256": "836837387f7d3d3731d8b2efdfed1d004945ae02f13055f03417fd307178799d",
+  "seconds": 5.18,
+  "charged_nano_usd": 644900,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius, in his Meditations (translated by Meric Casaubon), says that the sensible course is to treat people who act unjustly with patience and goodwill, and he describes this as one of the few things worth valuing.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Marcus Aurelius argues that people who wrong others are like people whose judgment is distorted by illness, so anger at them is out of place. He presents their wrongdoing as coming from error or false opinion.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Marcus Aurelius advises focusing only on what lies within one's own will. Since other people's conduct is largely outside that control, he says there is no need to become hostile toward them.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"Taken together, these passages suggest that Marcus Aurelius would have us respond to wrongdoers with understanding and composure rather than resentment. They are personal reflections he wrote for himself, so they do not establish a universal rule for everyone.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}"
+}

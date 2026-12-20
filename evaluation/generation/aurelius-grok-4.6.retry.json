@@ -1,0 +1,11 @@
+{
+  "model": "spacexai/grok-4.6",
+  "max_output": 2048,
+  "provider": "xai",
+  "question": "How should we respond to people who wrong us?",
+  "input_sha256": "836837387f7d3d3731d8b2efdfed1d004945ae02f13055f03417fd307178799d",
+  "seconds": 8.8,
+  "charged_nano_usd": 8728000,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius holds that the one thing worth esteeming is to deal meekly and lovingly, in truth and righteousness, with false and unrighteous people.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Marcus Aurelius asks why one should be angry at others, since error and false opinion can drive them to transgress as powerfully as disease or poison.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Marcus Aurelius writes that if people treat as good or bad only what depends on their own will, they have no occasion to be at enmity with anyone.\",\"citations\":[\"E3\"]}]}"
+}

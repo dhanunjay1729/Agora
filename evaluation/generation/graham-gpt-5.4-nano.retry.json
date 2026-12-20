@@ -1,0 +1,11 @@
+{
+  "model": "openai/gpt-5.4-nano",
+  "max_output": 2048,
+  "provider": "openai",
+  "question": "Why should startups do things that do not scale?",
+  "input_sha256": "32c88a94be2f6bcd1fa9205e05cbe02065a42734f7e768a55a03fe76cf52288f",
+  "seconds": 2.07,
+  "charged_nano_usd": 386600,
+  "status": "Embedded citation, link or quotation",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Startups should do things that don’t scale because, in Paul Graham’s framing, closely focusing on a tiny initial set of customers can help kick off exponential growth by word of mouth, and the same approach applies to any exponential growth process (including learning), which is initially difficult but gets easier once the first effort establishes a foothold.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham also connects this advice to Y Combinator’s guidance that founders commonly misunderstand how startups succeed (assuming they either take off or fail outright), and he presents “do things that don’t scale” as a corrective to that belief.\",\"citations\":[\"E2\"]}]}"
+}

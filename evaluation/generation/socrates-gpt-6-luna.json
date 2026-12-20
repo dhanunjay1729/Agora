@@ -1,0 +1,10 @@
+{
+  "model": "openai/gpt-6-luna",
+  "provider": "openai",
+  "question": "Why does Socrates think fearing death is unwise?",
+  "input_sha256": "d9ee512558366a163229e512bfad7b04fafb1096d2eee5b3f6c451c4c718a8b0",
+  "seconds": 7.81,
+  "charged_nano_usd": 253700,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato portrays Socrates as saying that a good person should judge actions by whether they are right, not by whether they risk death; he treats dishonor as more worth fearing than death.\",\"citations\":[\"E3\"]}]}"
+}

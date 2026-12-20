@@ -1,0 +1,11 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash",
+  "max_output": 2048,
+  "provider": "deepseek",
+  "question": "Why should startups do things that do not scale?",
+  "input_sha256": "32c88a94be2f6bcd1fa9205e05cbe02065a42734f7e768a55a03fe76cf52288f",
+  "seconds": 5.01,
+  "charged_nano_usd": 1535068,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham says that in the startup world, the principle called doing things that don't scale means giving an extreme amount of attention to a tiny initial group of customers, ideally to spark exponential growth through word of mouth.\",\"citations\":[\"E1\"]}]}"
+}

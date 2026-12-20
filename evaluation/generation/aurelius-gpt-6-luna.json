@@ -1,0 +1,10 @@
+{
+  "model": "openai/gpt-6-luna",
+  "provider": "openai",
+  "question": "How should we respond to people who wrong us?",
+  "input_sha256": "836837387f7d3d3731d8b2efdfed1d004945ae02f13055f03417fd307178799d",
+  "seconds": 6.67,
+  "charged_nano_usd": 234950,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius advises meeting those who act wrongly with truth, fairness, gentleness, and goodwill; he also suggests that mistaken beliefs can help explain wrongdoing, so anger is not the best response.\",\"citations\":[\"E1\",\"E2\"]}]}"
+}

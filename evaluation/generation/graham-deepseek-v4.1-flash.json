@@ -1,0 +1,10 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash",
+  "provider": "deepseek",
+  "question": "Why should startups do things that do not scale?",
+  "input_sha256": "32c88a94be2f6bcd1fa9205e05cbe02065a42734f7e768a55a03fe76cf52288f",
+  "seconds": 4.17,
+  "charged_nano_usd": 1466092,
+  "status": "Incomplete",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham wrote in \\\"Do Things that Don't Scale\\\" that one of the most common types of advice Y Combinator gives is to do things that don't scale.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Graham wrote that many would-be founders believe startups either take off or don't: they build something, make it available, and if it is a better mousetrap people beat a path to it, or else the market must not exist.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"In \\\"Superlinear Returns,\\\" Graham wrote that the principle means paying a ridiculous amount of attention to a tiny initial set of customers, ideally kicking off exponential growth by word of mouth.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"The reason startups should do things that do not scale is that intense early attention to a small initial customer base can ideally start exponential word-of-mouth growth, countering the assumption that a startup will either take off immediately or prove the market does not exist.\",\"citations\":[\"E1\",\"E2"
+}

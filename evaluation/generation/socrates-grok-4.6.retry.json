@@ -1,0 +1,11 @@
+{
+  "model": "spacexai/grok-4.6",
+  "max_output": 2048,
+  "provider": "xai",
+  "question": "Why does Socrates think fearing death is unwise?",
+  "input_sha256": "d9ee512558366a163229e512bfad7b04fafb1096d2eee5b3f6c451c4c718a8b0",
+  "seconds": 10.12,
+  "charged_nano_usd": 9656000,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato presents Socrates as holding that a person of any worth should not weigh chances of living or dying but only whether an action is right or wrong.\",\"citations\":[\"E3\"]},{\"kind\":\"documented\",\"text\":\"Plato presents Socrates as holding that a good life, not mere life, is what should be valued most, and that the threat that the many can kill does not overturn that view.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"On that showing, fearing death would be unwise because it would put survival ahead of doing what is right.\",\"citations\":[\"E2\",\"E3\"]}]}"
+}

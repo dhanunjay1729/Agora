@@ -1,0 +1,11 @@
+{
+  "model": "spacexai/grok-4.6",
+  "max_output": 2048,
+  "provider": "xai",
+  "question": "Why should startups do things that do not scale?",
+  "input_sha256": "32c88a94be2f6bcd1fa9205e05cbe02065a42734f7e768a55a03fe76cf52288f",
+  "seconds": 5.23,
+  "charged_nano_usd": 6648000,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham writes that startups should do unscalable things because intense attention to a tiny first group of customers can start exponential growth through word of mouth.\",\"citations\":[\"E1\"]}]}"
+}

@@ -1,0 +1,10 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash",
+  "provider": "deepseek",
+  "question": "How should we respond to people who wrong us?",
+  "input_sha256": "836837387f7d3d3731d8b2efdfed1d004945ae02f13055f03417fd307178799d",
+  "seconds": 4.05,
+  "charged_nano_usd": 1421692,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius writes that one should respond to false and unrighteous people meekly and lovingly, according to truth and righteousness.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Marcus Aurelius asks why one should be angry at those who transgress, since error and false opinion can drive people to wrongdoing as powerfully as disease or poison.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius suggests that if a person treats only their own will as the source of good and evil, they will have no reason to hate or be at enmity with anyone who wrongs them.\",\"citations\":[\"E3\"]}]}"
+}

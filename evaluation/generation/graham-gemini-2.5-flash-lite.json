@@ -1,0 +1,10 @@
+{
+  "model": "google/gemini-2.5-flash-lite",
+  "provider": "google",
+  "question": "Why should startups do things that do not scale?",
+  "input_sha256": "32c88a94be2f6bcd1fa9205e05cbe02065a42734f7e768a55a03fe76cf52288f",
+  "seconds": 1.02,
+  "charged_nano_usd": 127700,
+  "status": "answered",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Startups should do things that do not scale to potentially initiate exponential growth through word of mouth by giving significant attention to their initial customers, according to Paul Graham.\",\"citations\":[\"E1\", \"E2\"]}]}"
+}
