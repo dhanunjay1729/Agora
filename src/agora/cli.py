@@ -78,8 +78,18 @@ def main(argv: list[str] | None = None) -> int:
     find.add_argument("--limit", type=positive_int, default=3)
     find.add_argument("--json", action="store_true", dest="as_json")
     commands.add_parser("info", help="Show source provenance and chunking configuration")
+    ask = commands.add_parser("ask", help="Preview the evidence for a question offline")
+    ask.add_argument("--person", required=True, choices=find_persons)
+    ask.add_argument("--rerank", action="store_true")
+    ask.add_argument("question")
     args = parser.parse_args(argv)
     try:
+        if args.command == "ask":
+            from agora.ask import retrieve
+
+            request = retrieve(args.data_dir, args.person, args.question, rerank=args.rerank)
+            print(json.dumps({"status": "preview", **request}, indent=2, ensure_ascii=False))
+            return 0
         if args.command == "lexical":
             rebuild(args.data_dir)
             print("Built BM25 index.")

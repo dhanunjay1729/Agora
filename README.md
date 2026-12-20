@@ -482,3 +482,26 @@ excluding startup and disk reads. Peak RSS includes the whole worker. See
 
 Open the [interactive embedding comparison](docs/embeddings.html) locally to replay
 all 55 questions, adjust the cutoff and inspect the recorded timing and quality scores.
+
+### Ask evidence preview (6.1)
+
+```sh
+.venv/bin/agora ask --person socrates "Why fear death?"
+.venv/bin/agora ask --person karpathy --rerank "How do transformers work?"
+```
+
+This offline command prints three scoped E5 passages as JSON. Optional reranking
+requires the local pilot cross-encoder and selects three from twenty. E1–E3 are
+local to this request. Use source ID, edition URL and paragraph/word offsets
+for provenance. A source account such as Plato's dialogue is indirect evidence.
+
+The Python generator interface accepts separate instructions and JSON data.
+An empty claims list means insufficient evidence. Citation lookup and exact
+quote checks cannot establish that prose follows from a passage or detect every
+embedded quotation. No hosted generator is enabled.
+
+For local Gateway authentication, link the intended project and run
+`vercel env pull .env.agora.local --environment=development` to refresh the
+temporary OIDC token. Keep this file private. The offline CLI does not load it.
+The initial cumulative Agora inference budget is USD 1.00. Keep paid requests
+disabled until the adapter can reserve worst-case costs across runs before sending.
