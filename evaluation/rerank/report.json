@@ -1,0 +1,95 @@
+{
+  "paired_hit3": {
+    "e5_vs_reranked": {
+      "first_only": 3,
+      "second_only": 5,
+      "both": 35,
+      "neither": 7
+    }
+  },
+  "missed_by_all": [
+    "a02",
+    "g08",
+    "k02",
+    "k06",
+    "s04",
+    "s10",
+    "t10"
+  ],
+  "questions": 50,
+  "judgments": 248,
+  "overall": {
+    "e5": {
+      "hit1": 0.52,
+      "hit3": 0.76,
+      "precision3": 0.4467
+    },
+    "reranked": {
+      "hit1": 0.62,
+      "hit3": 0.8,
+      "precision3": 0.5
+    }
+  },
+  "by_person": {
+    "aurelius": {
+      "e5": {
+        "hit1": 0.3,
+        "hit3": 0.7,
+        "precision3": 0.3333
+      },
+      "reranked": {
+        "hit1": 0.5,
+        "hit3": 0.7,
+        "precision3": 0.4333
+      }
+    },
+    "graham": {
+      "e5": {
+        "hit1": 0.7,
+        "hit3": 0.9,
+        "precision3": 0.7
+      },
+      "reranked": {
+        "hit1": 0.8,
+        "hit3": 0.9,
+        "precision3": 0.7667
+      }
+    },
+    "karpathy": {
+      "e5": {
+        "hit1": 0.6,
+        "hit3": 0.8,
+        "precision3": 0.4
+      },
+      "reranked": {
+        "hit1": 0.8,
+        "hit3": 0.8,
+        "precision3": 0.4667
+      }
+    },
+    "socrates": {
+      "e5": {
+        "hit1": 0.5,
+        "hit3": 0.8,
+        "precision3": 0.4667
+      },
+      "reranked": {
+        "hit1": 0.4,
+        "hit3": 0.7,
+        "precision3": 0.3333
+      }
+    },
+    "tyson": {
+      "e5": {
+        "hit1": 0.5,
+        "hit3": 0.6,
+        "precision3": 0.3333
+      },
+      "reranked": {
+        "hit1": 0.6,
+        "hit3": 0.9,
+        "precision3": 0.5
+      }
+    }
+  }
+}

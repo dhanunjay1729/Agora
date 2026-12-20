@@ -35,6 +35,14 @@ current working directory. `.data/agora.db` contains metadata and chunks.
 generated files are ignored by Git. Reingestion replaces the index; it does not
 append duplicate chunks. See the two-source setup below to add Karpathy.
 
+## Milestone 5.6.3 · Candidate depth and reranking
+
+[Shortlist analysis](evaluation/depth/README.md) · [Cross-encoder experiment](evaluation/rerank/README.md)
+
+E5 reached known evidence on 45 of 50 questions at depth 20. Reranking those
+candidates raised top-three hits from 38 to 40 with 1.85 seconds of additional
+median CPU latency. The reranker remains offline.
+
 ## Milestone 5.6.2 · Dense encoder comparison
 
 [Four-model benchmark](evaluation/encoders/README.md) · [Per-person results](evaluation/encoders/report.json)
