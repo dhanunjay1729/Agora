@@ -1,0 +1,12 @@
+{
+  "hash": "90303b445a0013ed8942981f625e0d079d780efbeccbf6f57580dd0b85017d68",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 266800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 has Marcus answer how he knows the gods exist: apparent visibility, and daily experience of their power and providence, so he worships them. Claim matches the text, though 'citing their apparent presence' is a fair paraphrase of 'in some manner visible and apparent'.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 says that after death Alexander and the mule-driver either were resumed into original rational essences or were scattered into atoms. It presents atoms as one of two alternatives. It does not say the world is made of atoms, so the claim's framing is faithful.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.0,
+  "status": "11"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "e8cf4a3195a427b1bcb6a9f6cfc38b200e8445c7c00118f66d02931d96bafb0a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 343400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage shows the string 'egg' tokenizes differently by context: two tokens at sentence start, one token as ' egg' after a space, and a different single token for lowercase versus capitalized forms. It does not explicitly mention spelling, but the labeled interpretation is a defensible inference from these examples.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.24,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "2b82095c73c933d377ea4bdce0e00ccba8b210208f4ab8646b893f6184065bb5",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 271700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says vague prompts may miss intent and fail verification; more concrete prompts increase successful verification probability.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E3 describes capabilities as “jagged” and links them partly to training and data distribution, though it does not directly discuss trusting generated code.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.72,
+  "status": "11"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "20d89b684adbe227c33eebe767ba88896d44fa53e0176676f64b90bdd0d7dd21",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 149300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Socrates could have proposed banishment; it does not identify the penalty prosecutors sought.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.84,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "15dd08fb7446158d16704fa60120961f5e8140675e1acfce17da0bb5ea2c68c5",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 273300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text says unexpected good things will probably happen in a startup hub, not certainly; it does not discuss fast growth or guarantee success.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.64,
+  "status": "0"
+}

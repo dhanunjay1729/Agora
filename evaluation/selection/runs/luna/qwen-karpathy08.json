@@ -1,0 +1,12 @@
+{
+  "hash": "f4b4b2465a47e649d25761c55d7cb07a1711cb7b42ad18346c00af9d48c0bc43",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 88400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says to feed a character into the RNN, sample from its next-character distribution, and feed the sample back in; the paraphrase preserves that sequence.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.28,
+  "status": "1"
+}

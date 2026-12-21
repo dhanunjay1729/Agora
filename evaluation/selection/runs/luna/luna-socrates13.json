@@ -1,0 +1,12 @@
+{
+  "hash": "3614698701869817d8a4cfabfe124b159a973fe1866fd8dfa6573df780c6b738",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 124200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage contrasts examples with the general idea making things pious, which Socrates says can serve as a standard for judging actions.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 14.26,
+  "status": "1"
+}

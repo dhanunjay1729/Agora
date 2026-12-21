@@ -1,0 +1,12 @@
+{
+  "hash": "52d71b502385e482ccbe0bef30d94de0981967bb1e113f07b92884c08ab89b76",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 392425,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Phaedo conditionally describes sensory perception recovering pre-birth knowledge lost at birth; recollection is this recovery, though an alternative remains unresolved.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"Meno has Socrates say there is no teaching, only recollection; this passage gives no mechanism for how recollection works.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 5.81,
+  "status": "11"
+}

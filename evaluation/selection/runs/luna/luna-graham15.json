@@ -1,0 +1,12 @@
+{
+  "hash": "9f57c0c8c14ae2d82956bab0d6e0a15b5d11b9fb27ecc69a96e7526eee3fc270",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 285200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage identifies income and wealth variation as components of economic inequality and urges separating its components. It does not explicitly say income and wealth inequality have different causes.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.83,
+  "status": "0"
+}

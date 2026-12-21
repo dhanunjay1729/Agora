@@ -1,0 +1,12 @@
+{
+  "hash": "6c5fa5b07fb10ff78d58cf5e9eaefe65a4573093389b56443436566ee97961c9",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 549050,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Meno discusses the boy’s geometry knowledge; Phaedo’s narrators praise Socrates’ reasoning; Socrates calls Euthyphro wiser. No passage mentions the oracle, but the excerpts do not establish that the boy is a slave or that Socrates observes his own reasoning.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 21.95,
+  "status": "0"
+}

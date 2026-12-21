@@ -1,0 +1,12 @@
+{
+  "hash": "ab14fa407284903e58fd8ca6007179ca6d01084f7b455919c0b5dd478037ba81",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 198800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage speculates conditionally about observing an object and does not identify it as extraterrestrial; it does not establish that a UFO proves aliens visited Earth.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 9.58,
+  "status": "1"
+}

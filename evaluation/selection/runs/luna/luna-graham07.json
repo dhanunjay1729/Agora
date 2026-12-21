@@ -1,0 +1,12 @@
+{
+  "hash": "13b18d64454f5184614b865a5f2f8c3a8d15454c62584c9baf801557bb2190a2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 162400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says a small market can lead to a large one through plausible steps; E3 says some eager initial users enable ways to find more. This answers why it can be promising.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.33,
+  "status": "1"
+}

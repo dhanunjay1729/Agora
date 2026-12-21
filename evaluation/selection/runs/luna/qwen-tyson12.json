@@ -1,0 +1,12 @@
+{
+  "hash": "9e43270c3efb9dd67c2bd7519a493f8f3914601624bc70ce6d96deb529a64351",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 242600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says models need dark matter to form galaxies and early structure, and cites observational requirements plus theoretical confidence; it does not detail visible-matter or gravity observations.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 12.28,
+  "status": "0"
+}

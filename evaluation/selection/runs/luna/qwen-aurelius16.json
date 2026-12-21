@@ -1,0 +1,12 @@
+{
+  "hash": "8577ee11a0ec7be3e545ae3743ac35d231e97669e80eaba3d5eed5d12e00184e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 323700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Alexander and his mule dresser share two possible post-death fates: return to rational essences or disperse into atoms; it does not mention gods or establish the world is made of atoms.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The paired possibilities and equal fate support this as an interpretation, not a definite cosmological claim; the passage does not mention gods or explicitly state its purpose is to illustrate impermanence.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 4.4,
+  "status": "11"
+}

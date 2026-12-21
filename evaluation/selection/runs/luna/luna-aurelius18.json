@@ -1,0 +1,12 @@
+{
+  "hash": "e49f9e44d6adf71c64da557b388ed33212c820398eefd8dd45bd53be1096e7d6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 126700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage advises restraint toward friends while avoiding insensitivity and ingratitude; this supports care being compatible with restraint, not stopping caring.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.0,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "dedc648ecb683ba0261f3088204522d9347855f483450b06238d45a8cb0b69e6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 281900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 and E3 say the validation split is used to develop hyperparameters and compare variations; the examples include hidden-layer size and regularization strength.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 says repeated test evaluation can teach you about the test split, effectively beginning to train on it; this supports the rationale for keeping test data separate.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.66,
+  "status": "11"
+}

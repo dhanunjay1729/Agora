@@ -1,0 +1,12 @@
+{
+  "hash": "7cdd033b91501ed6eda4c37ea78e350ccb86f7bf863b1c5e308dc72ac2bfe36d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 146700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Tyson says people may believe what they want, but warns against teaching revealed beliefs as science when they conflict with objectively verifiable truths.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 8.47,
+  "status": "1"
+}

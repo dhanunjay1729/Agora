@@ -1,0 +1,12 @@
+{
+  "hash": "69230cede5b6d59af124af1a291e9f896921c7ec2c53c220c1e53b98124cd994",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 251100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Viaweb was written primarily in Lisp and calls it one of the first big end-user applications written in Lisp.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage identifies the original editor as Lisp, the ordering system and image generator as C, and the back-office manager as mostly Perl. Yahoo's replacement editor was C++ and Perl; only the page-generating templates are said to remain Lisp. Calling the editor largely Lisp-based overstates the source.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 3.16,
+  "status": "10"
+}

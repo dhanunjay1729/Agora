@@ -1,0 +1,12 @@
+{
+  "hash": "42c62cecc5dea5e60a08bd537f0777e0482db86d5054f7d732471ca83a311c54",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 336000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage has Socrates asking whether his earlier claim about which opinions are valued was right, inviting testing. The claim's portrayal and its labeled interpretation are faithful, and it correctly notes the passage does not say how to respond to a flaw.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 5.65,
+  "status": "1"
+}

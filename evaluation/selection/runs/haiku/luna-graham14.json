@@ -1,0 +1,12 @@
+{
+  "hash": "82f1f5a64a16dd47b0c2bffbf07609b4dd67e0036c8ea06a117221cfc9bde58f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 337700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage states that in some cases a macro is easily chosen over a function because only a macro can do what's needed, matching the claim. It gives no concrete example; the 1+ mention is cut off before any example, so the 'no particular example' part holds.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.7,
+  "status": "1"
+}

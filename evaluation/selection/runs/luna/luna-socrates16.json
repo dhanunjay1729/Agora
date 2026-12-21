@@ -1,0 +1,12 @@
+{
+  "hash": "aa050f788e2a21bf0bc169c5286b4531792dc8cb30bd366bfd6e2464694bba58",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 151100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage presents the charge as alleging that Socrates did not believe in the gods of the state and had other new divinities of his own.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 8.08,
+  "status": "1"
+}

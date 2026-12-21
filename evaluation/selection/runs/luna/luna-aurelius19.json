@@ -1,0 +1,12 @@
+{
+  "hash": "154fd94c601e74b979882c8839d5387a7a9292ceeeb74270bec18f0f6c63562e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 222425,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages discuss opinions, writing, and minor ailments, but show no antidepressant recommendation; they do not establish whether Marcus recommended one elsewhere.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.36,
+  "status": "1"
+}

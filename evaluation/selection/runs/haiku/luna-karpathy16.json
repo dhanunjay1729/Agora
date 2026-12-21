@@ -1,0 +1,12 @@
+{
+  "hash": "35791ead3850a7ef02cbf3fea50bda8544fbff420178d378cfa605d67359a9e1",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 181900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says annotators see only 13 examples per class, which can be too few to convey allowed variation (e.g., brown Kelpie), and that about 4 (5%) of human errors fall into this insufficient-training-data category. The claim matches this.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.75,
+  "status": "1"
+}

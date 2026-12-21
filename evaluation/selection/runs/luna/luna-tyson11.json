@@ -1,0 +1,12 @@
+{
+  "hash": "6e1d41f9f79ec11761d16758f002b73568d37aeb8a7f5028bf80eafcc37ac8c0",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 158900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage describes neutron-bomb heating to make material spew out and recoil the asteroid, or attached slow rockets; early action needs only a small nudge.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 11.93,
+  "status": "1"
+}

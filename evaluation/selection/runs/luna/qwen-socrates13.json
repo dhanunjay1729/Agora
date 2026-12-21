@@ -1,0 +1,12 @@
+{
+  "hash": "f55d4276c588328e4baa3d8fc0377524ed8d4ab7cb452bcd102cd21a75670d3d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 208100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Socrates rejects examples and asks for the general idea that makes all pious things pious.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"Socrates says the general idea provides a standard for measuring actions; examples are not that explanatory standard.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 29.0,
+  "status": "11"
+}

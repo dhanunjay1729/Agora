@@ -1,0 +1,12 @@
+{
+  "hash": "c6db2e779117c7753bd33e72d2f792fb5e5b2c4f1ea9b21c7a0bc6ba69337246",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 334200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Aurelius wants the speaker not to be obnoxious or more yielding than right toward friends, and not to be an unfeeling, unthankful man toward them. That supports the claim's account. The 'compatible with caring' framing is a reasonable reading, not an explicit statement.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.08,
+  "status": "1"
+}

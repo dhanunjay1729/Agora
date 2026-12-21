@@ -1,0 +1,12 @@
+{
+  "hash": "560f283e8bd7e95cfeec092917e59585105ea31d64c1e1d060c843f2f3dfec82",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 176800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage favors sound judgment and truth over the many’s opinion on justice; it does not address oligarchy or establish an endorsement of minority rule.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 7.96,
+  "status": "1"
+}

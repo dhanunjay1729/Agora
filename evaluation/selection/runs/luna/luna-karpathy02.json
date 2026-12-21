@@ -1,0 +1,12 @@
+{
+  "hash": "d97470d75f4e6b8bd71d0f61d9484f21b40956f9d0a497a90c47e169216dae32",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 138500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The excerpt establishes that the dataset consists of names, each a document; it does not identify where the names come from.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.42,
+  "status": "1"
+}

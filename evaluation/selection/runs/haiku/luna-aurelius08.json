@@ -1,0 +1,12 @@
+{
+  "hash": "dfc32595ab02fb4fc6282f03bb4c0f58649275ffe8c40c3a54fd98ae3318e1b9",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 395300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says posthumous fame is 'but little', preserved only by a succession of short-lived mortals who cannot know themselves, let alone someone long dead. The claim matches this.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 says later admirers and their memories are 'but leaves' that pass like all worldly things, and asks why one should seek these as though they endured forever. The claim's temporariness reading and 'misplaced' framing is a fair interpretation.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.1,
+  "status": "11"
+}

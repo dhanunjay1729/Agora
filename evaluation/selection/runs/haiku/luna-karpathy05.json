@@ -1,0 +1,12 @@
+{
+  "hash": "336fd2039a14fb5279ec1312daf938176e6fe30458216c9ff65087505b7419bd",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 366300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says backpropagation starts at the single loss output, works backward through the graph, and computes the loss gradient for every input, framed as asking whether nudging a parameter up raises or lowers the loss and by how much. This matches the claim.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage says training requires gradients but does not explicitly mention weight updates. The claim is labeled interpretation and is a defensible inference from the gradient-based training described.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.41,
+  "status": "11"
+}

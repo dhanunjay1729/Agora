@@ -1,0 +1,12 @@
+{
+  "hash": "76a2a93e355dc8cf19f2488db6c91e46fa8bf60a096ea96dfccc17a99fd4db66",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 194200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Crito passage shows Socrates saying the many's opinion should not be the standard of just and unjust, and that the one who understands should be followed. It says nothing about oligarchy or rule by a few, so the claim that it does not show endorsement of oligarchy is faithful.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 7.71,
+  "status": "1"
+}

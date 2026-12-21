@@ -1,0 +1,12 @@
+{
+  "hash": "0eaed0d08aa68f203a2aaa970096959a438324d57a05468ccf19f737388bd5d7",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 177900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage says visualizing data immediately before the model call is the correct place, and that this has revealed preprocessing and augmentation problems for the author. It supports the claim's recommendation and its stated reason; the 'recommends' attribution matches the author's own text.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.34,
+  "status": "1"
+}

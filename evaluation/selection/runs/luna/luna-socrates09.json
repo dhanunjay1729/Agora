@@ -1,0 +1,12 @@
+{
+  "hash": "2c33fba94decbde8fcc733a0b1a6465d8a6191d4887eeb6b19727dc5e942a984",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 218400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages distinguish opinions worth valuing and prioritize virtue over riches or other concerns. They support judging a plan by its merits, not by friendship alone, while not deciding this specific case.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 4.61,
+  "status": "1"
+}

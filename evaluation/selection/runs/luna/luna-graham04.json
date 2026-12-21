@@ -1,0 +1,12 @@
+{
+  "hash": "565afccbdbc5a4ed80b2a13a64c9e2301ec09beb836766f62a7d47d0080a244d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 84000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Graham explicitly says there are two types: the manager’s schedule and the maker’s schedule.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.2,
+  "status": "1"
+}

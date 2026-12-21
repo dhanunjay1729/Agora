@@ -1,0 +1,12 @@
+{
+  "hash": "8364dd92e2cd1a8a252d92522cbfe56c9aeb6aafc4251d63c210f2f21dc00304",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 371200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says gradient through tanh can only decrease, more so deeper in the flat tails, and calls this a concern. E2 says at t=±1 the local gradient multiplies to zero, killing backprop. Together they support the claim, though E1 is truncated before stating the learning consequence explicitly.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.86,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "840d291ab0da42603bcf90cf4a92bf1a986af6eb85607ea4302d593b081a61c8",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 201600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says to look for problems, preferably ones you have yourself, rather than trying to think up startup ideas.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 says conscious searching can make you too conservative, causing you to reject outliers that initially sound lame; this supports the interpretation.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.4,
+  "status": "11"
+}

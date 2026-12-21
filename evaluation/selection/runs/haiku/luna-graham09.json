@@ -1,0 +1,12 @@
+{
+  "hash": "f0e5df2174b75742e41f01de0c24dff23d45a15401e1893bd13c23fb79663742",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 247200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 states the way to get startup ideas is to look for problems, preferably ones you have yourself, not to think of startup ideas directly. Matches the claim.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 says consciously looking for startup ideas makes one too conservative, lopping off outliers, and the best ideas sound lame at first so they'd be rejected. Matches the claim's point about dismissing unusual possibilities.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.02,
+  "status": "11"
+}

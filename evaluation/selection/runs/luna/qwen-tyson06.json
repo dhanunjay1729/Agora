@@ -1,0 +1,12 @@
+{
+  "hash": "547d2ea5dfb938e600f758d7fb5444d1a1d32d11e8b6dba0825d7a5e1e3dc109",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 121900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says a star’s light carries an atomic fingerprint that identifies the chemical elements or molecules responsible.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 9.81,
+  "status": "1"
+}

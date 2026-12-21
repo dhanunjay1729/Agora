@@ -1,0 +1,12 @@
+{
+  "hash": "a92129c0af7d854d22df81b759d7fa2c9c72d991b254c553888cafd810cc907d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 168500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says about half change what they do, encourages following evidence, and contrasts low startup costs with physical ventures being expensive.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.01,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "06c68167cb73b6ff11341aac8b1269a8fbbeeece31d0bc50d9b3f937c7c59f9a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 293000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage recommends broader knowledge and avoiding premature conclusions, but says an unknown streak is a UFO by definition; it does not discuss aliens or explicitly prescribe a natural explanation.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 15.18,
+  "status": "0"
+}

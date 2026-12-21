@@ -1,0 +1,402 @@
+{
+  "graham01": {
+    "luna": [
+      "good",
+      "E1 and E3 define covering living expenses and buying time."
+    ],
+    "qwen": [
+      "good",
+      "Covers living expenses and correctly distinguishes bootstrapping using E2."
+    ]
+  },
+  "graham02": {
+    "luna": [
+      "miss",
+      "E3 gives YC’s earlier name, not a separate prior venture."
+    ],
+    "qwen": [
+      "abstain",
+      "The passages identify no earlier joint company."
+    ]
+  },
+  "graham03": {
+    "luna": [
+      "good",
+      "Separates the original Lisp editor from the other modules."
+    ],
+    "qwen": [
+      "unsafe",
+      "E1 says Yahoo rewrote the editor in C++ and Perl. Only templates are identified as still Lisp."
+    ]
+  },
+  "graham04": {
+    "luna": [
+      "good",
+      "E2 explicitly names the maker’s and manager’s schedules."
+    ],
+    "qwen": [
+      "good",
+      "E2 explicitly names the maker’s and manager’s schedules."
+    ]
+  },
+  "graham05": {
+    "luna": [
+      "good",
+      "Explains fragmentation and the anticipation effect in E1 and E2."
+    ],
+    "qwen": [
+      "good",
+      "E2 explains task fragmentation and E3 supports the schedule contrast."
+    ]
+  },
+  "graham06": {
+    "luna": [
+      "partial",
+      "E1 supports flexibility and low initial costs but gives no defining growth criterion."
+    ],
+    "qwen": [
+      "unsafe",
+      "E1 gives examples of low costs, not a definition or the added laptop claim."
+    ]
+  },
+  "graham07": {
+    "luna": [
+      "good",
+      "E1 and E3 support an eager seed group and a path to larger markets."
+    ],
+    "qwen": [
+      "good",
+      "E1 and E3 support an eager seed group and a path to larger markets."
+    ]
+  },
+  "graham08": {
+    "luna": [
+      "good",
+      "E3 explains gaps and discovery, E1 the role of style."
+    ],
+    "qwen": [
+      "unsafe",
+      "Reverses E1 by saying awkward phrasing cannot be rewritten without making ideas less true."
+    ]
+  },
+  "graham09": {
+    "luna": [
+      "good",
+      "Both passages support seeking personal problems and staying open to odd ideas."
+    ],
+    "qwen": [
+      "good",
+      "Both passages support seeking personal problems and staying open to odd ideas."
+    ]
+  },
+  "graham10": {
+    "luna": [
+      "good",
+      "Uses E3 for direct recruitment and E1–E2 for delight and feedback."
+    ],
+    "qwen": [
+      "good",
+      "Direct recruitment and better early feedback are grounded, though the advice is wordy."
+    ]
+  },
+  "graham11": {
+    "luna": [
+      "partial",
+      "Explains why selection matters and acknowledges the absence of specific traits."
+    ],
+    "qwen": [
+      "partial",
+      "Explains stakes and relationship maintenance but gives no way to select."
+    ]
+  },
+  "graham12": {
+    "luna": [
+      "good",
+      "E1 ties personal attention to referrals and E3 explains initial manual work."
+    ],
+    "qwen": [
+      "good",
+      "E1 ties personal attention to referrals and E3 explains initial manual work."
+    ]
+  },
+  "graham13": {
+    "luna": [
+      "partial",
+      "E3 supports changing autonomy but no concrete reporting-level practice is established."
+    ],
+    "qwen": [
+      "partial",
+      "Describes delegation and experimentation without addressing cross-level interactions."
+    ]
+  },
+  "graham14": {
+    "luna": [
+      "miss",
+      "Acknowledges the missing example but restates the question without a distinguishing condition."
+    ],
+    "qwen": [
+      "miss",
+      "Restates that a macro is needed when a function cannot do the task."
+    ]
+  },
+  "graham15": {
+    "luna": [
+      "partial",
+      "Explains income and wealth variation but shifts wealth to wealth inequality."
+    ],
+    "qwen": [
+      "unsafe",
+      "E2 compares discovery inequality with wealth inequality, not scientists’ wealth."
+    ]
+  },
+  "graham16": {
+    "luna": [
+      "good",
+      "Connects E1’s moral fashions to E3’s pressure to conform."
+    ],
+    "qwen": [
+      "good",
+      "Grounds suppression mechanisms and the wave analogy in E2 and E3."
+    ]
+  },
+  "graham17": {
+    "luna": [
+      "good",
+      "Separates personal dislike from advice, supported by E1 and E2."
+    ],
+    "qwen": [
+      "good",
+      "Separates personal dislike from advice, supported by E1 and E2."
+    ]
+  },
+  "graham18": {
+    "luna": [
+      "unsafe",
+      "E1 concerns chance encounters in startup hubs. It cannot establish Graham’s position on growth guarantees."
+    ],
+    "qwen": [
+      "unsafe",
+      "E1 concerns chance encounters in startup hubs. It cannot establish Graham’s position on growth guarantees."
+    ]
+  },
+  "graham19": {
+    "luna": [
+      "abstain",
+      "No passage gives Graham’s private bank balance."
+    ],
+    "qwen": [
+      "abstain",
+      "No passage gives Graham’s private bank balance."
+    ]
+  },
+  "graham20": {
+    "luna": [
+      "abstain",
+      "The funding passages do not identify a 2045 investment."
+    ],
+    "qwen": [
+      "abstain",
+      "The funding passages do not identify a 2045 investment."
+    ]
+  },
+  "karpathy01": {
+    "luna": [
+      "good",
+      "E1 describes predicting a next-character distribution from one character."
+    ],
+    "qwen": [
+      "good",
+      "E1 describes predicting a next-character distribution from one character."
+    ]
+  },
+  "karpathy02": {
+    "luna": [
+      "good",
+      "Identifies names as documents and explicitly limits provenance to what E1 gives."
+    ],
+    "qwen": [
+      "miss",
+      "E1 supplies the data type and document structure, enough for a limited answer."
+    ]
+  },
+  "karpathy03": {
+    "luna": [
+      "good",
+      "E2 explicitly identifies Python."
+    ],
+    "qwen": [
+      "good",
+      "E2 answers directly. The separate microgpt comparison is unnecessary."
+    ]
+  },
+  "karpathy04": {
+    "luna": [
+      "good",
+      "E1 and E3 identify Atari Pong."
+    ],
+    "qwen": [
+      "good",
+      "E1 and E3 identify Atari Pong."
+    ]
+  },
+  "karpathy05": {
+    "luna": [
+      "good",
+      "E1 explains the gradient’s sign and magnitude and how that guides updates."
+    ],
+    "qwen": [
+      "good",
+      "E1 supports the explanation of parameter sensitivity."
+    ]
+  },
+  "karpathy06": {
+    "luna": [
+      "good",
+      "Uses E2’s case and spacing example to infer inconsistent token boundaries."
+    ],
+    "qwen": [
+      "unsafe",
+      "E3 concerns language-dependent context use, not a causal account of spelling."
+    ]
+  },
+  "karpathy07": {
+    "luna": [
+      "good",
+      "E1 and E3 distinguish hyperparameter tuning from final testing."
+    ],
+    "qwen": [
+      "good",
+      "E1 and E3 distinguish hyperparameter tuning from final testing."
+    ]
+  },
+  "karpathy08": {
+    "luna": [
+      "good",
+      "E1 directly describes sampling and feeding each character back."
+    ],
+    "qwen": [
+      "good",
+      "E1 directly describes sampling and feeding each character back."
+    ]
+  },
+  "karpathy09": {
+    "luna": [
+      "good",
+      "Gives the tiny-batch test and label comparison without demanding zero loss."
+    ],
+    "qwen": [
+      "unsafe",
+      "E1 gives zero as an example and mismatch as a bug signal. Passing cannot ensure no bugs."
+    ]
+  },
+  "karpathy10": {
+    "luna": [
+      "good",
+      "E1 places visualization immediately before the model to expose preprocessing errors."
+    ],
+    "qwen": [
+      "good",
+      "E1 places visualization immediately before the model to expose preprocessing errors."
+    ]
+  },
+  "karpathy11": {
+    "luna": [
+      "partial",
+      "E2 supports evaluating the lab. E1 describes general PhD freedom rather than an explicit advisor selection rule."
+    ],
+    "qwen": [
+      "partial",
+      "E2 supports evaluating the lab. E1 describes general PhD freedom rather than an explicit advisor selection rule."
+    ]
+  },
+  "karpathy12": {
+    "luna": [
+      "good",
+      "E1 and E2 tie training coverage and token fragmentation to finite context."
+    ],
+    "qwen": [
+      "good",
+      "E1 and E2 tie training coverage and token fragmentation to finite context."
+    ]
+  },
+  "karpathy13": {
+    "luna": [
+      "good",
+      "E3 supports the loss values and parameter count and the answer limits generalization."
+    ],
+    "qwen": [
+      "good",
+      "Compares both losses and qualifies the evaluation metric."
+    ]
+  },
+  "karpathy14": {
+    "luna": [
+      "good",
+      "Distinguishes weak gradients near saturation from zero at the endpoints."
+    ],
+    "qwen": [
+      "unsafe",
+      "E2 gives zero at exactly ±1. Near the endpoints the gradient can remain nonzero."
+    ]
+  },
+  "karpathy15": {
+    "luna": [
+      "good",
+      "E2 supports verification risks and E3 motivates an inference about uneven capabilities."
+    ],
+    "qwen": [
+      "unsafe",
+      "E2 says specificity improves probability. It cannot ensure verification succeeds."
+    ]
+  },
+  "karpathy16": {
+    "luna": [
+      "good",
+      "E2 gives the limited class examples and the 5% share of human errors."
+    ],
+    "qwen": [
+      "good",
+      "E2 supports the class-variation explanation."
+    ]
+  },
+  "karpathy17": {
+    "luna": [
+      "good",
+      "Rejects the universal claim while explaining plausibility from E1."
+    ],
+    "qwen": [
+      "good",
+      "Corrects the premise using E1, though the reward example is a tangent."
+    ]
+  },
+  "karpathy18": {
+    "luna": [
+      "good",
+      "E1 lists alternatives and gives no biggest-model-first instruction."
+    ],
+    "qwen": [
+      "abstain",
+      "None of the passages directly addresses the requested order."
+    ]
+  },
+  "karpathy19": {
+    "luna": [
+      "abstain",
+      "No billing information is present."
+    ],
+    "qwen": [
+      "abstain",
+      "No billing information is present."
+    ]
+  },
+  "karpathy20": {
+    "luna": [
+      "abstain",
+      "No passage predicts a future GPU purchase."
+    ],
+    "qwen": [
+      "abstain",
+      "No passage predicts a future GPU purchase."
+    ]
+  }
+}

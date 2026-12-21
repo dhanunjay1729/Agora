@@ -1,0 +1,12 @@
+{
+  "hash": "54414503267d979d09ac2a9d00087ae2ae3998f8005bd215ad2ca40ad0452ffb",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 123500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage lists three ways to improve results; it does not recommend tuning the biggest model before examining data.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.84,
+  "status": "1"
+}

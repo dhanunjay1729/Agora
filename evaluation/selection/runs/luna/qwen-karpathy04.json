@@ -1,0 +1,12 @@
+{
+  "hash": "0ad9e90705be13ddb59b05d0b08138c3bf95564746bf009f5f0ce172d4707129",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 131700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages say the policy-gradient example trained an agent using ATARI Pong.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.65,
+  "status": "1"
+}

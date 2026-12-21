@@ -1,0 +1,12 @@
+{
+  "hash": "994d7ba1af039afcfad1b444e153cc97e8fdbe2b89c1171470507eb4ba237d4a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 461500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages explain time dilation: a near-light-speed traveler experiences one year while Earth observers measure 6,000 years. They do not define a light-year as the distance light travels in one year.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 25.1,
+  "status": "0"
+}

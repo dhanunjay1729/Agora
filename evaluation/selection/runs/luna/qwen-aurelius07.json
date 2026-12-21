@@ -1,0 +1,12 @@
+{
+  "hash": "418af5509b900da869f4baf2fcfdfd5c82eb6e6aa909e6f03369a1c384eabcf8",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 245100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says each person, as a member of common society, is made for its perfection and should act toward a sociable life. The claim faithfully paraphrases this reasoning.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage calls actions lacking reference to the common good disorderly and seditious, and compares them to divisive faction. The interpretation is supported.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.45,
+  "status": "11"
+}

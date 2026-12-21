@@ -1,0 +1,12 @@
+{
+  "hash": "b184481d38e08fc5c0f4b96e9f2aae1702a3d27e3cea0ce9f0d788f326168580",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 139500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says a macro is appropriate when only a macro can do what is needed; this supports the claim that a function cannot accomplish that task.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.9,
+  "status": "1"
+}

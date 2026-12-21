@@ -1,0 +1,12 @@
+{
+  "hash": "62e1be8dbfe0ae2db67653526282bf9134dc65ce93cd3df33d6a98690660fa9e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 188900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages recommend personally finding users, engaging directly with early users for feedback, and taking unusual steps to delight them.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.37,
+  "status": "1"
+}

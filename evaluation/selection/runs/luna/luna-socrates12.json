@@ -1,0 +1,12 @@
+{
+  "hash": "a4c84c81c93da29b9c412f5d931df14c59c4fb183b4040f8bc676fd27ee32ddf",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 353900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 presents Socrates questioning the accuser’s claims; it says nothing about refusing to escape prison. The passage supports the stated limitation.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 presents questioning an accusation, while E1 discusses Polus’s view that punishment is an evil. Neither establishes how questioning relates to refusing escape or accepting legal outcomes.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 24.36,
+  "status": "10"
+}

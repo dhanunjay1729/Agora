@@ -1,0 +1,12 @@
+{
+  "hash": "0947caa0aad2356283b4999900227100ceba97d2aaa4a34cc09c8a5434bbafa9",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 228900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage recommends learning about the sky, clouds, weather, and meteorological rarities before drawing conclusions. It defines UFO as unidentified; that label alone does not identify the sighting as alien.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 15.27,
+  "status": "1"
+}

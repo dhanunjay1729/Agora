@@ -1,0 +1,12 @@
+{
+  "hash": "80b782bdd14a765144525f3432e55a61516a3f8ad98b8a6005633aed034c79ff",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 328500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage has Socrates ask whether a gymnastics pupil should heed everyone's praise and blame or one expert, the physician or trainer. Crito agrees it is one man, not the many. The claim's trainer-over-crowd point is supported, though the text says physician or trainer.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 5.35,
+  "status": "1"
+}

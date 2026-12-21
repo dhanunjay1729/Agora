@@ -1,0 +1,12 @@
+{
+  "hash": "69e8e3428cb68697f98809ba94fce59d054907854ae4b9be37365a520db592ce",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 411300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage contrasts craftspeople’s adherence to their trades with a person’s duty to respect rational nature, but it does not connect this comparison to getting up.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 5.51,
+  "status": "0"
+}

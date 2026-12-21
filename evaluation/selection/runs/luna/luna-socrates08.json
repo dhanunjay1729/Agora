@@ -1,0 +1,12 @@
+{
+  "hash": "bde0f4ab920c81638f52af02425630673aec6818e7034db14a32d183eb72440d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 186800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages describe sensory perception recovering knowledge acquired before birth and forgotten; Socrates presents learning as recollection.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.76,
+  "status": "1"
+}

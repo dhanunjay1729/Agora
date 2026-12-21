@@ -1,0 +1,12 @@
+{
+  "hash": "6fe204e153f0e9e18eef67b6f7a0b90c3eef981cd2ee2a1c6e57cf2a3bf4df8c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 227100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages call sorrow and fear departures from nature and say false opinion can cause transgression; they do not establish that judgments about events cause distress.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 2.66,
+  "status": "0"
+}

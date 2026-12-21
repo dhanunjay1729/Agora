@@ -1,0 +1,12 @@
+{
+  "hash": "91a91faf67e5c975dfb2bfbcea7e7126f4dcf06e3c4998cf4accfa885ff9e613",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 184600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says cofounders are hard to change and startup success depends on founders; E3 urges care in selection and relationship maintenance, but gives no selection criteria.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.18,
+  "status": "1"
+}

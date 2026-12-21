@@ -1,0 +1,12 @@
+{
+  "hash": "d6bf56066929c542bc7cfe7735ae161e982f60354f69bb0d7b731e0af64cdeaf",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 375550,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage recommends gentle, friendly avoidance without suspicion or hatred, using the wrestling antagonist as an analogy; this supports avoiding retaliation.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage advises using reason to show someone their fault and says that if they listen, they are cured and there is no more occasion for anger.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":3,\"reason\":\"The passage compares error and false opinion causing transgression with jaundice and rabies-related fear; it offers a rationale against anger, not a direct retaliation strategy.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 4.18,
+  "status": "111"
+}

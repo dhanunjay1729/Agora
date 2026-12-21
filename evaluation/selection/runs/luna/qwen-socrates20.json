@@ -1,0 +1,12 @@
+{
+  "hash": "6634cba7053b2aee7d5e7499b65b1c46471eed9e79c4ad2e35eee30bba70d658",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 217400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The excerpts discuss geometry, Socrates’ vision, and Gorgias’s question; none mentions Bitcoin or 2030. They do not establish what all Plato dialogues contain.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 7.62,
+  "status": "0"
+}

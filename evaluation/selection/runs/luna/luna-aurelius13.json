@@ -1,0 +1,12 @@
+{
+  "hash": "11a02bc2c9ca6edbaef89a3bdd616601a9ae4577e9aba623a7b2374b2f252b4c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 218100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages describe continual change, death as necessary change, and proper lifelong concern as rational, social intentions. Together they support this as an interpretation, though they do not explicitly state the causal instruction.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.78,
+  "status": "1"
+}

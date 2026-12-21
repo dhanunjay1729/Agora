@@ -1,0 +1,12 @@
+{
+  "hash": "ca21738defe70e4b84ce44f3a92cd0aa75c77c6aa9cafa7f1b8ee1cc4c6d429e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 344900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says 'UFO' means unidentified, that more knowledge of the night sky, clouds, weather and meteorological rarities makes unexplained sightings less likely, and that one should have a broader knowledge base before jumping to conclusions. The 'not evidence of aliens' wording is an interpretive extension, not stated verbatim.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 13.77,
+  "status": "1"
+}

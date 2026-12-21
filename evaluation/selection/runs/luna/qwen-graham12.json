@@ -1,0 +1,12 @@
+{
+  "hash": "953196200bf908aca54d09fee526dc25f864ada8a807476ca83169047dde122c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 160900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages say unusually close attention to early customers may spark exponential word-of-mouth growth, and startup ideas pair the product with initial unscalable work.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.45,
+  "status": "1"
+}

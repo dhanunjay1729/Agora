@@ -1,0 +1,12 @@
+{
+  "hash": "eddea12e1f5cb570c2398a06000862f4326b09c941ad39d125e684fec547d5e0",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 98400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says annotators see 13 examples, which may not convey class variation and can cause errors; about 4 (5%) of human errors fall in this category. It does not characterize this specifically as bias.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.51,
+  "status": "1"
+}

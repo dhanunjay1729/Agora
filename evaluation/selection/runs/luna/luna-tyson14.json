@@ -1,0 +1,12 @@
+{
+  "hash": "72b50a3d2194d31ca20389fdaf7eea01d0a3da211bee16089d3855c25ac95691",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 234400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says the CMB, constrained by other observations, yields estimates for both components; E1 proposes unseen particles with gravity as a dark-matter hypothesis.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 connects cosmological observations to estimates of both components; E1 offers a particle hypothesis for dark matter, while neither passage explains dark energy’s mechanism.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 12.32,
+  "status": "11"
+}

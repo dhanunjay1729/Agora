@@ -1,0 +1,12 @@
+{
+  "hash": "35099e0dec3c130ba5bae50809c9151cf8077cde8fb8818a7e7dedaab6b73e53",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 207900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says Socrates would rather suffer than do injustice; E2 says injurers do not suffer more pain and concludes doing injustice is worse in evil.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 27.95,
+  "status": "1"
+}

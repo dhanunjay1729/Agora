@@ -1,0 +1,12 @@
+{
+  "hash": "3a17b675959d0de6ada1bfd6fcfabf359e064fad735b5e817064d2365f1f4b07",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 197700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage discusses a boy’s geometrical knowledge, with Socrates questioning Meno; it mentions no oracle and does not establish that Socrates knew everything.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 10.83,
+  "status": "1"
+}

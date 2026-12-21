@@ -1,0 +1,12 @@
+{
+  "hash": "ba20ad8770306a3bcd8d587dfd2fc3366735d8fdc88a5285efd1fff457f2980f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 207700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says founder mode requires some delegation; autonomy boundaries vary by company and managers’ earned trust; it is more complicated than manager mode but works better.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage discusses delegation and changing autonomy boundaries, but does not explain how either mode operates across multiple reporting levels.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.78,
+  "status": "11"
+}

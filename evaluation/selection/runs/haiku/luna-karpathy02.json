@@ -1,0 +1,12 @@
+{
+  "hash": "755df2c6d64a32e76596773513cd2d54dcb2a4ec1454ad65d6178b05047ad3ee",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 240600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says 'The dataset looks like this. Each name is a document:', so it establishes the dataset is names with each name as a document. It does not state the source of the names, and the claim correctly says so.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.32,
+  "status": "1"
+}

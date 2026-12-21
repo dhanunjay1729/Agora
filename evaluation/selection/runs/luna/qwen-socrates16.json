@@ -1,0 +1,12 @@
+{
+  "hash": "fd2439fcd3c0c90883f3b1f5bf2fddea067b4bdca35e87a466e24111ad3110c6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 241500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The Apology’s quoted affidavit alleges wrongdoing, corrupting the youth, rejecting the state’s gods, and having new divinities; this answers the question.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The Euthyphro passage says Meletus indicted Socrates for impiety, but does not specify the allegation’s details.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 8.99,
+  "status": "11"
+}

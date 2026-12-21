@@ -1,0 +1,12 @@
+{
+  "hash": "ae1203a4e910fb736a2ad3d127cf64da99f3dc460f618571f5ff7857e24ea10e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 106900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage explicitly names the two schedules as “the manager’s schedule” and “the maker’s schedule.”\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.45,
+  "status": "1"
+}

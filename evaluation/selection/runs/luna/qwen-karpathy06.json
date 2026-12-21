@@ -1,0 +1,12 @@
+{
+  "hash": "89057c0f300af6368bcf0b3e4b1f01ce2953d3639bcc5f1d5cafadf43048e724",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 519500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage establishes that non-English text is split into more, smaller token boundaries and uses context faster than English, but it does not connect this to spelling difficulty.\",\"support\":\"unsupported\",\"role\":\"context\"},{\"id\":2,\"reason\":\"The passage says standalone “egg” is two tokens, space-prefixed “egg” is one, lowercase differs by case, and the literal representation also has different tokens.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 6.8,
+  "status": "00"
+}

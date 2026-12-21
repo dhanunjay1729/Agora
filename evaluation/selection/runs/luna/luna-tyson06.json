@@ -1,0 +1,12 @@
+{
+  "hash": "62a65468ef08e68cb2d47db0a3d1fc6ac8ef507fed929916e7d6b44b7b6c5ce1",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 130700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says atoms absorb and emit light, leaving fingerprints that identify responsible elements or molecules; this supports using a star’s spectrum to infer its composition.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 9.32,
+  "status": "1"
+}

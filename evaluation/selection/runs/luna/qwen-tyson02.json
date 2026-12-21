@@ -1,0 +1,12 @@
+{
+  "hash": "d8bdc80ae07e1ed2a2a430c9dcbf76017ae53842db623b88207af4b8e4b7016e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 108200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says the solar system is not at the center of the Milky Way, supporting that it is within that galaxy.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 7.1,
+  "status": "1"
+}

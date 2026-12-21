@@ -1,0 +1,12 @@
+{
+  "hash": "8433e739d8c4c3c9d315aa07dfcb5ad9796d4d89a87fc16239f39cd5f064575d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 241600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 says the network achieved loss 2.3, versus 2.45 for the bigram model, and calls this a dramatic improvement.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E3 explicitly grounds “better model” in lower loss; E1 describes next-character probabilities and negative log likelihood, not a qualitative comparison of name predictions.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.12,
+  "status": "11"
+}

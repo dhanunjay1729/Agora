@@ -1,0 +1,12 @@
+{
+  "hash": "3528137c4a79f76c61ef862d5ec001330a845276be62a8cfa6c6018c4de14399",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 323500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says direct engagement with earliest users yields the best feedback, supporting the learning purpose. E1 urges extraordinary measures to make first users happy, supporting the good-experience purpose. E3 says founders must go find users themselves. Together they support the claim.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.66,
+  "status": "1"
+}

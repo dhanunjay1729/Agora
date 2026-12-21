@@ -1,0 +1,12 @@
+{
+  "hash": "919ebd81cbc73cd5aa7cba9c7e842a1f4bb547f46f7c373bb3c1993d20b279ed",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 475000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says CMB patterns plus other observations let one deduce dark matter (23%) and dark energy (73%) content. E1 describes dark matter as a hypothesized non-interacting, gravity-exerting particle. Both parts match the text.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 presents both quantities via CMB-based cosmological inference. E1 offers a hypothesis for dark matter only. Neither passage explains dark energy's nature or mechanism, so the claim's contrast is fair, labeled as interpretation.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 13.03,
+  "status": "11"
+}

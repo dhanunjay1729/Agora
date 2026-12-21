@@ -1,0 +1,12 @@
+{
+  "hash": "42f5844a7a2f2f8f2970d5755598dd4f95c725c40f2ec8ed3bc192f792179d38",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 377900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says Tyson states that galaxies and early-universe matter structure can't be produced by Newton's-law equations without dark matter, which the universe's observed structure requires. E1 says the hypothesis is matter that doesn't interact with light but has gravity. Both halves are faithfully supported.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 13.69,
+  "status": "1"
+}

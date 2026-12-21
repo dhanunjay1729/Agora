@@ -1,0 +1,12 @@
+{
+  "hash": "44b3fc3bf72b9aea4f0a5175bd8311bec1c573ecccbe3927fd3057373551e9c0",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 597675,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 says writing exposes weaker-than-thought knowledge, wrong first words, and incomplete ideas that require repeated rewriting.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E3 explicitly says half the ideas in an essay occur during writing; linking that to language refinement producing insights is a defensible interpretation.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":3,\"reason\":\"E1 says rewriting an awkward passage cannot make it less true, changes to ideas are for the better, and good-sounding writing helps get ideas right.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":4,\"reason\":\"E2 contrasts discovery with persuasion and describes persuasion's drag, but does not establish that writers sell pre-existing conclusions or that writing forces this separation.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 6.91,
+  "status": "1110"
+}

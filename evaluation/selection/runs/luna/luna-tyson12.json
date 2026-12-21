@@ -1,0 +1,12 @@
+{
+  "hash": "308b4e68998c7844c54e6362b111c39e933dbcbf12492a07c8405f5eadc55997",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 202300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Tyson says the models described cannot produce galaxies or early-universe structure without dark matter, and presents a hypothesis in which it has gravity but does not interact with light.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 11.86,
+  "status": "1"
+}

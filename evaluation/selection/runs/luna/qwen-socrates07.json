@@ -1,0 +1,12 @@
+{
+  "hash": "402fde301e3d749e74663b724d5a0dabf9d1ddd13bdf7c8811bbcf406d73b825",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 237900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text calls cookery an experience producing delight and gratification, and groups cookery and rhetoric under flattery; it does not say rhetoric shares cookery’s stated purpose.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.98,
+  "status": "0"
+}

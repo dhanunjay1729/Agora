@@ -1,0 +1,12 @@
+{
+  "hash": "8dbe8bb3eb1dec89cbae09c575168d70f260ce20684741e3b52d8ab5b9a3559e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 229800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says Marcus knows the gods exist through their apparent presence and his experience of their power and providence, and therefore worships them.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 presents two possible fates for the dead: return to original rational essences or be scattered into atoms. It does not say the world is made of atoms.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.77,
+  "status": "11"
+}

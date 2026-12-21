@@ -1,0 +1,12 @@
+{
+  "hash": "af60d34f1b2c1042eaa735f76b01525b61bdb7965cf5b28360ae86e50e527342",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 244100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 recommends overfitting a single tiny batch, increasing model capacity, and checking whether loss reaches its lowest achievable value; this directly matches the suggested procedure.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 presents the procedure as a check: failure of predictions to align indicates a bug and means not proceeding. Describing it as debugging and a capacity check is a defensible interpretation.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.28,
+  "status": "11"
+}

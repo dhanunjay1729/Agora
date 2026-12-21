@@ -1,0 +1,12 @@
+{
+  "hash": "200f078ed3caeccfd2cfa0cf2cb519c8049194e8796888b63bcdef5a8f319281",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 226800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The excerpts concern letters, virtue and death, and change; none mentions World War II or establishes what Marcus wrote about its outcome.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.0,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "c8d855e2dd55f97ed5cb53e76e408f6d6afb7db1ec47ad584b279828cf0facd5",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 225900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage, written by Tyson, states the Sun occupies the center region of the Solar System, calling it a well-known fact he expects to persist. This supports the claim.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 8.82,
+  "status": "1"
+}

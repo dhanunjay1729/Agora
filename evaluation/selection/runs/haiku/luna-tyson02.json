@@ -1,0 +1,12 @@
+{
+  "hash": "7eb3efaf256f8f1231d3a22e9fceb7b23175f5e8f9d33aac4f1ddaf480aba8ae",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 268100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage, by Tyson, says the solar system is not in the center of the Milky Way galaxy, which implies the solar system lies within the Milky Way. This supports the claim as a reasonable inference, though the passage does not state the naming directly.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 7.19,
+  "status": "1"
+}

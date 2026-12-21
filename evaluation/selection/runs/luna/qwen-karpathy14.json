@@ -1,0 +1,12 @@
+{
+  "hash": "0316623a319a21dd0e6c5e7bb928bc7000e1c9533b7f56ab16cbd911a30976e6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 361400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages say tail saturation squashes gradients; they become zero at exactly ±1, and the reduction depends on distance into the tails. Saying gradients become zero merely near ±1 overstates the text.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 5.04,
+  "status": "0"
+}

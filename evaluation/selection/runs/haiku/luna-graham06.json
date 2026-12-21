@@ -1,0 +1,12 @@
+{
+  "hash": "fd75b9e782cf0c50cf96663e3fea5903b5a4c4da58d322514e77183b2854bdb7",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 368100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says about half of startups changed significantly by Demo Day, that little money is needed to start one, and that in Kate's physical world starting is expensive, like renovating a bathroom. The claim's money and direction-change contrast is faithful, though the passage doesn't name local shops.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.26,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "f4006d2e17e6a1a8443329b4a35c6587c73875da61a7e607736b0610ebe889c4",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 192500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage has Tyson saying 'believe what you want' and that the problem is not what people believe; he objects to teaching revealed truths that conflict with verifiable facts as science. The claim's paraphrase matches, and it correctly corrects the premise that he wants religion banned.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 7.16,
+  "status": "1"
+}

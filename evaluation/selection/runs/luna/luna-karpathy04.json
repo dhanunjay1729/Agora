@@ -1,0 +1,12 @@
+{
+  "hash": "0b9cf9fb6cb3f187bfd27d34e2f902f0f2053767f38781403ad75286007d6e56",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 129800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says the tutorial trained an Atari Pong agent and used OpenAI Gym’s Atari 2600 Pong.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.52,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "ce99ff5f68d4a83bf1175301c380684483da4fa9c1e2a83d00b8aa60993ceea7",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 304200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage asks whether one will do what is proper to one's nature and accept what is seasonable to the universe's nature, as someone appointed to be what the common good requires. That supports compatibility. The circumstances-versus-response split is a labeled interpretation the text reasonably supports.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.33,
+  "status": "1"
+}

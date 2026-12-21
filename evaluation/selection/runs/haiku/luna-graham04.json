@@ -1,0 +1,12 @@
+{
+  "hash": "fda6cac00431cc9ecb37ba6ef34eb199808fcdc26807c06fab433e4b64438856",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 167600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage states there are two types of schedule, which Graham calls the manager's schedule and the maker's schedule. The claim matches this wording and attribution to Graham.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.26,
+  "status": "1"
+}

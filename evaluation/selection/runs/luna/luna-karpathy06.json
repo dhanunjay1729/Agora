@@ -1,0 +1,12 @@
+{
+  "hash": "fc983cd07b6a39457f9927a624d853f700ed119bf3d353d60bbc52b2d083d5a9",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 199900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The example shows “egg” tokenized differently by position and capitalization. This supports the interpretation that the model may not process a word as one consistent unit, though the spelling difficulty is an inference.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.52,
+  "status": "1"
+}

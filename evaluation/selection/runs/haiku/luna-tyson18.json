@@ -1,0 +1,12 @@
+{
+  "hash": "623d2f357fee94a2fb0a4b2dff4007ffdc1efe07b3cb7d91f3adf61570b7cc91",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 241400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage has Tyson discussing what scientists would examine about an unidentified object (shape, aerodynamics, monitoring across the electromagnetic spectrum) and speculating about extraterrestrial intent, but it does not state the object proves aliens visited or that it is extraterrestrial. The claim's core point that the evidence does not establish such proof is a defensible inference, though Tyson's text does entertain aliens hypothetically ('if they came here'), so the 'does not identify it as extraterrestrial' part is accurate while the claim is framed as interpretation.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 10.0,
+  "status": "1"
+}

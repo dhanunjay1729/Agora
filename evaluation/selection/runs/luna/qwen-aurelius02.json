@@ -1,0 +1,12 @@
+{
+  "hash": "84fa13471b7243ed43f8ec553ea9196d7bc6d6b16151f407152967022a469684",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 250900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text credits “him that brought me up” with not favoring circus factions or gladiators; it does not call these idle pursuits or frivolous.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.86,
+  "status": "0"
+}

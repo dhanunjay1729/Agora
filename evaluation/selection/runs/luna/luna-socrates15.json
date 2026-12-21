@@ -1,0 +1,12 @@
+{
+  "hash": "477ecd7791d24f33614ebb6bcce4189c1ba08cf15a16b35c4e2ccdf8cb15613b",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 158000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage rejects the many’s judgment on justice but says nothing about oligarchy; the claim correctly notes that criticism alone does not establish endorsement.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 8.16,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "3e8078b8533859e8746d7c5e1bd16e13407182cf7a1e3d5325d573b5171c539d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 343800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says startup ideas often change, other ventures tend to stick to initial paths, and startups can be cheap and founders scrappy. It does not mention laptops, and does not establish that minimal physical assets define startups.\",\"support\":\"unsupported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage says about half the startups were doing something significantly different by Demo Day and that the author encourages this to follow the truth. The paraphrase is faithful.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":3,\"reason\":\"The passage compares startup startup costs with bathroom renovation costs, supporting the low-cost comparison. The claim that startups do not rely on heavy physical infrastructure is a reasonable implication, not an explicit statement.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 4.53,
+  "status": "011"
+}

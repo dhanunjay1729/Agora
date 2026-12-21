@@ -1,0 +1,12 @@
+{
+  "hash": "98f204663c5fc345c635f4f25f0c7908477c7c213c85814adb313685fa3be761",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 225000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says cofounders are hard to change and startup success is almost always a function of founders; E3 reports founders surprised by needing to be careful choosing cofounders and maintaining relationships. The claim's first half is supported. The second half says the passages specify no traits or criteria, which is accurate for the cited text, so it is a fair statement of what is not shown.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.59,
+  "status": "1"
+}

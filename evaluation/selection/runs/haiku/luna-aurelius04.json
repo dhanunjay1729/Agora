@@ -1,0 +1,12 @@
+{
+  "hash": "422969a36e1a3cfc4bd71b5342dee623a0ff4b038860b66e3f73578599223910",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 265600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says famous names become obscure and fabulous within a short time, and that for the rest, fame and memory end as soon as they die. The claim matches this, though 'eventually' slightly softens the passage's 'in a short time'.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.99,
+  "status": "1"
+}

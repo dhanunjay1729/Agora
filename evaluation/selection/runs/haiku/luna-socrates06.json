@@ -1,0 +1,12 @@
+{
+  "hash": "1b8bccf6571ed8d438f32a8daf574cc5f940c8cb0c382a55209cb788a88fcf34",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 235100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Apology passage has Socrates call himself a gadfly given by God to the state, a great noble steed that is tardy from its size and needs stirring; he says he arouses, persuades and reproaches Athenians all day. The claim's gist matches. However, the passage does not say the city is 'complacent' or that Socrates calls his questioning a public service the city 'needs' in those words; it frames it as a gift from God, and the 'public service' framing is an interpretive gloss, not stated.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.86,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "a5b67406740e7b32c905d0a05e5a8ad562e9d0430f6133d091f2e7f638fd93f4",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 338900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says error and false opinion make men transgress, so anger is questioned; E3 says we are born to be fellow-workers and opposition is against nature. The claim's reminders and hedged anger-reduction reading are labeled interpretation and fit the text, though the morning framing is not in the passages.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.27,
+  "status": "1"
+}

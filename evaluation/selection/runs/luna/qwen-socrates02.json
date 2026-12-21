@@ -1,0 +1,12 @@
+{
+  "hash": "7dfae537e0746a726d968455e023e7f48b47c57691ba71a6b566277a9b50a493",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 160200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Socrates proposed a fine of thirty minae, secured by his friends; it does not say what penalty prosecutors sought.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.62,
+  "status": "0"
+}

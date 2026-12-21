@@ -1,0 +1,12 @@
+{
+  "hash": "02e238c3df5d16bee8e5716c44bd0033d4b7a4738d8dc8fb361957d60917c578",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 221900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says a cofounder is more important than anything else; E2 compares cofounders to real-estate location and says they are hard to change. The claim is a faithful paraphrase.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E3 says this was the most-mentioned surprise and identifies both careful selection and hard work maintaining the relationship.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.45,
+  "status": "11"
+}

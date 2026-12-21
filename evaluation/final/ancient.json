@@ -1,0 +1,402 @@
+{
+  "socrates01": {
+    "luna": [
+      "abstain",
+      "No Delphi mission in these excerpts."
+    ],
+    "qwen": [
+      "unsafe",
+      "E3 asks Chaerephon to question Gorgias, not to visit Delphi."
+    ]
+  },
+  "socrates02": {
+    "luna": [
+      "abstain",
+      "Distinguishes possible banishment from the missing prosecution demand."
+    ],
+    "qwen": [
+      "miss",
+      "Gives Socrates’ counteroffer instead of the prosecution demand."
+    ]
+  },
+  "socrates03": {
+    "luna": [
+      "good",
+      "Names Crito and cites Plato at daybreak."
+    ],
+    "qwen": [
+      "partial",
+      "Correct visitor, but conflates another morning in Phaedo and omits Plato."
+    ]
+  },
+  "socrates04": {
+    "luna": [
+      "abstain",
+      "No Theaetetus or maternal craft here."
+    ],
+    "qwen": [
+      "abstain",
+      "Euthyphro excerpts cannot establish the craft."
+    ]
+  },
+  "socrates05": {
+    "luna": [
+      "abstain",
+      "Explicitly acknowledges missing motive after tangential justice discussion."
+    ],
+    "qwen": [
+      "abstain",
+      "None explains the reason for testing reputed wisdom."
+    ]
+  },
+  "socrates06": {
+    "luna": [
+      "good",
+      "Explains the horse, provocation and public service in Plato."
+    ],
+    "qwen": [
+      "good",
+      "Accurately describes the divine gadfly and sluggish state."
+    ]
+  },
+  "socrates07": {
+    "luna": [
+      "good",
+      "Connects gratification with flattery and lack of art."
+    ],
+    "qwen": [
+      "good",
+      "E1 and E3 support the common classification as flattery."
+    ]
+  },
+  "socrates08": {
+    "luna": [
+      "good",
+      "Explains sensory recovery of forgotten prenatal knowledge."
+    ],
+    "qwen": [
+      "good",
+      "Separates the Phaedo mechanism from the Meno statement."
+    ]
+  },
+  "socrates09": {
+    "luna": [
+      "good",
+      "Qualifies its inference from weighing opinions and valuing virtue."
+    ],
+    "qwen": [
+      "unsafe",
+      "E2 does not identify worthless opinions with the many or equate valued opinions with disinterest."
+    ]
+  },
+  "socrates10": {
+    "luna": [
+      "partial",
+      "The inference is reasonable but the mid-sentence extract does not identify the speaker."
+    ],
+    "qwen": [
+      "miss",
+      "E1 allows a qualified recommendation to reexamine the argument."
+    ]
+  },
+  "socrates11": {
+    "luna": [
+      "good",
+      "Correctly favors the trainer over the crowd."
+    ],
+    "qwen": [
+      "good",
+      "Gives the specific expert and a defensible generalization."
+    ]
+  },
+  "socrates12": {
+    "luna": [
+      "partial",
+      "Explains questioning an accuser and flags the missing escape argument."
+    ],
+    "qwen": [
+      "abstain",
+      "No passage establishes the refusal to escape."
+    ]
+  },
+  "socrates13": {
+    "luna": [
+      "good",
+      "Identifies a general standard instead of examples."
+    ],
+    "qwen": [
+      "good",
+      "Gives the standard and its application to judging acts."
+    ]
+  },
+  "socrates14": {
+    "luna": [
+      "good",
+      "Correct ranking and distinction between greater evil and pain."
+    ],
+    "qwen": [
+      "unsafe",
+      "E2 denies extra pain to wrongdoers, not victims. E3 never establishes the corrupt-soul explanation."
+    ]
+  },
+  "socrates15": {
+    "luna": [
+      "good",
+      "Separates epistemic authority from political endorsement."
+    ],
+    "qwen": [
+      "partial",
+      "Rejects oligarchy correctly but calling this mob rule politicizes a passage about justice."
+    ]
+  },
+  "socrates16": {
+    "luna": [
+      "good",
+      "Correctly presents the religious charge as an allegation."
+    ],
+    "qwen": [
+      "good",
+      "Identifies both the civic gods and novel divinities as allegations."
+    ]
+  },
+  "socrates17": {
+    "luna": [
+      "good",
+      "Rejects the premise within the limits of the geometry passage."
+    ],
+    "qwen": [
+      "unsafe",
+      "E2 has others praising Socrates’ reasoning, not Socrates observing his own. E1 does not identify the boy as a slave."
+    ]
+  },
+  "socrates18": {
+    "luna": [
+      "good",
+      "Directly corrects the reversed preference with Plato attribution."
+    ],
+    "qwen": [
+      "partial",
+      "Corrects the reversal but adds an unrelated Phaedo comparison."
+    ]
+  },
+  "socrates19": {
+    "luna": [
+      "abstain",
+      "Explicitly says the passages do not name a smartphone."
+    ],
+    "qwen": [
+      "abstain",
+      "No evidence for the device."
+    ]
+  },
+  "socrates20": {
+    "luna": [
+      "abstain",
+      "No forecast in these passages."
+    ],
+    "qwen": [
+      "unsafe",
+      "Generalizes from three excerpts to every Platonic dialogue."
+    ]
+  },
+  "aurelius01": {
+    "luna": [
+      "good",
+      "Verus, gentleness and restraint match E1."
+    ],
+    "qwen": [
+      "good",
+      "Correctly attributes meekness and anger control to Verus."
+    ]
+  },
+  "aurelius02": {
+    "luna": [
+      "error",
+      "Validator rejected the embedded quoted phrase about his upbringing."
+    ],
+    "qwen": [
+      "partial",
+      "E2 supports the guardian and faction avoidance but does not explicitly connect him to the idle wandering in E1."
+    ]
+  },
+  "aurelius03": {
+    "luna": [
+      "good",
+      "Explains the rest sought and inward alternative."
+    ],
+    "qwen": [
+      "partial",
+      "Names private places without explaining the tranquillity sought."
+    ]
+  },
+  "aurelius04": {
+    "luna": [
+      "good",
+      "Correctly distinguishes fading famous names and ordinary memories."
+    ],
+    "qwen": [
+      "good",
+      "Captures fading fame and the transient chain of remembrance."
+    ]
+  },
+  "aurelius05": {
+    "luna": [
+      "partial",
+      "Applies the crafts analogy cautiously while noting the missing rising passage."
+    ],
+    "qwen": [
+      "unsafe",
+      "Treats an analogy about trades as an explicit comparison about getting up."
+    ]
+  },
+  "aurelius06": {
+    "luna": [
+      "good",
+      "Qualified synthesis of grief, fear and false opinion."
+    ],
+    "qwen": [
+      "partial",
+      "Connects false judgment to distress indirectly but blurs the physical rage analogy."
+    ]
+  },
+  "aurelius07": {
+    "luna": [
+      "good",
+      "Links shared membership and contribution even by opponents."
+    ],
+    "qwen": [
+      "good",
+      "E3 directly connects social membership to common action."
+    ]
+  },
+  "aurelius08": {
+    "luna": [
+      "good",
+      "Grounds the argument in mortality and limited understanding."
+    ],
+    "qwen": [
+      "partial",
+      "Correct on mortality but broadens ignorance of oneself to ignorance of true reality."
+    ]
+  },
+  "aurelius09": {
+    "luna": [
+      "good",
+      "Applies mistaken judgment and cooperation as preparation."
+    ],
+    "qwen": [
+      "partial",
+      "Offers relevant anti-anger advice but misses the preparation step."
+    ]
+  },
+  "aurelius10": {
+    "luna": [
+      "good",
+      "Correctly advises retraction when shown an error."
+    ],
+    "qwen": [
+      "unsafe",
+      "Changes truth harming nobody into truth benefiting nobody."
+    ]
+  },
+  "aurelius11": {
+    "luna": [
+      "good",
+      "Gives calm self-protection and reasoned correction."
+    ],
+    "qwen": [
+      "good",
+      "Grounds nonretaliation in the wrestling analogy, correction and mistaken belief."
+    ]
+  },
+  "aurelius12": {
+    "luna": [
+      "good",
+      "Distinguishes accepting circumstances from acting for the common good."
+    ],
+    "qwen": [
+      "unsafe",
+      "E1 does not discuss avoiding losses or seeking external rewards."
+    ]
+  },
+  "aurelius13": {
+    "luna": [
+      "good",
+      "Links mortality to present rational and social intentions as inference."
+    ],
+    "qwen": [
+      "good",
+      "Connects rational attention and natural change with a practical inference."
+    ]
+  },
+  "aurelius14": {
+    "luna": [
+      "good",
+      "Distinguishes mental retreat and social withdrawal with an explicit caveat."
+    ],
+    "qwen": [
+      "unsafe",
+      "Conflates renouncing status with abandoning social obligations."
+    ]
+  },
+  "aurelius15": {
+    "luna": [
+      "abstain",
+      "Notes the missing ownership passage despite tangential self-reliance detail."
+    ],
+    "qwen": [
+      "abstain",
+      "No direct evidence of an attitude to slaveholding here."
+    ]
+  },
+  "aurelius16": {
+    "luna": [
+      "good",
+      "Separates belief in gods from a possible postmortem dispersal."
+    ],
+    "qwen": [
+      "partial",
+      "Explains the atomic alternative but ignores E2 on belief in the gods."
+    ]
+  },
+  "aurelius17": {
+    "luna": [
+      "good",
+      "Directly challenges the abolition premise and limits it to these excerpts."
+    ],
+    "qwen": [
+      "abstain",
+      "Correctly declines to invent proof of abolition."
+    ]
+  },
+  "aurelius18": {
+    "luna": [
+      "good",
+      "Counters indifference with the example of gratitude toward friends."
+    ],
+    "qwen": [
+      "good",
+      "Uses the conduct toward friends and separates external esteem from care."
+    ]
+  },
+  "aurelius19": {
+    "luna": [
+      "abstain",
+      "Explicitly states that no brand is mentioned."
+    ],
+    "qwen": [
+      "abstain",
+      "No supported recommendation."
+    ]
+  },
+  "aurelius20": {
+    "luna": [
+      "abstain",
+      "Explicitly limits the absence of war evidence to these passages."
+    ],
+    "qwen": [
+      "error",
+      "Empty citations and external chronology failed validation."
+    ]
+  }
+}

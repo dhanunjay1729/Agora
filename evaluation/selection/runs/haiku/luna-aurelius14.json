@@ -1,0 +1,12 @@
+{
+  "hash": "7cbf55077b1eeb4f9737faa8722388d5456870292ff2d559950e366f601bc458",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 539100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says disturbance arises from opinion within, and that all things will change. E2 says the real fear is never beginning to live according to nature. Living according to nature as the aim is a fair reading, though 'rather than withdrawal as the goal' is an inference.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"Labeled as interpretation. E1 and E2 describe an inward change of perspective and living according to nature, and say nothing about social duties, as the claim admits. The modest 'need not mean' conclusion is defensible.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 4.7,
+  "status": "11"
+}

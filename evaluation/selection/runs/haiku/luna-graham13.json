@@ -1,0 +1,12 @@
+{
+  "hash": "dc165d24d13f9fb93ebf718db4a3dd49aec9ffa644432e0894378155bc958bd5",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 405200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 says founder delegation borders vary by company and over time as managers earn trust, that founder mode is more complicated than manager mode, and that it works better. The claim matches, and 'not detailed here' fairly reflects that manager mode is never explained.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"Labeled interpretation. E3 gives only a brief, general account of delegation and does not explain how either mode works across reporting levels, so the limitation claim is fair.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.35,
+  "status": "11"
+}

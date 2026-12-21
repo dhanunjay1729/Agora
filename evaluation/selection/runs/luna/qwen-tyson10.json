@@ -1,0 +1,12 @@
+{
+  "hash": "b2f4032b803673085df697b4fbaa5714187e9174fba131079c359daa0bdfb8f3",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 247600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Tyson identifies “extraordinary claims require extraordinary evidence” as Sagan’s mantra, supporting the attribution and principle.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"Tyson says circumstantial items individually had non-biogenic explanations but together made a compelling case; skepticism belongs to his co-panelist, while Tyson was enthusiastic.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 11.52,
+  "status": "10"
+}

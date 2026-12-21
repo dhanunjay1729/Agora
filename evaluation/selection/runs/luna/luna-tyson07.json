@@ -1,0 +1,12 @@
+{
+  "hash": "d172a052108ffefcc60fe8d0028dbb9f4f2de50d8d9254cbe17e8bd4341ddd8a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 226400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage presents virtual particle pairs as exerting outward pressure in a presumed quantum-vacuum account; it does not specify expansion’s acceleration or magnitude.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 14.32,
+  "status": "1"
+}

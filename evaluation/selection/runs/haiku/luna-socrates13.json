@@ -1,0 +1,12 @@
+{
+  "hash": "c1e9b0d440a128499f5be9e3a49177bf956d69718d16c64a91f62b842a0e8e6a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 186600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Euthyphro text has Socrates asking for the general idea that makes all pious things pious, not two or three examples, and says it would serve as a standard for measuring actions. This matches the claim's distinction between a definition and examples of particular pious acts.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 23.92,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "d74c8f9ff6e76f73b673826f909a7e54aac60d2acb380093b8c89ad246145f14",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 183400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says backpropagation works backward from the loss to compute each parameter’s gradient, indicating how nudging it affects the loss.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage explains what gradients indicate but does not describe updating weights; using them to reduce loss is a reasonable interpretation.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.62,
+  "status": "11"
+}

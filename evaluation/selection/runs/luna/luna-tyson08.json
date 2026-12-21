@@ -1,0 +1,12 @@
+{
+  "hash": "8b2b650c8f65897bf87a6cb9053f95b9544bd226605ae3a256f58b105e0c90f9",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 267900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text gives opposite cyclone directions by hemisphere and says Earth’s Coriolis force controls direction in a large-scale example; the causal link to cyclones is a defensible interpretation.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 16.19,
+  "status": "1"
+}

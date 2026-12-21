@@ -1,0 +1,12 @@
+{
+  "hash": "90b4b532c1a538b37a68cbba1561dab2a9bbd47b18649ac52d67b66f71219165",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 368200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage mentions a light beam needing 6,000 years to reach a distance and discusses relativity time factors, implying travel time over distance. It never defines a light-year, so the claim is a labeled, hedged interpretation that fits the text.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 14.59,
+  "status": "1"
+}

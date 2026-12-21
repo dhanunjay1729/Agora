@@ -1,0 +1,12 @@
+{
+  "hash": "16cc4e196a14984eb0e7f7b0f5965c516b650a438c877f0b778de7cb0e44fe81",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 327500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 defines it as enough to cover founders’ living expenses and says it buys time; E3 says they need not raise money to survive.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 says ramen profitability does not mean never taking investment and that needing less can improve terms; E1 says it buys time. E3 says this revenue level does not mean the company has succeeded.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.8,
+  "status": "11"
+}

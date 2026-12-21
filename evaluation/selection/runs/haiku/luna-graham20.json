@@ -1,0 +1,12 @@
+{
+  "hash": "59dd961bd937a1abe03f886984313cc773c718ac231715e9411e9c0631923969",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 244400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Cited passages discuss YC applications, funding landscape, and seed funding generally; none mention any specific startup Graham will fund in 2045. Claim that evidence doesn't identify one and that accounts discuss funding generally (not a future decision) is faithfully supported, though E1 and E3 are general and E2 is only about funding trends.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.59,
+  "status": "1"
+}

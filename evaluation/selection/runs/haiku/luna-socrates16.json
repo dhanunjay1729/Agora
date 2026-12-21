@@ -1,0 +1,12 @@
+{
+  "hash": "5dcc0f35a4d38ce53276844e3685c53e69b389a8a20500cc514a7283269ab1b2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 249200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Apology text reports the affidavit saying Socrates does not believe in the state's gods and has other new divinities of his own, which matches the claim's account of the formal charge.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 6.69,
+  "status": "1"
+}

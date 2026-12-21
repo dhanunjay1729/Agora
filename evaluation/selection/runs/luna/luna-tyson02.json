@@ -1,0 +1,12 @@
+{
+  "hash": "314a0d865d22e63f5d51acf38ecd13fde912d9d4ad45b292e166d711e8783c2a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 100300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage identifies the galaxy containing the solar system as the Milky Way.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 6.7,
+  "status": "1"
+}

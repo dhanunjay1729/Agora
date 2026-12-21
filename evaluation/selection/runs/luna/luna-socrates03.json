@@ -1,0 +1,12 @@
+{
+  "hash": "b137ac9f72ddfcc9c8779101fc2632ed16b8fc52e65f83d2d324e95ac8097510",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 118800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The dialogue identifies Crito as Socrates’ visitor; Crito says dawn is breaking and that he arrived earlier.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.8,
+  "status": "1"
+}

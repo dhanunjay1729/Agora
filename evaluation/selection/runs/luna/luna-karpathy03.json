@@ -1,0 +1,12 @@
+{
+  "hash": "343121dc0e7492f503e5c869973c0a83c48279b9128457f8c447aa24fc654f45",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 89200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage describes micrograd as Python code; Karpathy is the speaker and attributes that language to micrograd.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.65,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "18a266beeea03983fe08862436c4a3a23ed5875a1084b8b317e28a3dc6f242f6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 160600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Plato’s Socrates calls himself a divinely given gadfly who arouses, persuades, and reproaches a sluggish city that needs stirring into life.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.06,
+  "status": "1"
+}

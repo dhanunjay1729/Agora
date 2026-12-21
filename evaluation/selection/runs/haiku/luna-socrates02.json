@@ -1,0 +1,12 @@
+{
+  "hash": "1e1b7f65d9facbe141d7a908229957b1ca14400152d08500a45495290cf6d7de",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 291300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage has the laws say Socrates could have fixed the penalty at banishment during the trial. It says nothing about what penalty the prosecutors sought, so the claim's second half is accurately described as not stated.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.31,
+  "status": "1"
+}

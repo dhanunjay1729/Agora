@@ -1,0 +1,12 @@
+{
+  "hash": "6d5546164df3b1e04804eee6513dd3cd5b6ca3b8c68ab8f128c1fd3dc1f1646a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 396400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 questions anger and links error to transgression; E3 says humans are fellow-workers and opposition is against nature. The passages support avoiding anger and hostility, but do not say error causes transgression rather than anger or explicitly claim this reduces retaliation. They give relevant general guidance, not morning-specific preparation.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 5.03,
+  "status": "0"
+}

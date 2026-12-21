@@ -1,0 +1,12 @@
+{
+  "hash": "6a219ab9b4fd538acc5b37117a691e807cc406bd56bf1fbf821e471f1f1548f6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 269900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text says students have substantial freedom in topics, though advisers impose some constraints, and compares this freedom favorably with elsewhere.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The text recommends considering the whole lab and says students are seen daily; it attributes a similar advising role to postdocs, not peers generally.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.78,
+  "status": "10"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "c541b845fdb44fe45850a17b9f8eca08c8b8eaf0f90f04a1e09473dfa64f9747",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 324000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 explicitly says hurricanes turn counterclockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere; it gives directions, not their cause.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":2,\"reason\":\"E2 says the same arguments produce clockwise southern-hemisphere cyclones; its title identifies the Coriolis force, supporting this as an implication rather than an explicit causal statement.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 15.05,
+  "status": "11"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "f768c34443ec35464707f804d089a40d77b9b2af231c62c51ea231e684fa55a6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 354000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage describes neutron heating that produces recoil and attached slow rockets to nudge the asteroid away. The paraphrase is faithful.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage says cataloging kilometer-sized Earth-crossing objects could help predict impacts and provide time for defense; it does not establish cataloging as necessary for effective defense.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 22.87,
+  "status": "10"
+}

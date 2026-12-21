@@ -1,0 +1,12 @@
+{
+  "hash": "32b4b08fa312618c0b093faf3eba9e840a29dca4c509274f909b3538bca98702",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 163800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 states the RNN outputs a distribution over likely next characters, one is sampled and fed back, and repeating this samples text. The claim matches this process and the attribution to Karpathy.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.21,
+  "status": "1"
+}

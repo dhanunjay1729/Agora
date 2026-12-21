@@ -1,0 +1,12 @@
+{
+  "hash": "934a99b5c95e34159eb23e867ea1078980d5b11d0f584fb0935bef5ad2c55b19",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 144100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Tyson says people may believe what they want, but warns against teaching beliefs conflicting with verifiable truths as science; this supports the correction that he does not advocate banning religion.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 8.56,
+  "status": "1"
+}

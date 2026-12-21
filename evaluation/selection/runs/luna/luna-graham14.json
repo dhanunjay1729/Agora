@@ -1,0 +1,12 @@
+{
+  "hash": "dd66334e011092af1ebaa9625fae4ea9d86eebdfca4dfe2ee7eb6bde2d856db0",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 126200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says some cases require a macro because only a macro can do what is needed; it gives no specific example here.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.99,
+  "status": "1"
+}

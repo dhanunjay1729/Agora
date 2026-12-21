@@ -1,0 +1,12 @@
+{
+  "hash": "71ef245938d948a0ba333e1d94424f376e8db00424045f618f99cfcf57d8fa0c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 195200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages discuss how taboos and moral fashions arise, and urge questioning social customs and what cannot be said. The claim’s description of social pressure as helping create taboos is a reasonable inference.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.72,
+  "status": "1"
+}

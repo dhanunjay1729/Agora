@@ -1,0 +1,12 @@
+{
+  "hash": "9c3562932bc505f5778844c98833f140bb83e4ef15796cdc8a2f3da62c4f3cfb",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 428200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 shows Socrates saying that, if forced to choose, he would rather suffer than do injustice. E2 shows the argument that injurers do not suffer more pain than the injured, so doing injustice must exceed in evil. Both parts of the claim match the text.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 8.94,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "abb11a8f5ce212b70c3c75bd2b4b18377b9a3313276d922b4ceb5469b0a16139",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 318100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage asks whether the speaker was right about which opinions merit value. Reconsidering a challenged argument is a reasonable interpretation, but the excerpt does not identify the speaker as Socrates.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 7.68,
+  "status": "0"
+}

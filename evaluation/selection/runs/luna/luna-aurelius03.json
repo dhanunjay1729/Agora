@@ -1,0 +1,12 @@
+{
+  "hash": "3acb948619a2661a87fc00cd1dc84fcb800924986c4b00a3fb11019821e6f877",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 117800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says people seek private retreats such as country villages, seashores, and mountains, and says one can find rest and tranquillity by withdrawing into oneself. It does not explicitly say their purpose in seeking those places is rest and tranquillity, but the claim presents that as a suggestion rather than a direct quotation.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.87,
+  "status": "1"
+}

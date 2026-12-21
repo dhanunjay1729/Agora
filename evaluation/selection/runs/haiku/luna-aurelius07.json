@@ -1,0 +1,12 @@
+{
+  "hash": "53d798ac2ea05a122ae0295a9b4cfd05cd224b30c32acc375cdc70c56c69fd9a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 323200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 states people were made as members of a common society and that actions should tend toward the common good. E1 says even one who murmurs and resists still co-operates with the whole. Both parts are faithfully supported.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.65,
+  "status": "1"
+}

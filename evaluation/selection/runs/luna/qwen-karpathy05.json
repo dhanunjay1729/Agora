@@ -1,0 +1,12 @@
+{
+  "hash": "8e892c029c2560e0e31d2ce9a0e6623d6ba84222799281f8be8ae9b2d401d633",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 123100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says backpropagation works backward from the loss to compute each parameter’s gradient, which indicates how nudging it affects loss.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.61,
+  "status": "1"
+}

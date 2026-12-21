@@ -1,0 +1,12 @@
+{
+  "hash": "96842bcb9a1306c9c4f728ac68e49f8bc9a270d8f1c8f399bba99793d9f47e7f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 247600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says unexpected good things are probable in a startup hub, especially for deserving founders, but no particular miracle is certain; it does not discuss fast growth or guarantee startup success.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.58,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "7cc27f2897aa0a6f3098bd7e5b00e6e2cb1461629aff55bebbd301e8a5284322",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 467200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 establishes that wrongdoers do not exceed the wronged in pain, so doing injustice exceeds suffering in evil and is the greater evil.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E3 establishes that Socrates considers escaping punishment a greater evil and that punishment is just correction; it does not establish soul corruption or compare victimization’s pain.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 12.54,
+  "status": "10"
+}

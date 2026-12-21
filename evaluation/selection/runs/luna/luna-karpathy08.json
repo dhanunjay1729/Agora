@@ -1,0 +1,12 @@
+{
+  "hash": "438d3de0c6d529ade37351442088a961b4233fe7bb698d70b2cb94928402e2c2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 112400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text establishes that the RNN produces a distribution over likely next characters, samples one, feeds it back, and repeats to generate text.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.49,
+  "status": "1"
+}

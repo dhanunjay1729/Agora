@@ -1,0 +1,12 @@
+{
+  "hash": "e67695a52e5aae57421303db50fafbe7d8d081bf123ab4156dad77a412fb8e55",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 664300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says opinions cause turmoil; E3 regards bearing loss or withdrawing from pomp as better, but neither says social withdrawal is virtuous.\",\"support\":\"unsupported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 says objects do not reach the soul and inner opinions cause trouble; describing inward retreat as protection from turmoil is a fair inference.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":3,\"reason\":\"E2 links respecting the mind and divine part with ceasing to feel a stranger and to depend anxiously on things beyond one’s power; it does not discuss social duties.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":4,\"reason\":\"E3 says one is better regarded for withdrawing from or bearing the loss of pomp, greatness, and similar externals; it does not establish withdrawal from social obligations.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 7.48,
+  "status": "0100"
+}

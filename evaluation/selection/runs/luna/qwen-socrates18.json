@@ -1,0 +1,12 @@
+{
+  "hash": "5922b7310473d1b37c0aac7ef646d2cdb0a336a2794952a944f90fc8fd6052a2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 514425,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1–E2 depict Achilles fearing dishonor and Socrates arguing right action matters more than calculating life or death; this reverses the question’s premise.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E3 says the philosopher’s soul follows reason and hopes not to be scattered after death; it does not establish a comparison with Achilles.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 18.21,
+  "status": "10"
+}

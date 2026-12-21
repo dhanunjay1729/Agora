@@ -1,0 +1,12 @@
+{
+  "hash": "1e5cd6c667139f29ab460b40ccd1c4dba45fcddad23b0fbcecc328c4169fc39d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 116800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Marcus learned gentleness, meekness, and restraint from anger and passion from his grandfather Verus.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.01,
+  "status": "1"
+}

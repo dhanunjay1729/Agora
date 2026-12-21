@@ -1,0 +1,12 @@
+{
+  "hash": "53c748b967faf943d75a29832c709beca3c5f1ff0aa5d7b217224ee616c5fc99",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 104200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says annotators see 13 examples, which may not convey a class’s full variation, and estimates about 5% of human errors fall into this category. This supports the claim about limited examples and the estimate; it does not specifically characterize the issue as bias.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.68,
+  "status": "1"
+}

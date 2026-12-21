@@ -1,0 +1,10 @@
+{
+  "hash": "3ec00d23406661dc17bea87aa31d3446551ac460ac1c5e6bbbb0763e0ccd1748",
+  "rates": [
+    100,
+    500
+  ],
+  "error": "TimeoutError",
+  "seconds": 45.14,
+  "status": "error"
+}

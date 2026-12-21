@@ -1,0 +1,12 @@
+{
+  "hash": "e97311001d034c3b335a8e0a7935dda2d9ced11f47ccb1528a47dfc52a45f7c7",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 289400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 states the company was first called Cambridge Seed before becoming Y Combinator. E2 says Robert Morris was the first reader of an application and gave it a C. Neither passage says Morris started Cambridge Seed, so the claim's hedged conclusion is accurate.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.57,
+  "status": "1"
+}

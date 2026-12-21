@@ -1,0 +1,12 @@
+{
+  "hash": "626c73ba9e4b8e23bca9ff083952972bde12e58103a5e3fbbfd0aba058fc4ada",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 211500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 states the 130-line script uses OpenAI Gym's ATARI 2600 Pong, and E1 says an ATARI Pong agent was trained from raw pixels; both support Atari Pong as the example game.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.4,
+  "status": "1"
+}

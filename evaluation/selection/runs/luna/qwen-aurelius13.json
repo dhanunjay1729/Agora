@@ -1,0 +1,12 @@
+{
+  "hash": "6cefdeade2800371570f083a2b0be265798e0aedb25bbc6352a197f064c5bbc2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 307200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says his lifelong care is keeping his mind occupied with intentions and objects proper to a rational, sociable creature; it says nothing about fearing change or death.\",\"support\":\"unsupported\",\"role\":\"context\"},{\"id\":2,\"reason\":\"E2 says change causes no harm, and E3 calls death a necessary change and questions fearing change; applying this to present conduct is a reasonable interpretation.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 4.12,
+  "status": "01"
+}

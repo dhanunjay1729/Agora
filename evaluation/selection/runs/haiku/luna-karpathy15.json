@@ -1,0 +1,12 @@
+{
+  "hash": "5d7d9dbc95f65999f265345799dc108ac372fe6efff0461c3e077120c1ddc480",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 285100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says vague prompts can make AI not do what was wanted, verification fails, and the user must ask again; concrete prompts increase the probability of successful verification. Claim matches, though it frames this as a limitation on trusting code, which is a fair reading.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E3 says Karpathy is trying to understand why models are 'jagged' and attributes this partly to lab training and what is put into the data distribution, with code as an example of verifiable environments. It does not explicitly say reliability should not be assumed uniform; that is labeled interpretation, and the cited text supports the uneven-capability and training-shaping parts.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.45,
+  "status": "11"
+}

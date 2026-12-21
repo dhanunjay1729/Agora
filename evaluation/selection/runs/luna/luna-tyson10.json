@@ -1,0 +1,12 @@
+{
+  "hash": "690d29f8743cb08fb5b568904dc511fb29949cc966d49899c5d15522bf1af2cf",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 244400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says circumstantial items individually had non-biogenic explanations but were compelling together; E2 cautions against preconceived data selection and urges honest reporting of measurement uncertainty. The advice faithfully synthesizes these points.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 11.34,
+  "status": "1"
+}

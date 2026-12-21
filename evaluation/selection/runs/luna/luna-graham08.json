@@ -1,0 +1,12 @@
+{
+  "hash": "99764d64fe404e41338c131db93f2d7220049d4dbc4fc65144572c9873c0aa2b",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 169600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Graham says writing tests and exposes imprecision or incompleteness, generates ideas, and that improving how writing sounds can help get ideas right.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.31,
+  "status": "1"
+}

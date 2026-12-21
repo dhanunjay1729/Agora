@@ -1,0 +1,12 @@
+{
+  "hash": "38cac68c4245223d8cd9fc10b7f147820c7d8ac4de9fe153714e75800f1acce9",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 117300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says the model uses the single previous character to predict a distribution over the next character, with probabilities obtained by normalizing counts.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.25,
+  "status": "1"
+}

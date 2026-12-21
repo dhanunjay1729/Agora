@@ -1,0 +1,12 @@
+{
+  "hash": "31dc7e1c994e9474b850938840e1f13c56c52dd44c5804cd170836b04b1f70d2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 169600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages say mistaken judgments can lead people to transgress and that humans are born to work together; using these ideas to temper anger is a reasonable interpretation, though morning preparation is not explicit.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.23,
+  "status": "1"
+}

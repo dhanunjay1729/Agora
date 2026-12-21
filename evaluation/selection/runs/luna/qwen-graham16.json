@@ -1,0 +1,12 @@
+{
+  "hash": "39fdd01279675636fb2a575bd2aae4a005ee23144e6c7568640d754ebf58aa6f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 221700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1–E2 describe how moral fashions create taboos, including nervous powerful groups seeking suppression and people rejecting earlier fashions.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E3 says clear thinking is harder when working against social customs and uses the wave-and-water metaphor.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.98,
+  "status": "11"
+}

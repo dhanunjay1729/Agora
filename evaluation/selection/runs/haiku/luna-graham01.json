@@ -1,0 +1,12 @@
+{
+  "hash": "2a2437a6a58184e4bc7967dcc73c781c6681642c57f1dc8be9779f9ea96c8b06",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 195200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 states ramen profitable means a startup makes just enough to pay founders' living expenses and that it buys time. E3 says such revenue does not mean success and that the company doesn't need to raise money to survive. Claim matches both cited passages.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.83,
+  "status": "1"
+}

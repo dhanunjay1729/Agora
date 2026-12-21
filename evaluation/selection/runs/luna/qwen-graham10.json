@@ -1,0 +1,12 @@
+{
+  "hash": "18bd2c2c1a1374ca9cfac4eefeb5f7b0874c3ba6ce2547aacf9aa6b9aa3b152e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 482100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages recommend finding and delighting early users, say direct feedback is especially valuable, and link user-finding effort to a greater chance of success.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passages support early feedback and user relationships, but describe manual effort as beneficial—not strictly necessary—and contrast it with scalable growth.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 6.14,
+  "status": "10"
+}

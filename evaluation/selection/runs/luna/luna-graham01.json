@@ -1,0 +1,12 @@
+{
+  "hash": "156a47572bc0496cbfdd82c8c16d4eec19ab22ab18678a31f1185a4adc9404d5",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 147700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 defines it as covering founders’ living expenses; E3 says it avoids survival fundraising, while $3,000 monthly revenue does not mean success.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.08,
+  "status": "1"
+}

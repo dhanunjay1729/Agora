@@ -1,0 +1,12 @@
+{
+  "hash": "81315fa76fbad1d218730eb4cf47208860f83cd631769b60b71652b090932f88",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 200800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages say posthumous fame rests on mortal future generations, who soon die and lack self-knowledge; E2 compares them to transient leaves. “Ignorant of true reality” broadens the stated lack of self-knowledge.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 4.43,
+  "status": "1"
+}

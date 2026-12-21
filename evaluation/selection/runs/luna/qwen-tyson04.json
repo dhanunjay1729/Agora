@@ -1,0 +1,12 @@
+{
+  "hash": "7140cc20f3ea3b2aba1c33cfb95e5d8a153f6b34dfcab7a498f238666be823c0",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 121400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says the Sun occupies the center region of the Solar System, supporting the claim that it is at the center.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 8.15,
+  "status": "1"
+}

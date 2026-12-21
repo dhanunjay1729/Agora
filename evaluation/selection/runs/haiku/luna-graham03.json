@@ -1,0 +1,12 @@
+{
+  "hash": "f88dca7f69cd86eed13eb579762bdc923014db4aec206111ab558ecb3a557b86",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 312500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 states Viaweb was written primarily in Lisp. E1 says the first version was mostly Lisp, with a C ordering system and later C and mostly-Perl modules added. The claim's wording matches both passages.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.34,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "f7491f24f33888508e39af26ad148e5d18340b894bfb3c1b4070b25c3417e2e3",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 401200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 establishes that Crito urges escape and fears public disgrace if others think he valued money over Socrates’s life. It does not establish that reputation, rather than justice, motivates his advice.\",\"support\":\"unsupported\",\"role\":\"context\"},{\"id\":2,\"reason\":\"E2 establishes only that Socrates asks whether some opinions and people should be valued over others; it gives no answer and does not connect that distinction to injustice or friends’ plans.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 7.37,
+  "status": "00"
+}

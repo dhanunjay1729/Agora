@@ -1,0 +1,12 @@
+{
+  "hash": "111a63d423046a2851f70952f9dfc531bd68e6795b918a026c631736e7c40ace",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 284600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 says economic inequality measures income and wealth variation and has multiple causes; E2 says scientific-discovery inequality can dwarf wealth inequality. The claim mislabels scientific inequality as wealth inequality in science.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.83,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "4338652dc7490037e88932b06416ed3e8a80624666849372b1c099842f73ccf8",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 324800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says it's often better to start in a small market that will become big or from which one can move into a big one, via a plausible sequence of hops. E3 says the initial market need only have some eager users, not many, and that those users help get more users through referrals and seeking similar people. The claim's points are supported.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.79,
+  "status": "1"
+}

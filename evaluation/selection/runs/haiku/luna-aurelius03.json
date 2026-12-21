@@ -1,0 +1,12 @@
+{
+  "hash": "e18af76cec4becfa6e2ffd4bbd3611b8b8d06243d362f13025c8aa593bd907a8",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 233000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says people seek private retiring places such as country villages, sea-shore, mountains; it says the speaker is himself wont to long for such places, and that retiring into one's own soul gives rest and tranquillity. The claim's 'he suggests they seek rest and tranquillity' is a fair inference, and the text says the retreat into oneself offers the same ease. However, the text calls the retreat-seeking proceeding from simplicity, so the claim is largely faithful.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.69,
+  "status": "1"
+}

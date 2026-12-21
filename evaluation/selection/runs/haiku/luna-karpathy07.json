@@ -1,0 +1,12 @@
+{
+  "hash": "59a0ddb869c1c44d874d3c8ae0776c49414bb57745ead590f2321820d4ffa93b",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 304900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says the validation split is used to try variations and see which works best, and the test split evaluates final performance. E3 says the validation split is for developing hyperparameters, naming hidden-layer size, embedding size, and regularization strength. Both are Karpathy's statements.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.33,
+  "status": "1"
+}

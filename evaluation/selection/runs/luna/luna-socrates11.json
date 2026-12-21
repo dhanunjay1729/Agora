@@ -1,0 +1,12 @@
+{
+  "hash": "04f7d64bf1069885a71443ff2c4ff0ccf7d5554b671b4502ce1956b4904fa643",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 96700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says a gymnastics pupil should heed one qualified person, such as a physician or trainer, and not the many; it does not specifically call that person an athlete’s trainer.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 4.31,
+  "status": "1"
+}

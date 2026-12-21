@@ -1,0 +1,12 @@
+{
+  "hash": "96408e4deb02670c13bf2fa42382e802875a59e8435c953aa1cecd1bb84c788f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 88700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Aurelius would gladly retract an opinion or action shown to be mistaken, because he seeks truth and believes continuing in error causes harm. This faithfully answers how to respond.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.44,
+  "status": "1"
+}

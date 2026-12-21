@@ -1,0 +1,12 @@
+{
+  "hash": "ffcff95a1258582835532e2267771e441403c1803530902b9167d1727ca14150",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 182000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 has Marcus Aurelius saying he will most gladly retract an opinion or action shown to be erroneous, because he seeks truth and holds that persisting in error harms a person. The claim's advice and reasoning match the text, though 'advises' is a mild reframing of a first-person pledge.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.9,
+  "status": "1"
+}

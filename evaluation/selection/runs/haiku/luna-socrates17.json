@@ -1,0 +1,12 @@
+{
+  "hash": "e0f9d69ad6262b5a0e57fa6dec22fa1877f9ad819dd6b685ee5dc36a66883ffa",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 204400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Meno passage shows Socrates questioning Meno about a boy's geometrical knowledge, with no mention of an oracle or of Socrates knowing everything. The claim's description of the passage is accurate, and its denial of the oracle and omniscience premise is a fair correction, though the passage itself is silent on the oracle rather than contradicting it.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 13.19,
+  "status": "1"
+}

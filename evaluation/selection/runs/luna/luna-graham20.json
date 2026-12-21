@@ -1,0 +1,12 @@
+{
+  "hash": "6475b4857fda79939c9e53dfc2475aaa1328ac11b7c40b13c47bc221af12366d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 170700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages discuss startup help and funding generally; none identifies a startup Graham will fund in 2045.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.31,
+  "status": "1"
+}

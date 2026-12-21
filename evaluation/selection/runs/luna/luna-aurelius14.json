@@ -1,0 +1,12 @@
+{
+  "hash": "9f34d6c8393694bf083c2b0a8a81c8eb3abcc9b2b4dfb0c70b09ac024f009235",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 290600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 links turmoil to opinion and notes change; E2 emphasizes living according to nature, not making withdrawal the goal.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 supports inward perspective and E2 living according to nature; neither specifies social duties, so the comparison is a qualified interpretation.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.24,
+  "status": "11"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "1dfeccda7eb488de78ebb10c9eb811b99ebfa2f89c60c32ad138a9679edcb7e7",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 504100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 describes being struck at the wrestling ground: don't cry out, don't take offense or suspect him, and defend yourself gently rather than as an enemy. It says the same disposition applies to other life matters. Applying it to insults is a reasonable extension, not an explicit statement about insults.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 says to show a reasonable person his fault and admonish him, and if he listens, you have cured him and there is no more occasion for anger. The example concerns offensive body odor, not insults, but the claim's paraphrase of the advice is faithful.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 4.05,
+  "status": "11"
+}

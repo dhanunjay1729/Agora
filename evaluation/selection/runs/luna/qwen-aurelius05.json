@@ -1,0 +1,12 @@
+{
+  "hash": "bd28a9751667bba405cd95631e1f46bdadab6d4b9416b695d376cb09c4b2f676",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 272000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says artisans follow their trades and asks why a person would not likewise respect human nature and reason; it does not mention reluctance to rise or act.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.8,
+  "status": "0"
+}

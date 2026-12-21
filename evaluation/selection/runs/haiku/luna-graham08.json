@@ -1,0 +1,12 @@
+{
+  "hash": "e23b249b0c45525a5411c4ae619d4b063aeb01857cddf624e6668a6c21e642f8",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 329900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 says writing tests ideas, which are often imprecise and incomplete, and that ideas arise while writing, so the writer discovers gaps. E1 says good-sounding prose helps get ideas right. 'Clearer' paraphrases 'sounds good' reasonably, and 'discover what they actually think' is a fair inference from E3.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.61,
+  "status": "1"
+}

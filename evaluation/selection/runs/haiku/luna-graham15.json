@@ -1,0 +1,12 @@
+{
+  "hash": "c77ee6ff4696a21d533a64d7aeb4e1555d48b61be3510526e6cc77604accfc44",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 417400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says economic inequality is two measures, variation in income and variation in wealth, has multiple causes, and that its components should be teased apart rather than squashed together. The claim's framing of wealth as one part of economic inequality, with different causes, is a fair paraphrase, though the text ties distinct causes to the whole rather than explicitly to each form.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.52,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "ff80c26ccae81b957edd2883987a0e7ddea019a915979e7d225654c690b3b14b",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 121500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Karpathy recommends visualizing data and labels immediately before the model; he says this has revealed preprocessing and augmentation problems.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.38,
+  "status": "1"
+}

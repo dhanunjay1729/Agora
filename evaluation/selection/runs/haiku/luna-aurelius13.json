@@ -1,0 +1,12 @@
+{
+  "hash": "b41560020bc9a6935de2b0686ee11a8129c1f2eba70965c5c0364186de37d50c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 414300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 says death is a change necessary to the universe, E2 describes all things passing, and E1 says one's care is to keep the mind on what befits a rational sociable creature. The link to present conduct is an interpretation the labeled claim makes, but the 'rather than treating life as permanent' contrast is not stated in the passages.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.42,
+  "status": "1"
+}

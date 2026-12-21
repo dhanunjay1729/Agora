@@ -1,0 +1,12 @@
+{
+  "hash": "b8620c73923bbca78a631b5819130c400bcb92d4cd950a1fb4cabc506bf4aa39",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 176400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Crito passage shows Crito arriving at Socrates's prison as dawn breaks, with Socrates asking why he came at this hour; it names Crito as the visitor, so the claim is faithfully supported.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.47,
+  "status": "1"
+}

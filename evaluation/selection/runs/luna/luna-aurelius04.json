@@ -1,0 +1,12 @@
+{
+  "hash": "ae01b058ff7ec8bc90dea6e168b57f9703f201b50ba840559dc0085ac2f3794f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 162800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says even renowned names become obscure over time; for everyone else, fame and memory vanish upon death.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.61,
+  "status": "1"
+}

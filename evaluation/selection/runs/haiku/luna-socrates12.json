@@ -1,0 +1,12 @@
+{
+  "hash": "ab2cafcb0e2badf4fd25f6c67cf48ff6488d62e1b18baeebd54cbfd0340cda7d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 571900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 is an Apology excerpt where Socrates questions the accuser's reasoning about spiritual agencies. It contains nothing about escaping prison, so the claim that the passages do not show refusal is supported.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 shows only Socrates questioning an accusation. E1 is Gorgias on punishment being an evil. Neither addresses questioning authority or rejecting legal outcomes, so the inference that questioning need not mean rejecting every legal outcome is unsupported.\",\"support\":\"unsupported\",\"role\":\"dependent\"}]}",
+  "seconds": 31.81,
+  "status": "10"
+}

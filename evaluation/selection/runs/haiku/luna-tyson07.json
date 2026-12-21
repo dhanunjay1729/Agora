@@ -1,0 +1,12 @@
+{
+  "hash": "7d5aea2497bbfbf0f3918ddaab5b34d877c3e305aa015e11e312661e1e611168",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 482300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says Tyson presumes dark energy may be a quantum effect in which virtual particle pairs each exert a little outward pressure on space. It does not mention cosmic expansion or acceleration. The claim's expansion link is a labeled interpretation, and the note on acceleration is a fair 'not shown here'.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 12.02,
+  "status": "1"
+}

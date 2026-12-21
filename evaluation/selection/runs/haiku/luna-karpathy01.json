@@ -1,0 +1,12 @@
+{
+  "hash": "443e24a35ac342a4b3df5ca24c73f581e016893a0bbd2f482348d5f230a2193f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 176900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage has Karpathy say the bigram model looked only at the single previous character and predicted the distribution over the next character by normalizing counts into probabilities. This supports the claim's core description, and the speaker attribution matches.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.73,
+  "status": "1"
+}

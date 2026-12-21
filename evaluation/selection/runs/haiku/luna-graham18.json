@@ -1,0 +1,12 @@
+{
+  "hash": "3fb28c4e2bea5a1b30edfeb4024cc9ff0710b440009811a4698e1f3d1f6dfda9",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 190800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage says being in a startup hub makes unexpected good things probably likely, and that one cannot be sure a miracle will happen. It does not discuss fast growth or guarantees of success. The claim's core denial of a guarantee is a fair reading, but 'from fast growth' is not addressed by the text.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.54,
+  "status": "1"
+}

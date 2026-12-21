@@ -1,0 +1,12 @@
+{
+  "hash": "8235d1e4562101befdfd3c7983881ec9e3eb31f3a6efef6c00ce1f904df5b8ba",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 108700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says the Sun occupies the center region of the Solar System; Tyson is its author.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 8.03,
+  "status": "1"
+}

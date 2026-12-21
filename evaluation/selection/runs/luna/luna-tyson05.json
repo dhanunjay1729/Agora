@@ -1,0 +1,12 @@
+{
+  "hash": "e78158e57e980b3fb1e0d450a1f2b68b8a6ed00bcd2aec08c353b7c62ea18a1e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 185500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says occupants and their surroundings fall at the same rate, leaving no squeeze on a scale; E1 describes free fall toward Earth. This supports the weightlessness explanation, though the floor-pushing wording is an inference.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 23.89,
+  "status": "1"
+}

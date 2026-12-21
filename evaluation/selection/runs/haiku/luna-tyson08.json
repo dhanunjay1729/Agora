@@ -1,0 +1,12 @@
+{
+  "hash": "e4785d1156b34dbdc9cd22f9d61eb90a912b5dc70b1c5494d66ab854efb46b14",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 473800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says low-pressure cyclones turn counterclockwise and that the same arguments yield clockwise cyclones in the southern hemisphere, with an extreme case being a hurricane. E3 attributes the counterclockwise swirl to the Coriolis force of the rotating Earth. Together they support the claim, with the 'helping' wording reasonably read as interpretation.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 18.42,
+  "status": "1"
+}

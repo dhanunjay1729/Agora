@@ -1,0 +1,12 @@
+{
+  "hash": "6d7d88b8e50fe854434d4a7de5562afff9c3970254ae99fbba4515e8ed7fa138",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 180000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage has Karpathy calling micrograd '100 lines of pretty interpretable Python code' and 'these 100 lines of Python', so he describes it as Python. Claim is faithful.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.28,
+  "status": "1"
+}

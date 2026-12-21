@@ -1,0 +1,12 @@
+{
+  "hash": "d1765cf99ef6b8a4452234dc6cc23f4494cf3c2086a5da865e3832ad6396ad0a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 264500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text says he would gladly retract an apparent error, seeks truth, and is harmed by persisting in error; it does not say truth benefits no one.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.71,
+  "status": "0"
+}

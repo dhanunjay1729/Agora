@@ -1,0 +1,12 @@
+{
+  "hash": "35958ce4c104bcc310a62cec3a99ac7536cd75b8815aee2233ac3f0f991fc6b4",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 121700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says they seek private retiring places, including country villages, the seashore, and mountains.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.94,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "adbbceb49007bf16f6d54a322155e8369b3e621378c3b48e1983957ed1db3aff",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 254600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says a PhD gives much freedom in topics, and that the adviser will impose some constraints. It does not say to look for an advisor with freedom; it describes the PhD generally. Freedom and constraints are both mentioned, so the paraphrase is a fair reading but attributes advisor-selection advice the text does not give.\",\"support\":\"unsupported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 says to consider the entire lab and make sure the group has people you can get along with, respect, and work with closely. This matches the claim's content directly.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.29,
+  "status": "01"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "619b0bc65f31f3ed40e63a04bf72087399f9a81d08081b40343cc41d03d9a3d7",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 167300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says not to brainstorm startup ideas directly, but to look for problems, preferably ones you have yourself.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 says consciously searching can make you too conservative and cause you to reject ideas that initially sound lame; staying open is a faithful inference.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.09,
+  "status": "11"
+}

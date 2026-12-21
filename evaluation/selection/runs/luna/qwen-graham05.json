@@ -1,0 +1,12 @@
+{
+  "hash": "bf5c96a745745b09d3736e875b7a0c28071c0d1358bfa698c060ce238fbb32a4",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 497700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says a meeting splits a maker-schedule worker’s afternoon into two periods too short for hard work and changes their work mode; it does not identify the worker as a programmer.\",\"support\":\"unsupported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E3 says programmers have a different schedule and describes the manager’s hourly schedule, but does not establish that programmers use the maker’s schedule or require long uninterrupted blocks.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 6.14,
+  "status": "00"
+}

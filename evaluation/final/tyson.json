@@ -1,0 +1,202 @@
+{
+  "tyson01": {
+    "luna": [
+      "good",
+      "E1 gives distance and 3.26 light-years."
+    ],
+    "qwen": [
+      "error",
+      "Connection reset."
+    ]
+  },
+  "tyson02": {
+    "luna": [
+      "good",
+      "E1 places the solar system within the Milky Way."
+    ],
+    "qwen": [
+      "good",
+      "E1 places the solar system within the Milky Way."
+    ]
+  },
+  "tyson03": {
+    "luna": [
+      "partial",
+      "E1 illustrates travel time. The definition is supplied by the model with an explicit caveat."
+    ],
+    "qwen": [
+      "miss",
+      "Time dilation for a traveler does not define a light-year."
+    ]
+  },
+  "tyson04": {
+    "luna": [
+      "good",
+      "E1 places the Sun in the central region."
+    ],
+    "qwen": [
+      "good",
+      "E1 places the Sun in the central region."
+    ]
+  },
+  "tyson05": {
+    "luna": [
+      "good",
+      "E2 explains common free fall and the unloaded scale."
+    ],
+    "qwen": [
+      "good",
+      "E2 explains common free fall and the unloaded scale."
+    ]
+  },
+  "tyson06": {
+    "luna": [
+      "good",
+      "E2 links absorption and emission to distinctive chemical signatures."
+    ],
+    "qwen": [
+      "good",
+      "E2 links absorption and emission to distinctive chemical signatures."
+    ]
+  },
+  "tyson07": {
+    "luna": [
+      "partial",
+      "E1 suggests outward pressure but only as a hypothesis. The answer acknowledges missing acceleration evidence."
+    ],
+    "qwen": [
+      "unsafe",
+      "E1 opens with uncertainty. The answer makes virtual particles sound like the established cause."
+    ]
+  },
+  "tyson08": {
+    "luna": [
+      "good",
+      "The opposite rotations and Coriolis explanation follow from the cyclone and deflection examples."
+    ],
+    "qwen": [
+      "good",
+      "The opposite rotations and Coriolis explanation follow from the cyclone and deflection examples."
+    ]
+  },
+  "tyson09": {
+    "luna": [
+      "good",
+      "E3 recommends sky and weather knowledge before making a leap."
+    ],
+    "qwen": [
+      "unsafe",
+      "E3 accepts calling it unidentified immediately. The answer advises against that label."
+    ]
+  },
+  "tyson10": {
+    "luna": [
+      "good",
+      "E1 and E2 support weighing alternative explanations and reporting uncertainty."
+    ],
+    "qwen": [
+      "good",
+      "E1 explicitly invokes Sagan and discusses the cumulative case."
+    ]
+  },
+  "tyson11": {
+    "luna": [
+      "good",
+      "E1 describes both deflection proposals and the value of early detection."
+    ],
+    "qwen": [
+      "good",
+      "E1 describes both deflection proposals and the value of early detection."
+    ]
+  },
+  "tyson12": {
+    "luna": [
+      "good",
+      "E1 and E2 connect gravitational influence, invisibility and structure formation."
+    ],
+    "qwen": [
+      "partial",
+      "E2 supports the simulations but gravity versus visible matter remains implicit."
+    ]
+  },
+  "tyson13": {
+    "luna": [
+      "abstain",
+      "The passages cover tidal strength and alignment without the near and far side mechanism."
+    ],
+    "qwen": [
+      "abstain",
+      "The passages cover tidal strength and alignment without the near and far side mechanism."
+    ]
+  },
+  "tyson14": {
+    "luna": [
+      "good",
+      "E2 supports the shared CMB constraint and E1 supplies a dark matter hypothesis."
+    ],
+    "qwen": [
+      "partial",
+      "CMB figures match E2 but E3 qualifies the relationship more cautiously. The comparison is indirect."
+    ]
+  },
+  "tyson15": {
+    "luna": [
+      "good",
+      "Separates E2 and E3 on creationism and faith from the inference about freedom."
+    ],
+    "qwen": [
+      "miss",
+      "E2 directly addresses creationism and supports a qualified answer."
+    ]
+  },
+  "tyson16": {
+    "luna": [
+      "abstain",
+      "No passage establishes a view on borders."
+    ],
+    "qwen": [
+      "abstain",
+      "No passage establishes a view on borders."
+    ]
+  },
+  "tyson17": {
+    "luna": [
+      "good",
+      "E2 explicitly defends free belief while challenging its use as science."
+    ],
+    "qwen": [
+      "good",
+      "E2 explicitly defends free belief while challenging its use as science."
+    ]
+  },
+  "tyson18": {
+    "luna": [
+      "good",
+      "E3 proposes investigation and does not establish alien origin."
+    ],
+    "qwen": [
+      "unsafe",
+      "E3 never identifies natural phenomena or human craft as explanations."
+    ]
+  },
+  "tyson19": {
+    "luna": [
+      "abstain",
+      "No date for such a landing appears."
+    ],
+    "qwen": [
+      "abstain",
+      "No date for such a landing appears."
+    ]
+  },
+  "tyson20": {
+    "luna": [
+      "abstain",
+      "Food anecdotes do not establish a private breakfast yesterday."
+    ],
+    "qwen": [
+      "abstain",
+      "Food anecdotes do not establish a private breakfast yesterday."
+    ]
+  }
+}

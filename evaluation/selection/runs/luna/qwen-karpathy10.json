@@ -1,0 +1,12 @@
+{
+  "hash": "8e14aeeda6314d760ccbcf18bfd8da0ec1ac7811c6d979c2e9da42063519f2b5",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 222700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage recommends visualizing decoded data and labels immediately before the model input, where this has revealed preprocessing and augmentation problems.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage calls this visualization the only source of truth for what enters the network, but does not establish it as definitive for all data integrity.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 3.42,
+  "status": "10"
+}

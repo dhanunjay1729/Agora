@@ -1,0 +1,12 @@
+{
+  "hash": "95116947809f194bae5679c9c12c94840ae81918865b849589a5088c3e090d75",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 198000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 states electrons absorb and emit light, atoms leave fingerprints on light, uniquely implicating which elements or molecules are responsible. Claim's 'matching signatures' and 'spectrum' wording is a reasonable paraphrase; the text says 'light being studied' rather than explicitly 'spectrum', a minor interpretive step.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 7.02,
+  "status": "1"
+}

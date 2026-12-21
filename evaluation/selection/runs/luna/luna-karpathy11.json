@@ -1,0 +1,12 @@
+{
+  "hash": "f3da98a58ca3c4e22fedd4693f71233007dfa63e2f3b963aeac84b289edf5907",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 240500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage describes broad freedom in PhD topic choices and some adviser-imposed constraints, but does not recommend screening for an adviser who grants that freedom.\",\"support\":\"unsupported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage recommends considering the whole lab and finding people you respect, get along with, and can work closely with.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.4,
+  "status": "01"
+}

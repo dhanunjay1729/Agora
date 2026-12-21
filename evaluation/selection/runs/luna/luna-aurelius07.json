@@ -1,0 +1,12 @@
+{
+  "hash": "1ff4e723589ee0448bd7b6a7fc8864f8eb9ac8c5fe7fbffd8042f9918e0cad6f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 180600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 says people are made as members of a common society and should act for its common good; E1 says even resisters contribute to the world's operations.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.61,
+  "status": "1"
+}

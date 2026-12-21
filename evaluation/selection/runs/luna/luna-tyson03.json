@@ -1,0 +1,12 @@
+{
+  "hash": "67fa1354c5a8b2122c04ff567f64556a1ef509c2c44ab0cf4ad6dd2fa385bc2b",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 105100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says light would take 6,000 years to reach the destination and identifies C as the speed of light; it does not define a light-year. The interpretation’s connection to travel time is supported, but the passage does not establish the stated definition.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 7.61,
+  "status": "0"
+}

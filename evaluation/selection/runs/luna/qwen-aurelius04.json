@@ -1,0 +1,12 @@
+{
+  "hash": "ce95acfed78cf8ba82672cc4d407b9edea5cc26b6ad255d44bd68935f9513a9c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 318000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages say famous names and memories become obscure or vanish, and compare those who preserve them to leaves that fall.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 questions earnestly seeking or avoiding these things as though they would endure forever; this is relevant interpretation, not the direct answer.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.7,
+  "status": "11"
+}

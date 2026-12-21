@@ -1,0 +1,12 @@
+{
+  "hash": "f577fffe9c6c3f389b1e51196ca12a68414340893041f231d1ab61b8cda75465",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 516500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 and E3 state that if pre-birth knowledge was lost and senses later recover it, learning is recollection. E3 says perception prompts recall of forgotten associated knowledge. The text offers this as one conditional alternative that Simmias cannot decide, so the claim's certainty is somewhat stronger than the text.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 5.71,
+  "status": "1"
+}

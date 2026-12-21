@@ -1,0 +1,12 @@
+{
+  "hash": "8d0be4aa5c1a2e96a2e3c127bbb82220d46f777458b681ee0740c7167525cf51",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 171600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages say the validation split is used to develop and compare hyperparameter settings, including hidden-layer size, embedding size, and regularization; the test split evaluates performance at the end.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.57,
+  "status": "1"
+}

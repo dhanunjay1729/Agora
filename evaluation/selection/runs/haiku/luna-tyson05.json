@@ -1,0 +1,12 @@
+{
+  "hash": "f8228ea5b525ca0abe4d7938ddd80172c38caeb8c40187333067556773eee39f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 333500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 states that in free fall you and everything around you fall at the same rate, and that a scale reads zero because nothing squeezes it, so astronauts are weightless. E1 says they are weightless in free fall toward Earth, implying gravity still acts. The claim's 'no floor pushing up' wording is a fair paraphrase of the scale point.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 15.72,
+  "status": "1"
+}

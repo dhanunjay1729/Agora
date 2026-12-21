@@ -1,0 +1,12 @@
+{
+  "hash": "b6ea1516778519a858c5f49d4f05078bac4318cdfc5002cd08e29abd2aa1303f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 236000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says a gymnastics pupil should heed one physician or trainer, not the many; this supports the claim about whose opinions to trust.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage contrasts a physician or trainer’s opinion with that of the many, supporting this interpretation about relevant expertise over general opinion.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 5.75,
+  "status": "11"
+}

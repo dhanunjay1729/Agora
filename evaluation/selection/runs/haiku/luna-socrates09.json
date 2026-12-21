@@ -1,0 +1,12 @@
+{
+  "hash": "35c2e6957b5b3976179b369f25f8d935a3435b5ef2fcb9d4556934d1fcd916a1",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 448300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 has Socrates asking whether only some men's opinions are to be valued, which supports questioning whether everyone's opinion should guide. E3 has him asking friends to reprove sons who value riches over virtue. The friendship inference is hedged and labeled interpretation.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 5.12,
+  "status": "1"
+}

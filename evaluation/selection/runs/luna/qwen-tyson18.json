@@ -1,0 +1,12 @@
+{
+  "hash": "50929947c8dcea3e42ad8461360ac32e08586848ebde9b6b860a43e4064f1d60",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 170300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage discusses analyzing a possible object's shape, aerodynamics, and electromagnetic emissions; it does not say an unidentified object fails to prove alien visitation or might be natural or human-made.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 6.24,
+  "status": "0"
+}

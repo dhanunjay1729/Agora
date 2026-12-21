@@ -1,0 +1,12 @@
+{
+  "hash": "8ab792285e3eb0fb178f6f24ef12dfbb78bf5f961842ee4e9110cff4e4b6767b",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 176800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages say gradients shrink in tanh’s flat tails and stop at outputs of −1 or 1; this can hinder learning by limiting gradient-based updates.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.29,
+  "status": "1"
+}
