@@ -48,14 +48,25 @@ def context(person, question, rows):
     return {"person": person, "question": question, "evidence": evidence}
 
 
-def retrieve(data_dir, person, question, *, rerank=False):
+def retrieve(data_dir, person, question, *, rerank=False, expand=False):
     meta, rows = read_index(data_dir, dense=True, person=person)
     if key_for(meta) != "e5":
         raise ValueError("ask requires an E5 index")
     rows = search_scope(rows)
     matrix = unpack(rows)
     model = Encoder(data_dir, key="e5")
-    hits = dense_search(rows, matrix, model, question, 20 if rerank else 3)
+    depth = 20 if rerank else (10 if expand else 3)
+    hits = dense_search(rows, matrix, model, question, depth)
+    if expand and hits:
+        from agora.expansion import expanded, union
+        from agora.hybrid import fuse
+        from agora.lexical import indexed
+
+        lexical = indexed(data_dir, meta, person)(rows, question, depth)
+        if not rerank:
+            return context(person, question, expanded(rows, hits, fuse(lexical, hits), "hybrid"))
+        anchors = hits[:3]
+        hits = union(hits, lexical)
     if rerank and hits:
         from sentence_transformers import CrossEncoder
 
@@ -66,6 +77,8 @@ def retrieve(data_dir, person, question, *, rerank=False):
         if not path.is_dir():
             raise ValueError(f"Missing local reranker at {path}")
         hits = rank(CrossEncoder(str(path), device="cpu", local_files_only=True), question, hits)
+        if expand:
+            return context(person, question, expanded(rows, anchors, hits, "reranked"))
     return context(person, question, hits[:3])
 
 

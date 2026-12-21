@@ -81,6 +81,11 @@ def main(argv: list[str] | None = None) -> int:
     ask = commands.add_parser("ask", help="Preview the evidence for a question offline")
     ask.add_argument("--person", required=True, choices=find_persons)
     ask.add_argument("--rerank", action="store_true")
+    ask.add_argument(
+        "--expand",
+        action="store_true",
+        help="Keep E5 top three and add up to three hybrid or reranked passages",
+    )
     ask.add_argument("--live", action="store_true", help="Send evidence to paid Gateway")
     ask.add_argument("question")
     args = parser.parse_args(argv)
@@ -88,7 +93,9 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "ask":
             from agora.ask import retrieve
 
-            request = retrieve(args.data_dir, args.person, args.question, rerank=args.rerank)
+            request = retrieve(
+                args.data_dir, args.person, args.question, rerank=args.rerank, expand=args.expand
+            )
             if args.live:
                 from agora.ask import answer
                 from agora.gateway import Gateway
