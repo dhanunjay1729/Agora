@@ -120,3 +120,36 @@ def test_bounded_hold_cannot_be_overdrawn(tmp_path):
     with pytest.raises(ValueError):
         g.settle(ledger, ticket, {"prompt_tokens": 2, "completion_tokens": 1})
     assert g.settle(ledger, ticket, {"prompt_tokens": 1, "completion_tokens": 1}) == 500
+
+
+def test_luna_review_is_pinned_and_metered(monkeypatch, tmp_path):
+    import json
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(g, "LEDGER", tmp_path / "ledger")
+    (tmp_path / ".env.agora.local").write_text("VERCEL_OIDC_TOKEN=test")
+
+    def exchange(path, body=None, token=None):
+        if body is None:
+            return {
+                "data": [
+                    {
+                        "id": g.LUNA,
+                        "context_window": 1050000,
+                        "pricing": {"input": "0.0000001", "output": "0.0000005"},
+                    }
+                ]
+            }
+        payload = json.loads(body)
+        assert payload["model"] == g.LUNA and payload["provider"]["only"] == ["openai"]
+        return {
+            "usage": {"prompt_tokens": 100, "completion_tokens": 10},
+            "choices": [{"finish_reason": "stop", "message": {"content": "{}"}}],
+        }
+
+    monkeypatch.setattr(g, "exchange", exchange)
+    reviewer = g.Gateway(luna=True)
+    reviewer.generate(system="review", data="{}")
+    assert reviewer.billing["charged_nano_usd"] == 15000
+    with pytest.raises(ValueError, match="short-context"):
+        reviewer.generate(system="review", data="z" * 25000)

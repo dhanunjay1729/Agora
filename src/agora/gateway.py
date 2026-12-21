@@ -1,4 +1,4 @@
-"""Meter a single text-only Gateway route. Monetary units are USD nanodollars."""
+"""Meter pinned text-only Gateway routes. Monetary units are USD nanodollars."""
 
 import json
 import sqlite3
@@ -8,6 +8,7 @@ from http.client import HTTPSConnection
 from pathlib import Path
 
 MODEL = "google/gemini-2.5-flash-lite"
+LUNA = "openai/gpt-6-luna"
 LIMIT = 1_000_000_000
 OUTPUT = 1024
 WINDOW = 1_048_576
@@ -73,8 +74,11 @@ def exchange(path, body=None, token=None):
 
 
 class Gateway:
-    def __init__(self):
-        self.billing = {"model": MODEL, "charged_nano_usd": 0, "calls": []}
+    def __init__(self, *, luna=False, short=False):
+        self.luna = luna
+        self.short = short or luna
+        self.model = LUNA if luna else MODEL
+        self.billing = {"model": self.model, "charged_nano_usd": 0, "calls": []}
 
     def generate(self, *, system, data):
         lines = Path(".env.agora.local").read_text().splitlines()
@@ -84,20 +88,21 @@ class Gateway:
         if not token:
             raise ValueError("Missing Agora OIDC token")
         catalog = exchange("/v1/models")["data"]
-        model = next((m for m in catalog if m["id"] == MODEL), {})
+        model = next((m for m in catalog if m["id"] == self.model), {})
         rates = model.get("pricing", {})
         if (
-            model.get("context_window") != WINDOW
+            model.get("context_window") != (1050000 if self.luna else WINDOW)
             or rates.get("input") != "0.0000001"
-            or rates.get("output") != "0.0000004"
+            or rates.get("output") != ("0.0000005" if self.luna else "0.0000004")
         ):
             raise ValueError("Gateway pricing or context changed; review budget")
+        limit = 2048 if self.luna else OUTPUT
         body = json.dumps(
             {
-                "model": MODEL,
-                "max_tokens": OUTPUT,
-                "temperature": 0,
-                "provider": {"only": ["google"]},
+                "model": self.model,
+                "max_tokens": limit,
+                **({} if self.luna else {"temperature": 0}),
+                "provider": {"only": ["openai" if self.luna else "google"]},
                 "response_format": {"type": "json_object"},
                 "messages": [
                     {"role": "system", "content": system},
@@ -105,13 +110,22 @@ class Gateway:
                 ],
             }
         ).encode()
-        ticket = reserve(LEDGER)
+        # Bound short Luna requests well below the long-context pricing tier.
+        hold = HOLD
+        if self.short:
+            if len(body) > 24000:
+                raise ValueError("Review exceeds short-context budget")
+            hold = 2 * (32000 * 100 + limit * 500)
+        ticket = reserve(LEDGER, amount=hold)
         response = exchange("/v1/chat/completions", body, token)
         usage = response["usage"]
-        amount = settle(LEDGER, ticket, usage)
+        amount = settle(
+            LEDGER, ticket, usage, rates=(100, 500 if self.luna else 400), output_limit=limit
+        )
         self.billing["charged_nano_usd"] += amount
         self.billing["calls"].append(
             {
+                "model": self.model,
                 "charged_nano_usd": amount,
                 "usage": {
                     k: usage[k]
