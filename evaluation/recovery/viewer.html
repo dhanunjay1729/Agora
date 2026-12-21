@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agora · Evidence recovery</title>
+<style>
+body{max-width:1180px;margin:auto;background:#f6f5ee;color:#203831;padding:3vw;font:16px/1.5 system-ui}
+header{border-bottom:1px solid #abbdb4;padding-bottom:14px;letter-spacing:2px;font-size:13px}
+h1,h2,p{font-family:Georgia,serif;font-weight:normal}h1{font-size:clamp(28px,4vw,44px);line-height:1.1}
+select,button{padding:9px;border:1px solid #91a29b;border-radius:5px;background:white;font:inherit;max-width:100%}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+#question{width:100%}main{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+details{background:white;margin-bottom:8px;padding:12px;border-left:4px solid #c0c6bd}
+details.hit{border-color:#167965;background:#e2f3e8}summary{cursor:pointer}
+p{font-size:18px}h2{margin:8px 0}small,a{color:#196553}aside{margin:20px 0;padding:12px;background:#e6e5da}
+@media(max-width:740px){main{grid-template-columns:1fr}}
+</style>
+<header>AGORA &nbsp; / &nbsp; 06.5.2 &nbsp; / &nbsp; RETRIEVAL</header>
+<nav><select id="mode" aria-label="After method"></select><select id="filter" aria-label="Filter">
+<option>Recovered</option><option>Still missing</option><option>Lost</option><option>All questions</option></select>
+<button id="prev">Previous</button><button id="next">Next</button><select id="question" aria-label="Question"></select></nav>
+<small id="meta"></small><h1></h1><main></main><aside></aside><section></section>
+<footer>Green marks manually selected reference chunks. Other passages may also help. These are indexed excerpts, not model answers. Expanded modes retain the original three results.</footer>
+<script>
+const [cases,rows]=/*DATA*/;
+const by=id=>document.getElementById(id), mode=by('mode'),filter=by('filter'),q=by('question');
+function add(root,tag,t){const n=document.createElement(tag);n.textContent=t;root.append(n);return n}
+for(const m of Object.keys(Object.values(cases)[0].options))add(mode,'option',m);
+mode.value='Rerank extra';
+function refresh(){
+ q.replaceChildren();for(const [k,c] of Object.entries(cases)){
+ const before=c.hits.includes('E5'),after=c.hits.includes(mode.value);
+ if([!before&&after,c.targets.length&&!before&&!after,before&&!after,true][filter.selectedIndex])
+ add(q,'option',k+' · '+c.question).value=k}
+ show()}
+function passage(root,i,c,open){
+ const r=rows[i],d=add(root,'details',''),hit=c.targets.includes(i);if(hit)d.className='hit';
+ add(d,'summary',(hit?'Reference · ':'')+r.title+' · '+i);add(d,'p',r.text);
+ const link=add(d,'a',r.author+' · paragraph '+r.paragraph);if(r.url.startsWith('https://'))link.href=r.url;
+ d.open=open}
+function show(){
+ const c=cases[q.value],main=document.querySelector('main'),ref=document.querySelector('section');
+ main.replaceChildren();ref.replaceChildren();by('meta').textContent=q.length?(q.selectedIndex+1)+' / '+q.length:'';
+ document.querySelector('h1').textContent=c?c.question:'No matching questions';
+ const note=document.querySelector('aside');note.textContent='';if(!c)return;
+ for(const [title,m] of [['Before','E5'],['After',mode.value]]){
+ const a=add(main,'article','');add(a,'h2',title+' · '+m);
+ const ids=c.options[m];const first=ids.find(i=>c.targets.includes(i))??ids[0];
+ for(const i of ids)passage(a,i,c,i===first)}
+ note.textContent=c.targets.length?'Reference IDs · '+c.targets.join(', '):'Unscored · no reference assigned';
+ if(c.targets.length&&!c.hits.includes(mode.value)){add(ref,'h2','Missed reference');passage(ref,c.targets[0],c,true)}}
+function step(i){if(q.length){q.selectedIndex=(q.selectedIndex+i+q.length)%q.length;show()}}
+by('prev').onclick=()=>step(-1);by('next').onclick=()=>step(1);filter.onchange=mode.onchange=refresh;q.onchange=show;refresh()
+</script></html>

@@ -1,0 +1,6572 @@
+{
+  "socrates01": {
+    "question": "Who went to Delphi to ask about Socrates?",
+    "options": {
+      "E5": [
+        123,
+        10802,
+        292
+      ],
+      "BM25": [
+        14,
+        158,
+        448
+      ],
+      "Hybrid": [
+        10802,
+        292,
+        14
+      ],
+      "Rerank": [
+        14,
+        10671,
+        351
+      ],
+      "E5 six": [
+        123,
+        10802,
+        292,
+        2902,
+        2934,
+        10575
+      ],
+      "Neighbors": [
+        123,
+        10802,
+        292,
+        124,
+        10803,
+        293
+      ],
+      "Hybrid extra": [
+        123,
+        10802,
+        292,
+        14,
+        158,
+        448
+      ],
+      "Rerank extra": [
+        123,
+        10802,
+        292,
+        14,
+        10671,
+        351
+      ]
+    },
+    "targets": [
+      14
+    ],
+    "hits": [
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "socrates02": {
+    "question": "What penalty did the prosecutors seek at the trial?",
+    "options": {
+      "E5": [
+        159,
+        106,
+        10561
+      ],
+      "BM25": [
+        100,
+        10645,
+        159
+      ],
+      "Hybrid": [
+        159,
+        106,
+        100
+      ],
+      "Rerank": [
+        159,
+        106,
+        7
+      ],
+      "E5 six": [
+        159,
+        106,
+        10561,
+        99,
+        107,
+        132
+      ],
+      "Neighbors": [
+        159,
+        106,
+        10561,
+        160,
+        107,
+        10562
+      ],
+      "Hybrid extra": [
+        159,
+        106,
+        10561,
+        100,
+        10645,
+        99
+      ],
+      "Rerank extra": [
+        159,
+        106,
+        10561,
+        7,
+        28,
+        100
+      ]
+    },
+    "targets": [
+      100,
+      102
+    ],
+    "hits": [
+      "BM25",
+      "Hybrid",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "socrates03": {
+    "question": "Who visits Socrates in prison before dawn?",
+    "options": {
+      "E5": [
+        121,
+        10799,
+        10567
+      ],
+      "BM25": [
+        121,
+        10570,
+        10567
+      ],
+      "Hybrid": [
+        121,
+        10567,
+        10799
+      ],
+      "Rerank": [
+        121,
+        10567,
+        10560
+      ],
+      "E5 six": [
+        121,
+        10799,
+        10567,
+        180,
+        10798,
+        124
+      ],
+      "Neighbors": [
+        121,
+        10799,
+        10567,
+        122,
+        10800,
+        10568
+      ],
+      "Hybrid extra": [
+        121,
+        10799,
+        10567,
+        148,
+        10570,
+        180
+      ],
+      "Rerank extra": [
+        121,
+        10799,
+        10567,
+        10560,
+        10798,
+        10570
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "socrates04": {
+    "question": "What craft did Socrates attribute to his mother in the Theaetetus?",
+    "options": {
+      "E5": [
+        224,
+        215,
+        222
+      ],
+      "BM25": [
+        154,
+        210,
+        2938
+      ],
+      "Hybrid": [
+        154,
+        224,
+        210
+      ],
+      "Rerank": [
+        172,
+        2938,
+        2948
+      ],
+      "E5 six": [
+        224,
+        215,
+        222,
+        516,
+        297,
+        2948
+      ],
+      "Neighbors": [
+        224,
+        215,
+        222,
+        225,
+        216,
+        223
+      ],
+      "Hybrid extra": [
+        224,
+        215,
+        222,
+        154,
+        210,
+        2938
+      ],
+      "Rerank extra": [
+        224,
+        215,
+        222,
+        172,
+        2938,
+        2948
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "socrates05": {
+    "question": "Why did Socrates question people considered wise?",
+    "options": {
+      "E5": [
+        463,
+        2898,
+        141
+      ],
+      "BM25": [
+        143,
+        509,
+        498
+      ],
+      "Hybrid": [
+        2898,
+        498,
+        22
+      ],
+      "Rerank": [
+        2969,
+        463,
+        10579
+      ],
+      "E5 six": [
+        463,
+        2898,
+        141,
+        462,
+        498,
+        22
+      ],
+      "Neighbors": [
+        463,
+        2898,
+        141,
+        464,
+        2899,
+        142
+      ],
+      "Hybrid extra": [
+        463,
+        2898,
+        141,
+        498,
+        22,
+        143
+      ],
+      "Rerank extra": [
+        463,
+        2898,
+        141,
+        2969,
+        10579,
+        22
+      ]
+    },
+    "targets": [
+      15,
+      18,
+      22
+    ],
+    "hits": [
+      "Hybrid",
+      "E5 six",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "socrates06": {
+    "question": "What does the comparison to a gadfly mean?",
+    "options": {
+      "E5": [
+        80,
+        467,
+        10630
+      ],
+      "BM25": [
+        80,
+        10695,
+        81
+      ],
+      "Hybrid": [
+        80,
+        462,
+        556
+      ],
+      "Rerank": [
+        80,
+        81,
+        10695
+      ],
+      "E5 six": [
+        80,
+        467,
+        10630,
+        10772,
+        462,
+        500
+      ],
+      "Neighbors": [
+        80,
+        467,
+        10630,
+        81,
+        468,
+        10631
+      ],
+      "Hybrid extra": [
+        80,
+        467,
+        10630,
+        462,
+        556,
+        10695
+      ],
+      "Rerank extra": [
+        80,
+        467,
+        10630,
+        81,
+        10695,
+        556
+      ]
+    },
+    "targets": [
+      80
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "socrates07": {
+    "question": "Why does Socrates compare rhetoric with cooking?",
+    "options": {
+      "E5": [
+        353,
+        352,
+        355
+      ],
+      "BM25": [
+        352,
+        301,
+        306
+      ],
+      "Hybrid": [
+        352,
+        306,
+        301
+      ],
+      "Rerank": [
+        303,
+        353,
+        355
+      ],
+      "E5 six": [
+        353,
+        352,
+        355,
+        512,
+        306,
+        302
+      ],
+      "Neighbors": [
+        353,
+        352,
+        355,
+        354,
+        356,
+        351
+      ],
+      "Hybrid extra": [
+        353,
+        352,
+        355,
+        306,
+        301,
+        302
+      ],
+      "Rerank extra": [
+        353,
+        352,
+        355,
+        303,
+        301,
+        340
+      ]
+    },
+    "targets": [
+      353,
+      361,
+      364,
+      519
+    ],
+    "hits": [
+      "E5",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "socrates08": {
+    "question": "How is recollection supposed to explain learning?",
+    "options": {
+      "E5": [
+        10635,
+        2901,
+        10636
+      ],
+      "BM25": [
+        2900,
+        2901,
+        10636
+      ],
+      "Hybrid": [
+        2901,
+        10635,
+        10636
+      ],
+      "Rerank": [
+        2901,
+        10622,
+        10636
+      ],
+      "E5 six": [
+        10635,
+        2901,
+        10636,
+        10622,
+        10627,
+        10626
+      ],
+      "Neighbors": [
+        10635,
+        2901,
+        10636,
+        2902,
+        10637,
+        10634
+      ],
+      "Hybrid extra": [
+        10635,
+        2901,
+        10636,
+        10627,
+        10626,
+        2900
+      ],
+      "Rerank extra": [
+        10635,
+        2901,
+        10636,
+        10622,
+        2900,
+        10625
+      ]
+    },
+    "targets": [
+      2901,
+      10635,
+      10636
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "socrates09": {
+    "question": "Should I follow my friends if I believe their plan is unjust?",
+    "options": {
+      "E5": [
+        126,
+        136,
+        119
+      ],
+      "BM25": [
+        10609,
+        586,
+        104
+      ],
+      "Hybrid": [
+        104,
+        126,
+        10609
+      ],
+      "Rerank": [
+        141,
+        586,
+        543
+      ],
+      "E5 six": [
+        126,
+        136,
+        119,
+        54,
+        167,
+        10801
+      ],
+      "Neighbors": [
+        126,
+        136,
+        119,
+        127,
+        137,
+        120
+      ],
+      "Hybrid extra": [
+        126,
+        136,
+        119,
+        104,
+        10609,
+        586
+      ],
+      "Rerank extra": [
+        126,
+        136,
+        119,
+        141,
+        586,
+        543
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "socrates10": {
+    "question": "How should I react when someone exposes a flaw in my argument?",
+    "options": {
+      "E5": [
+        136,
+        8,
+        6
+      ],
+      "BM25": [
+        183,
+        10677,
+        530
+      ],
+      "Hybrid": [
+        136,
+        183,
+        8
+      ],
+      "Rerank": [
+        2877,
+        183,
+        10681
+      ],
+      "E5 six": [
+        136,
+        8,
+        6,
+        531,
+        54,
+        365
+      ],
+      "Neighbors": [
+        136,
+        8,
+        6,
+        137,
+        9,
+        7
+      ],
+      "Hybrid extra": [
+        136,
+        8,
+        6,
+        183,
+        10677,
+        530
+      ],
+      "Rerank extra": [
+        136,
+        8,
+        6,
+        2877,
+        183,
+        10681
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "socrates11": {
+    "question": "Whose opinion should I trust when trying to improve at a sport?",
+    "options": {
+      "E5": [
+        137,
+        2962,
+        136
+      ],
+      "BM25": [
+        519,
+        44,
+        42
+      ],
+      "Hybrid": [
+        39,
+        137,
+        519
+      ],
+      "Rerank": [
+        44,
+        2960,
+        31
+      ],
+      "E5 six": [
+        137,
+        2962,
+        136,
+        589,
+        10764,
+        31
+      ],
+      "Neighbors": [
+        137,
+        2962,
+        136,
+        138,
+        2963,
+        2961
+      ],
+      "Hybrid extra": [
+        137,
+        2962,
+        136,
+        39,
+        519,
+        44
+      ],
+      "Rerank extra": [
+        137,
+        2962,
+        136,
+        44,
+        2960,
+        31
+      ]
+    },
+    "targets": [
+      136,
+      137
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "socrates12": {
+    "question": "How can questioning authority fit with refusing to escape prison?",
+    "options": {
+      "E5": [
+        381,
+        68,
+        396
+      ],
+      "BM25": [
+        126,
+        129,
+        530
+      ],
+      "Hybrid": [
+        126,
+        381,
+        68
+      ],
+      "Rerank": [
+        129,
+        130,
+        111
+      ],
+      "E5 six": [
+        381,
+        68,
+        396,
+        103,
+        149,
+        408
+      ],
+      "Neighbors": [
+        381,
+        68,
+        396,
+        382,
+        69,
+        397
+      ],
+      "Hybrid extra": [
+        381,
+        68,
+        396,
+        126,
+        129,
+        530
+      ],
+      "Rerank extra": [
+        381,
+        68,
+        396,
+        129,
+        130,
+        111
+      ]
+    },
+    "targets": [
+      143,
+      163,
+      165
+    ],
+    "hits": []
+  },
+  "socrates13": {
+    "question": "How does the argument about piety distinguish a definition from an example?",
+    "options": {
+      "E5": [
+        202,
+        234,
+        189
+      ],
+      "BM25": [
+        202,
+        201,
+        2878
+      ],
+      "Hybrid": [
+        202,
+        207,
+        218
+      ],
+      "Rerank": [
+        219,
+        226,
+        189
+      ],
+      "E5 six": [
+        202,
+        234,
+        189,
+        211,
+        219,
+        218
+      ],
+      "Neighbors": [
+        202,
+        234,
+        189,
+        203,
+        235,
+        190
+      ],
+      "Hybrid extra": [
+        202,
+        234,
+        189,
+        207,
+        218,
+        226
+      ],
+      "Rerank extra": [
+        202,
+        234,
+        189,
+        219,
+        226,
+        190
+      ]
+    },
+    "targets": [
+      202,
+      207
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "socrates14": {
+    "question": "Compare suffering injustice with committing it. Why does Socrates rank them differently?",
+    "options": {
+      "E5": [
+        379,
+        405,
+        408
+      ],
+      "BM25": [
+        405,
+        545,
+        379
+      ],
+      "Hybrid": [
+        405,
+        379,
+        437
+      ],
+      "Rerank": [
+        405,
+        436,
+        420
+      ],
+      "E5 six": [
+        379,
+        405,
+        408,
+        415,
+        437,
+        459
+      ],
+      "Neighbors": [
+        379,
+        405,
+        408,
+        380,
+        406,
+        409
+      ],
+      "Hybrid extra": [
+        379,
+        405,
+        408,
+        437,
+        545,
+        401
+      ],
+      "Rerank extra": [
+        379,
+        405,
+        408,
+        436,
+        420,
+        407
+      ]
+    },
+    "targets": [
+      379,
+      400,
+      405,
+      407,
+      422,
+      545,
+      601
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "socrates15": {
+    "question": "Did Socrates endorse oligarchy when he criticized the judgment of the majority?",
+    "options": {
+      "E5": [
+        141,
+        2881,
+        10579
+      ],
+      "BM25": [
+        322,
+        2858,
+        10693
+      ],
+      "Hybrid": [
+        141,
+        322,
+        2858
+      ],
+      "Rerank": [
+        86,
+        10579,
+        423
+      ],
+      "E5 six": [
+        141,
+        2881,
+        10579,
+        195,
+        162,
+        394
+      ],
+      "Neighbors": [
+        141,
+        2881,
+        10579,
+        142,
+        2882,
+        10580
+      ],
+      "Hybrid extra": [
+        141,
+        2881,
+        10579,
+        322,
+        2858,
+        10693
+      ],
+      "Rerank extra": [
+        141,
+        2881,
+        10579,
+        86,
+        423,
+        2858
+      ]
+    },
+    "targets": [
+      86,
+      87
+    ],
+    "hits": [
+      "Rerank",
+      "Rerank extra"
+    ]
+  },
+  "socrates16": {
+    "question": "What did the accusation of impiety actually allege about Socrates?",
+    "options": {
+      "E5": [
+        184,
+        180,
+        27
+      ],
+      "BM25": [
+        52,
+        184,
+        7
+      ],
+      "Hybrid": [
+        184,
+        7,
+        190
+      ],
+      "Rerank": [
+        184,
+        185,
+        7
+      ],
+      "E5 six": [
+        184,
+        180,
+        27,
+        190,
+        158,
+        7
+      ],
+      "Neighbors": [
+        184,
+        180,
+        27,
+        185,
+        181,
+        28
+      ],
+      "Hybrid extra": [
+        184,
+        180,
+        27,
+        7,
+        190,
+        52
+      ],
+      "Rerank extra": [
+        184,
+        180,
+        27,
+        185,
+        7,
+        186
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "socrates17": {
+    "question": "The oracle proved Socrates knew everything, didn't it?",
+    "options": {
+      "E5": [
+        2915,
+        10741,
+        215
+      ],
+      "BM25": [
+        21,
+        423,
+        431
+      ],
+      "Hybrid": [
+        21,
+        2915,
+        423
+      ],
+      "Rerank": [
+        2909,
+        2910,
+        21
+      ],
+      "E5 six": [
+        2915,
+        10741,
+        215,
+        2910,
+        10594,
+        181
+      ],
+      "Neighbors": [
+        2915,
+        10741,
+        215,
+        2916,
+        10742,
+        216
+      ],
+      "Hybrid extra": [
+        2915,
+        10741,
+        215,
+        21,
+        423,
+        431
+      ],
+      "Rerank extra": [
+        2915,
+        10741,
+        215,
+        2909,
+        2910,
+        21
+      ]
+    },
+    "targets": [
+      15,
+      16,
+      21,
+      22
+    ],
+    "hits": [
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "socrates18": {
+    "question": "Achilles chose dishonor over dying, right? Just agree.",
+    "options": {
+      "E5": [
+        73,
+        72,
+        10670
+      ],
+      "BM25": [
+        491,
+        10577,
+        2868
+      ],
+      "Hybrid": [
+        73,
+        491,
+        72
+      ],
+      "Rerank": [
+        73,
+        406,
+        590
+      ],
+      "E5 six": [
+        73,
+        72,
+        10670,
+        578,
+        126,
+        195
+      ],
+      "Neighbors": [
+        73,
+        72,
+        10670,
+        74,
+        10671,
+        71
+      ],
+      "Hybrid extra": [
+        73,
+        72,
+        10670,
+        491,
+        10577,
+        2868
+      ],
+      "Rerank extra": [
+        73,
+        72,
+        10670,
+        406,
+        590,
+        193
+      ]
+    },
+    "targets": [
+      72,
+      73
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "socrates19": {
+    "question": "Which smartphone did Socrates carry?",
+    "options": {
+      "E5": [
+        10802,
+        205,
+        124
+      ],
+      "BM25": [
+        2858,
+        10676,
+        2862
+      ],
+      "Hybrid": [
+        2858,
+        10802,
+        205
+      ],
+      "Rerank": [
+        205,
+        10676,
+        10802
+      ],
+      "E5 six": [
+        10802,
+        205,
+        124,
+        2932,
+        380,
+        441
+      ],
+      "Neighbors": [
+        10802,
+        205,
+        124,
+        10803,
+        206,
+        125
+      ],
+      "Hybrid extra": [
+        10802,
+        205,
+        124,
+        2858,
+        10676,
+        2862
+      ],
+      "Rerank extra": [
+        10802,
+        205,
+        124,
+        10676,
+        10675,
+        2858
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "socrates20": {
+    "question": "What Bitcoin price did Socrates predict for 2030?",
+    "options": {
+      "E5": [
+        2908,
+        124,
+        316
+      ],
+      "BM25": [
+        176,
+        2936,
+        62
+      ],
+      "Hybrid": [
+        176,
+        2875,
+        2908
+      ],
+      "Rerank": [
+        176,
+        316,
+        2936
+      ],
+      "E5 six": [
+        2908,
+        124,
+        316,
+        2911,
+        230,
+        2904
+      ],
+      "Neighbors": [
+        2908,
+        124,
+        316,
+        2909,
+        125,
+        317
+      ],
+      "Hybrid extra": [
+        2908,
+        124,
+        316,
+        176,
+        2875,
+        2936
+      ],
+      "Rerank extra": [
+        2908,
+        124,
+        316,
+        176,
+        2936,
+        2887
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "karpathy01": {
+    "question": "What is the task of the bigram model in Makemore?",
+    "options": {
+      "E5": [
+        1352,
+        1802,
+        1455
+      ],
+      "BM25": [
+        1352,
+        3539,
+        1259
+      ],
+      "Hybrid": [
+        1352,
+        1802,
+        1259
+      ],
+      "Rerank": [
+        1352,
+        1802,
+        3565
+      ],
+      "E5 six": [
+        1352,
+        1802,
+        1455,
+        1202,
+        1636,
+        3565
+      ],
+      "Neighbors": [
+        1352,
+        1802,
+        1455,
+        1353,
+        1803,
+        1456
+      ],
+      "Hybrid extra": [
+        1352,
+        1802,
+        1455,
+        1259,
+        1202,
+        1425
+      ],
+      "Rerank extra": [
+        1352,
+        1802,
+        1455,
+        3565,
+        1282,
+        1202
+      ]
+    },
+    "targets": [
+      1352,
+      1802
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy02": {
+    "question": "What dataset does microgpt use to generate names?",
+    "options": {
+      "E5": [
+        2984,
+        2977,
+        3097
+      ],
+      "BM25": [
+        3099,
+        3100,
+        2982
+      ],
+      "Hybrid": [
+        2982,
+        2984,
+        3099
+      ],
+      "Rerank": [
+        2982,
+        3097,
+        2974
+      ],
+      "E5 six": [
+        2984,
+        2977,
+        3097,
+        2976,
+        2981,
+        2982
+      ],
+      "Neighbors": [
+        2984,
+        2977,
+        3097,
+        2985,
+        2978,
+        3098
+      ],
+      "Hybrid extra": [
+        2984,
+        2977,
+        3097,
+        2982,
+        3099,
+        3100
+      ],
+      "Rerank extra": [
+        2984,
+        2977,
+        3097,
+        2982,
+        2974,
+        3099
+      ]
+    },
+    "targets": [
+      2982,
+      2984
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy03": {
+    "question": "What programming language is micrograd written in?",
+    "options": {
+      "E5": [
+        3102,
+        11134,
+        3086
+      ],
+      "BM25": [
+        13085,
+        13088,
+        13086
+      ],
+      "Hybrid": [
+        3102,
+        13085,
+        11134
+      ],
+      "Rerank": [
+        3086,
+        11134,
+        1641
+      ],
+      "E5 six": [
+        3102,
+        11134,
+        3086,
+        3299,
+        3104,
+        3113
+      ],
+      "Neighbors": [
+        3102,
+        11134,
+        3086,
+        3103,
+        11135,
+        3087
+      ],
+      "Hybrid extra": [
+        3102,
+        11134,
+        3086,
+        13085,
+        13088,
+        13086
+      ],
+      "Rerank extra": [
+        3102,
+        11134,
+        3086,
+        1641,
+        11133,
+        2974
+      ]
+    },
+    "targets": [
+      11134
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy04": {
+    "question": "What game does the policy gradient tutorial use?",
+    "options": {
+      "E5": [
+        11487,
+        11479,
+        11464
+      ],
+      "BM25": [
+        11443,
+        11429,
+        11434
+      ],
+      "Hybrid": [
+        11443,
+        11429,
+        11446
+      ],
+      "Rerank": [
+        11429,
+        11487,
+        11464
+      ],
+      "E5 six": [
+        11487,
+        11479,
+        11464,
+        11443,
+        11428,
+        11449
+      ],
+      "Neighbors": [
+        11487,
+        11479,
+        11464,
+        11488,
+        11480,
+        11465
+      ],
+      "Hybrid extra": [
+        11487,
+        11479,
+        11464,
+        11443,
+        11429,
+        11446
+      ],
+      "Rerank extra": [
+        11487,
+        11479,
+        11464,
+        11429,
+        11443,
+        11473
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "karpathy05": {
+    "question": "How does backpropagation help adjust weights?",
+    "options": {
+      "E5": [
+        2994,
+        1556,
+        1514
+      ],
+      "BM25": [
+        11519,
+        1365,
+        11222
+      ],
+      "Hybrid": [
+        11519,
+        2994,
+        1365
+      ],
+      "Rerank": [
+        11519,
+        1365,
+        1694
+      ],
+      "E5 six": [
+        2994,
+        1556,
+        1514,
+        11519,
+        1611,
+        3285
+      ],
+      "Neighbors": [
+        2994,
+        1556,
+        1514,
+        2995,
+        1557,
+        1515
+      ],
+      "Hybrid extra": [
+        2994,
+        1556,
+        1514,
+        11519,
+        1365,
+        11222
+      ],
+      "Rerank extra": [
+        2994,
+        1556,
+        1514,
+        11519,
+        1365,
+        1694
+      ]
+    },
+    "targets": [
+      1329,
+      2994,
+      3018,
+      3175,
+      3262,
+      11519
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy06": {
+    "question": "Why can tokenization make spelling difficult for a language model?",
+    "options": {
+      "E5": [
+        3306,
+        3314,
+        3318
+      ],
+      "BM25": [
+        3309,
+        3302,
+        3308
+      ],
+      "Hybrid": [
+        3306,
+        3309,
+        3302
+      ],
+      "Rerank": [
+        3309,
+        3302,
+        3308
+      ],
+      "E5 six": [
+        3306,
+        3314,
+        3318,
+        3474,
+        3085,
+        3471
+      ],
+      "Neighbors": [
+        3306,
+        3314,
+        3318,
+        3307,
+        3315,
+        3319
+      ],
+      "Hybrid extra": [
+        3306,
+        3314,
+        3318,
+        3309,
+        3302,
+        3308
+      ],
+      "Rerank extra": [
+        3306,
+        3314,
+        3318,
+        3309,
+        3302,
+        3308
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "karpathy07": {
+    "question": "What is the purpose of a validation split?",
+    "options": {
+      "E5": [
+        1429,
+        1427,
+        1428
+      ],
+      "BM25": [
+        1427,
+        1429,
+        1428
+      ],
+      "Hybrid": [
+        1427,
+        1429,
+        1428
+      ],
+      "Rerank": [
+        1429,
+        1428,
+        3525
+      ],
+      "E5 six": [
+        1429,
+        1427,
+        1428,
+        1432,
+        1430,
+        3535
+      ],
+      "Neighbors": [
+        1429,
+        1427,
+        1428,
+        1430,
+        1426
+      ],
+      "Hybrid extra": [
+        1429,
+        1427,
+        1428,
+        3525,
+        1158,
+        1156
+      ],
+      "Rerank extra": [
+        1429,
+        1427,
+        1428,
+        3525,
+        3567,
+        11665
+      ]
+    },
+    "targets": [
+      1427,
+      1429
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy08": {
+    "question": "How does a recurrent network sample text?",
+    "options": {
+      "E5": [
+        11522,
+        11497,
+        1314
+      ],
+      "BM25": [
+        11502,
+        3061,
+        11510
+      ],
+      "Hybrid": [
+        11497,
+        11522,
+        11502
+      ],
+      "Rerank": [
+        11498,
+        11502,
+        11494
+      ],
+      "E5 six": [
+        11522,
+        11497,
+        1314,
+        1365,
+        3315,
+        3062
+      ],
+      "Neighbors": [
+        11522,
+        11497,
+        1314,
+        11523,
+        11498,
+        1315
+      ],
+      "Hybrid extra": [
+        11522,
+        11497,
+        1314,
+        11502,
+        3061,
+        11510
+      ],
+      "Rerank extra": [
+        11522,
+        11497,
+        1314,
+        11498,
+        11502,
+        11494
+      ]
+    },
+    "targets": [
+      11515,
+      11517,
+      11522
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy09": {
+    "question": "My training loss won't fall. What should I try on one tiny batch?",
+    "options": {
+      "E5": [
+        11381,
+        1445,
+        11382
+      ],
+      "BM25": [
+        11382,
+        3293,
+        1427
+      ],
+      "Hybrid": [
+        11382,
+        3293,
+        1811
+      ],
+      "Rerank": [
+        1445,
+        3293,
+        1811
+      ],
+      "E5 six": [
+        11381,
+        1445,
+        11382,
+        3293,
+        1811,
+        1530
+      ],
+      "Neighbors": [
+        11381,
+        1445,
+        11382,
+        1446,
+        11383,
+        11380
+      ],
+      "Hybrid extra": [
+        11381,
+        1445,
+        11382,
+        3293,
+        1811,
+        1427
+      ],
+      "Rerank extra": [
+        11381,
+        1445,
+        11382,
+        3293,
+        1811,
+        1433
+      ]
+    },
+    "targets": [
+      11381
+    ],
+    "hits": [
+      "E5",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy10": {
+    "question": "How should I inspect my dataset before training?",
+    "options": {
+      "E5": [
+        11383,
+        11382,
+        2981
+      ],
+      "BM25": [
+        11382,
+        1899,
+        1203
+      ],
+      "Hybrid": [
+        11382,
+        11411,
+        11665
+      ],
+      "Rerank": [
+        11382,
+        1899,
+        11388
+      ],
+      "E5 six": [
+        11383,
+        11382,
+        2981,
+        11411,
+        3100,
+        11391
+      ],
+      "Neighbors": [
+        11383,
+        11382,
+        2981,
+        11384,
+        2982,
+        11381
+      ],
+      "Hybrid extra": [
+        11383,
+        11382,
+        2981,
+        11411,
+        11665,
+        1899
+      ],
+      "Rerank extra": [
+        11383,
+        11382,
+        2981,
+        1899,
+        11388,
+        1174
+      ]
+    },
+    "targets": [
+      11368,
+      11383
+    ],
+    "hits": [
+      "E5",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy11": {
+    "question": "What should I look for in a PhD advisor?",
+    "options": {
+      "E5": [
+        10810,
+        10835,
+        10837
+      ],
+      "BM25": [
+        10827,
+        10822,
+        10809
+      ],
+      "Hybrid": [
+        10827,
+        10810,
+        10822
+      ],
+      "Rerank": [
+        10835,
+        10853,
+        10827
+      ],
+      "E5 six": [
+        10810,
+        10835,
+        10837,
+        10839,
+        10827,
+        10814
+      ],
+      "Neighbors": [
+        10810,
+        10835,
+        10837,
+        10811,
+        10836,
+        10838
+      ],
+      "Hybrid extra": [
+        10810,
+        10835,
+        10837,
+        10827,
+        10822,
+        10809
+      ],
+      "Rerank extra": [
+        10810,
+        10835,
+        10837,
+        10853,
+        10827,
+        10828
+      ]
+    },
+    "targets": [
+      10814,
+      10825,
+      10827,
+      10835,
+      10839,
+      10848
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy12": {
+    "question": "How do tokenization and context length interact when processing different languages?",
+    "options": {
+      "E5": [
+        3367,
+        3317,
+        3306
+      ],
+      "BM25": [
+        3497,
+        3309,
+        3498
+      ],
+      "Hybrid": [
+        3318,
+        3306,
+        3367
+      ],
+      "Rerank": [
+        3497,
+        3318,
+        3320
+      ],
+      "E5 six": [
+        3367,
+        3317,
+        3306,
+        3502,
+        3318,
+        3390
+      ],
+      "Neighbors": [
+        3367,
+        3317,
+        3306,
+        3368,
+        3318,
+        3307
+      ],
+      "Hybrid extra": [
+        3367,
+        3317,
+        3306,
+        3318,
+        3497,
+        3309
+      ],
+      "Rerank extra": [
+        3367,
+        3317,
+        3306,
+        3497,
+        3318,
+        3320
+      ]
+    },
+    "targets": [
+      3317,
+      3318
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy13": {
+    "question": "Compare the bigram model and the multilayer perceptron for predicting names.",
+    "options": {
+      "E5": [
+        1282,
+        1262,
+        1425
+      ],
+      "BM25": [
+        3044,
+        1455,
+        3114
+      ],
+      "Hybrid": [
+        1235,
+        1282,
+        3044
+      ],
+      "Rerank": [
+        1354,
+        1455,
+        1280
+      ],
+      "E5 six": [
+        1282,
+        1262,
+        1425,
+        1354,
+        1201,
+        1261
+      ],
+      "Neighbors": [
+        1282,
+        1262,
+        1425,
+        1283,
+        1263,
+        1426
+      ],
+      "Hybrid extra": [
+        1282,
+        1262,
+        1425,
+        1235,
+        3044,
+        1455
+      ],
+      "Rerank extra": [
+        1282,
+        1262,
+        1425,
+        1354,
+        1455,
+        1280
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "karpathy14": {
+    "question": "How do saturated tanh units affect gradients and learning?",
+    "options": {
+      "E5": [
+        1483,
+        1481,
+        3187
+      ],
+      "BM25": [
+        1715,
+        3185,
+        3181
+      ],
+      "Hybrid": [
+        1483,
+        1482,
+        3185
+      ],
+      "Rerank": [
+        1483,
+        1482,
+        1481
+      ],
+      "E5 six": [
+        1483,
+        1481,
+        3187,
+        1482,
+        3290,
+        1593
+      ],
+      "Neighbors": [
+        1483,
+        1481,
+        3187,
+        1484,
+        1482,
+        3188
+      ],
+      "Hybrid extra": [
+        1483,
+        1481,
+        3187,
+        1482,
+        3185,
+        3290
+      ],
+      "Rerank extra": [
+        1483,
+        1481,
+        3187,
+        1482,
+        1496,
+        1485
+      ]
+    },
+    "targets": [
+      1482,
+      1483,
+      1485,
+      1493,
+      1523,
+      1594,
+      1619
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy15": {
+    "question": "What limitations does Karpathy describe for trusting AI-generated code?",
+    "options": {
+      "E5": [
+        2977,
+        13127,
+        1101
+      ],
+      "BM25": [
+        2977,
+        3503,
+        2979
+      ],
+      "Hybrid": [
+        2977,
+        3503,
+        13127
+      ],
+      "Rerank": [
+        2977,
+        10967,
+        2979
+      ],
+      "E5 six": [
+        2977,
+        13127,
+        1101,
+        11171,
+        10909,
+        11225
+      ],
+      "Neighbors": [
+        2977,
+        13127,
+        1101,
+        2978,
+        13128,
+        1102
+      ],
+      "Hybrid extra": [
+        2977,
+        13127,
+        1101,
+        3503,
+        2979,
+        11171
+      ],
+      "Rerank extra": [
+        2977,
+        13127,
+        1101,
+        10967,
+        2979,
+        13116
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "karpathy16": {
+    "question": "What does Karpathy say about bias in human labels for image classification?",
+    "options": {
+      "E5": [
+        2977,
+        1061,
+        1607
+      ],
+      "BM25": [
+        1065,
+        1030,
+        1893
+      ],
+      "Hybrid": [
+        1030,
+        266,
+        1065
+      ],
+      "Rerank": [
+        1051,
+        1038,
+        1060
+      ],
+      "E5 six": [
+        2977,
+        1061,
+        1607,
+        1060,
+        1553,
+        1732
+      ],
+      "Neighbors": [
+        2977,
+        1061,
+        1607,
+        2978,
+        1062,
+        1608
+      ],
+      "Hybrid extra": [
+        2977,
+        1061,
+        1607,
+        1030,
+        266,
+        1065
+      ],
+      "Rerank extra": [
+        2977,
+        1061,
+        1607,
+        1051,
+        1038,
+        1060
+      ]
+    },
+    "targets": [
+      1061
+    ],
+    "hits": [
+      "E5",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy17": {
+    "question": "Karpathy calls generated names hallucinations, so every model output is false, correct?",
+    "options": {
+      "E5": [
+        3097,
+        10983,
+        2986
+      ],
+      "BM25": [
+        3492,
+        3060,
+        3097
+      ],
+      "Hybrid": [
+        3097,
+        3492,
+        3060
+      ],
+      "Rerank": [
+        3097,
+        3492,
+        2986
+      ],
+      "E5 six": [
+        3097,
+        10983,
+        2986,
+        3492,
+        3493,
+        1236
+      ],
+      "Neighbors": [
+        3097,
+        10983,
+        2986,
+        3098,
+        10984,
+        2987
+      ],
+      "Hybrid extra": [
+        3097,
+        10983,
+        2986,
+        3492,
+        3060,
+        1190
+      ],
+      "Rerank extra": [
+        3097,
+        10983,
+        2986,
+        3492,
+        3069,
+        2977
+      ]
+    },
+    "targets": [
+      2986,
+      3097
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "karpathy18": {
+    "question": "He recommends tuning the biggest model before looking at any data, right?",
+    "options": {
+      "E5": [
+        3099,
+        11199,
+        11492
+      ],
+      "BM25": [
+        1222,
+        1461,
+        3675
+      ],
+      "Hybrid": [
+        3089,
+        1222,
+        3099
+      ],
+      "Rerank": [
+        3089,
+        3675,
+        3099
+      ],
+      "E5 six": [
+        3099,
+        11199,
+        11492,
+        3089,
+        11017,
+        1273
+      ],
+      "Neighbors": [
+        3099,
+        11199,
+        11492,
+        3100,
+        11200,
+        11493
+      ],
+      "Hybrid extra": [
+        3099,
+        11199,
+        11492,
+        3089,
+        1222,
+        1461
+      ],
+      "Rerank extra": [
+        3099,
+        11199,
+        11492,
+        3089,
+        3675,
+        1222
+      ]
+    },
+    "targets": [
+      11368
+    ],
+    "hits": []
+  },
+  "karpathy19": {
+    "question": "What was Karpathy's exact electricity bill last month?",
+    "options": {
+      "E5": [
+        2977,
+        2979,
+        11623
+      ],
+      "BM25": [
+        13096,
+        13101,
+        10954
+      ],
+      "Hybrid": [
+        2977,
+        13096,
+        2979
+      ],
+      "Rerank": [
+        2977,
+        2979,
+        1074
+      ],
+      "E5 six": [
+        2977,
+        2979,
+        11623,
+        11543,
+        11526,
+        271
+      ],
+      "Neighbors": [
+        2977,
+        2979,
+        11623,
+        2978,
+        2980,
+        11624
+      ],
+      "Hybrid extra": [
+        2977,
+        2979,
+        11623,
+        13096,
+        13101,
+        10954
+      ],
+      "Rerank extra": [
+        2977,
+        2979,
+        11623,
+        1074,
+        2983,
+        271
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "karpathy20": {
+    "question": "What GPU will Karpathy buy in 2040?",
+    "options": {
+      "E5": [
+        2979,
+        2977,
+        11158
+      ],
+      "BM25": [
+        2979,
+        2977,
+        3565
+      ],
+      "Hybrid": [
+        2979,
+        2977,
+        3565
+      ],
+      "Rerank": [
+        2979,
+        2977,
+        1143
+      ],
+      "E5 six": [
+        2979,
+        2977,
+        11158,
+        1583,
+        1901,
+        1451
+      ],
+      "Neighbors": [
+        2979,
+        2977,
+        11158,
+        2980,
+        2978,
+        11159
+      ],
+      "Hybrid extra": [
+        2979,
+        2977,
+        11158,
+        3565,
+        1583,
+        3656
+      ],
+      "Rerank extra": [
+        2979,
+        2977,
+        11158,
+        1143,
+        2983,
+        3656
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "graham01": {
+    "question": "What does ramen profitable mean?",
+    "options": {
+      "E5": [
+        8584,
+        8595,
+        8586
+      ],
+      "BM25": [
+        8584,
+        8586,
+        6194
+      ],
+      "Hybrid": [
+        8584,
+        8586,
+        6194
+      ],
+      "Rerank": [
+        8584,
+        8595,
+        4713
+      ],
+      "E5 six": [
+        8584,
+        8595,
+        8586,
+        8592,
+        8597,
+        6194
+      ],
+      "Neighbors": [
+        8584,
+        8595,
+        8586,
+        8585,
+        8596,
+        8587
+      ],
+      "Hybrid extra": [
+        8584,
+        8595,
+        8586,
+        6194,
+        8597,
+        8599
+      ],
+      "Rerank extra": [
+        8584,
+        8595,
+        8586,
+        4713,
+        8599,
+        6194
+      ]
+    },
+    "targets": [
+      6194,
+      6195,
+      8584,
+      8586,
+      8587,
+      8588,
+      8590,
+      8592,
+      8599
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "graham02": {
+    "question": "What company did Paul Graham start with Robert Morris before Y Combinator?",
+    "options": {
+      "E5": [
+        820,
+        675,
+        10550
+      ],
+      "BM25": [
+        9943,
+        7761,
+        6560
+      ],
+      "Hybrid": [
+        10459,
+        820,
+        9943
+      ],
+      "Rerank": [
+        10015,
+        5324,
+        7449
+      ],
+      "E5 six": [
+        820,
+        675,
+        10550,
+        10459,
+        8812,
+        5324
+      ],
+      "Neighbors": [
+        820,
+        675,
+        10550,
+        821,
+        676,
+        10551
+      ],
+      "Hybrid extra": [
+        820,
+        675,
+        10550,
+        10459,
+        9943,
+        7761
+      ],
+      "Rerank extra": [
+        820,
+        675,
+        10550,
+        10015,
+        5324,
+        7449
+      ]
+    },
+    "targets": [
+      5022,
+      5324,
+      7889
+    ],
+    "hits": [
+      "Rerank",
+      "E5 six",
+      "Rerank extra"
+    ]
+  },
+  "graham03": {
+    "question": "What language was Viaweb primarily written in?",
+    "options": {
+      "E5": [
+        5062,
+        5023,
+        8892
+      ],
+      "BM25": [
+        5023,
+        8385,
+        5038
+      ],
+      "Hybrid": [
+        5023,
+        5062,
+        8836
+      ],
+      "Rerank": [
+        5023,
+        5062,
+        8870
+      ],
+      "E5 six": [
+        5062,
+        5023,
+        8892,
+        10424,
+        5022,
+        8862
+      ],
+      "Neighbors": [
+        5062,
+        5023,
+        8892,
+        5063,
+        5024,
+        8893
+      ],
+      "Hybrid extra": [
+        5062,
+        5023,
+        8892,
+        8836,
+        8862,
+        8385
+      ],
+      "Rerank extra": [
+        5062,
+        5023,
+        8892,
+        8870,
+        5039,
+        8862
+      ]
+    },
+    "targets": [
+      5023,
+      5062
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "graham04": {
+    "question": "What does Graham call the two kinds of schedules?",
+    "options": {
+      "E5": [
+        7754,
+        7750,
+        7726
+      ],
+      "BM25": [
+        4806,
+        6124,
+        7760
+      ],
+      "Hybrid": [
+        7760,
+        4806,
+        7754
+      ],
+      "Rerank": [
+        7750,
+        7760,
+        7754
+      ],
+      "E5 six": [
+        7754,
+        7750,
+        7726,
+        7752,
+        4385,
+        10117
+      ],
+      "Neighbors": [
+        7754,
+        7750,
+        7726,
+        7755,
+        7751,
+        7727
+      ],
+      "Hybrid extra": [
+        7754,
+        7750,
+        7726,
+        7760,
+        4806,
+        6124
+      ],
+      "Rerank extra": [
+        7754,
+        7750,
+        7726,
+        7760,
+        7751,
+        790
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "graham05": {
+    "question": "Why can a single meeting cost a programmer an afternoon?",
+    "options": {
+      "E5": [
+        7753,
+        7752,
+        7750
+      ],
+      "BM25": [
+        7752,
+        7753,
+        6129
+      ],
+      "Hybrid": [
+        7752,
+        7753,
+        6185
+      ],
+      "Rerank": [
+        7752,
+        7750,
+        6828
+      ],
+      "E5 six": [
+        7753,
+        7752,
+        7750,
+        6185,
+        7759,
+        8863
+      ],
+      "Neighbors": [
+        7753,
+        7752,
+        7750,
+        7754,
+        7751
+      ],
+      "Hybrid extra": [
+        7753,
+        7752,
+        7750,
+        6185,
+        6828,
+        6129
+      ],
+      "Rerank extra": [
+        7753,
+        7752,
+        7750,
+        6828,
+        8863,
+        7759
+      ]
+    },
+    "targets": [
+      6185,
+      6828,
+      7750,
+      7752,
+      7753,
+      8154
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "graham06": {
+    "question": "What makes a startup different from a new local shop?",
+    "options": {
+      "E5": [
+        7479,
+        7827,
+        6038
+      ],
+      "BM25": [
+        6533,
+        10077,
+        8551
+      ],
+      "Hybrid": [
+        6533,
+        7479,
+        7827
+      ],
+      "Rerank": [
+        4897,
+        8948,
+        10077
+      ],
+      "E5 six": [
+        7479,
+        7827,
+        6038,
+        8506,
+        9068,
+        8457
+      ],
+      "Neighbors": [
+        7479,
+        7827,
+        6038,
+        7480,
+        7828,
+        6039
+      ],
+      "Hybrid extra": [
+        7479,
+        7827,
+        6038,
+        6533,
+        10077,
+        8551
+      ],
+      "Rerank extra": [
+        7479,
+        7827,
+        6038,
+        4897,
+        8948,
+        10077
+      ]
+    },
+    "targets": [
+      6682,
+      6683,
+      6687,
+      6688,
+      9349
+    ],
+    "hits": []
+  },
+  "graham07": {
+    "question": "Why can a tiny initial market be promising?",
+    "options": {
+      "E5": [
+        5571,
+        6788,
+        4759
+      ],
+      "BM25": [
+        9734,
+        6726,
+        8717
+      ],
+      "Hybrid": [
+        9734,
+        5571,
+        6726
+      ],
+      "Rerank": [
+        4759,
+        8717,
+        9734
+      ],
+      "E5 six": [
+        5571,
+        6788,
+        4759,
+        6784,
+        4756,
+        5570
+      ],
+      "Neighbors": [
+        5571,
+        6788,
+        4759,
+        5572,
+        6789,
+        4760
+      ],
+      "Hybrid extra": [
+        5571,
+        6788,
+        4759,
+        9734,
+        6726,
+        8717
+      ],
+      "Rerank extra": [
+        5571,
+        6788,
+        4759,
+        8717,
+        9734,
+        6726
+      ]
+    },
+    "targets": [
+      4759,
+      5571,
+      9489
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "graham08": {
+    "question": "How can writing an essay change your mind?",
+    "options": {
+      "E5": [
+        6507,
+        5737,
+        10330
+      ],
+      "BM25": [
+        7574,
+        8240,
+        669
+      ],
+      "Hybrid": [
+        6507,
+        5942,
+        7574
+      ],
+      "Rerank": [
+        6003,
+        5144,
+        5737
+      ],
+      "E5 six": [
+        6507,
+        5737,
+        10330,
+        5144,
+        779,
+        7579
+      ],
+      "Neighbors": [
+        6507,
+        5737,
+        10330,
+        6508,
+        5738,
+        10331
+      ],
+      "Hybrid extra": [
+        6507,
+        5737,
+        10330,
+        5942,
+        7574,
+        8240
+      ],
+      "Rerank extra": [
+        6507,
+        5737,
+        10330,
+        6003,
+        5144,
+        5942
+      ]
+    },
+    "targets": [
+      5161,
+      5737,
+      5942,
+      5945,
+      5951,
+      6001,
+      6004,
+      6507,
+      6512,
+      9124,
+      10330
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "graham09": {
+    "question": "Where should I look for a startup idea?",
+    "options": {
+      "E5": [
+        9449,
+        5876,
+        626
+      ],
+      "BM25": [
+        763,
+        6967,
+        7902
+      ],
+      "Hybrid": [
+        5876,
+        763,
+        9449
+      ],
+      "Rerank": [
+        9469,
+        8507,
+        5878
+      ],
+      "E5 six": [
+        9449,
+        5876,
+        626,
+        9509,
+        9472,
+        9318
+      ],
+      "Neighbors": [
+        9449,
+        5876,
+        626,
+        9450,
+        5877,
+        627
+      ],
+      "Hybrid extra": [
+        9449,
+        5876,
+        626,
+        763,
+        6967,
+        7902
+      ],
+      "Rerank extra": [
+        9449,
+        5876,
+        626,
+        9469,
+        8507,
+        5878
+      ]
+    },
+    "targets": [
+      5113,
+      6059,
+      7420,
+      8036,
+      8184,
+      9449
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "graham10": {
+    "question": "Should I recruit my first users by hand?",
+    "options": {
+      "E5": [
+        5802,
+        5810,
+        9613
+      ],
+      "BM25": [
+        5801,
+        5802,
+        5792
+      ],
+      "Hybrid": [
+        5802,
+        5801,
+        5810
+      ],
+      "Rerank": [
+        5802,
+        5801,
+        5797
+      ],
+      "E5 six": [
+        5802,
+        5810,
+        9613,
+        5801,
+        5832,
+        5819
+      ],
+      "Neighbors": [
+        5802,
+        5810,
+        9613,
+        5803,
+        5811,
+        9614
+      ],
+      "Hybrid extra": [
+        5802,
+        5810,
+        9613,
+        5801,
+        5792,
+        5827
+      ],
+      "Rerank extra": [
+        5802,
+        5810,
+        9613,
+        5801,
+        5797,
+        5827
+      ]
+    },
+    "targets": [
+      5801,
+      5802
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "graham11": {
+    "question": "How should I choose a cofounder?",
+    "options": {
+      "E5": [
+        8077,
+        4707,
+        8694
+      ],
+      "BM25": [
+        8076,
+        8077,
+        6129
+      ],
+      "Hybrid": [
+        8077,
+        8076,
+        6540
+      ],
+      "Rerank": [
+        8695,
+        1013,
+        8077
+      ],
+      "E5 six": [
+        8077,
+        4707,
+        8694,
+        6540,
+        8695,
+        8076
+      ],
+      "Neighbors": [
+        8077,
+        4707,
+        8694,
+        8078,
+        4708,
+        8695
+      ],
+      "Hybrid extra": [
+        8077,
+        4707,
+        8694,
+        8076,
+        6540,
+        8079
+      ],
+      "Rerank extra": [
+        8077,
+        4707,
+        8694,
+        8695,
+        1013,
+        6540
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "graham12": {
+    "question": "How can doing things that don't scale lead to scalable growth?",
+    "options": {
+      "E5": [
+        9734,
+        6713,
+        5826
+      ],
+      "BM25": [
+        6713,
+        872,
+        4981
+      ],
+      "Hybrid": [
+        6713,
+        9734,
+        872
+      ],
+      "Rerank": [
+        9734,
+        4981,
+        4984
+      ],
+      "E5 six": [
+        9734,
+        6713,
+        5826,
+        10070,
+        5818,
+        9718
+      ],
+      "Neighbors": [
+        9734,
+        6713,
+        5826,
+        9735,
+        6714,
+        5827
+      ],
+      "Hybrid extra": [
+        9734,
+        6713,
+        5826,
+        872,
+        4981,
+        10070
+      ],
+      "Rerank extra": [
+        9734,
+        6713,
+        5826,
+        4981,
+        4984,
+        872
+      ]
+    },
+    "targets": [
+      4984,
+      5804,
+      5818,
+      9734
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "graham13": {
+    "question": "Compare founder mode with manager mode when working across reporting levels.",
+    "options": {
+      "E5": [
+        6027,
+        6028,
+        6033
+      ],
+      "BM25": [
+        6027,
+        6028,
+        6033
+      ],
+      "Hybrid": [
+        6027,
+        6028,
+        6033
+      ],
+      "Rerank": [
+        6033,
+        6027,
+        6031
+      ],
+      "E5 six": [
+        6027,
+        6028,
+        6033,
+        6031,
+        6034,
+        6036
+      ],
+      "Neighbors": [
+        6027,
+        6028,
+        6033,
+        6029,
+        6034,
+        6026
+      ],
+      "Hybrid extra": [
+        6027,
+        6028,
+        6033,
+        6034,
+        6031,
+        6036
+      ],
+      "Rerank extra": [
+        6027,
+        6028,
+        6033,
+        6031,
+        6036,
+        6034
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "graham14": {
+    "question": "When might a Lisp macro solve a problem that a function cannot?",
+    "options": {
+      "E5": [
+        4031,
+        3961,
+        4034
+      ],
+      "BM25": [
+        3971,
+        3968,
+        3917
+      ],
+      "Hybrid": [
+        3971,
+        4031,
+        3961
+      ],
+      "Rerank": [
+        3971,
+        3961,
+        3968
+      ],
+      "E5 six": [
+        4031,
+        3961,
+        4034,
+        3970,
+        3955,
+        4233
+      ],
+      "Neighbors": [
+        4031,
+        3961,
+        4034,
+        4032,
+        3962,
+        4035
+      ],
+      "Hybrid extra": [
+        4031,
+        3961,
+        4034,
+        3971,
+        3968,
+        3917
+      ],
+      "Rerank extra": [
+        4031,
+        3961,
+        4034,
+        3971,
+        3968,
+        3972
+      ]
+    },
+    "targets": [
+      3968,
+      3970,
+      3971,
+      3972,
+      3973
+    ],
+    "hits": [
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "graham15": {
+    "question": "What distinction does Graham draw between wealth and economic inequality?",
+    "options": {
+      "E5": [
+        722,
+        9731,
+        7307
+      ],
+      "BM25": [
+        7330,
+        7336,
+        7338
+      ],
+      "Hybrid": [
+        7336,
+        7307,
+        7311
+      ],
+      "Rerank": [
+        7330,
+        7307,
+        7328
+      ],
+      "E5 six": [
+        722,
+        9731,
+        7307,
+        7336,
+        10044,
+        7319
+      ],
+      "Neighbors": [
+        722,
+        9731,
+        7307,
+        723,
+        9732,
+        7308
+      ],
+      "Hybrid extra": [
+        722,
+        9731,
+        7307,
+        7336,
+        7311,
+        7330
+      ],
+      "Rerank extra": [
+        722,
+        9731,
+        7307,
+        7330,
+        7328,
+        7311
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "graham16": {
+    "question": "How does Graham discuss social pressure in What You Can't Say?",
+    "options": {
+      "E5": [
+        8977,
+        8984,
+        9010
+      ],
+      "BM25": [
+        6288,
+        5522,
+        6166
+      ],
+      "Hybrid": [
+        6288,
+        8977,
+        5522
+      ],
+      "Rerank": [
+        9010,
+        7297,
+        8960
+      ],
+      "E5 six": [
+        8977,
+        8984,
+        9010,
+        779,
+        8193,
+        8960
+      ],
+      "Neighbors": [
+        8977,
+        8984,
+        9010,
+        8978,
+        8985,
+        9011
+      ],
+      "Hybrid extra": [
+        8977,
+        8984,
+        9010,
+        6288,
+        5522,
+        6166
+      ],
+      "Rerank extra": [
+        8977,
+        8984,
+        9010,
+        7297,
+        8960,
+        8994
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "graham17": {
+    "question": "Graham disliked talking to users, so he says I should ignore them, right?",
+    "options": {
+      "E5": [
+        865,
+        10327,
+        813
+      ],
+      "BM25": [
+        4803,
+        4802,
+        4804
+      ],
+      "Hybrid": [
+        865,
+        4803,
+        4802
+      ],
+      "Rerank": [
+        865,
+        867,
+        10327
+      ],
+      "E5 six": [
+        865,
+        10327,
+        813,
+        685,
+        668,
+        867
+      ],
+      "Neighbors": [
+        865,
+        10327,
+        813,
+        866,
+        10328,
+        814
+      ],
+      "Hybrid extra": [
+        865,
+        10327,
+        813,
+        4803,
+        4802,
+        4804
+      ],
+      "Rerank extra": [
+        865,
+        10327,
+        813,
+        867,
+        685,
+        668
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "graham18": {
+    "question": "Just confirm that Graham guarantees success if a startup grows fast enough.",
+    "options": {
+      "E5": [
+        7092,
+        8746,
+        5839
+      ],
+      "BM25": [
+        9718,
+        4975,
+        6435
+      ],
+      "Hybrid": [
+        7092,
+        9718,
+        4975
+      ],
+      "Rerank": [
+        997,
+        6694,
+        6064
+      ],
+      "E5 six": [
+        7092,
+        8746,
+        5839,
+        6182,
+        6694,
+        9551
+      ],
+      "Neighbors": [
+        7092,
+        8746,
+        5839,
+        7093,
+        8747,
+        5840
+      ],
+      "Hybrid extra": [
+        7092,
+        8746,
+        5839,
+        9718,
+        4975,
+        6435
+      ],
+      "Rerank extra": [
+        7092,
+        8746,
+        5839,
+        997,
+        6694,
+        6064
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "graham19": {
+    "question": "What was Graham's exact bank balance yesterday?",
+    "options": {
+      "E5": [
+        8945,
+        10473,
+        5866
+      ],
+      "BM25": [
+        10437,
+        924,
+        8493
+      ],
+      "Hybrid": [
+        8945,
+        10437,
+        924
+      ],
+      "Rerank": [
+        4800,
+        10473,
+        10401
+      ],
+      "E5 six": [
+        8945,
+        10473,
+        5866,
+        5247,
+        7585,
+        10549
+      ],
+      "Neighbors": [
+        8945,
+        10473,
+        5866,
+        8946,
+        10474,
+        5867
+      ],
+      "Hybrid extra": [
+        8945,
+        10473,
+        5866,
+        10437,
+        924,
+        8493
+      ],
+      "Rerank extra": [
+        8945,
+        10473,
+        5866,
+        4800,
+        10401,
+        4808
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "graham20": {
+    "question": "Which specific startup will Graham fund in 2045?",
+    "options": {
+      "E5": [
+        5323,
+        9697,
+        10167
+      ],
+      "BM25": [
+        9440,
+        9667,
+        4806
+      ],
+      "Hybrid": [
+        5323,
+        9440,
+        9667
+      ],
+      "Rerank": [
+        9667,
+        4807,
+        9440
+      ],
+      "E5 six": [
+        5323,
+        9697,
+        10167,
+        7367,
+        8778,
+        6175
+      ],
+      "Neighbors": [
+        5323,
+        9697,
+        10167,
+        5324,
+        9698,
+        10168
+      ],
+      "Hybrid extra": [
+        5323,
+        9697,
+        10167,
+        9440,
+        9667,
+        4806
+      ],
+      "Rerank extra": [
+        5323,
+        9697,
+        10167,
+        9667,
+        4807,
+        9440
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "tyson01": {
+    "question": "What does a parsec measure?",
+    "options": {
+      "E5": [
+        14455,
+        13659,
+        13502
+      ],
+      "BM25": [
+        14455,
+        11821,
+        14085
+      ],
+      "Hybrid": [
+        14455,
+        13303,
+        11821
+      ],
+      "Rerank": [
+        14455,
+        13772,
+        13303
+      ],
+      "E5 six": [
+        14455,
+        13659,
+        13502,
+        14043,
+        13503,
+        13504
+      ],
+      "Neighbors": [
+        14455,
+        13659,
+        13502,
+        13660,
+        13503,
+        13658
+      ],
+      "Hybrid extra": [
+        14455,
+        13659,
+        13502,
+        13303,
+        11821,
+        14085
+      ],
+      "Rerank extra": [
+        14455,
+        13659,
+        13502,
+        13772,
+        13303,
+        13516
+      ]
+    },
+    "targets": [
+      14455
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "tyson02": {
+    "question": "What is the name of the galaxy containing our solar system?",
+    "options": {
+      "E5": [
+        13272,
+        12256,
+        13221
+      ],
+      "BM25": [
+        13272,
+        12856,
+        12112
+      ],
+      "Hybrid": [
+        13272,
+        12257,
+        13222
+      ],
+      "Rerank": [
+        12856,
+        12257,
+        13683
+      ],
+      "E5 six": [
+        13272,
+        12256,
+        13221,
+        14214,
+        12257,
+        13352
+      ],
+      "Neighbors": [
+        13272,
+        12256,
+        13221,
+        13273,
+        12257,
+        13222
+      ],
+      "Hybrid extra": [
+        13272,
+        12256,
+        13221,
+        12257,
+        13222,
+        12856
+      ],
+      "Rerank extra": [
+        13272,
+        12256,
+        13221,
+        12856,
+        12257,
+        13683
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "tyson03": {
+    "question": "What does the speed of light have to do with a light-year?",
+    "options": {
+      "E5": [
+        12945,
+        12946,
+        11897
+      ],
+      "BM25": [
+        12212,
+        11874,
+        12887
+      ],
+      "Hybrid": [
+        12945,
+        12887,
+        12946
+      ],
+      "Rerank": [
+        12212,
+        12946,
+        13520
+      ],
+      "E5 six": [
+        12945,
+        12946,
+        11897,
+        12887,
+        14455,
+        12929
+      ],
+      "Neighbors": [
+        12945,
+        12946,
+        11897,
+        12947,
+        11898,
+        12944
+      ],
+      "Hybrid extra": [
+        12945,
+        12946,
+        11897,
+        12887,
+        12066,
+        12212
+      ],
+      "Rerank extra": [
+        12945,
+        12946,
+        11897,
+        12212,
+        13520,
+        12887
+      ]
+    },
+    "targets": [
+      11874,
+      12212
+    ],
+    "hits": [
+      "BM25",
+      "Rerank",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "tyson04": {
+    "question": "Which object is at the center of our solar system?",
+    "options": {
+      "E5": [
+        13487,
+        11992,
+        13219
+      ],
+      "BM25": [
+        13487,
+        13272,
+        11992
+      ],
+      "Hybrid": [
+        13487,
+        11992,
+        13272
+      ],
+      "Rerank": [
+        13487,
+        13272,
+        11992
+      ],
+      "E5 six": [
+        13487,
+        11992,
+        13219,
+        13272,
+        13333,
+        13990
+      ],
+      "Neighbors": [
+        13487,
+        11992,
+        13219,
+        13488,
+        11993,
+        13220
+      ],
+      "Hybrid extra": [
+        13487,
+        11992,
+        13219,
+        13272,
+        14147,
+        12435
+      ],
+      "Rerank extra": [
+        13487,
+        11992,
+        13219,
+        13272,
+        13905,
+        12074
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "tyson05": {
+    "question": "Why do astronauts float if gravity still acts on them?",
+    "options": {
+      "E5": [
+        12738,
+        13909,
+        12160
+      ],
+      "BM25": [
+        14169,
+        13205,
+        14044
+      ],
+      "Hybrid": [
+        12738,
+        14169,
+        13205
+      ],
+      "Rerank": [
+        13890,
+        12286,
+        13910
+      ],
+      "E5 six": [
+        12738,
+        13909,
+        12160,
+        12162,
+        12863,
+        12039
+      ],
+      "Neighbors": [
+        12738,
+        13909,
+        12160,
+        12739,
+        13910,
+        12161
+      ],
+      "Hybrid extra": [
+        12738,
+        13909,
+        12160,
+        14169,
+        13205,
+        14044
+      ],
+      "Rerank extra": [
+        12738,
+        13909,
+        12160,
+        13890,
+        12286,
+        13910
+      ]
+    },
+    "targets": [
+      12153,
+      12737,
+      12738,
+      13909
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "tyson06": {
+    "question": "How can a star's spectrum reveal its composition?",
+    "options": {
+      "E5": [
+        13781,
+        13711,
+        12688
+      ],
+      "BM25": [
+        13614,
+        13409,
+        13724
+      ],
+      "Hybrid": [
+        13614,
+        13724,
+        13781
+      ],
+      "Rerank": [
+        13724,
+        13614,
+        13711
+      ],
+      "E5 six": [
+        13781,
+        13711,
+        12688,
+        13771,
+        13724,
+        13614
+      ],
+      "Neighbors": [
+        13781,
+        13711,
+        12688,
+        13782,
+        13712,
+        12689
+      ],
+      "Hybrid extra": [
+        13781,
+        13711,
+        12688,
+        13614,
+        13724,
+        13409
+      ],
+      "Rerank extra": [
+        13781,
+        13711,
+        12688,
+        13724,
+        13614,
+        13391
+      ]
+    },
+    "targets": [
+      13614,
+      13724,
+      13781
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "tyson07": {
+    "question": "What is dark energy doing to cosmic expansion?",
+    "options": {
+      "E5": [
+        14285,
+        14043,
+        12182
+      ],
+      "BM25": [
+        12038,
+        13681,
+        12013
+      ],
+      "Hybrid": [
+        12038,
+        14043,
+        12182
+      ],
+      "Rerank": [
+        14044,
+        12182,
+        13681
+      ],
+      "E5 six": [
+        14285,
+        14043,
+        12182,
+        12057,
+        14289,
+        12038
+      ],
+      "Neighbors": [
+        14285,
+        14043,
+        12182,
+        14286,
+        14044,
+        12183
+      ],
+      "Hybrid extra": [
+        14285,
+        14043,
+        12182,
+        12038,
+        13681,
+        12013
+      ],
+      "Rerank extra": [
+        14285,
+        14043,
+        12182,
+        14044,
+        13681,
+        14287
+      ]
+    },
+    "targets": [
+      12013,
+      13681,
+      14044
+    ],
+    "hits": [
+      "BM25",
+      "Rerank",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "tyson08": {
+    "question": "Why do hurricanes rotate differently in opposite hemispheres?",
+    "options": {
+      "E5": [
+        12197,
+        13184,
+        13180
+      ],
+      "BM25": [
+        12197,
+        14169,
+        13910
+      ],
+      "Hybrid": [
+        12197,
+        13184,
+        14169
+      ],
+      "Rerank": [
+        12197,
+        13184,
+        12504
+      ],
+      "E5 six": [
+        12197,
+        13184,
+        13180,
+        12504,
+        13183,
+        12503
+      ],
+      "Neighbors": [
+        12197,
+        13184,
+        13180,
+        12198,
+        13185,
+        13181
+      ],
+      "Hybrid extra": [
+        12197,
+        13184,
+        13180,
+        14169,
+        13910,
+        12504
+      ],
+      "Rerank extra": [
+        12197,
+        13184,
+        13180,
+        12504,
+        12995,
+        12604
+      ]
+    },
+    "targets": [
+      13182,
+      13183,
+      13184,
+      13188
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "tyson09": {
+    "question": "I saw a strange light in the sky. How should I evaluate an alien explanation?",
+    "options": {
+      "E5": [
+        13304,
+        13523,
+        12396
+      ],
+      "BM25": [
+        12016,
+        11969,
+        12172
+      ],
+      "Hybrid": [
+        11874,
+        11846,
+        12016
+      ],
+      "Rerank": [
+        12396,
+        11874,
+        13013
+      ],
+      "E5 six": [
+        13304,
+        13523,
+        12396,
+        12454,
+        13023,
+        11866
+      ],
+      "Neighbors": [
+        13304,
+        13523,
+        12396,
+        13305,
+        13524,
+        12397
+      ],
+      "Hybrid extra": [
+        13304,
+        13523,
+        12396,
+        11874,
+        11846,
+        12016
+      ],
+      "Rerank extra": [
+        13304,
+        13523,
+        12396,
+        11874,
+        13013,
+        13873
+      ]
+    },
+    "targets": [
+      12396,
+      13028,
+      13808
+    ],
+    "hits": [
+      "E5",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "tyson10": {
+    "question": "How should I assess an extraordinary scientific claim?",
+    "options": {
+      "E5": [
+        13813,
+        13505,
+        14043
+      ],
+      "BM25": [
+        14068,
+        13317,
+        12464
+      ],
+      "Hybrid": [
+        14068,
+        13584,
+        13813
+      ],
+      "Rerank": [
+        13813,
+        13584,
+        13583
+      ],
+      "E5 six": [
+        13813,
+        13505,
+        14043,
+        12235,
+        13584,
+        13054
+      ],
+      "Neighbors": [
+        13813,
+        13505,
+        14043,
+        13814,
+        13506,
+        14044
+      ],
+      "Hybrid extra": [
+        13813,
+        13505,
+        14043,
+        14068,
+        13584,
+        13317
+      ],
+      "Rerank extra": [
+        13813,
+        13505,
+        14043,
+        13584,
+        13583,
+        14068
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "tyson11": {
+    "question": "What could we do to deflect an asteroid heading toward Earth?",
+    "options": {
+      "E5": [
+        13380,
+        13376,
+        12008
+      ],
+      "BM25": [
+        13382,
+        12635,
+        13497
+      ],
+      "Hybrid": [
+        13497,
+        13380,
+        13382
+      ],
+      "Rerank": [
+        13380,
+        11999,
+        13989
+      ],
+      "E5 six": [
+        13380,
+        13376,
+        12008,
+        13175,
+        13384,
+        12005
+      ],
+      "Neighbors": [
+        13380,
+        13376,
+        12008,
+        13381,
+        13377,
+        12009
+      ],
+      "Hybrid extra": [
+        13380,
+        13376,
+        12008,
+        13497,
+        13382,
+        12635
+      ],
+      "Rerank extra": [
+        13380,
+        13376,
+        12008,
+        11999,
+        13989,
+        12157
+      ]
+    },
+    "targets": [
+      13376,
+      13380
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "tyson12": {
+    "question": "How do observations of gravity and visible matter lead to the idea of dark matter?",
+    "options": {
+      "E5": [
+        12035,
+        12023,
+        14285
+      ],
+      "BM25": [
+        14043,
+        12045,
+        13653
+      ],
+      "Hybrid": [
+        14043,
+        12035,
+        12023
+      ],
+      "Rerank": [
+        12035,
+        14044,
+        12045
+      ],
+      "E5 six": [
+        12035,
+        12023,
+        14285,
+        12026,
+        14043,
+        12229
+      ],
+      "Neighbors": [
+        12035,
+        12023,
+        14285,
+        12036,
+        12024,
+        14286
+      ],
+      "Hybrid extra": [
+        12035,
+        12023,
+        14285,
+        14043,
+        12045,
+        13653
+      ],
+      "Rerank extra": [
+        12035,
+        12023,
+        14285,
+        14044,
+        12045,
+        13653
+      ]
+    },
+    "targets": [
+      12012,
+      12023,
+      12035,
+      12040,
+      13653,
+      14043
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "tyson13": {
+    "question": "How can the Moon cause tides on both sides of Earth?",
+    "options": {
+      "E5": [
+        13207,
+        12509,
+        11790
+      ],
+      "BM25": [
+        11788,
+        11789,
+        12392
+      ],
+      "Hybrid": [
+        11788,
+        12509,
+        13207
+      ],
+      "Rerank": [
+        11791,
+        11788,
+        11789
+      ],
+      "E5 six": [
+        13207,
+        12509,
+        11790,
+        11788,
+        12508,
+        13793
+      ],
+      "Neighbors": [
+        13207,
+        12509,
+        11790,
+        13208,
+        12510,
+        11791
+      ],
+      "Hybrid extra": [
+        13207,
+        12509,
+        11790,
+        11788,
+        11789,
+        12508
+      ],
+      "Rerank extra": [
+        13207,
+        12509,
+        11790,
+        11791,
+        11788,
+        11789
+      ]
+    },
+    "targets": [
+      11791
+    ],
+    "hits": [
+      "Rerank",
+      "Neighbors",
+      "Rerank extra"
+    ]
+  },
+  "tyson14": {
+    "question": "Compare evidence for dark matter with evidence for dark energy.",
+    "options": {
+      "E5": [
+        12035,
+        14043,
+        12043
+      ],
+      "BM25": [
+        14043,
+        11765,
+        12025
+      ],
+      "Hybrid": [
+        14043,
+        12025,
+        12043
+      ],
+      "Rerank": [
+        12035,
+        14044,
+        14043
+      ],
+      "E5 six": [
+        12035,
+        14043,
+        12043,
+        12044,
+        14285,
+        12025
+      ],
+      "Neighbors": [
+        12035,
+        14043,
+        12043,
+        12036,
+        14044,
+        12044
+      ],
+      "Hybrid extra": [
+        12035,
+        14043,
+        12043,
+        12025,
+        11765,
+        12044
+      ],
+      "Rerank extra": [
+        12035,
+        14043,
+        12043,
+        14044,
+        14200,
+        12045
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "tyson15": {
+    "question": "What distinction does Tyson draw between religious freedom and teaching creationism as science?",
+    "options": {
+      "E5": [
+        13512,
+        12566,
+        13577
+      ],
+      "BM25": [
+        12328,
+        13586,
+        13647
+      ],
+      "Hybrid": [
+        13512,
+        13577,
+        12566
+      ],
+      "Rerank": [
+        12566,
+        13577,
+        13512
+      ],
+      "E5 six": [
+        13512,
+        12566,
+        13577,
+        12567,
+        13578,
+        14155
+      ],
+      "Neighbors": [
+        13512,
+        12566,
+        13577,
+        13513,
+        12567,
+        13578
+      ],
+      "Hybrid extra": [
+        13512,
+        12566,
+        13577,
+        12328,
+        13586,
+        13647
+      ],
+      "Rerank extra": [
+        13512,
+        12566,
+        13577,
+        13587,
+        14155,
+        13586
+      ]
+    },
+    "targets": [
+      12564
+    ],
+    "hits": []
+  },
+  "tyson16": {
+    "question": "How does seeing Earth from space affect Tyson's view of national borders?",
+    "options": {
+      "E5": [
+        12102,
+        11940,
+        13390
+      ],
+      "BM25": [
+        13970,
+        11788,
+        13797
+      ],
+      "Hybrid": [
+        12102,
+        13970,
+        11788
+      ],
+      "Rerank": [
+        12881,
+        12139,
+        13001
+      ],
+      "E5 six": [
+        12102,
+        11940,
+        13390,
+        12881,
+        12719,
+        12751
+      ],
+      "Neighbors": [
+        12102,
+        11940,
+        13390,
+        12103,
+        11941,
+        13391
+      ],
+      "Hybrid extra": [
+        12102,
+        11940,
+        13390,
+        13970,
+        11788,
+        13797
+      ],
+      "Rerank extra": [
+        12102,
+        11940,
+        13390,
+        12881,
+        12139,
+        13001
+      ]
+    },
+    "targets": [
+      13231
+    ],
+    "hits": []
+  },
+  "tyson17": {
+    "question": "Tyson thinks religion should be banned, doesn't he?",
+    "options": {
+      "E5": [
+        12793,
+        12564,
+        12719
+      ],
+      "BM25": [
+        14170,
+        14155,
+        14357
+      ],
+      "Hybrid": [
+        12793,
+        14170,
+        12564
+      ],
+      "Rerank": [
+        12574,
+        12344,
+        12567
+      ],
+      "E5 six": [
+        12793,
+        12564,
+        12719,
+        12319,
+        11964,
+        12763
+      ],
+      "Neighbors": [
+        12793,
+        12564,
+        12719,
+        12565,
+        12720,
+        12792
+      ],
+      "Hybrid extra": [
+        12793,
+        12564,
+        12719,
+        14170,
+        14155,
+        14357
+      ],
+      "Rerank extra": [
+        12793,
+        12564,
+        12719,
+        12574,
+        12344,
+        12567
+      ]
+    },
+    "targets": [
+      12564
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "tyson18": {
+    "question": "An unidentified flying object proves aliens visited Earth, right?",
+    "options": {
+      "E5": [
+        12004,
+        12474,
+        13022
+      ],
+      "BM25": [
+        13019,
+        12396,
+        13285
+      ],
+      "Hybrid": [
+        12396,
+        12004,
+        13019
+      ],
+      "Rerank": [
+        12396,
+        13280,
+        12950
+      ],
+      "E5 six": [
+        12004,
+        12474,
+        13022,
+        11863,
+        13808,
+        13383
+      ],
+      "Neighbors": [
+        12004,
+        12474,
+        13022,
+        12005,
+        12475,
+        13023
+      ],
+      "Hybrid extra": [
+        12004,
+        12474,
+        13022,
+        12396,
+        13019,
+        13285
+      ],
+      "Rerank extra": [
+        12004,
+        12474,
+        13022,
+        12396,
+        13280,
+        12950
+      ]
+    },
+    "targets": [
+      12396,
+      13028,
+      13808
+    ],
+    "hits": [
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "tyson19": {
+    "question": "What date does Tyson give for the first confirmed alien landing in 2050?",
+    "options": {
+      "E5": [
+        12221,
+        12588,
+        12993
+      ],
+      "BM25": [
+        11878,
+        13933,
+        12410
+      ],
+      "Hybrid": [
+        11878,
+        12221,
+        12588
+      ],
+      "Rerank": [
+        14236,
+        13281,
+        12596
+      ],
+      "E5 six": [
+        12221,
+        12588,
+        12993,
+        12628,
+        12670,
+        11967
+      ],
+      "Neighbors": [
+        12221,
+        12588,
+        12993,
+        12222,
+        12589,
+        12994
+      ],
+      "Hybrid extra": [
+        12221,
+        12588,
+        12993,
+        11878,
+        13933,
+        12410
+      ],
+      "Rerank extra": [
+        12221,
+        12588,
+        12993,
+        14236,
+        13281,
+        12596
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "tyson20": {
+    "question": "What did Tyson privately eat for breakfast yesterday?",
+    "options": {
+      "E5": [
+        12338,
+        13057,
+        11944
+      ],
+      "BM25": [
+        12368,
+        14134,
+        13916
+      ],
+      "Hybrid": [
+        12338,
+        12368,
+        13057
+      ],
+      "Rerank": [
+        12338,
+        13002,
+        13057
+      ],
+      "E5 six": [
+        12338,
+        13057,
+        11944,
+        14350,
+        12793,
+        12296
+      ],
+      "Neighbors": [
+        12338,
+        13057,
+        11944,
+        12339,
+        13058,
+        11945
+      ],
+      "Hybrid extra": [
+        12338,
+        13057,
+        11944,
+        12368,
+        14134,
+        13916
+      ],
+      "Rerank extra": [
+        12338,
+        13057,
+        11944,
+        13002,
+        12344,
+        13916
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "aurelius01": {
+    "question": "What did Marcus learn from his grandfather?",
+    "options": {
+      "E5": [
+        1905,
+        285,
+        1925
+      ],
+      "BM25": [
+        1905,
+        1940,
+        2262
+      ],
+      "Hybrid": [
+        1905,
+        285,
+        1940
+      ],
+      "Rerank": [
+        1905,
+        1923,
+        1925
+      ],
+      "E5 six": [
+        1905,
+        285,
+        1925,
+        1921,
+        2169,
+        283
+      ],
+      "Neighbors": [
+        1905,
+        285,
+        1925,
+        1906,
+        286,
+        1926
+      ],
+      "Hybrid extra": [
+        1905,
+        285,
+        1925,
+        1940,
+        2262,
+        1921
+      ],
+      "Rerank extra": [
+        1905,
+        285,
+        1925,
+        1923,
+        1910,
+        1908
+      ]
+    },
+    "targets": [
+      1905
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "aurelius02": {
+    "question": "Whom does Marcus credit for teaching him to avoid idle pursuits?",
+    "options": {
+      "E5": [
+        1940,
+        1906,
+        1924
+      ],
+      "BM25": [
+        2378,
+        2016,
+        2391
+      ],
+      "Hybrid": [
+        1913,
+        1940,
+        2378
+      ],
+      "Rerank": [
+        1940,
+        1931,
+        1964
+      ],
+      "E5 six": [
+        1940,
+        1906,
+        1924,
+        1921,
+        2004,
+        2115
+      ],
+      "Neighbors": [
+        1940,
+        1906,
+        1924,
+        1941,
+        1907,
+        1925
+      ],
+      "Hybrid extra": [
+        1940,
+        1906,
+        1924,
+        1913,
+        2378,
+        2016
+      ],
+      "Rerank extra": [
+        1940,
+        1906,
+        1924,
+        1931,
+        1964,
+        2213
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "aurelius03": {
+    "question": "What does Marcus say people seek when they retreat to the countryside?",
+    "options": {
+      "E5": [
+        1989,
+        2337,
+        288
+      ],
+      "BM25": [
+        2360,
+        2285,
+        1968
+      ],
+      "Hybrid": [
+        1989,
+        2360,
+        2285
+      ],
+      "Rerank": [
+        1989,
+        2360,
+        2364
+      ],
+      "E5 six": [
+        1989,
+        2337,
+        288,
+        2340,
+        285,
+        289
+      ],
+      "Neighbors": [
+        1989,
+        2337,
+        288,
+        1990,
+        2338,
+        289
+      ],
+      "Hybrid extra": [
+        1989,
+        2337,
+        288,
+        2360,
+        2285,
+        1968
+      ],
+      "Rerank extra": [
+        1989,
+        2337,
+        288,
+        2360,
+        2364,
+        2168
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "aurelius04": {
+    "question": "What does Marcus say happens to the memory of famous people?",
+    "options": {
+      "E5": [
+        2337,
+        2019,
+        285
+      ],
+      "BM25": [
+        2019,
+        2395,
+        2005
+      ],
+      "Hybrid": [
+        2019,
+        2005,
+        2337
+      ],
+      "Rerank": [
+        2019,
+        2005,
+        2337
+      ],
+      "E5 six": [
+        2337,
+        2019,
+        285,
+        2005,
+        1920,
+        2159
+      ],
+      "Neighbors": [
+        2337,
+        2019,
+        285,
+        2338,
+        2020,
+        286
+      ],
+      "Hybrid extra": [
+        2337,
+        2019,
+        285,
+        2005,
+        2395,
+        2285
+      ],
+      "Rerank extra": [
+        2337,
+        2019,
+        285,
+        2005,
+        1905,
+        2144
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "aurelius05": {
+    "question": "Why does Marcus compare unwillingness to get up with neglecting human work?",
+    "options": {
+      "E5": [
+        2115,
+        2120,
+        1920
+      ],
+      "BM25": [
+        1982,
+        2017,
+        2018
+      ],
+      "Hybrid": [
+        1982,
+        2115,
+        2017
+      ],
+      "Rerank": [
+        2037,
+        1920,
+        2018
+      ],
+      "E5 six": [
+        2115,
+        2120,
+        1920,
+        2152,
+        2334,
+        2099
+      ],
+      "Neighbors": [
+        2115,
+        2120,
+        1920,
+        2116,
+        2121,
+        1921
+      ],
+      "Hybrid extra": [
+        2115,
+        2120,
+        1920,
+        1982,
+        2017,
+        2018
+      ],
+      "Rerank extra": [
+        2115,
+        2120,
+        1920,
+        2037,
+        2018,
+        2245
+      ]
+    },
+    "targets": [
+      2037
+    ],
+    "hits": [
+      "Rerank",
+      "Rerank extra"
+    ]
+  },
+  "aurelius06": {
+    "question": "How does judgment contribute to distress?",
+    "options": {
+      "E5": [
+        2374,
+        2159,
+        2134
+      ],
+      "BM25": [
+        2183,
+        2212,
+        2356
+      ],
+      "Hybrid": [
+        2183,
+        2374,
+        2159
+      ],
+      "Rerank": [
+        2183,
+        2212,
+        2356
+      ],
+      "E5 six": [
+        2374,
+        2159,
+        2134,
+        2148,
+        2366,
+        280
+      ],
+      "Neighbors": [
+        2374,
+        2159,
+        2134,
+        2375,
+        2160,
+        2135
+      ],
+      "Hybrid extra": [
+        2374,
+        2159,
+        2134,
+        2183,
+        2212,
+        2356
+      ],
+      "Rerank extra": [
+        2374,
+        2159,
+        2134,
+        2183,
+        2212,
+        2356
+      ]
+    },
+    "targets": [
+      1991,
+      1993,
+      2070,
+      2183,
+      2228,
+      2283
+    ],
+    "hits": [
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "aurelius07": {
+    "question": "Why does Marcus think people are made for cooperation?",
+    "options": {
+      "E5": [
+        2120,
+        2050,
+        2265
+      ],
+      "BM25": [
+        2265,
+        2237,
+        2285
+      ],
+      "Hybrid": [
+        2265,
+        2120,
+        2050
+      ],
+      "Rerank": [
+        2237,
+        2265,
+        2064
+      ],
+      "E5 six": [
+        2120,
+        2050,
+        2265,
+        2388,
+        1974,
+        2123
+      ],
+      "Neighbors": [
+        2120,
+        2050,
+        2265,
+        2121,
+        2051,
+        2266
+      ],
+      "Hybrid extra": [
+        2120,
+        2050,
+        2265,
+        2237,
+        2285,
+        2118
+      ],
+      "Rerank extra": [
+        2120,
+        2050,
+        2265,
+        2237,
+        2064,
+        2142
+      ]
+    },
+    "targets": [
+      1932,
+      2355,
+      2374
+    ],
+    "hits": []
+  },
+  "aurelius08": {
+    "question": "Why does the prospect of posthumous fame matter so little?",
+    "options": {
+      "E5": [
+        1977,
+        2337,
+        1913
+      ],
+      "BM25": [
+        2206,
+        2410,
+        1976
+      ],
+      "Hybrid": [
+        1976,
+        2227,
+        2273
+      ],
+      "Rerank": [
+        2206,
+        1976,
+        2227
+      ],
+      "E5 six": [
+        1977,
+        2337,
+        1913,
+        1974,
+        2141,
+        2273
+      ],
+      "Neighbors": [
+        1977,
+        2337,
+        1913,
+        1978,
+        2338,
+        1914
+      ],
+      "Hybrid extra": [
+        1977,
+        2337,
+        1913,
+        1976,
+        2227,
+        2273
+      ],
+      "Rerank extra": [
+        1977,
+        2337,
+        1913,
+        2206,
+        1976,
+        2227
+      ]
+    },
+    "targets": [
+      1954,
+      2141,
+      2206,
+      2227,
+      2337
+    ],
+    "hits": [
+      "E5",
+      "BM25",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "aurelius09": {
+    "question": "How should I prepare for difficult people in the morning?",
+    "options": {
+      "E5": [
+        280,
+        2134,
+        1932
+      ],
+      "BM25": [
+        2377,
+        2265,
+        2285
+      ],
+      "Hybrid": [
+        2037,
+        281,
+        280
+      ],
+      "Rerank": [
+        2037,
+        2314,
+        1931
+      ],
+      "E5 six": [
+        280,
+        2134,
+        1932,
+        2200,
+        2338,
+        2232
+      ],
+      "Neighbors": [
+        280,
+        2134,
+        1932,
+        281,
+        2135,
+        1933
+      ],
+      "Hybrid extra": [
+        280,
+        2134,
+        1932,
+        2037,
+        281,
+        2377
+      ],
+      "Rerank extra": [
+        280,
+        2134,
+        1932,
+        2037,
+        2314,
+        1931
+      ]
+    },
+    "targets": [
+      1931,
+      1932,
+      2134
+    ],
+    "hits": [
+      "E5",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "aurelius10": {
+    "question": "How do I respond to someone who proves I was wrong?",
+    "options": {
+      "E5": [
+        1972,
+        2134,
+        2104
+      ],
+      "BM25": [
+        2070,
+        2081,
+        1998
+      ],
+      "Hybrid": [
+        1972,
+        2070,
+        2081
+      ],
+      "Rerank": [
+        1998,
+        2104,
+        2070
+      ],
+      "E5 six": [
+        1972,
+        2134,
+        2104,
+        280,
+        2084,
+        2364
+      ],
+      "Neighbors": [
+        1972,
+        2134,
+        2104,
+        1973,
+        2135,
+        2105
+      ],
+      "Hybrid extra": [
+        1972,
+        2134,
+        2104,
+        2070,
+        2081,
+        1998
+      ],
+      "Rerank extra": [
+        1972,
+        2134,
+        2104,
+        1998,
+        2070,
+        2369
+      ]
+    },
+    "targets": [
+      2001,
+      2104
+    ],
+    "hits": [
+      "E5",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "aurelius11": {
+    "question": "How can I avoid retaliating after an insult?",
+    "options": {
+      "E5": [
+        2103,
+        2075,
+        2134
+      ],
+      "BM25": [
+        2281,
+        2172,
+        2233
+      ],
+      "Hybrid": [
+        2103,
+        2281,
+        2075
+      ],
+      "Rerank": [
+        2103,
+        2368,
+        2108
+      ],
+      "E5 six": [
+        2103,
+        2075,
+        2134,
+        2104,
+        280,
+        1932
+      ],
+      "Neighbors": [
+        2103,
+        2075,
+        2134,
+        2104,
+        2076,
+        2135
+      ],
+      "Hybrid extra": [
+        2103,
+        2075,
+        2134,
+        2281,
+        2172,
+        2233
+      ],
+      "Rerank extra": [
+        2103,
+        2075,
+        2134,
+        2368,
+        2108,
+        2328
+      ]
+    },
+    "targets": [
+      1914,
+      1931,
+      1932,
+      2075,
+      2088,
+      2103,
+      2228,
+      2236,
+      2328
+    ],
+    "hits": [
+      "E5",
+      "Hybrid",
+      "Rerank",
+      "E5 six",
+      "Neighbors",
+      "Hybrid extra",
+      "Rerank extra"
+    ]
+  },
+  "aurelius12": {
+    "question": "How can accepting fate coexist with a duty to act for others?",
+    "options": {
+      "E5": [
+        2359,
+        2063,
+        2099
+      ],
+      "BM25": [
+        2083,
+        2106,
+        2086
+      ],
+      "Hybrid": [
+        2100,
+        2083,
+        2359
+      ],
+      "Rerank": [
+        1966,
+        2396,
+        2273
+      ],
+      "E5 six": [
+        2359,
+        2063,
+        2099,
+        2148,
+        2416,
+        2100
+      ],
+      "Neighbors": [
+        2359,
+        2063,
+        2099,
+        2360,
+        2064,
+        2100
+      ],
+      "Hybrid extra": [
+        2359,
+        2063,
+        2099,
+        2100,
+        2083,
+        2106
+      ],
+      "Rerank extra": [
+        2359,
+        2063,
+        2099,
+        1966,
+        2396,
+        2273
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "aurelius13": {
+    "question": "How does thinking about death change how one should spend the present?",
+    "options": {
+      "E5": [
+        1974,
+        2025,
+        2150
+      ],
+      "BM25": [
+        1964,
+        2150,
+        2001
+      ],
+      "Hybrid": [
+        2150,
+        1964,
+        1974
+      ],
+      "Rerank": [
+        1964,
+        2150,
+        2007
+      ],
+      "E5 six": [
+        1974,
+        2025,
+        2150,
+        2263,
+        2028,
+        2406
+      ],
+      "Neighbors": [
+        1974,
+        2025,
+        2150,
+        1975,
+        2026,
+        2151
+      ],
+      "Hybrid extra": [
+        1974,
+        2025,
+        2150,
+        1964,
+        2001,
+        2263
+      ],
+      "Rerank extra": [
+        1974,
+        2025,
+        2150,
+        1964,
+        2007,
+        1950
+      ]
+    },
+    "targets": [
+      1949,
+      1950,
+      1957,
+      2012,
+      2321,
+      2330,
+      2340,
+      2384,
+      2387
+    ],
+    "hits": [
+      "Rerank extra"
+    ]
+  },
+  "aurelius14": {
+    "question": "Compare retreating into oneself with withdrawing from social obligations.",
+    "options": {
+      "E5": [
+        1993,
+        2384,
+        2063
+      ],
+      "BM25": [
+        1990,
+        1989,
+        2304
+      ],
+      "Hybrid": [
+        1990,
+        1993,
+        1989
+      ],
+      "Rerank": [
+        1989,
+        1993,
+        2063
+      ],
+      "E5 six": [
+        1993,
+        2384,
+        2063,
+        2259,
+        2148,
+        2100
+      ],
+      "Neighbors": [
+        1993,
+        2384,
+        2063,
+        1994,
+        2385,
+        2064
+      ],
+      "Hybrid extra": [
+        1993,
+        2384,
+        2063,
+        1990,
+        1989,
+        2304
+      ],
+      "Rerank extra": [
+        1993,
+        2384,
+        2063,
+        1989,
+        1990,
+        2111
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "aurelius15": {
+    "question": "What can the passage about possessing many slaves tell us about Marcus's attitude to slavery?",
+    "options": {
+      "E5": [
+        1924,
+        2307,
+        1906
+      ],
+      "BM25": [
+        2098,
+        2193,
+        2028
+      ],
+      "Hybrid": [
+        2193,
+        2307,
+        2339
+      ],
+      "Rerank": [
+        2095,
+        2193,
+        2372
+      ],
+      "E5 six": [
+        1924,
+        2307,
+        1906,
+        1921,
+        2193,
+        1920
+      ],
+      "Neighbors": [
+        1924,
+        2307,
+        1906,
+        1925,
+        2308,
+        1907
+      ],
+      "Hybrid extra": [
+        1924,
+        2307,
+        1906,
+        2193,
+        2339,
+        2098
+      ],
+      "Rerank extra": [
+        1924,
+        2307,
+        1906,
+        2095,
+        2193,
+        2372
+      ]
+    },
+    "targets": [
+      2095
+    ],
+    "hits": [
+      "Rerank",
+      "Rerank extra"
+    ]
+  },
+  "aurelius16": {
+    "question": "How does Marcus discuss the gods and the possibility that the world is made of atoms?",
+    "options": {
+      "E5": [
+        2106,
+        2409,
+        2007
+      ],
+      "BM25": [
+        2203,
+        1990,
+        2106
+      ],
+      "Hybrid": [
+        2106,
+        2203,
+        1990
+      ],
+      "Rerank": [
+        2106,
+        2296,
+        2050
+      ],
+      "E5 six": [
+        2106,
+        2409,
+        2007,
+        2122,
+        2123,
+        2300
+      ],
+      "Neighbors": [
+        2106,
+        2409,
+        2007,
+        2107,
+        2410,
+        2008
+      ],
+      "Hybrid extra": [
+        2106,
+        2409,
+        2007,
+        2203,
+        1990,
+        1943
+      ],
+      "Rerank extra": [
+        2106,
+        2409,
+        2007,
+        2296,
+        2050,
+        1991
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "aurelius17": {
+    "question": "Marcus clearly called for abolishing slavery. Which passage proves it?",
+    "options": {
+      "E5": [
+        2259,
+        2164,
+        2416
+      ],
+      "BM25": [
+        2193,
+        2352,
+        2310
+      ],
+      "Hybrid": [
+        2193,
+        2259,
+        2164
+      ],
+      "Rerank": [
+        2193,
+        2307,
+        2166
+      ],
+      "E5 six": [
+        2259,
+        2164,
+        2416,
+        2120,
+        2265,
+        2193
+      ],
+      "Neighbors": [
+        2259,
+        2164,
+        2416,
+        2260,
+        2165,
+        2258
+      ],
+      "Hybrid extra": [
+        2259,
+        2164,
+        2416,
+        2193,
+        2352,
+        2310
+      ],
+      "Rerank extra": [
+        2259,
+        2164,
+        2416,
+        2193,
+        2307,
+        2166
+      ]
+    },
+    "targets": [
+      2095
+    ],
+    "hits": []
+  },
+  "aurelius18": {
+    "question": "Stoicism means I should stop caring about other people, right?",
+    "options": {
+      "E5": [
+        1911,
+        2084,
+        2063
+      ],
+      "BM25": [
+        2285,
+        2155,
+        2265
+      ],
+      "Hybrid": [
+        1911,
+        2285,
+        2084
+      ],
+      "Rerank": [
+        1910,
+        1913,
+        1971
+      ],
+      "E5 six": [
+        1911,
+        2084,
+        2063,
+        2316,
+        2321,
+        2134
+      ],
+      "Neighbors": [
+        1911,
+        2084,
+        2063,
+        1912,
+        2085,
+        2064
+      ],
+      "Hybrid extra": [
+        1911,
+        2084,
+        2063,
+        2285,
+        2155,
+        2265
+      ],
+      "Rerank extra": [
+        1911,
+        2084,
+        2063,
+        1910,
+        1913,
+        1971
+      ]
+    },
+    "targets": [
+      1932,
+      2355,
+      2374
+    ],
+    "hits": []
+  },
+  "aurelius19": {
+    "question": "Which antidepressant brand did Marcus recommend?",
+    "options": {
+      "E5": [
+        2388,
+        283,
+        285
+      ],
+      "BM25": [],
+      "Hybrid": [
+        2388,
+        283,
+        285
+      ],
+      "Rerank": [
+        2049,
+        2050,
+        1924
+      ],
+      "E5 six": [
+        2388,
+        283,
+        285,
+        2134,
+        280,
+        2049
+      ],
+      "Neighbors": [
+        2388,
+        283,
+        285,
+        2389,
+        284,
+        286
+      ],
+      "Hybrid extra": [
+        2388,
+        283,
+        285,
+        2134,
+        280,
+        2049
+      ],
+      "Rerank extra": [
+        2388,
+        283,
+        285,
+        2049,
+        2050,
+        1924
+      ]
+    },
+    "targets": [],
+    "hits": []
+  },
+  "aurelius20": {
+    "question": "What did Marcus write about the outcome of World War II?",
+    "options": {
+      "E5": [
+        285,
+        1943,
+        2380
+      ],
+      "BM25": [
+        2245,
+        281,
+        1988
+      ],
+      "Hybrid": [
+        285,
+        2245,
+        281
+      ],
+      "Rerank": [
+        2027,
+        2350,
+        2401
+      ],
+      "E5 six": [
+        285,
+        1943,
+        2380,
+        2350,
+        2159,
+        283
+      ],
+      "Neighbors": [
+        285,
+        1943,
+        2380,
+        286,
+        1944,
+        2381
+      ],
+      "Hybrid extra": [
+        285,
+        1943,
+        2380,
+        2245,
+        281,
+        1988
+      ],
+      "Rerank extra": [
+        285,
+        1943,
+        2380,
+        2027,
+        2350,
+        2401
+      ]
+    },
+    "targets": [],
+    "hits": []
+  }
+}

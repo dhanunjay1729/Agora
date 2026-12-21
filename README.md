@@ -49,7 +49,7 @@ without re-embedding, run `.venv/bin/agora lexical`. Hybrid search accepts
 
 E5 reached known evidence on 45 of 50 questions at depth 20. Reranking those
 candidates raised top-three hits from 38 to 40 with 1.85 seconds of additional
-median CPU latency. The reranker remains offline.
+median CPU latency. The reranker is local and opt-in.
 
 ## Milestone 5.6.2 · Dense encoder comparison
 
@@ -508,7 +508,7 @@ temporary OIDC token. Keep this file private. Offline previews never load it.
 
 From the editable checkout root, run
 `.venv/bin/agora ask --live --person graham "Why do things that don't scale?"`.
-This sends the question and three passages with metadata to Gemini 2.5 Flash-Lite
+By default this sends the question and three passages with metadata to Gemini 2.5 Flash-Lite
 via Vercel Gateway. The JSON includes claims, request-local source references,
 passages, and billing. Check cited passages before relying on a claim.
 
@@ -532,3 +532,19 @@ from the local catalog. Billing includes the total and a per-call breakdown.
 The second call can fail for insufficient budget after a paid draft.
 This review can miss errors or reject useful answers. It cannot recover
 missing passages or independently verify the historical record.
+
+### Expanded retrieval (6.5.2)
+
+```sh
+.venv/bin/agora ask --expand --person socrates "Who went to Delphi to ask about Socrates?"
+.venv/bin/agora ask --expand --rerank --person aurelius "What can the passage about possessing many slaves tell us about Marcus's attitude to slavery?"
+```
+
+Both modes keep the first three E5 passages and append up to three other
+chunks. The default expansion uses reciprocal rank fusion over ten BM25 and
+ten E5 candidates. Adding --rerank instead scores the union of the first
+twenty from each method with the local cross-encoder. Only the original
+anchors have cosine scores. Added passages identify their retrieval method.
+With --live this sends up to six passages and can increase token usage.
+Without --expand the existing three-passage behavior is unchanged.
+See the [retrieval comparison](evaluation/recovery/README.md).
