@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agora · Routing study</title>
+<style>
+body{margin:auto;max-width:1160px;background:#f7f6f0;color:#213834;padding:3vw;font:16px/1.5 system-ui}
+header{display:flex;justify-content:space-between;border-bottom:1px solid #aaa;padding-bottom:14px;letter-spacing:2px;font-size:13px}
+h1,h2,p{font-family:Georgia,serif;font-weight:normal}h1{font-size:clamp(28px,4vw,48px);line-height:1.12}
+select,button{background:white;border:1px solid #90a59f;border-radius:6px;padding:9px;font:inherit;max-width:100%}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}#question{width:100%}
+main{display:grid;grid-template-columns:1fr 1fr;gap:18px}article{background:white;padding:24px;border-top:4px solid #13746b}
+article+article{border-color:#bc6935}p{font-size:19px}small,a{color:#17635f}aside{padding:16px;background:#e4eee8;margin:20px 0}
+details{border-top:1px solid #c9cfca;padding:14px 0}summary,button{cursor:pointer}h2{margin:0}
+@media(max-width:720px){main{grid-template-columns:1fr}article{padding:15px}}
+</style>
+<header><b>AGORA</b><span>06.5.1 / ROUTING</span></header>
+<nav><select aria-label="Person" id="person"><option value="">All five people</option></select>
+<select aria-label="Topic" id="topic"><option value="">All categories</option></select>
+<button id="prev">Previous</button><button id="next">Next</button>
+<select aria-label="Question" id="question"></select></nav>
+<small id="meta"></small><h1></h1><main></main><aside></aside>
+<h2>Retrieved evidence</h2><section></section>
+<footer>Raw drafts before AI review. Answered means the citation structure passed local checks. Read the passages to verify meaning. Times cover the Gateway request only.</footer>
+<script>
+const data=/*CASES*/;
+const el=id=>document.getElementById(id), person=el('person'),topic=el('topic'),q=el('question');
+function add(parent,tag,text){let node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+function option(parent,value,label){add(parent,'option',label).value=value}
+const nameOf=k=>k.slice(0,-2),pretty=s=>s[0].toUpperCase()+s.slice(1);
+for(const p of new Set(Object.keys(data).map(nameOf)))option(person,p,({aurelius:'Marcus Aurelius',tyson:'Neil deGrasse Tyson',graham:'Paul Graham',karpathy:'Andrej Karpathy',socrates:'Socrates'})[p]);
+for(const t of new Set(Object.values(data).map(c=>c.category)))option(topic,t,pretty(t));
+function filter(){q.replaceChildren();for(const [k,c] of Object.entries(data)){
+if((!person.value||person.value===nameOf(k))&&(!topic.value||topic.value===c.category))option(q,k,pretty(nameOf(k))+' · '+c.question)}show()}
+function show(){
+const c=data[q.value];document.querySelector('h1').textContent=c.question;
+el('meta').textContent=[q.selectedIndex+1+' of '+q.length,c.category,c.pilot?'Pilot':'Main run'].join(' / ');
+const main=document.querySelector('main');main.replaceChildren();
+for(const m of ['qwen','luna']){
+ const r=c.rows[m],box=add(main,'article','');add(box,'h2',m==='luna'?'GPT-6 Luna':'Qwen 3.7 Flash');
+ add(box,'small',r.status+(r.seconds===null?' · '+r.finish:' · '+r.seconds+' s'));
+ if(r.status==='insufficient')add(box,'p','No claims returned.');
+ if(!r.content)continue;
+ try{for(const claim of JSON.parse(r.content).claims){add(box,'p',claim.text);add(box,'small',claim.kind+' · '+JSON.stringify(claim.citations))}}
+ catch{add(box,'p',r.content)}
+}
+document.querySelector('aside').textContent='Question and evidence routing → '+pretty(c.decisions.route[0])+'   •   Cheap first → '+c.decisions.retry.map(pretty).join(' → ');
+const section=document.querySelector('section');section.replaceChildren();
+for(const [id,r] of Object.entries(c.evidence)){const d=add(section,'details','');add(d,'summary',id+' · '+r.title+' · '+r.score.toFixed(3));add(d,'p',r.text);
+const a=add(d,'a',r.author+' · paragraph '+r.paragraph);if(r.url.startsWith('https://'))a.href=r.url}
+}
+function step(i){q.selectedIndex=(q.selectedIndex+i+q.length)%q.length;show()}
+person.onchange=topic.onchange=filter;q.onchange=show;el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1);filter();
+</script></html>

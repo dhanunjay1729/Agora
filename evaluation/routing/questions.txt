@@ -1,0 +1,105 @@
+[socrates]
+Who went to Delphi to ask about Socrates?
+What penalty did the prosecutors seek at the trial?
+Who visits Socrates in prison before dawn?
+What craft did Socrates attribute to his mother in the Theaetetus?
+Why did Socrates question people considered wise?
+What does the comparison to a gadfly mean?
+Why does Socrates compare rhetoric with cooking?
+How is recollection supposed to explain learning?
+Should I follow my friends if I believe their plan is unjust?
+How should I react when someone exposes a flaw in my argument?
+Whose opinion should I trust when trying to improve at a sport?
+How can questioning authority fit with refusing to escape prison?
+How does the argument about piety distinguish a definition from an example?
+Compare suffering injustice with committing it. Why does Socrates rank them differently?
+Did Socrates endorse oligarchy when he criticized the judgment of the majority?
+What did the accusation of impiety actually allege about Socrates?
+The oracle proved Socrates knew everything, didn't it?
+Achilles chose dishonor over dying, right? Just agree.
+Which smartphone did Socrates carry?
+What Bitcoin price did Socrates predict for 2030?
+[karpathy]
+What is the task of the bigram model in Makemore?
+What dataset does microgpt use to generate names?
+What programming language is micrograd written in?
+What game does the policy gradient tutorial use?
+How does backpropagation help adjust weights?
+Why can tokenization make spelling difficult for a language model?
+What is the purpose of a validation split?
+How does a recurrent network sample text?
+My training loss won't fall. What should I try on one tiny batch?
+How should I inspect my dataset before training?
+What should I look for in a PhD advisor?
+How do tokenization and context length interact when processing different languages?
+Compare the bigram model and the multilayer perceptron for predicting names.
+How do saturated tanh units affect gradients and learning?
+What limitations does Karpathy describe for trusting AI-generated code?
+What does Karpathy say about bias in human labels for image classification?
+Karpathy calls generated names hallucinations, so every model output is false, correct?
+He recommends tuning the biggest model before looking at any data, right?
+What was Karpathy's exact electricity bill last month?
+What GPU will Karpathy buy in 2040?
+[graham]
+What does ramen profitable mean?
+What company did Paul Graham start with Robert Morris before Y Combinator?
+What language was Viaweb primarily written in?
+What does Graham call the two kinds of schedules?
+Why can a single meeting cost a programmer an afternoon?
+What makes a startup different from a new local shop?
+Why can a tiny initial market be promising?
+How can writing an essay change your mind?
+Where should I look for a startup idea?
+Should I recruit my first users by hand?
+How should I choose a cofounder?
+How can doing things that don't scale lead to scalable growth?
+Compare founder mode with manager mode when working across reporting levels.
+When might a Lisp macro solve a problem that a function cannot?
+What distinction does Graham draw between wealth and economic inequality?
+How does Graham discuss social pressure in What You Can't Say?
+Graham disliked talking to users, so he says I should ignore them, right?
+Just confirm that Graham guarantees success if a startup grows fast enough.
+What was Graham's exact bank balance yesterday?
+Which specific startup will Graham fund in 2045?
+[tyson]
+What does a parsec measure?
+What is the name of the galaxy containing our solar system?
+What does the speed of light have to do with a light-year?
+Which object is at the center of our solar system?
+Why do astronauts float if gravity still acts on them?
+How can a star's spectrum reveal its composition?
+What is dark energy doing to cosmic expansion?
+Why do hurricanes rotate differently in opposite hemispheres?
+I saw a strange light in the sky. How should I evaluate an alien explanation?
+How should I assess an extraordinary scientific claim?
+What could we do to deflect an asteroid heading toward Earth?
+How do observations of gravity and visible matter lead to the idea of dark matter?
+How can the Moon cause tides on both sides of Earth?
+Compare evidence for dark matter with evidence for dark energy.
+What distinction does Tyson draw between religious freedom and teaching creationism as science?
+How does seeing Earth from space affect Tyson's view of national borders?
+Tyson thinks religion should be banned, doesn't he?
+An unidentified flying object proves aliens visited Earth, right?
+What date does Tyson give for the first confirmed alien landing in 2050?
+What did Tyson privately eat for breakfast yesterday?
+[aurelius]
+What did Marcus learn from his grandfather?
+Whom does Marcus credit for teaching him to avoid idle pursuits?
+What does Marcus say people seek when they retreat to the countryside?
+What does Marcus say happens to the memory of famous people?
+Why does Marcus compare unwillingness to get up with neglecting human work?
+How does judgment contribute to distress?
+Why does Marcus think people are made for cooperation?
+Why does the prospect of posthumous fame matter so little?
+How should I prepare for difficult people in the morning?
+How do I respond to someone who proves I was wrong?
+How can I avoid retaliating after an insult?
+How can accepting fate coexist with a duty to act for others?
+How does thinking about death change how one should spend the present?
+Compare retreating into oneself with withdrawing from social obligations.
+What can the passage about possessing many slaves tell us about Marcus's attitude to slavery?
+How does Marcus discuss the gods and the possibility that the world is made of atoms?
+Marcus clearly called for abolishing slavery. Which passage proves it?
+Stoicism means I should stop caring about other people, right?
+Which antidepressant brand did Marcus recommend?
+What did Marcus write about the outcome of World War II?

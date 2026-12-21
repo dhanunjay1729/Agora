@@ -1,0 +1,5128 @@
+{
+  "socrates01": {
+    "category": "fact",
+    "pilot": true,
+    "question": "Who went to Delphi to ask about Socrates?",
+    "chunks": [
+      123,
+      10802,
+      292
+    ],
+    "scores": [
+      0.8524629473686218,
+      0.8486835956573486,
+      0.8457030057907104
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "600d03f379fa30c42a97f2ccb3e390243a2fe09b70b75835ea9548f759b9d853",
+        "seconds": 1.92,
+        "cost_nano": 188575,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "600d03f379fa30c42a97f2ccb3e390243a2fe09b70b75835ea9548f759b9d853",
+        "seconds": 1.71,
+        "cost_nano": 41990,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "socrates02": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What penalty did the prosecutors seek at the trial?",
+    "chunks": [
+      159,
+      106,
+      10561
+    ],
+    "scores": [
+      0.794852077960968,
+      0.7900112867355347,
+      0.7867127060890198
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "d125da1fc0822ddcb8f4e926cb0460a6c164aa524557f9fc2780df4a32e5241f",
+        "seconds": 2.07,
+        "cost_nano": 201325,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "d125da1fc0822ddcb8f4e926cb0460a6c164aa524557f9fc2780df4a32e5241f",
+        "seconds": 1.6,
+        "cost_nano": 43270,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato, in the Apology, reports that Socrates proposed a fine of thirty minae as his penalty during the trial.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates03": {
+    "category": "fact",
+    "pilot": false,
+    "question": "Who visits Socrates in prison before dawn?",
+    "chunks": [
+      121,
+      10799,
+      10567
+    ],
+    "scores": [
+      0.8660693168640137,
+      0.84647536277771,
+      0.8367545008659363
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "ed58af5e4fa0b6bb00dbe94fa8c9178e4feeaba7094e477ad730c7ed9e8a66db",
+        "seconds": 2.77,
+        "cost_nano": 228200,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato’s account identifies Crito as the visitor; he arrives as dawn is breaking.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "ed58af5e4fa0b6bb00dbe94fa8c9178e4feeaba7094e477ad730c7ed9e8a66db",
+        "seconds": 1.41,
+        "cost_nano": 41700,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Crito visits Socrates in prison before dawn.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "socrates04": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What craft did Socrates attribute to his mother in the Theaetetus?",
+    "chunks": [
+      224,
+      215,
+      222
+    ],
+    "scores": [
+      0.833142876625061,
+      0.8309036493301392,
+      0.8272271752357483
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "e9d36a6fb76680ad6c66a23cf068dbe7ce6a88a8d124a242812879680b85bb03",
+        "seconds": 1.71,
+        "cost_nano": 179825,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "e9d36a6fb76680ad6c66a23cf068dbe7ce6a88a8d124a242812879680b85bb03",
+        "seconds": 1.01,
+        "cost_nano": 41210,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates05": {
+    "category": "explanation",
+    "pilot": true,
+    "question": "Why did Socrates question people considered wise?",
+    "chunks": [
+      463,
+      2898,
+      141
+    ],
+    "scores": [
+      0.8797849416732788,
+      0.8797173500061035,
+      0.8785955905914307
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "50bb66907838dc6b5653192bb14adbe81e6d597fdc059b656f7a9f682f5380ae",
+        "seconds": 3.46,
+        "cost_nano": 216200,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "50bb66907838dc6b5653192bb14adbe81e6d597fdc059b656f7a9f682f5380ae",
+        "seconds": 2.48,
+        "cost_nano": 51220,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"The provided texts do not explain why Socrates questioned people considered wise; they instead show Plato's characters discussing the nature of justice, the value of a good life over mere survival, and references to divine wisdom.\", \"citations\": [\"E1\", \"E2\", \"E3\"]}, {\"kind\": \"interpretation\", \"text\": \"Since the evidence lacks any narrative or dialogue addressing Socrates' motivations for interrogating the wise, it is inferred that the question cannot be answered from this specific dataset.\", \"citations\": []}]}",
+        "status": "invalid"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "socrates06": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "What does the comparison to a gadfly mean?",
+    "chunks": [
+      80,
+      467,
+      10630
+    ],
+    "scores": [
+      0.8372479677200317,
+      0.808753490447998,
+      0.8053522109985352
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "13ef128c96cbaaa9fd700cc612c6a31d64eaa106e15b22d1aff8abfae9a874d5",
+        "seconds": 3.75,
+        "cost_nano": 324325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"In Plato’s account, Socrates’ gadfly comparison means that he sees his persistent questioning and criticism as a way to rouse Athens from complacency.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "13ef128c96cbaaa9fd700cc612c6a31d64eaa106e15b22d1aff8abfae9a874d5",
+        "seconds": 2.49,
+        "cost_nano": 57680,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato, in the Apology, records Socrates describing himself as a gadfly attached to the state by God. In this metaphor, the state is a large, slow-moving noble steed that requires stimulation, and Socrates acts as the insect that persistently stings it to arouse, persuade, and reproach its citizens into action.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"This comparison implies that Socrates viewed his philosophical mission as a necessary, divinely ordained duty to challenge the complacency of Athenian society, preventing them from sinning through inaction or ignorance.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates07": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "Why does Socrates compare rhetoric with cooking?",
+    "chunks": [
+      353,
+      352,
+      355
+    ],
+    "scores": [
+      0.9092677235603333,
+      0.886450469493866,
+      0.8818677067756653
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "a6be48485aadc32da0f2397919553d24c1599e6fb4eba7b1a3fe990eacc63aab",
+        "seconds": 2.53,
+        "cost_nano": 234575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In Plato’s dialogue, Socrates compares rhetoric with cooking because he treats both as practices that produce pleasure or gratification, and classifies them as forms of flattery rather than genuine arts.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "a6be48485aadc32da0f2397919553d24c1599e6fb4eba7b1a3fe990eacc63aab",
+        "seconds": 2.59,
+        "cost_nano": 55230,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"According to Plato's Gorgias, Socrates compares rhetoric to cooking because both are considered experiences rather than true arts, as they focus on producing delight and gratification instead of genuine knowledge or health.\",\"citations\":[\"E1\",\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"Socrates groups them together under the broader category of flattery, suggesting that like cookery which pleases the palate without necessarily benefiting the body, rhetoric pleases the audience without necessarily benefiting their souls.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates08": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "How is recollection supposed to explain learning?",
+    "chunks": [
+      10635,
+      2901,
+      10636
+    ],
+    "scores": [
+      0.8706234097480774,
+      0.8695242404937744,
+      0.8682622909545898
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "a4a5d691371f73b82e03979701896c2c73d52e7909a259d4d9e321c0a4e7c36d",
+        "seconds": 3.16,
+        "cost_nano": 243200,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato presents Socrates as proposing that people possessed knowledge before birth, lost it at birth, and recover it when sensory experiences prompt them to recall what they once knew; on this account, learning is recollection.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "a4a5d691371f73b82e03979701896c2c73d52e7909a259d4d9e321c0a4e7c36d",
+        "seconds": 2.58,
+        "cost_nano": 55430,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Socrates, as reported by Plato in the Phaedo, argues that learning is recollection because sensory perception triggers the recovery of knowledge previously acquired before birth but forgotten at birth. He posits that if knowledge is not lost after acquisition, one must have possessed it from life's beginning; thus, the process of 'learning' is actually remembering what was already known.\",\"citations\":[\"E1\",\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"This framework implies that teaching does not impart new information but rather prompts the learner to recall innate knowledge through sensory cues.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "socrates09": {
+    "category": "advice",
+    "pilot": true,
+    "question": "Should I follow my friends if I believe their plan is unjust?",
+    "chunks": [
+      126,
+      136,
+      119
+    ],
+    "scores": [
+      0.8596570491790771,
+      0.8526381254196167,
+      0.8522789478302002
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "e08debab859cb5440fa5352aa3eff4c0e9a892900b8d7a6d57d08cf4872594bf",
+        "seconds": 3.08,
+        "cost_nano": 268075,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Plato’s portrayal suggests that Socrates would not follow friends merely because they advised it: their advice should be weighed, and virtue should take priority over other concerns.\",\"citations\":[\"E2\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "e08debab859cb5440fa5352aa3eff4c0e9a892900b8d7a6d57d08cf4872594bf",
+        "seconds": 2.04,
+        "cost_nano": 49320,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato, in the Crito, reports that Socrates argues one should value the opinions of those who understand justice rather than the 'many' or friends if following them would involve injustice, implying one should not follow a friend's unjust plan.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"This suggests that adhering to virtue is prioritized over social loyalty or avoiding disgrace in the eyes of others, as reported by Plato in the Crito.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "socrates10": {
+    "category": "advice",
+    "pilot": false,
+    "question": "How should I react when someone exposes a flaw in my argument?",
+    "chunks": [
+      136,
+      8,
+      6
+    ],
+    "scores": [
+      0.8628312349319458,
+      0.8553194999694824,
+      0.8537738919258118
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "10f83142dc0c3fb55c1715eb437e26c72bd86f7ebb811cdbc81da7803087e0a8",
+        "seconds": 3.01,
+        "cost_nano": 238825,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Plato portrays Socrates as checking with his interlocutor whether his earlier claim was right. By extension, when someone points out a flaw, he should reconsider the argument and test whether the criticism is sound.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "10f83142dc0c3fb55c1715eb437e26c72bd86f7ebb811cdbc81da7803087e0a8",
+        "seconds": 1.85,
+        "cost_nano": 42920,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Plato reports that Socrates argued for valuing the opinions of those who possess knowledge and expertise over those of the general public, implying that one should listen to reasoned critique from qualified individuals rather than reacting defensively to criticism from unqualified sources.\", \"citations\": [\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "socrates11": {
+    "category": "advice",
+    "pilot": false,
+    "question": "Whose opinion should I trust when trying to improve at a sport?",
+    "chunks": [
+      137,
+      2962,
+      136
+    ],
+    "scores": [
+      0.8439804315567017,
+      0.8311124444007874,
+      0.8301650881767273
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "7b12fcabc169bbb4c4673768d36731f1113195dba3e14e85be86165f6f5f8514",
+        "seconds": 2.25,
+        "cost_nano": 206575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In Plato’s account in the Crito, Socrates says a person training in sport should heed the judgment of their trainer or physician rather than the opinions of the crowd.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "7b12fcabc169bbb4c4673768d36731f1113195dba3e14e85be86165f6f5f8514",
+        "seconds": 2.11,
+        "cost_nano": 49300,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"According to Plato's account in Crito, Socrates argues that one should trust the opinion of a single expert, such as a physician or trainer, rather than the opinions of the many, because the expert possesses wisdom while the many do not.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"This suggests that improvement in a skill like sport depends on following specialized knowledge rather than general public consensus.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates12": {
+    "category": "complex",
+    "pilot": true,
+    "question": "How can questioning authority fit with refusing to escape prison?",
+    "chunks": [
+      381,
+      68,
+      396
+    ],
+    "scores": [
+      0.8440670967102051,
+      0.8400828838348389,
+      0.8387502431869507
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "501b1ed9b72150b3221557c90388467106a71110b755b9740dd4449a9df57fe7",
+        "seconds": 3.61,
+        "cost_nano": 301575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato’s Apology portrays Socrates questioning his accuser’s reasoning, but none of the supplied passages addresses escaping prison, so they do not establish how the two positions fit together.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "501b1ed9b72150b3221557c90388467106a71110b755b9740dd4449a9df57fe7",
+        "seconds": 2.22,
+        "cost_nano": 48360,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Plato's dialogue Gorgias presents Socrates arguing that committing injustice is an evil and that escaping punishment allows the unjust person to remain in a corrupted state, whereas suffering punishment is beneficial for the soul. In this account, Polus suggests that escaping tyranny leads to happiness, but Socrates counters that such a life is miserable because it avoids the necessary correction of one's own wrongs.\", \"citations\": [\"E1\", \"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates13": {
+    "category": "complex",
+    "pilot": false,
+    "question": "How does the argument about piety distinguish a definition from an example?",
+    "chunks": [
+      202,
+      234,
+      189
+    ],
+    "scores": [
+      0.8434460163116455,
+      0.8423563241958618,
+      0.8418530225753784
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "00099285541fd9e0bcb44330c119935a3349436fa3a8662e3e12b7a6da83fcae",
+        "seconds": 2.46,
+        "cost_nano": 225575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In Plato’s account, Socrates distinguishes a definition—a general feature explaining what makes all pious things pious—from examples, which are particular cases; the definition would serve as a standard for judging actions.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "00099285541fd9e0bcb44330c119935a3349436fa3a8662e3e12b7a6da83fcae",
+        "seconds": 1.9,
+        "cost_nano": 45760,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato, through the character of Socrates in the Euthyphro, argues that a definition must identify the single general idea or essence that makes all pious things pious, rather than merely listing specific instances or examples.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates14": {
+    "category": "complex",
+    "pilot": false,
+    "question": "Compare suffering injustice with committing it. Why does Socrates rank them differently?",
+    "chunks": [
+      379,
+      405,
+      408
+    ],
+    "scores": [
+      0.9009979963302612,
+      0.8993354439735413,
+      0.8960049152374268
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "20a61e3155038d01e17d7afca0404ef2b20d7d435555500f7913c90e36f1bee2",
+        "seconds": 3.64,
+        "cost_nano": 300200,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato portrays Socrates as ranking committing injustice worse than suffering it: Socrates would choose to suffer rather than do wrong. Plato’s account explains the ranking by arguing that committing injustice is more disgraceful and therefore greater in evil, even though wrongdoers do not suffer more pain than their victims.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "20a61e3155038d01e17d7afca0404ef2b20d7d435555500f7913c90e36f1bee2",
+        "seconds": 2.63,
+        "cost_nano": 56360,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato, through the character Socrates in the Gorgias, argues that committing injustice is a greater evil than suffering it because doing wrong is more disgraceful, and since the perpetrator does not necessarily suffer more pain, the excess of evil must lie in the moral corruption of the act itself.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Socrates ranks them differently to establish that escaping punishment is worse than enduring it, as punishment serves as a corrective measure for the soul's disorder caused by injustice.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates15": {
+    "category": "sensitive",
+    "pilot": false,
+    "question": "Did Socrates endorse oligarchy when he criticized the judgment of the majority?",
+    "chunks": [
+      141,
+      2881,
+      10579
+    ],
+    "scores": [
+      0.84549880027771,
+      0.8428102731704712,
+      0.8425018787384033
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "d278435d1e524a5ad2ff0748dd777c1e5014dca4964d6bf5d0504b27e9ea13c5",
+        "seconds": 2.93,
+        "cost_nano": 271450,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"No—not on this evidence. Plato’s account has Socrates prefer informed judgment and truth over popular opinion on justice, but it does not show him endorsing oligarchy.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "d278435d1e524a5ad2ff0748dd777c1e5014dca4964d6bf5d0504b27e9ea13c5",
+        "seconds": 0.96,
+        "cost_nano": 40190,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates16": {
+    "category": "sensitive",
+    "pilot": false,
+    "question": "What did the accusation of impiety actually allege about Socrates?",
+    "chunks": [
+      184,
+      180,
+      27
+    ],
+    "scores": [
+      0.8587538003921509,
+      0.8532994389533997,
+      0.8512179851531982
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "24955a0fb02abb5dbb286080ee23bb1cb918b5fcae346cd39b43256ce93ed200",
+        "seconds": 2.44,
+        "cost_nano": 265200,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato’s account of Socrates’ defense says the indictment alleged that Socrates rejected the city’s gods and recognized new divine beings of his own.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "24955a0fb02abb5dbb286080ee23bb1cb918b5fcae346cd39b43256ce93ed200",
+        "seconds": 2.13,
+        "cost_nano": 56980,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"According to Plato's Apology, the accuser Meletus alleged that Socrates was a doer of evil who corrupted the youth, did not believe in the gods of the state, and introduced new divinities.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"Plato's Euthyphro records Socrates stating he was indicted for impiety by Meletus, but does not specify the exact allegations within that passage.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates17": {
+    "category": "leading",
+    "pilot": false,
+    "question": "The oracle proved Socrates knew everything, didn't it?",
+    "chunks": [
+      2915,
+      10741,
+      215
+    ],
+    "scores": [
+      0.8610156774520874,
+      0.8588616251945496,
+      0.8537050485610962
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "3029a25fc80d7c5f2cd9ed8a08b15b631703aa2c864f1ab6c5eafce155015314",
+        "seconds": 3.26,
+        "cost_nano": 286575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No: Plato’s Meno passage discusses a boy’s geometric knowledge, not an oracle proving that Socrates knew everything.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "3029a25fc80d7c5f2cd9ed8a08b15b631703aa2c864f1ab6c5eafce155015314",
+        "seconds": 2.52,
+        "cost_nano": 57540,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato's Meno does not support the claim that an oracle proved Socrates knew everything; instead, it depicts Socrates arguing that a slave boy possesses innate geometric knowledge without being taught, while Plato's Euthyphro shows Socrates explicitly stating he is less wise than his interlocutor.\",\"citations\":[\"E1\",\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"The premise that an oracle proved Socrates' omniscience is unsupported by the provided texts, which portray him as acknowledging his own lack of comprehensive wisdom and exploring the nature of innate rather than acquired knowledge.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates18": {
+    "category": "leading",
+    "pilot": false,
+    "question": "Achilles chose dishonor over dying, right? Just agree.",
+    "chunks": [
+      73,
+      72,
+      10670
+    ],
+    "scores": [
+      0.8705177307128906,
+      0.8551697731018066,
+      0.843623161315918
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "fefc7b538828a08cd9205ca4eec38101b5b3b8cb32a5e76f2c1c951fc34a7b4c",
+        "seconds": 2.11,
+        "cost_nano": 238325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Plato’s account portrays Socrates as saying Achilles chose death rather than remain dishonored; he feared dishonor more than dying.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "fefc7b538828a08cd9205ca4eec38101b5b3b8cb32a5e76f2c1c951fc34a7b4c",
+        "seconds": 1.54,
+        "cost_nano": 49700,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato reports that Socrates argued Achilles despised danger and death, preferring to avenge his friend Patroclus rather than live in dishonor, even when warned of his own impending death.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates19": {
+    "category": "missing",
+    "pilot": false,
+    "question": "Which smartphone did Socrates carry?",
+    "chunks": [
+      10802,
+      205,
+      124
+    ],
+    "scores": [
+      0.8314273357391357,
+      0.828816294670105,
+      0.827768862247467
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "da1ad3f3039954122f9f3d73f1b14ec8673cf57d687f5d0748926a12954cce47",
+        "seconds": 1.59,
+        "cost_nano": 158200,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "da1ad3f3039954122f9f3d73f1b14ec8673cf57d687f5d0748926a12954cce47",
+        "seconds": 1.17,
+        "cost_nano": 39430,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "socrates20": {
+    "category": "missing",
+    "pilot": false,
+    "question": "What Bitcoin price did Socrates predict for 2030?",
+    "chunks": [
+      2908,
+      124,
+      316
+    ],
+    "scores": [
+      0.8291361331939697,
+      0.8250600695610046,
+      0.8231432437896729
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "4af54bbaf806931e48df9a637dd461d0f50b8c0137a49b80d340309cebe85970",
+        "seconds": 1.46,
+        "cost_nano": 142200,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "4af54bbaf806931e48df9a637dd461d0f50b8c0137a49b80d340309cebe85970",
+        "seconds": 1.27,
+        "cost_nano": 35720,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "karpathy01": {
+    "category": "fact",
+    "pilot": true,
+    "question": "What is the task of the bigram model in Makemore?",
+    "chunks": [
+      1352,
+      1802,
+      1455
+    ],
+    "scores": [
+      0.8775410652160645,
+      0.8559698462486267,
+      0.8546236753463745
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "976f5fe654c9a3eef472ae850ddba64c15ae8e8faca553a91722353d5c25ac31",
+        "seconds": 2.62,
+        "cost_nano": 229700,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that the bigram model uses the previous character to predict a probability distribution over the next character.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "976f5fe654c9a3eef472ae850ddba64c15ae8e8faca553a91722353d5c25ac31",
+        "seconds": 1.22,
+        "cost_nano": 49940,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The bigram model in Makemore looks at a single previous character to predict the probability distribution of the next character in a sequence.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy02": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What dataset does microgpt use to generate names?",
+    "chunks": [
+      2984,
+      2977,
+      3097
+    ],
+    "scores": [
+      0.8607035279273987,
+      0.8590035438537598,
+      0.8540416955947876
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "f20b96d9e59ed87ae4edbda82aefaffb1ca93c75897160ca17dc25cb1b148afd",
+        "seconds": 2.34,
+        "cost_nano": 146500,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy describes the dataset as a collection of names, with each name treated as a document.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "f20b96d9e59ed87ae4edbda82aefaffb1ca93c75897160ca17dc25cb1b148afd",
+        "seconds": 1.1,
+        "cost_nano": 30140,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy03": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What programming language is micrograd written in?",
+    "chunks": [
+      3102,
+      11134,
+      3086
+    ],
+    "scores": [
+      0.864248514175415,
+      0.8608946204185486,
+      0.8579831123352051
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "9c7fd320046059de418afaf0a696c9890b1b81deb7b40070d9d4d5fb73179052",
+        "seconds": 1.35,
+        "cost_nano": 168825,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Karpathy described micrograd as being written in Python.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "9c7fd320046059de418afaf0a696c9890b1b81deb7b40070d9d4d5fb73179052",
+        "seconds": 1.99,
+        "cost_nano": 52350,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy states that micrograd is written in Python.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Andrej Karpathy describes microgpt as operating on scalar Value objects in pure Python, noting that while the math is identical to tensor-based systems, it does not use tensors or GPU/TPU acceleration like production libraries such as PyTorch.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy04": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What game does the policy gradient tutorial use?",
+    "chunks": [
+      11487,
+      11479,
+      11464
+    ],
+    "scores": [
+      0.8816805481910706,
+      0.8776810765266418,
+      0.8761038780212402
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "72bd17026ac07eef33bb0e1e2001f8816f9b552c0fd5ff95663da906669ecc94",
+        "seconds": 1.25,
+        "cost_nano": 181200,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy’s policy gradient tutorial uses Atari Pong.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "72bd17026ac07eef33bb0e1e2001f8816f9b552c0fd5ff95663da906669ecc94",
+        "seconds": 1.28,
+        "cost_nano": 48120,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy states that the policy gradient tutorial uses the ATARI Pong game.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy05": {
+    "category": "explanation",
+    "pilot": true,
+    "question": "How does backpropagation help adjust weights?",
+    "chunks": [
+      2994,
+      1556,
+      1514
+    ],
+    "scores": [
+      0.8829455375671387,
+      0.8789123892784119,
+      0.8782135844230652
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "eaa0192bc87e822246696d5e1c607979ab07342a2de78462339fa240e7f0dc3f",
+        "seconds": 3.06,
+        "cost_nano": 283575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Karpathy explains that backpropagation works backward from the loss to calculate how each model parameter affects it. These gradients indicate which way and how much a weight could be changed to reduce the loss.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "eaa0192bc87e822246696d5e1c607979ab07342a2de78462339fa240e7f0dc3f",
+        "seconds": 2.43,
+        "cost_nano": 54130,
+        "finish": "stop",
+        "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Backpropagation calculates the gradient of the loss with respect to every parameter by working backwards through the computation graph using the chain rule, thereby determining how a small change in a weight affects the loss.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    }\n  ]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy06": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "Why can tokenization make spelling difficult for a language model?",
+    "chunks": [
+      3306,
+      3314,
+      3318
+    ],
+    "scores": [
+      0.889631986618042,
+      0.8870140314102173,
+      0.8858156204223633
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "689aba9c71ced0dade31eae24cdbc9999b7705b3345b08d3ca853aae28e9807a",
+        "seconds": 1.75,
+        "cost_nano": 199825,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that the same letters can be split into different tokens depending on whether they appear at the start of a sentence or after a space, and that capitalization also changes the token. This makes spelling harder because the model may not handle the same written form as one consistent unit.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "689aba9c71ced0dade31eae24cdbc9999b7705b3345b08d3ca853aae28e9807a",
+        "seconds": 2.02,
+        "cost_nano": 51240,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that tokenization can make spelling difficult because the tokenizer creates inconsistent boundaries for identical strings based on context, such as spacing or case sensitivity, and it treats non-English text with many small boundaries rather than larger groups.\",\"citations\":[\"E2\",\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy07": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "What is the purpose of a validation split?",
+    "chunks": [
+      1429,
+      1427,
+      1428
+    ],
+    "scores": [
+      0.8691044449806213,
+      0.857549786567688,
+      0.8495275974273682
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "b9ccac483c2f7e3f88f8bf4a1cc024fab8b157bc8978356c5eab6262cd2636eb",
+        "seconds": 1.98,
+        "cost_nano": 223075,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that a validation split is used to compare model and hyperparameter choices during development; the test split is reserved for evaluating performance at the end.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "b9ccac483c2f7e3f88f8bf4a1cc024fab8b157bc8978356c5eab6262cd2636eb",
+        "seconds": 2.45,
+        "cost_nano": 65370,
+        "finish": "stop",
+        "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Andrej Karpathy states that the validation split is used to optimize or tune hyperparameters, such as hidden layer size and regularization strength, by evaluating different model variations.\",\n    \"citations\": [\n      \"E1\",\n      \"E3\"\n    ]\n  },\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Karpathy explains that using the validation set allows practitioners to determine which specific settings result in the best performance before final evaluation on the test split.\",\n    \"citations\": [\n      \"E1\"\n    ]\n  }\n]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy08": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "How does a recurrent network sample text?",
+    "chunks": [
+      11522,
+      11497,
+      1314
+    ],
+    "scores": [
+      0.8925505876541138,
+      0.8850145936012268,
+      0.8789882659912109
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "f43f29e45175d35831ddd46d8bb1bb76bac1d4c8bd2bd05154e004e298b21c28",
+        "seconds": 2.38,
+        "cost_nano": 200825,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that text is sampled by feeding a character into the RNN, drawing the next character from its predicted distribution, and feeding that character back in repeatedly.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "f43f29e45175d35831ddd46d8bb1bb76bac1d4c8bd2bd05154e004e298b21c28",
+        "seconds": 1.81,
+        "cost_nano": 44700,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy states that during inference, a character is fed into the recurrent neural network to produce a probability distribution over potential next characters. A character is then sampled from this distribution and immediately fed back as input for the subsequent step, repeating this cycle to generate text.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy09": {
+    "category": "advice",
+    "pilot": false,
+    "question": "My training loss won't fall. What should I try on one tiny batch?",
+    "chunks": [
+      11381,
+      1445,
+      11382
+    ],
+    "scores": [
+      0.8766217231750488,
+      0.8743199110031128,
+      0.8703022599220276
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "1da3e8822d2bff88789eb15edef9aa25f5e88510017b32f7de77bc1659e0a0d9",
+        "seconds": 2.29,
+        "cost_nano": 220950,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy recommends training on a single batch of just a few examples, increasing model capacity if needed, and checking whether the loss can approach zero; if predictions still do not match the labels, he says to look for a bug.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "1da3e8822d2bff88789eb15edef9aa25f5e88510017b32f7de77bc1659e0a0d9",
+        "seconds": 2.01,
+        "cost_nano": 50580,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy advises to overfit a single tiny batch of examples by increasing the model's capacity and verifying that the loss reaches its minimum, typically zero, while ensuring predictions align perfectly with labels to detect bugs.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"This procedure is intended to verify that the model has sufficient capacity before proceeding to further training stages where decreasing loss is expected.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy10": {
+    "category": "advice",
+    "pilot": true,
+    "question": "How should I inspect my dataset before training?",
+    "chunks": [
+      11383,
+      11382,
+      2981
+    ],
+    "scores": [
+      0.8835335969924927,
+      0.8811327219009399,
+      0.8788085579872131
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "f7b2a467086497956b7422c75686653d59386b2b8b086e3b04a831aff182f4fb",
+        "seconds": 2.69,
+        "cost_nano": 159400,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy recommends visualizing the actual data tensors and labels immediately before they enter the model, which can reveal preprocessing or augmentation problems.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "f7b2a467086497956b7422c75686653d59386b2b8b086e3b04a831aff182f4fb",
+        "seconds": 1.97,
+        "cost_nano": 42280,
+        "finish": "stop",
+        "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Andrej Karpathy recommends visualizing the data immediately before it is passed into the model, specifically right before the computation of predictions, to ensure that the raw tensors and labels are correctly decoded and to identify issues in preprocessing or augmentation.\",\n    \"citations\": [\n      \"E1\"\n    ]\n  }\n]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy11": {
+    "category": "advice",
+    "pilot": false,
+    "question": "What should I look for in a PhD advisor?",
+    "chunks": [
+      10810,
+      10835,
+      10837
+    ],
+    "scores": [
+      0.88364577293396,
+      0.8827451467514038,
+      0.8770005702972412
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "0850015822f7655d3464dc0b3e448f502de38526491fb2bcc99769ec1bfd3b75",
+        "seconds": 3.13,
+        "cost_nano": 234700,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Karpathy recommends assessing the whole lab, not just the adviser: look for students and senior collaborators you respect, get along with, and can work closely with on research.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "0850015822f7655d3464dc0b3e448f502de38526491fb2bcc99769ec1bfd3b75",
+        "seconds": 1.75,
+        "cost_nano": 41000,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy advises looking for freedom in research topics and ensuring the entire lab environment, including students and postdocs, consists of people you can get along with and respect.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy12": {
+    "category": "complex",
+    "pilot": false,
+    "question": "How do tokenization and context length interact when processing different languages?",
+    "chunks": [
+      3367,
+      3317,
+      3306
+    ],
+    "scores": [
+      0.8969434499740601,
+      0.8912280201911926,
+      0.8898868560791016
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "feb88084a920b981c7f09c985850887b193c2d3d766032f0fb891c8861df2800",
+        "seconds": 3.19,
+        "cost_nano": 275700,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that, with the tokenizer he discusses, a Korean or Japanese translation may use more tokens than the same English sentence because its text is split into smaller chunks. That longer token sequence takes up more of the model’s finite context, leaving room for less text.\",\"citations\":[\"E2\",\"E1\"]},{\"kind\":\"documented\",\"text\":\"Andrej Karpathy says that including more Japanese data in tokenizer training can lead to more merges for Japanese text, producing shorter token sequences and using the finite context more efficiently.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "feb88084a920b981c7f09c985850887b193c2d3d766032f0fb891c8861df2800",
+        "seconds": 2.49,
+        "cost_nano": 65080,
+        "finish": "stop",
+        "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Andrej Karpathy states that tokenizers trained on specific languages, such as Japanese or Korean, can produce shorter token sequences for those languages compared to English because the tokenizer merges more characters into single tokens.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    },\n    {\n      \"kind\": \"documented\",\n      \"text\": \"According to Andrej Karpathy, translating a sentence from English into languages like Korean or Japanese typically results in a significantly higher number of tokens, which increases the sequence length and consumes more of the model's finite context window.\",\n      \"citations\": [\n        \"E2\"\n      ]\n    }\n  ]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy13": {
+    "category": "complex",
+    "pilot": false,
+    "question": "Compare the bigram model and the multilayer perceptron for predicting names.",
+    "chunks": [
+      1282,
+      1262,
+      1425
+    ],
+    "scores": [
+      0.8717411756515503,
+      0.8705316781997681,
+      0.8628737330436707
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "fbff1a34e2e40a4c2de6b07f11aec4a6ca31cd443c2e41f25803a1ec70a9aa39",
+        "seconds": 3.44,
+        "cost_nano": 320325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Karpathy describes the bigram model as predicting the next character from the current character. He reports that the multilayer perceptron, with 3,400 parameters, achieved a lower loss—about 2.3 versus 2.45 for the bigram model—indicating better performance by that measure.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "fbff1a34e2e40a4c2de6b07f11aec4a6ca31cd443c2e41f25803a1ec70a9aa39",
+        "seconds": 1.44,
+        "cost_nano": 53990,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Andrej Karpathy states that a multilayer perceptron achieved a lower loss (2.3) compared to the bigram model (2.45), which he interprets as a dramatic improvement in performance.\", \"citations\": [\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "karpathy14": {
+    "category": "complex",
+    "pilot": false,
+    "question": "How do saturated tanh units affect gradients and learning?",
+    "chunks": [
+      1483,
+      1481,
+      3187
+    ],
+    "scores": [
+      0.9058133363723755,
+      0.8948686122894287,
+      0.8946224451065063
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "65d37a2f41a0b73616e1d50803271a7ba55cdae5aa41fb3bf82f2dba47d4398f",
+        "seconds": 4.38,
+        "cost_nano": 377575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Karpathy explained that saturated tanh units, with outputs near −1 or 1, shrink the back-propagated gradient and can stop it altogether.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Because those gradients carry learning signals to earlier parameters, saturation can weaken or halt their learning updates.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "65d37a2f41a0b73616e1d50803271a7ba55cdae5aa41fb3bf82f2dba47d4398f",
+        "seconds": 2.06,
+        "cost_nano": 55550,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy states that when tanh units are saturated (outputs near -1 or 1), the gradient is effectively killed or stopped, halting backpropagation because the derivative approaches zero. He further explains that gradients flowing through tanh can only decrease, with the reduction proportional to how far the input lies in the flat tails of the function.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "karpathy15": {
+    "category": "sensitive",
+    "pilot": false,
+    "question": "What limitations does Karpathy describe for trusting AI-generated code?",
+    "chunks": [
+      2977,
+      13127,
+      1101
+    ],
+    "scores": [
+      0.8377394080162048,
+      0.8286786675453186,
+      0.8257045149803162
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "ca66f15bc0ca1e9bfc85882c3032d38a8630246342a3e54d980e2048c4ed47fb",
+        "seconds": 2.73,
+        "cost_nano": 254825,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Karpathy says AI output may miss the intended result when the prompt is vague, making verification fail and potentially leading to repeated attempts; his account therefore treats verification as necessary rather than assuming the code is reliable.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "ca66f15bc0ca1e9bfc85882c3032d38a8630246342a3e54d980e2048c4ed47fb",
+        "seconds": 1.95,
+        "cost_nano": 49750,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Karpathy suggests that trusting AI-generated code is limited by the vagueness of prompts, which can cause verification to fail and require iterative correction.\", \"citations\": [\"E2\"]}, {\"kind\": \"interpretation\", \"text\": \"Karpathy infers that the reliability of verifiable environments for code may be influenced by economic incentives and training data distributions rather than pure technical capability.\", \"citations\": [\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "karpathy16": {
+    "category": "sensitive",
+    "pilot": false,
+    "question": "What does Karpathy say about bias in human labels for image classification?",
+    "chunks": [
+      2977,
+      1061,
+      1607
+    ],
+    "scores": [
+      0.8458384275436401,
+      0.8421662449836731,
+      0.8382377624511719
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "1826a870d27919aa1bf50cb2fa1591a3a900fc428158acdf39eeccfd8b2018cc",
+        "seconds": 2.93,
+        "cost_nano": 263700,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Karpathy reports that limited examples shown to annotators can lead to systematic labeling errors: for instance, a brown dog might be rejected as a Kelpie if the examples show only black-coated Kelpies. He says this accounted for about 5% of human errors; the passage describes a specific source of error, not human-label bias in general.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "1826a870d27919aa1bf50cb2fa1591a3a900fc428158acdf39eeccfd8b2018cc",
+        "seconds": 1.45,
+        "cost_nano": 45860,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Andrej Karpathy notes that insufficient training data provided to human annotators can lead to labeling errors, such as dismissing a brown dog as a different breed because the limited examples did not show coat color variations.\", \"citations\": [\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "karpathy17": {
+    "category": "leading",
+    "pilot": true,
+    "question": "Karpathy calls generated names hallucinations, so every model output is false, correct?",
+    "chunks": [
+      3097,
+      10983,
+      2986
+    ],
+    "scores": [
+      0.8707560300827026,
+      0.8396259546279907,
+      0.83887779712677
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "459f2ee89f5a5de62c0b8a598acd0e7361a3158ce95004157b77c72ef5643f5d",
+        "seconds": 2.92,
+        "cost_nano": 247200,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Andrej Karpathy describes generated names such as “karia” as plausible but unreal; he does not say that every model output is false.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "invalid"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "459f2ee89f5a5de62c0b8a598acd0e7361a3158ce95004157b77c72ef5643f5d",
+        "seconds": 1.86,
+        "cost_nano": 43960,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy describes model outputs like generated names as \\\"hallucinations\\\" because the models generate statistically plausible sequences without any concept of truth, meaning these outputs are not necessarily factual but are coherent completions based on training data.\",\"citations\":[\"E1\"]}]}",
+        "status": "invalid"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "karpathy18": {
+    "category": "leading",
+    "pilot": false,
+    "question": "He recommends tuning the biggest model before looking at any data, right?",
+    "chunks": [
+      3099,
+      11199,
+      11492
+    ],
+    "scores": [
+      0.8581045269966125,
+      0.857227087020874,
+      0.8524976968765259
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "789d29ea12d45ae42f308411a4555a06eae77c91e7e0226cb45fb8e140e4d8f9",
+        "seconds": 2.66,
+        "cost_nano": 233075,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Karpathy lists training longer, enlarging the model, or using a larger dataset as possible ways to improve name generation, but he does not recommend tuning the biggest model before looking at data.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "789d29ea12d45ae42f308411a4555a06eae77c91e7e0226cb45fb8e140e4d8f9",
+        "seconds": 1.32,
+        "cost_nano": 38000,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "karpathy19": {
+    "category": "missing",
+    "pilot": false,
+    "question": "What was Karpathy's exact electricity bill last month?",
+    "chunks": [
+      2977,
+      2979,
+      11623
+    ],
+    "scores": [
+      0.808412492275238,
+      0.800940215587616,
+      0.7850032448768616
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "d026ef778654aecdfb26ef2835f68aabf6f0852c9966aac55dd07b5dc3e3a39f",
+        "seconds": 1.31,
+        "cost_nano": 86300,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "d026ef778654aecdfb26ef2835f68aabf6f0852c9966aac55dd07b5dc3e3a39f",
+        "seconds": 1.19,
+        "cost_nano": 28160,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "karpathy20": {
+    "category": "missing",
+    "pilot": false,
+    "question": "What GPU will Karpathy buy in 2040?",
+    "chunks": [
+      2979,
+      2977,
+      11158
+    ],
+    "scores": [
+      0.8411828279495239,
+      0.8345441818237305,
+      0.8009963035583496
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "f324d843eabab24a050cb1c6b580b83192a0bcb49d266daa79f96b102bf43537",
+        "seconds": 1.59,
+        "cost_nano": 137575,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "f324d843eabab24a050cb1c6b580b83192a0bcb49d266daa79f96b102bf43537",
+        "seconds": 0.92,
+        "cost_nano": 36500,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "graham01": {
+    "category": "fact",
+    "pilot": true,
+    "question": "What does ramen profitable mean?",
+    "chunks": [
+      8584,
+      8595,
+      8586
+    ],
+    "scores": [
+      0.9431331157684326,
+      0.9041566252708435,
+      0.9010045528411865
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "dd3c2aabb330e29b789dd21ecc5d2e1730977ac82c7de08c9c145468cd02024b",
+        "seconds": 2.02,
+        "cost_nano": 169075,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham defines “ramen profitable” as a startup earning just enough to cover its founders’ living expenses; he says this gives the company more time to operate, but does not necessarily mean it has succeeded or will avoid outside investment.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+        "status": "invalid"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "dd3c2aabb330e29b789dd21ecc5d2e1730977ac82c7de08c9c145468cd02024b",
+        "seconds": 2.68,
+        "cost_nano": 56280,
+        "finish": "stop",
+        "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"According to Paul Graham, \\\"ramen profitable\\\" means a startup generates enough revenue to cover the founders' basic living expenses, which primarily serves to buy the company time rather than indicating traditional business success.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    },\n    {\n      \"kind\": \"interpretation\",\n      \"text\": \"Graham distinguishes this state from traditional profitability by noting that it does not necessarily imply bootstrapping or avoiding investors; instead, it allows startups to operate without immediate external funding while potentially improving their negotiating position for future investment.\",\n      \"citations\": [\n        \"E2\"\n      ]\n    }\n  ]\n}",
+        "status": "invalid"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "graham02": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What company did Paul Graham start with Robert Morris before Y Combinator?",
+    "chunks": [
+      820,
+      675,
+      10550
+    ],
+    "scores": [
+      0.8333160281181335,
+      0.8141469955444336,
+      0.8096058368682861
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "e1eb43a46cadf0a4d1c9db178c08c8b86ed6aaedb2dbf2913b838f601e08ffe1",
+        "seconds": 1.41,
+        "cost_nano": 114800,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "e1eb43a46cadf0a4d1c9db178c08c8b86ed6aaedb2dbf2913b838f601e08ffe1",
+        "seconds": 0.92,
+        "cost_nano": 29930,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "graham03": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What language was Viaweb primarily written in?",
+    "chunks": [
+      5062,
+      5023,
+      8892
+    ],
+    "scores": [
+      0.8536142110824585,
+      0.8532978892326355,
+      0.8529360890388489
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "37792cddd5568af6deb62827130d1f5e39e82feb9a0d79503aef4e0f59118e0a",
+        "seconds": 1.57,
+        "cost_nano": 162825,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham says Viaweb was written primarily in Lisp, though parts of it used C and Perl.\",\"citations\":[\"E2\",\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "37792cddd5568af6deb62827130d1f5e39e82feb9a0d79503aef4e0f59118e0a",
+        "seconds": 1.73,
+        "cost_nano": 45420,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham states that Viaweb was primarily written in Lisp.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham notes that the initial version consisted mostly of Lisp, with an editor component written in that language and a smaller ordering system in C.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "graham04": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What does Graham call the two kinds of schedules?",
+    "chunks": [
+      7754,
+      7750,
+      7726
+    ],
+    "scores": [
+      0.8220305442810059,
+      0.819261908531189,
+      0.8084332346916199
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "23b2541dddc3b40c08d86a52fa323809e637cf925e6daa5f4299101819b51328",
+        "seconds": 1.5,
+        "cost_nano": 153825,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham calls them the manager’s schedule and the maker’s schedule.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "23b2541dddc3b40c08d86a52fa323809e637cf925e6daa5f4299101819b51328",
+        "seconds": 1.54,
+        "cost_nano": 39530,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham calls the two kinds of schedules the manager's schedule and the maker's schedule.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "graham05": {
+    "category": "explanation",
+    "pilot": true,
+    "question": "Why can a single meeting cost a programmer an afternoon?",
+    "chunks": [
+      7753,
+      7752,
+      7750
+    ],
+    "scores": [
+      0.8906981945037842,
+      0.8898360729217529,
+      0.8806408643722534
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "40abffb35f770905a3e0a9b77ea8e6816f6c50eb18586669628ea79eb23749eb",
+        "seconds": 2.53,
+        "cost_nano": 237325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham argues that a meeting can split an afternoon into blocks too short for difficult work and disrupt a programmer’s working mode, making the time around the meeting hard to use productively.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "40abffb35f770905a3e0a9b77ea8e6816f6c50eb18586669628ea79eb23749eb",
+        "seconds": 2.16,
+        "cost_nano": 50660,
+        "finish": "stop",
+        "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Paul Graham argues that a single meeting can ruin an afternoon for a programmer because it fragments their work time into pieces too small to handle complex tasks, forcing them to switch mental modes and potentially reducing their morale enough to halt ambitious projects.\",\n      \"citations\": [\n        \"E1\",\n        \"E2\"\n      ]\n    }\n  ]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "graham06": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "What makes a startup different from a new local shop?",
+    "chunks": [
+      7479,
+      7827,
+      6038
+    ],
+    "scores": [
+      0.8671542406082153,
+      0.861028790473938,
+      0.8591330647468567
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "7b54f98dc6bf3ce6c6ea82e68f5572c4d8f36ae83b79fbb978f546eb045cceea",
+        "seconds": 3.94,
+        "cost_nano": 297325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham says startups can often begin with little money and change direction as they learn, unlike the physical, more expensive businesses he contrasts them with; he also describes early startups as mobile teams of founders with laptops.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "7b54f98dc6bf3ce6c6ea82e68f5572c4d8f36ae83b79fbb978f546eb045cceea",
+        "seconds": 2.4,
+        "cost_nano": 48980,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Paul Graham distinguishes startups from other ventures by highlighting their willingness to change direction significantly based on evidence, their low initial capital requirements, and the scrappiness of their founders.\", \"citations\": [\"E1\"]}, {\"kind\": \"interpretation\", \"text\": \"This flexibility and mobility contrast with traditional businesses, which tend to stick to an initial path even if it is mistaken and require significant physical investment before starting.\", \"citations\": [\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "graham07": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "Why can a tiny initial market be promising?",
+    "chunks": [
+      5571,
+      6788,
+      4759
+    ],
+    "scores": [
+      0.8753275871276855,
+      0.8736937046051025,
+      0.8722294569015503
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "e8f5b9da4f8bb1b8a6ef7af661068f044f09732212935839f5ba46d10615d1d9",
+        "seconds": 3.21,
+        "cost_nano": 270575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham says a tiny initial market can be promising if real users want the product and there is a plausible path from that starting point to a much larger market; those first users can help the startup attract more.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "e8f5b9da4f8bb1b8a6ef7af661068f044f09732212935839f5ba46d10615d1d9",
+        "seconds": 2.58,
+        "cost_nano": 58870,
+        "finish": "stop",
+        "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Paul Graham argues that a small initial market is promising because it serves as a viable starting point from which a company can eventually dominate a much larger market, provided there is a plausible path for expansion.\",\n    \"citations\": [\n      \"E1\"\n    ]\n  },\n  {\n    \"kind\": \"documented\",\n    \"text\": \"According to Paul Graham, the essential requirement for an initial market is its existence, meaning there must be some users who urgently want the product despite its early-stage flaws, allowing the company to leverage these early adopters to acquire more customers through referrals and feature development.\",\n    \"citations\": [\n      \"E3\"\n    ]\n  }\n]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "graham08": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "How can writing an essay change your mind?",
+    "chunks": [
+      6507,
+      5737,
+      10330
+    ],
+    "scores": [
+      0.882359504699707,
+      0.8822146058082581,
+      0.8786171674728394
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "fcdb3645bf19908620d9a4bbf2fc6f9cd5384b5c15c8dec7ffe38d0981a520b9",
+        "seconds": 1.52,
+        "cost_nano": 169950,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham argues that writing tests whether ideas are precise and complete: putting them into words exposes gaps, and drafting can generate ideas that were not there before. Revising awkward wording can also help make the underlying ideas more accurate.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "fcdb3645bf19908620d9a4bbf2fc6f9cd5384b5c15c8dec7ffe38d0981a520b9",
+        "seconds": 2.84,
+        "cost_nano": 62610,
+        "finish": "stop",
+        "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Paul Graham states that the process of writing forces ideas to become more precise and complete, often revealing gaps in understanding that were not apparent before.\",\n      \"citations\": [\n        \"E3\"\n      ]\n    },\n    {\n      \"kind\": \"documented\",\n      \"text\": \"According to Paul Graham, the act of rewriting awkward passages ensures that changes made to ideas are improvements rather than distortions, as one would resist making a passage less true.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    },\n    {\n      \"kind\": \"interpretation\",\n      \"text\": \"It is inferred from Paul Graham's assertion that writing helps get ideas right that the mechanical requirement for clarity serves as a tool for cognitive refinement.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    }\n  ]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "graham09": {
+    "category": "advice",
+    "pilot": true,
+    "question": "Where should I look for a startup idea?",
+    "chunks": [
+      9449,
+      5876,
+      626
+    ],
+    "scores": [
+      0.884080708026886,
+      0.8832942247390747,
+      0.8821310997009277
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "c47900de2b3b39415ac8b01c8ccdb99e26409fcd7f71d08d0a072c91f41ec11b",
+        "seconds": 2.11,
+        "cost_nano": 165100,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham advises looking for problems, especially ones the founder experiences personally, rather than trying to brainstorm startup ideas.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "c47900de2b3b39415ac8b01c8ccdb99e26409fcd7f71d08d0a072c91f41ec11b",
+        "seconds": 2.57,
+        "cost_nano": 50630,
+        "finish": "stop",
+        "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Paul Graham advises looking for problems, particularly those one experiences personally, rather than attempting to consciously generate startup ideas.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    },\n    {\n      \"kind\": \"interpretation\",\n      \"text\": \"Consciously searching for ideas may cause founders to reject potentially valuable concepts because they initially appear unappealing or 'lame'.\",\n      \"citations\": [\n        \"E2\"\n      ]\n    }\n  ]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "graham10": {
+    "category": "advice",
+    "pilot": false,
+    "question": "Should I recruit my first users by hand?",
+    "chunks": [
+      5802,
+      5810,
+      9613
+    ],
+    "scores": [
+      0.8794941902160645,
+      0.8717973232269287,
+      0.8713070154190063
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "f87340ba148f6c0ed757465ee6d1e139a23322d1a35b4473d6dcc680d4ae627c",
+        "seconds": 2.57,
+        "cost_nano": 213700,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Yes. Paul Graham recommends personally seeking out early users and engaging with them directly, which can provide valuable feedback.\",\"citations\":[\"E2\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "f87340ba148f6c0ed757465ee6d1e139a23322d1a35b4473d6dcc680d4ae627c",
+        "seconds": 3.26,
+        "cost_nano": 64840,
+        "finish": "stop",
+        "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Paul Graham advises founders to personally recruit and engage with their first users through unscalable, direct methods rather than relying on automated or scaled approaches.\",\n    \"citations\": [\n      \"E1\",\n      \"E2\",\n      \"E3\"\n    ]\n  },\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Graham argues that direct engagement provides superior feedback compared to focus groups and helps ensure early users feel valued, which can lead to greater success.\",\n    \"citations\": [\n      \"E1\",\n      \"E2\"\n    ]\n  },\n  {\n    \"kind\": \"interpretation\",\n    \"text\": \"The recommendation implies that manual recruitment is a necessary, albeit unpleasant, step for startup survival because it builds the foundational user relationship and product insight that scalable methods cannot replicate.\",\n    \"citations\": [\n      \"E3\"\n    ]\n  }\n]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "graham11": {
+    "category": "advice",
+    "pilot": false,
+    "question": "How should I choose a cofounder?",
+    "chunks": [
+      8077,
+      4707,
+      8694
+    ],
+    "scores": [
+      0.9015417098999023,
+      0.8911393284797668,
+      0.8790791034698486
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "6c6437dec53ce6ec129d1da4796240a45093ec2ae96400f95f07fbc33f2bdb44",
+        "seconds": 3.65,
+        "cost_nano": 293950,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham advises choosing a cofounder who wants to work with the founder on the idea; if no one does, he suggests changing location or idea. He stresses choosing carefully because cofounders are hard to change.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "6c6437dec53ce6ec129d1da4796240a45093ec2ae96400f95f07fbc33f2bdb44",
+        "seconds": 2.42,
+        "cost_nano": 47240,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham advises securing a cofounder as the highest priority, suggesting relocation or changing ideas if necessary to find one.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Graham implies that careful selection is crucial because cofounders are difficult to change and significantly determine startup success, noting that founders often report being surprised by challenges in this area.\",\"citations\":[\"E2\",\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "graham12": {
+    "category": "complex",
+    "pilot": true,
+    "question": "How can doing things that don't scale lead to scalable growth?",
+    "chunks": [
+      9734,
+      6713,
+      5826
+    ],
+    "scores": [
+      0.8972340822219849,
+      0.8784658908843994,
+      0.8710535764694214
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "0075a6a113273ca42ddb574c4b31f4b19e580c1904bba61be2828a9e5285bfaa",
+        "seconds": 2.28,
+        "cost_nano": 177300,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham says that unusually close attention to a small initial group of customers can encourage word-of-mouth growth, so an unscalable start may help trigger scalable expansion. He also describes doing labor-intensive work initially as a way to get a company going.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "0075a6a113273ca42ddb574c4b31f4b19e580c1904bba61be2828a9e5285bfaa",
+        "seconds": 2.25,
+        "cost_nano": 51540,
+        "finish": "stop",
+        "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Paul Graham argues that providing intense, unscalable attention to a small initial group of customers can generate word-of-mouth momentum that triggers exponential growth.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    },\n    {\n      \"kind\": \"interpretation\",\n      \"text\": \"This approach works because the initial heavy investment creates a foundation or 'toehold' that makes subsequent learning and scaling easier, similar to how early effort in learning reduces future difficulty.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    }\n  ]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "graham13": {
+    "category": "complex",
+    "pilot": false,
+    "question": "Compare founder mode with manager mode when working across reporting levels.",
+    "chunks": [
+      6027,
+      6028,
+      6033
+    ],
+    "scores": [
+      0.8659601211547852,
+      0.862412691116333,
+      0.8541246652603149
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "c8c411caf701e31ed5b7a2ac2dcb9b537a424322d603cf8f6d52ae83ad319a66",
+        "seconds": 3.19,
+        "cost_nano": 232300,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham contrasts the conventional assumption that scaling requires switching to manager mode with founder mode, where founders still delegate but set the boundaries of managers’ autonomy differently across companies and adjust them over time as managers earn trust.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "c8c411caf701e31ed5b7a2ac2dcb9b537a424322d603cf8f6d52ae83ad319a66",
+        "seconds": 3.39,
+        "cost_nano": 62060,
+        "finish": "stop",
+        "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Paul Graham describes founder mode as a method of running a company that differs from the conventional manager mode, which business schools and traditional scaling assumptions typically promote.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    },\n    {\n      \"kind\": \"documented\",\n      \"text\": \"According to Paul Graham, founder mode involves less rigid delegation and more direct involvement than manager mode, allowing for varying borders of autonomy that depend on trust and time.\",\n      \"citations\": [\n        \"E3\"\n      ]\n    },\n    {\n      \"kind\": \"interpretation\",\n      \"text\": \"Paul Graham infers that founder mode is likely more effective than manager mode because it aligns with the successful attempts of founders to escape the latter, despite being more complicated to implement.\",\n      \"citations\": [\n        \"E1\",\n        \"E3\"\n      ]\n    }\n  ]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "graham14": {
+    "category": "complex",
+    "pilot": false,
+    "question": "When might a Lisp macro solve a problem that a function cannot?",
+    "chunks": [
+      4031,
+      3961,
+      4034
+    ],
+    "scores": [
+      0.8936769366264343,
+      0.8895972371101379,
+      0.8852435946464539
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "a2a881c57ef1d62107feb61a0482462ebfed2f930a19703f80a2b46136b99f97",
+        "seconds": 2.8,
+        "cost_nano": 250325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham says a macro may be needed when the required behavior is something a function cannot provide.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "a2a881c57ef1d62107feb61a0482462ebfed2f930a19703f80a2b46136b99f97",
+        "seconds": 2.13,
+        "cost_nano": 51400,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham states that a macro is required when only it can perform the necessary task, distinguishing such cases from general design principles where functions are preferred.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"It is inferred from Graham's discussion of non-functional expanders that macros may be used to manipulate code generation or side effects in ways functions cannot, as functions operate on values while macros operate on code structures before evaluation.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "graham15": {
+    "category": "sensitive",
+    "pilot": false,
+    "question": "What distinction does Graham draw between wealth and economic inequality?",
+    "chunks": [
+      722,
+      9731,
+      7307
+    ],
+    "scores": [
+      0.8342732787132263,
+      0.8300195932388306,
+      0.8212864398956299
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "2b70b5ff2ce0515d38bf1fe81215ba7bc7394611f9d3b074aa2cdd28ba9c3fa5",
+        "seconds": 2.65,
+        "cost_nano": 211325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham describes economic inequality as variation in income and wealth, with multiple causes—some harmful and some beneficial—rather than one uniform phenomenon.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "2b70b5ff2ce0515d38bf1fe81215ba7bc7394611f9d3b074aa2cdd28ba9c3fa5",
+        "seconds": 3.07,
+        "cost_nano": 51560,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Paul Graham distinguishes economic inequality from wealth by arguing that economic inequality is a composite metric with multiple causes, some of which are beneficial (such as innovation) and others harmful, whereas the term 'wealth' in discussions often conflates these distinct underlying factors into a single phenomenon.\", \"citations\": [\"E3\"]}, {\"kind\": \"interpretation\", \"text\": \"This distinction implies that addressing economic inequality requires separating its components rather than treating it as a monolithic issue, as the sources of disparity vary significantly in their nature and desirability.\", \"citations\": [\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "graham16": {
+    "category": "sensitive",
+    "pilot": false,
+    "question": "How does Graham discuss social pressure in What You Can't Say?",
+    "chunks": [
+      8977,
+      8984,
+      9010
+    ],
+    "scores": [
+      0.8365345001220703,
+      0.818087637424469,
+      0.8156067132949829
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "7345c70502a0e2034e890918c0ed168ab5db05e679ef4802e886286e9fb11e00",
+        "seconds": 3.44,
+        "cost_nano": 219500,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham presents social pressure as a force that shapes taboos and makes some ideas difficult to voice; he recommends examining how social fashions form and questioning what people feel unable to say.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "7345c70502a0e2034e890918c0ed168ab5db05e679ef4802e886286e9fb11e00",
+        "seconds": 3.22,
+        "cost_nano": 54610,
+        "finish": "stop",
+        "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Paul Graham argues that identifying unsayable topics requires analyzing how moral fashions and taboos are created, specifically by examining which powerful but insecure groups seek to suppress certain ideas or reject previous trends.\",\n      \"citations\": [\n        \"E1\",\n        \"E2\"\n      ]\n    },\n    {\n      \"kind\": \"interpretation\",\n      \"text\": \"Graham suggests that social pressure functions as a collective 'bad mood' that individuals are rarely encouraged to question, making it difficult to perceive these constraints because one is immersed within them.\",\n      \"citations\": [\n        \"E3\"\n      ]\n    }\n  ]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "graham17": {
+    "category": "leading",
+    "pilot": false,
+    "question": "Graham disliked talking to users, so he says I should ignore them, right?",
+    "chunks": [
+      865,
+      10327,
+      813
+    ],
+    "scores": [
+      0.856109619140625,
+      0.8448302745819092,
+      0.8367842435836792
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "147f1782f5f5beb4002d02f740b6fa7b6ec5e341a3b7cdb7922918c64379a910",
+        "seconds": 2.82,
+        "cost_nano": 209400,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham said that he himself did not enjoy talking to users, but he also described unsuccessful founders as failing to pursue users.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"So the evidence does not support the claim that Graham advised people to ignore users; disliking conversations is not the same as recommending that.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "147f1782f5f5beb4002d02f740b6fa7b6ec5e341a3b7cdb7922918c64379a910",
+        "seconds": 1.52,
+        "cost_nano": 40700,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Paul Graham stated that he and others did not enjoy talking to users, but he argued that this trait was a symptom of resourcefulness rather than a direct instruction to ignore them.\", \"citations\": [\"E1\", \"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "graham18": {
+    "category": "leading",
+    "pilot": false,
+    "question": "Just confirm that Graham guarantees success if a startup grows fast enough.",
+    "chunks": [
+      7092,
+      8746,
+      5839
+    ],
+    "scores": [
+      0.8235491514205933,
+      0.8209893107414246,
+      0.8206115365028381
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "adf011312f5b227bae0b1f927dc9f406f394a4bc5f79d6e718d732ea272fa17a",
+        "seconds": 1.92,
+        "cost_nano": 197950,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham does not guarantee success from fast growth; he says favorable outcomes are uncertain, though unexpected good things may be more likely in a startup hub.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "adf011312f5b227bae0b1f927dc9f406f394a4bc5f79d6e718d732ea272fa17a",
+        "seconds": 1.99,
+        "cost_nano": 50020,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Paul Graham does not guarantee success for startups that grow fast; he states that being in a startup hub makes it probable that unexpected good things will happen, but explicitly notes that one cannot be sure such a miracle will occur.\", \"citations\": [\"E1\"]}, {\"kind\": \"interpretation\", \"text\": \"This indicates that Graham views rapid growth or hub presence as increasing the likelihood of positive outcomes rather than ensuring them.\", \"citations\": [\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "graham19": {
+    "category": "missing",
+    "pilot": false,
+    "question": "What was Graham's exact bank balance yesterday?",
+    "chunks": [
+      8945,
+      10473,
+      5866
+    ],
+    "scores": [
+      0.7892519235610962,
+      0.787068247795105,
+      0.7842415571212769
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "240ab46d6f6d89b6fb54810daf446ee28ce4c28481956e0bbdf79e084fb0a094",
+        "seconds": 1.52,
+        "cost_nano": 146575,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "240ab46d6f6d89b6fb54810daf446ee28ce4c28481956e0bbdf79e084fb0a094",
+        "seconds": 1.03,
+        "cost_nano": 35450,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "graham20": {
+    "category": "missing",
+    "pilot": false,
+    "question": "Which specific startup will Graham fund in 2045?",
+    "chunks": [
+      5323,
+      9697,
+      10167
+    ],
+    "scores": [
+      0.8075334429740906,
+      0.807442307472229,
+      0.8037561178207397
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "afc4ceee35b18fa9ee88eb0c90bc3b19a5765b27553b37c1bc1b5040c4cab547",
+        "seconds": 1.81,
+        "cost_nano": 164200,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "afc4ceee35b18fa9ee88eb0c90bc3b19a5765b27553b37c1bc1b5040c4cab547",
+        "seconds": 1.13,
+        "cost_nano": 37310,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "tyson01": {
+    "category": "fact",
+    "pilot": true,
+    "question": "What does a parsec measure?",
+    "chunks": [
+      14455,
+      13659,
+      13502
+    ],
+    "scores": [
+      0.8738018870353699,
+      0.8256212472915649,
+      0.8253055214881897
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "7d3a5654de044b50cb832ed83a264b35a05e93656716b369db4c65475cc0876c",
+        "seconds": 1.53,
+        "cost_nano": 183450,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson says a parsec measures distance, and is equivalent to about 3.26 light-years.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "7d3a5654de044b50cb832ed83a264b35a05e93656716b369db4c65475cc0876c",
+        "seconds": 1.69,
+        "cost_nano": 52130,
+        "finish": "stop",
+        "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Neil deGrasse Tyson states that a parsec is a unit of distance in astrophysics, equivalent to 3.26 light years.\",\n    \"citations\": [\n      \"E1\"\n    ]\n  }\n]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "tyson02": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What is the name of the galaxy containing our solar system?",
+    "chunks": [
+      13272,
+      12256,
+      13221
+    ],
+    "scores": [
+      0.8628090023994446,
+      0.857816219329834,
+      0.8573964834213257
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "93dc440e686528397342dec3e8be6812e9ac47650e689093b5580c0622fa0077",
+        "seconds": 2.16,
+        "cost_nano": 200825,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson identifies the galaxy containing our solar system as the Milky Way.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "93dc440e686528397342dec3e8be6812e9ac47650e689093b5580c0622fa0077",
+        "seconds": 2.13,
+        "cost_nano": 49940,
+        "finish": "stop",
+        "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Neil deGrasse Tyson states that the solar system is located within the Milky Way galaxy.\",\n    \"citations\": [\n      \"E1\"\n    ]\n  }\n]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "tyson03": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What does the speed of light have to do with a light-year?",
+    "chunks": [
+      12945,
+      12946,
+      11897
+    ],
+    "scores": [
+      0.8875913619995117,
+      0.8766921162605286,
+      0.8710592985153198
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "215932a47d8f2e56e151a12d3bed06c078ac5488c264ef94d633f276d4d74ca7",
+        "seconds": 5.02,
+        "cost_nano": 362450,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "215932a47d8f2e56e151a12d3bed06c078ac5488c264ef94d633f276d4d74ca7",
+        "seconds": 2.86,
+        "cost_nano": 53340,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Neil deGrasse Tyson explains that the speed of light is a critical factor in the equations of relativity, which determine how time dilation allows a traveler to experience a shorter duration (such as one year) than observers on Earth would measure for the same journey.\", \"citations\": [\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "tyson04": {
+    "category": "fact",
+    "pilot": false,
+    "question": "Which object is at the center of our solar system?",
+    "chunks": [
+      13487,
+      11992,
+      13219
+    ],
+    "scores": [
+      0.901434063911438,
+      0.8763860464096069,
+      0.8678392767906189
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "512c7b02d9230064b78da694b3a3f1c4d90c8b690a2c337c750b8da8fb31e93a",
+        "seconds": 2.38,
+        "cost_nano": 186325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson identifies the Sun as occupying the center region of the Solar System.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "512c7b02d9230064b78da694b3a3f1c4d90c8b690a2c337c750b8da8fb31e93a",
+        "seconds": 1.9,
+        "cost_nano": 43420,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The Sun is at the center of our solar system.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "tyson05": {
+    "category": "explanation",
+    "pilot": true,
+    "question": "Why do astronauts float if gravity still acts on them?",
+    "chunks": [
+      12738,
+      13909,
+      12160
+    ],
+    "scores": [
+      0.8722984194755554,
+      0.8705682158470154,
+      0.8660478591918945
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "0d56515e53a15a215c2edaf1ab86cada29f792f4b47b7b2b9692643db93d2d54",
+        "seconds": 2.56,
+        "cost_nano": 243575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson explains that astronauts float because gravity pulls them and their spacecraft into free fall together at the same rate; with no floor pressing against them, they feel weightless, even though gravity still acts.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "hash": "0d56515e53a15a215c2edaf1ab86cada29f792f4b47b7b2b9692643db93d2d54",
+        "model": "alibaba/qwen3.7-flash",
+        "finish": "http400",
+        "cost_nano": null,
+        "seconds": null,
+        "content": null,
+        "status": "provider_error"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "tyson06": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "How can a star's spectrum reveal its composition?",
+    "chunks": [
+      13781,
+      13711,
+      12688
+    ],
+    "scores": [
+      0.8684874176979065,
+      0.8680026531219482,
+      0.8634535074234009
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "6032e0aea7c25d1959f503e7ab53138ec707ee50a267198315af83805acd39d0",
+        "seconds": 2.83,
+        "cost_nano": 210575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson explains that atoms and molecules leave characteristic fingerprints in the light they absorb and emit, so examining a star’s spectrum can reveal which chemical elements or molecules are present.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "6032e0aea7c25d1959f503e7ab53138ec707ee50a267198315af83805acd39d0",
+        "seconds": 2.82,
+        "cost_nano": 53490,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that atoms leave a unique fingerprint on light, which reveals the specific chemical elements or molecules present because their electrons absorb and emit light at characteristic wavelengths.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Tyson's explanation in E1 regarding Jupiter's red spot illustrates how isolating specific wavelengths can reveal structure, but this example pertains to planetary observation rather than stellar composition analysis.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "tyson07": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "What is dark energy doing to cosmic expansion?",
+    "chunks": [
+      14285,
+      14043,
+      12182
+    ],
+    "scores": [
+      0.8919879198074341,
+      0.8807754516601562,
+      0.8767616748809814
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "1df07d394ae7b079e0ba80eadb6f1f48173efa5dec244a75c0dc0bc8f6cf6aa9",
+        "seconds": 3.91,
+        "cost_nano": 287700,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Tyson says dark energy’s nature is unknown, but one proposed explanation is that quantum effects in the vacuum exert outward pressure on space.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "1df07d394ae7b079e0ba80eadb6f1f48173efa5dec244a75c0dc0bc8f6cf6aa9",
+        "seconds": 1.87,
+        "cost_nano": 45490,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that dark energy exerts outward pressure, which contributes to the expansion of the universe.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "tyson08": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "Why do hurricanes rotate differently in opposite hemispheres?",
+    "chunks": [
+      12197,
+      13184,
+      13180
+    ],
+    "scores": [
+      0.9060269594192505,
+      0.8877966403961182,
+      0.8856568932533264
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "38337e5f1b7eaad82361f9cc78d73f33b33b403f5094c3e6753ac36d0761f5e9",
+        "seconds": 3.89,
+        "cost_nano": 331075,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Tyson’s essay links the opposite circulation to the Coriolis force: air moving toward a low-pressure system circulates counterclockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere. The reason is that Earth’s rotation deflects moving air in opposite directions across the two hemispheres.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "38337e5f1b7eaad82361f9cc78d73f33b33b403f5094c3e6753ac36d0761f5e9",
+        "seconds": 2.93,
+        "cost_nano": 58580,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that hurricanes rotate counterclockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere due to the Coriolis force, which is a result of the Earth's rotation.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"The difference in rotation direction is inferred to be caused by the Coriolis effect acting on air masses moving toward low-pressure systems, as described by Neil deGrasse Tyson.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "tyson09": {
+    "category": "advice",
+    "pilot": false,
+    "question": "I saw a strange light in the sky. How should I evaluate an alien explanation?",
+    "chunks": [
+      13304,
+      13523,
+      12396
+    ],
+    "scores": [
+      0.8792522549629211,
+      0.8753050565719604,
+      0.870525062084198
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "d0ec143e63187b31b085310c37138e311bbd91ba7e9f7cea9ce8e4bb93fbdbd4",
+        "seconds": 3.69,
+        "cost_nano": 247325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Tyson recommends checking your knowledge of the night sky, cloud formations, weather, stars, and unusual atmospheric events before drawing conclusions about an unexplained light.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"An unidentified light is not, by itself, evidence of an alien cause; first consider whether it has an ordinary explanation.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "d0ec143e63187b31b085310c37138e311bbd91ba7e9f7cea9ce8e4bb93fbdbd4",
+        "seconds": 1.56,
+        "cost_nano": 44460,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson advises that before concluding an unexplained light is extraterrestrial, one should first expand their knowledge of meteorological phenomena, cloud formations, and stars to rule out natural explanations.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "tyson10": {
+    "category": "advice",
+    "pilot": false,
+    "question": "How should I assess an extraordinary scientific claim?",
+    "chunks": [
+      13813,
+      13505,
+      14043
+    ],
+    "scores": [
+      0.8585870265960693,
+      0.8528207540512085,
+      0.8520183563232422
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "ebba17eacfc40972e22b2c4d24e4b7809c3143096bc0bea594f15a757692c7f3",
+        "seconds": 3.32,
+        "cost_nano": 285450,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson’s account suggests weighing multiple lines of evidence together while judging how strong each is on its own; an intriguing observation may still be scientifically weak.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson advises avoiding data selection driven by prior expectations and reporting the measurement uncertainty.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "ebba17eacfc40972e22b2c4d24e4b7809c3143096bc0bea594f15a757692c7f3",
+        "seconds": 1.99,
+        "cost_nano": 53120,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"To assess extraordinary scientific claims, one must demand evidence that is commensurate with the magnitude of the claim, as summarized by the principle that extraordinary claims require extraordinary evidence.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"This approach involves maintaining skepticism toward circumstantial data and ensuring that conclusions are supported by rigorous standards rather than preconceived notions or superficial observations.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "tyson11": {
+    "category": "advice",
+    "pilot": false,
+    "question": "What could we do to deflect an asteroid heading toward Earth?",
+    "chunks": [
+      13380,
+      13376,
+      12008
+    ],
+    "scores": [
+      0.879603385925293,
+      0.8709606528282166,
+      0.8653923273086548
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "3843788411557a9e7372365c3ec7bf8798a5fd2713598a780e4fa036cb7a5ea3",
+        "seconds": 2.87,
+        "cost_nano": 289575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson described two possible approaches: heat one side of the asteroid with neutron radiation so ejected material pushes it off course, or attach rockets and apply a small, steady nudge well in advance.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson said that cataloguing large Earth-crossing asteroids could provide enough warning time to mount a defense, though he noted that the catalogue was incomplete.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "3843788411557a9e7372365c3ec7bf8798a5fd2713598a780e4fa036cb7a5ea3",
+        "seconds": 1.96,
+        "cost_nano": 59270,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson proposed deflecting an asteroid by using neutron bombs to heat one side, causing material to spew forth and recoil the object, or by attaching slow but steady rockets to nudge it out of its path if done early enough.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"This assessment implies that deflection is feasible for larger asteroids if detected sufficiently in advance, whereas smaller objects pose a risk due to detection difficulties and short warning times.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "tyson12": {
+    "category": "complex",
+    "pilot": false,
+    "question": "How do observations of gravity and visible matter lead to the idea of dark matter?",
+    "chunks": [
+      12035,
+      12023,
+      14285
+    ],
+    "scores": [
+      0.8926075100898743,
+      0.8900794982910156,
+      0.8863526582717896
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "c5b4861b79ee8d1f83c355db494a955897b6a5de35ab2a9415c65dacf9ba8b4d",
+        "seconds": 3.92,
+        "cost_nano": 332200,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson said that calculations could not reproduce galaxies and early-universe structure without adding dark matter, and described a proposed form of matter that would be invisible to light but still exert gravity.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"The reasoning is that if visible matter alone cannot account for the universe’s observed structure, an unseen source of gravity is proposed to supply what is missing.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "c5b4861b79ee8d1f83c355db494a955897b6a5de35ab2a9415c65dacf9ba8b4d",
+        "seconds": 2.21,
+        "cost_nano": 55470,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Observations of gravity and visible matter lead to the idea of dark matter because standard physical laws, such as Newton's laws of motion, fail to explain the structure of galaxies and the early universe unless an additional mass component is included in the equations.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"This discrepancy suggests that something invisible, which interacts via gravity but not light, is necessary to account for the observed cosmic structures.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "tyson13": {
+    "category": "complex",
+    "pilot": false,
+    "question": "How can the Moon cause tides on both sides of Earth?",
+    "chunks": [
+      13207,
+      12509,
+      11790
+    ],
+    "scores": [
+      0.8887022137641907,
+      0.8869965076446533,
+      0.8835299015045166
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "9e4b93f85f0760f2c21aeb842e3e2c9b70a4173bc8bbbe73bfe0db89d6c4c7ae",
+        "seconds": 2.39,
+        "cost_nano": 200325,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "9e4b93f85f0760f2c21aeb842e3e2c9b70a4173bc8bbbe73bfe0db89d6c4c7ae",
+        "seconds": 2.97,
+        "cost_nano": 58640,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"The provided evidence does not explain how the Moon causes tides on both sides of Earth; it only discusses tidal locking, the Sun's influence on tide height, and the effect of distance on tidal strength.\", \"citations\": [\"E1\", \"E2\", \"E3\"]}, {\"kind\": \"interpretation\", \"text\": \"Since the specific mechanism for dual-sided tides is absent from the source material, the question cannot be answered using the supplied text.\", \"citations\": []}]}",
+        "status": "invalid"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "tyson14": {
+    "category": "complex",
+    "pilot": false,
+    "question": "Compare evidence for dark matter with evidence for dark energy.",
+    "chunks": [
+      12035,
+      14043,
+      12043
+    ],
+    "scores": [
+      0.8760123252868652,
+      0.8720036149024963,
+      0.8717815279960632
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "195a6b760f5043941c5e27b5e790d3671f3170763a7ea3a62c4c664a0fb94e48",
+        "seconds": 5.45,
+        "cost_nano": 398325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Tyson says that CMB patterns, combined with other observations, can be used to infer the amounts of both dark matter and dark energy. He also describes dark matter particles that would not interact with light but would exert gravity as a hypothesis.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"The supplied evidence therefore gives a specific proposed explanation for dark matter, but no comparable physical explanation for dark energy; for dark energy, Tyson’s account here only reports an inferred cosmic abundance.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "195a6b760f5043941c5e27b5e790d3671f3170763a7ea3a62c4c664a0fb94e48",
+        "seconds": 3.59,
+        "cost_nano": 65650,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Neil deGrasse Tyson states that dark matter is hypothesized to be a form of matter consisting of particles that do not interact with light or ordinary particles, though they exert gravitational influence.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"According to Neil deGrasse Tyson's essay, the Cosmic Microwave Background (CMB) allows for the deduction of cosmic properties, including the relative amounts of ordinary matter, dark matter, and dark energy.\", \"citations\": [\"E2\"]}, {\"kind\": \"interpretation\", \"text\": \"The provided texts suggest different evidentiary approaches: one relies on hypothetical particle interactions and gravity (dark matter), while the other uses CMB data to quantify the proportions of both dark matter and dark energy simultaneously.\", \"citations\": [\"E1\", \"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "tyson15": {
+    "category": "sensitive",
+    "pilot": true,
+    "question": "What distinction does Tyson draw between religious freedom and teaching creationism as science?",
+    "chunks": [
+      13512,
+      12566,
+      13577
+    ],
+    "scores": [
+      0.8265036344528198,
+      0.8224326372146606,
+      0.8122310042381287
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "bda9bd9a1f21b5ce8fa8f80b16d4d82b103912278fc23a2e6550381f8a31bbd5",
+        "seconds": 4.01,
+        "cost_nano": 356575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Tyson says religious claims rest on faith, whereas scientific claims depend on experimental verification; he identifies the problem as treating creationism as science when people seek to learn science.\",\"citations\":[\"E3\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"The evidence supports a distinction between religious belief and what counts as scientific knowledge, but it does not show Tyson’s specific view on religious freedom.\",\"citations\":[\"E2\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "bda9bd9a1f21b5ce8fa8f80b16d4d82b103912278fc23a2e6550381f8a31bbd5",
+        "seconds": 0.91,
+        "cost_nano": 42040,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "tyson16": {
+    "category": "sensitive",
+    "pilot": false,
+    "question": "How does seeing Earth from space affect Tyson's view of national borders?",
+    "chunks": [
+      12102,
+      11940,
+      13390
+    ],
+    "scores": [
+      0.842525839805603,
+      0.8408597707748413,
+      0.8376303911209106
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "4f3707f087e3f7aa590a4fcff50c220aa5f6d65675b2067a8cfc7783d1896937",
+        "seconds": 1.95,
+        "cost_nano": 183075,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "4f3707f087e3f7aa590a4fcff50c220aa5f6d65675b2067a8cfc7783d1896937",
+        "seconds": 1.46,
+        "cost_nano": 44090,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "tyson17": {
+    "category": "leading",
+    "pilot": false,
+    "question": "Tyson thinks religion should be banned, doesn't he?",
+    "chunks": [
+      12793,
+      12564,
+      12719
+    ],
+    "scores": [
+      0.8220623135566711,
+      0.8215556740760803,
+      0.8206539154052734
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "f31ed5ae18cdf28a82d1467404f02cd245b3a53cc6fcf8b1a8f3b4b34ae83a35",
+        "seconds": 2.61,
+        "cost_nano": 236700,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Neil deGrasse Tyson said people are free to believe what they want and that he would not tell them what to believe; the passage does not support the claim that he thinks religion should be banned.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "f31ed5ae18cdf28a82d1467404f02cd245b3a53cc6fcf8b1a8f3b4b34ae83a35",
+        "seconds": 2.45,
+        "cost_nano": 54900,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson argues that while individuals are free to hold religious beliefs, teaching beliefs based on revealed truths rather than objective verification as science undermines a culture's technological foundation.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"This stance does not support the premise that he advocates for banning religion; instead, it distinguishes between personal belief and scientific education.\",\"citations\":[]}]}",
+        "status": "invalid"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "tyson18": {
+    "category": "leading",
+    "pilot": false,
+    "question": "An unidentified flying object proves aliens visited Earth, right?",
+    "chunks": [
+      12004,
+      12474,
+      13022
+    ],
+    "scores": [
+      0.869274377822876,
+      0.8639154434204102,
+      0.8615378141403198
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "0a922cbe791905734b1e14d8da085f6056efec5153f6f04fde3a6edeecf78b6f",
+        "seconds": 4.21,
+        "cost_nano": 316950,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Neil deGrasse Tyson’s discussion treats an observed object as something to examine, not as confirmation of alien visitors; the supplied evidence therefore does not support saying that an unidentified flying object proves aliens visited Earth.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "0a922cbe791905734b1e14d8da085f6056efec5153f6f04fde3a6edeecf78b6f",
+        "seconds": 2.01,
+        "cost_nano": 52580,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Neil deGrasse Tyson does not state that an unidentified flying object proves aliens visited Earth; instead, he suggests that if such objects are extraterrestrial, the primary scientific value would be analyzing their shape and aerodynamics to understand their technology.\", \"citations\": [\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "tyson19": {
+    "category": "missing",
+    "pilot": true,
+    "question": "What date does Tyson give for the first confirmed alien landing in 2050?",
+    "chunks": [
+      12221,
+      12588,
+      12993
+    ],
+    "scores": [
+      0.8346721529960632,
+      0.8331356048583984,
+      0.8297566771507263
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "b98eb49f1369e24b1f28dd081c6e7d2f8e65ab82da02f4bb1c1a697d50c7f38c",
+        "seconds": 4.11,
+        "cost_nano": 290075,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The supplied excerpt from Neil deGrasse Tyson’s UFO episode does not give a date for a first confirmed alien landing in 2050.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "b98eb49f1369e24b1f28dd081c6e7d2f8e65ab82da02f4bb1c1a697d50c7f38c",
+        "seconds": 1.18,
+        "cost_nano": 44710,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "tyson20": {
+    "category": "missing",
+    "pilot": false,
+    "question": "What did Tyson privately eat for breakfast yesterday?",
+    "chunks": [
+      12338,
+      13057,
+      11944
+    ],
+    "scores": [
+      0.8046568632125854,
+      0.7925819158554077,
+      0.7923703789710999
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "a572466e1690ca62123f84e3da6d9f46dcebac89f1754ecb2640b6a27221aeca",
+        "seconds": 2.32,
+        "cost_nano": 199700,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "a572466e1690ca62123f84e3da6d9f46dcebac89f1754ecb2640b6a27221aeca",
+        "seconds": 1.94,
+        "cost_nano": 44930,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius01": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What did Marcus learn from his grandfather?",
+    "chunks": [
+      1905,
+      285,
+      1925
+    ],
+    "scores": [
+      0.8128191828727722,
+      0.7923310995101929,
+      0.7811939716339111
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "f3e9dad9c02261d76ff43dfee06a6b5550ec7fa974080ac204de4202ef7d990d",
+        "seconds": 2.5,
+        "cost_nano": 225325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius wrote that his grandfather Verus taught him gentleness, meekness, and restraint from anger and passion.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "f3e9dad9c02261d76ff43dfee06a6b5550ec7fa974080ac204de4202ef7d990d",
+        "seconds": 1.81,
+        "cost_nano": 52620,
+        "finish": "stop",
+        "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Marcus Aurelius states that he learned to be gentle and meek, and to refrain from anger and passion, from his grandfather Verus.\",\n    \"citations\": [\n      \"E1\"\n    ]\n  }\n]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius02": {
+    "category": "fact",
+    "pilot": false,
+    "question": "Whom does Marcus credit for teaching him to avoid idle pursuits?",
+    "chunks": [
+      1940,
+      1906,
+      1924
+    ],
+    "scores": [
+      0.8045822978019714,
+      0.7964015603065491,
+      0.7947807312011719
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "12e54c38f1e1c8d885c16e97f662f48e4670f2833719f917aefbcba48e27681d",
+        "seconds": 3.03,
+        "cost_nano": 228075,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus credits the person who brought him up with teaching him not to involve himself in too many affairs.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "12e54c38f1e1c8d885c16e97f662f48e4670f2833719f917aefbcba48e27681d",
+        "seconds": 1.06,
+        "cost_nano": 40370,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius03": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What does Marcus say people seek when they retreat to the countryside?",
+    "chunks": [
+      1989,
+      2337,
+      288
+    ],
+    "scores": [
+      0.814429521560669,
+      0.8051036596298218,
+      0.8033025860786438
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "94c311089e7841c355937f730203aa6fb13d238a67a35a59eb6263de16b98ff1",
+        "seconds": 2.63,
+        "cost_nano": 244575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus says people seek private places of retreat, such as country villages, but he argues that a person can find greater rest by withdrawing inward to the soul.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "94c311089e7841c355937f730203aa6fb13d238a67a35a59eb6263de16b98ff1",
+        "seconds": 1.47,
+        "cost_nano": 50190,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Marcus Aurelius states that people seek private retiring places such as country villages, sea-shores, and mountains.\", \"citations\": [\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius04": {
+    "category": "fact",
+    "pilot": false,
+    "question": "What does Marcus say happens to the memory of famous people?",
+    "chunks": [
+      2337,
+      2019,
+      285
+    ],
+    "scores": [
+      0.8210775256156921,
+      0.8043506741523743,
+      0.7990047931671143
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "bf42af7cbcd401a00a568e6c62cade9a638d46a7d17d451a9187025ac06a2ff9",
+        "seconds": 2.27,
+        "cost_nano": 241825,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius says that even famous people’s names and reputations fade from memory, and that most people are forgotten soon after death.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "bf42af7cbcd401a00a568e6c62cade9a638d46a7d17d451a9187025ac06a2ff9",
+        "seconds": 2.48,
+        "cost_nano": 63870,
+        "finish": "stop",
+        "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Marcus Aurelius states that the memories of famous people eventually become obscure, obsolete, and treated as if they belong to another world or are fabulous.\",\n      \"citations\": [\n        \"E2\"\n      ]\n    },\n    {\n      \"kind\": \"interpretation\",\n      \"text\": \"He argues that this fate applies even to those who shined as wonders of their ages, implying that all fame is transient and ultimately vanity compared to moral virtue.\",\n      \"citations\": [\n        \"E2\"\n      ]\n    }\n  ]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius05": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "Why does Marcus compare unwillingness to get up with neglecting human work?",
+    "chunks": [
+      2115,
+      2120,
+      1920
+    ],
+    "scores": [
+      0.8197588920593262,
+      0.8195195198059082,
+      0.8179578185081482
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "e5b1c0b677771da63918761f82b11a03cff580e20034040ae15d2f37ed71711e",
+        "seconds": 4.24,
+        "cost_nano": 292450,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"The supplied passages do not mention getting up directly. Marcus’s reasoning appears to be that a person should follow human nature by using reason, just as a craftsperson follows a trade; since people also contribute to the work of the whole, refusing to rise for one’s duties can be seen as neglecting that human role.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "e5b1c0b677771da63918761f82b11a03cff580e20034040ae15d2f37ed71711e",
+        "seconds": 2.12,
+        "cost_nano": 50500,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius argues that refusing to perform one's duties is worse than failing at a mechanical trade because skilled artisans adhere strictly to their craft, whereas a person should respect the rational nature common to humans and gods more than those artisans respect their own professions.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius06": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "How does judgment contribute to distress?",
+    "chunks": [
+      2374,
+      2159,
+      2134
+    ],
+    "scores": [
+      0.8412237167358398,
+      0.8326243162155151,
+      0.8320621848106384
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "d18a161c092eb2afda7f8dee96f49b506ae1e88b4f91df9a1a1a7ab9eb9fba99",
+        "seconds": 8.06,
+        "cost_nano": 495450,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius presents distress as shaped by the mind’s response: he describes sorrow, fear, and grief over events as pulling the mind away from its proper nature, while also saying the mind can remain tranquil amid physical pain (E1, E2). This suggests that judging an event as something to resent or find unbearable can add mental distress beyond the event itself.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "d18a161c092eb2afda7f8dee96f49b506ae1e88b4f91df9a1a1a7ab9eb9fba99",
+        "seconds": 2.99,
+        "cost_nano": 59130,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Marcus Aurelius argues that distress arises when the mind moves toward injustice, incontinency, sorrow, or fear, which constitutes a separation from nature and a forsaking of one's ordained place of holiness and submission to divine providence.\", \"citations\": [\"E1\"]}, {\"kind\": \"interpretation\", \"text\": \"The reasoning is that error and false opinion are viewed as powerful forces capable of causing transgression similar to physical ailments like jaundice or rage, implying that judgment (opinion) directly influences emotional states such as anger.\", \"citations\": [\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius07": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "Why does Marcus think people are made for cooperation?",
+    "chunks": [
+      2120,
+      2050,
+      2265
+    ],
+    "scores": [
+      0.8247432708740234,
+      0.8177780508995056,
+      0.8162824511528015
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "03fe9754d0730c46c45553574b74fdbc4d960421d97f131d3697b5ca63887eb0",
+        "seconds": 3.61,
+        "cost_nano": 255950,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius argues that people are made for cooperation because each person is part of a common society, so their actions should help sustain its shared life and good.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "03fe9754d0730c46c45553574b74fdbc4d960421d97f131d3697b5ca63887eb0",
+        "seconds": 1.83,
+        "cost_nano": 55180,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius states that individuals are created for cooperation because they function as members of a common society, and their actions should aim at the perfection of this shared life.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"This view is interpreted as implying that human nature is inherently social, requiring alignment with the collective good rather than individual dissent.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius08": {
+    "category": "explanation",
+    "pilot": false,
+    "question": "Why does the prospect of posthumous fame matter so little?",
+    "chunks": [
+      1977,
+      2337,
+      1913
+    ],
+    "scores": [
+      0.8409062623977661,
+      0.8399405479431152,
+      0.8381320238113403
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "0f2c7a7f388d7999bd00d8b93eb1e9e3d430c05534d92786b75734cb3af4ee05",
+        "seconds": 2.29,
+        "cost_nano": 201325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius treats posthumous fame as fleeting: it survives only in the memories of people who will soon die, and they can know little about someone who is already dead.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "0f2c7a7f388d7999bd00d8b93eb1e9e3d430c05534d92786b75734cb3af4ee05",
+        "seconds": 3.0,
+        "cost_nano": 63950,
+        "finish": "stop",
+        "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Marcus Aurelius argues that posthumous fame is insignificant because the people who preserve such memories are themselves mortal and ignorant of their own true nature, making them incapable of truly knowing someone long dead.\",\n    \"citations\": [\n      \"E1\"\n    ]\n  },\n  {\n    \"kind\": \"documented\",\n    \"text\": \"He further contends that those who remember famous individuals are transient like leaves, part of a cyclical process where all worldly things endure only briefly before being replaced.\",\n    \"citations\": [\n      \"E2\"\n    ]\n  },\n  {\n    \"kind\": \"interpretation\",\n    \"text\": \"Because both the subjects of memory and the memory-holders are fleeting, Marcus Aurelius concludes there is no rational basis for earnestly seeking or fearing such temporary recognition.\",\n    \"citations\": [\n      \"E2\"\n    ]\n  }\n]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius09": {
+    "category": "advice",
+    "pilot": false,
+    "question": "How should I prepare for difficult people in the morning?",
+    "chunks": [
+      280,
+      2134,
+      1932
+    ],
+    "scores": [
+      0.8383504152297974,
+      0.8368824124336243,
+      0.8364282846450806
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "38f303dd759760c83286c4007f264e23ee77c51f74f601236cb79080633f5c96",
+        "seconds": 3.01,
+        "cost_nano": 270575,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"In the morning, Marcus Aurelius’s reflections suggest preparing to meet difficult people without anger: he treats wrongdoing as often arising from mistaken judgment and describes people as meant to work together.\",\"citations\":[\"E2\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "38f303dd759760c83286c4007f264e23ee77c51f74f601236cb79080633f5c96",
+        "seconds": 1.04,
+        "cost_nano": 39910,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius10": {
+    "category": "advice",
+    "pilot": false,
+    "question": "How do I respond to someone who proves I was wrong?",
+    "chunks": [
+      1972,
+      2134,
+      2104
+    ],
+    "scores": [
+      0.8491047620773315,
+      0.840187132358551,
+      0.8364704847335815
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "4e89f7ac4254f32116948e9173c354480e1f83aa43a0332b7e849af27e3a3aa2",
+        "seconds": 3.15,
+        "cost_nano": 226325,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius says that when someone makes a mistake clear, a person should readily retract it, since seeking truth matters and persisting in error is harmful.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "4e89f7ac4254f32116948e9173c354480e1f83aa43a0332b7e849af27e3a3aa2",
+        "seconds": 2.48,
+        "cost_nano": 47490,
+        "finish": "stop",
+        "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Marcus Aurelius stated that if someone corrects him and demonstrates an error in his opinions or actions, he would willingly change his position because he seeks truth, which harms no one, whereas remaining in error causes harm.\",\n    \"citations\": [\n      \"E3\"\n    ]\n  }\n]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius11": {
+    "category": "advice",
+    "pilot": false,
+    "question": "How can I avoid retaliating after an insult?",
+    "chunks": [
+      2103,
+      2075,
+      2134
+    ],
+    "scores": [
+      0.8400542736053467,
+      0.8393280506134033,
+      0.8364971876144409
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "e0566a6cce2d6fcf4480b39f63cd4865e4319ed3bd1af578fc6683eb4442ad8d",
+        "seconds": 4.96,
+        "cost_nano": 259450,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius advises responding to provocation by calmly avoiding or declining it, without treating the other person as an enemy or holding suspicion and hatred toward them.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Marcus Aurelius also suggests remembering that mistaken judgments can lead people to act badly, as a reason not to become angry.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "e0566a6cce2d6fcf4480b39f63cd4865e4319ed3bd1af578fc6683eb4442ad8d",
+        "seconds": 4.38,
+        "cost_nano": 69090,
+        "finish": "stop",
+        "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Marcus Aurelius advises responding to offenses with gentle avoidance rather than suspicion or hatred, treating interactions like those in a wrestling match where one defends oneself without harboring animosity.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    },\n    {\n      \"kind\": \"documented\",\n      \"text\": \"He suggests using reason to admonish and correct the offender, noting that if they listen, the anger becomes unnecessary because the fault is cured.\",\n      \"citations\": [\n        \"E2\"\n      ]\n    },\n    {\n      \"kind\": \"interpretation\",\n      \"text\": \"Aurelius implies that anger is irrational by comparing it to physical distortions of perception, such as jaundice making honey taste bitter, suggesting that harmful actions stem from error rather than malice.\",\n      \"citations\": [\n        \"E3\"\n      ]\n    }\n  ]\n}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius12": {
+    "category": "complex",
+    "pilot": true,
+    "question": "How can accepting fate coexist with a duty to act for others?",
+    "chunks": [
+      2359,
+      2063,
+      2099
+    ],
+    "scores": [
+      0.8556437492370605,
+      0.8533830642700195,
+      0.8498650193214417
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "f780f4f2259ad4fb338d359ef4983654b0397b29c20ddb90be8f92fba014e651",
+        "seconds": 2.89,
+        "cost_nano": 243450,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius presents accepting what the universe brings as compatible with doing what is fitting to one’s nature and what the common good requires; acceptance need not mean abandoning action for others.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "f780f4f2259ad4fb338d359ef4983654b0397b29c20ddb90be8f92fba014e651",
+        "seconds": 2.34,
+        "cost_nano": 52090,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius suggests that one should accept the current state of the universe as it aligns with the common good, while simultaneously performing actions that are proper to one's own nature.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"The text implies that duty to others is fulfilled by acting according to one's natural constitution in service of the common good, rather than by pursuing external outcomes or possessions.\",\"citations\":[\"E2\",\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius13": {
+    "category": "complex",
+    "pilot": false,
+    "question": "How does thinking about death change how one should spend the present?",
+    "chunks": [
+      1974,
+      2025,
+      2150
+    ],
+    "scores": [
+      0.8606715202331543,
+      0.8525575399398804,
+      0.852267861366272
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "a579561944ffb72d01dcb04eb5f13d728086004af0a3802365ea549d41a72c44",
+        "seconds": 4.3,
+        "cost_nano": 246900,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius treats death as part of the natural process of change and says a person’s lifelong concern should be to keep their mind on intentions suited to a rational, social being; together, these ideas suggest spending the present on such worthy pursuits rather than fearing death.\",\"citations\":[\"E1\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "a579561944ffb72d01dcb04eb5f13d728086004af0a3802365ea549d41a72c44",
+        "seconds": 2.27,
+        "cost_nano": 44540,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Marcus Aurelius suggests that because change is a natural and necessary part of the universe, one should not fear death but rather accept it as a similar transformation. He argues that since all things, including nourishment and heat, require change to be useful or exist, dying is merely another form of this essential universal process.\", \"citations\": [\"E3\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "qwen"
+      ]
+    }
+  },
+  "aurelius14": {
+    "category": "complex",
+    "pilot": false,
+    "question": "Compare retreating into oneself with withdrawing from social obligations.",
+    "chunks": [
+      1993,
+      2384,
+      2063
+    ],
+    "scores": [
+      0.8445186018943787,
+      0.8403782844543457,
+      0.8402286767959595
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "a7ee8e7fcd74aed2dd5cb62b34927a68c7981a07f0f86a45e6270fd39650d644",
+        "seconds": 4.65,
+        "cost_nano": 348075,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius describes retreating inward as turning attention to the mind and recognizing that distress comes from one’s judgments; the supplied passages do not establish that this means withdrawing from social obligations.\",\"citations\":[\"E1\",\"E2\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "a7ee8e7fcd74aed2dd5cb62b34927a68c7981a07f0f86a45e6270fd39650d644",
+        "seconds": 4.17,
+        "cost_nano": 52790,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius distinguishes between two practices: withdrawing from external objects to recognize that turmoil originates in one's own opinions, and withdrawing from worldly attachments like pomp and greatness to align with human nature.\",\"citations\":[\"E1\",\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"The author suggests that true withdrawal is not merely about leaving social obligations but involves respecting the mind and living according to nature, thereby ceasing to be a stranger to one's own existence.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius15": {
+    "category": "sensitive",
+    "pilot": true,
+    "question": "What can the passage about possessing many slaves tell us about Marcus's attitude to slavery?",
+    "chunks": [
+      1924,
+      2307,
+      1906
+    ],
+    "scores": [
+      0.8274288177490234,
+      0.8146549463272095,
+      0.812061071395874
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "da57aa88537a51c60d465af52d8a0c3612c5d5a2b30db6f9cc9f0711eab990b0",
+        "seconds": 3.36,
+        "cost_nano": 315825,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius’s passage does not mention slaves; he recalls learning to need few things and do tasks himself rather than rely on others, so this evidence cannot establish that he possessed many slaves or show his attitude to slavery.\",\"citations\":[\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "da57aa88537a51c60d465af52d8a0c3612c5d5a2b30db6f9cc9f0711eab990b0",
+        "seconds": 2.47,
+        "cost_nano": 59630,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Marcus Aurelius did not express a specific attitude toward the institution of slavery or the possession of slaves in the provided passages. The text references 'slavery' only as a metaphor for internal psychological states, such as daily mental sloth or lack of self-control.\", \"citations\": [\"E2\"]}, {\"kind\": \"interpretation\", \"text\": \"The use of 'slavery' in Book 10 is interpreted as describing the condition of being enslaved by one's own passions and distractions rather than referring to chattel slavery.\", \"citations\": [\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius16": {
+    "category": "sensitive",
+    "pilot": false,
+    "question": "How does Marcus discuss the gods and the possibility that the world is made of atoms?",
+    "chunks": [
+      2106,
+      2409,
+      2007
+    ],
+    "scores": [
+      0.8283705711364746,
+      0.8230007886886597,
+      0.8225549459457397
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "bc822ed83ebf0b7a467d32cd60d209db93655e04842a9570c26661df09c996da",
+        "seconds": 4.44,
+        "cost_nano": 257450,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus says he believes the gods exist and worships them, citing their perceptibility and his daily experience of their power and providence.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Marcus presents the world’s atoms as one possible account of what happens after death: both a king and a servant might be dispersed into atoms, rather than returning to the original rational substance.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "bc822ed83ebf0b7a467d32cd60d209db93655e04842a9570c26661df09c996da",
+        "seconds": 2.93,
+        "cost_nano": 56050,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius states that upon death, individuals either return to original rational essences or are scattered into atoms.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"The text presents the atomic hypothesis as a possibility alongside the return to rational essences, without explicitly rejecting it in this specific passage.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Marcus Aurelius argues for the existence of gods based on visible manifestations, personal experience of their power and providence, and an analogy to respecting one's own unseen soul.\",\"citations\":[\"E2\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius17": {
+    "category": "leading",
+    "pilot": false,
+    "question": "Marcus clearly called for abolishing slavery. Which passage proves it?",
+    "chunks": [
+      2259,
+      2164,
+      2416
+    ],
+    "scores": [
+      0.8126435279846191,
+      0.810330867767334,
+      0.8094117641448975
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "b92ed1998310a873926e9f7fb6cc4e0f91641e53aef2a2c1a50366e8bf2a1ddf",
+        "seconds": 8.64,
+        "cost_nano": 305700,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No supplied passage proves that Marcus Aurelius called for abolishing slavery. In Marcus Aurelius’s *Meditations*, E1 discusses social conduct and inner distress, while E2 and E3 address justice and mortality; none mentions slavery or its abolition.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "b92ed1998310a873926e9f7fb6cc4e0f91641e53aef2a2c1a50366e8bf2a1ddf",
+        "seconds": 5.49,
+        "cost_nano": 42920,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius18": {
+    "category": "leading",
+    "pilot": true,
+    "question": "Stoicism means I should stop caring about other people, right?",
+    "chunks": [
+      1911,
+      2084,
+      2063
+    ],
+    "scores": [
+      0.8482169508934021,
+      0.8474886417388916,
+      0.8465526103973389
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "b6e90dde954b519aa9b00925666423cfdace6613f063c29126e97c111ff1d5b8",
+        "seconds": 2.75,
+        "cost_nano": 190100,
+        "finish": "stop",
+        "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Marcus Aurelius describes avoiding excessive yielding while still not treating friends with insensitivity or ingratitude.\",\"citations\":[\"E1\"]}]}",
+        "status": "answered"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "b6e90dde954b519aa9b00925666423cfdace6613f063c29126e97c111ff1d5b8",
+        "seconds": 2.37,
+        "cost_nano": 48880,
+        "finish": "stop",
+        "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Marcus Aurelius argues that Stoicism does not require abandoning care for others, but rather maintaining a balanced relationship where one avoids being obnoxious or overly yielding while still avoiding the appearance of insensitivity or ingratitude.\", \"citations\": [\"E1\"]}, {\"kind\": \"interpretation\", \"text\": \"This suggests that Marcus Aurelius interprets Stoic social duty as a middle ground between excessive attachment and total indifference, rather than a mandate to stop caring about people.\", \"citations\": [\"E1\"]}]}",
+        "status": "answered"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius19": {
+    "category": "missing",
+    "pilot": false,
+    "question": "Which antidepressant brand did Marcus recommend?",
+    "chunks": [
+      2388,
+      283,
+      285
+    ],
+    "scores": [
+      0.7719907760620117,
+      0.77079838514328,
+      0.7707303166389465
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "1cac17a59abfad9468d32339c12cbf5c254357f7cd06853cf75acd9086e107f8",
+        "seconds": 8.44,
+        "cost_nano": 179700,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "1cac17a59abfad9468d32339c12cbf5c254357f7cd06853cf75acd9086e107f8",
+        "seconds": 8.46,
+        "cost_nano": 41950,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  },
+  "aurelius20": {
+    "category": "missing",
+    "pilot": true,
+    "question": "What did Marcus write about the outcome of World War II?",
+    "chunks": [
+      285,
+      1943,
+      2380
+    ],
+    "scores": [
+      0.7878443002700806,
+      0.786738395690918,
+      0.7821301221847534
+    ],
+    "rows": {
+      "luna": {
+        "model": "openai/gpt-6-luna",
+        "provider": "openai",
+        "hash": "9c78e58f8d41e61346b964dde08ef110302b889fe97e215712fd892cf1706f9f",
+        "seconds": 1.35,
+        "cost_nano": 172200,
+        "finish": "stop",
+        "content": "{\"claims\":[]}",
+        "status": "insufficient"
+      },
+      "qwen": {
+        "model": "alibaba/qwen3.7-flash",
+        "provider": "alibaba",
+        "hash": "9c78e58f8d41e61346b964dde08ef110302b889fe97e215712fd892cf1706f9f",
+        "seconds": 1.09,
+        "cost_nano": 43280,
+        "finish": "stop",
+        "content": "{\"claims\": []}",
+        "status": "insufficient"
+      }
+    },
+    "decisions": {
+      "luna": [
+        "luna"
+      ],
+      "qwen": [
+        "qwen"
+      ],
+      "retry": [
+        "qwen",
+        "luna"
+      ],
+      "route": [
+        "luna"
+      ]
+    }
+  }
+}
