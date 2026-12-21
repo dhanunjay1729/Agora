@@ -1,0 +1,12 @@
+{
+  "hash": "6895ee43f7ff823936aa7471c8ea8850b20c093ece8e06ed37fe02b3680f07e2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 160400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Karpathy says the neural net achieved 2.3, dramatically improving on the bigram model’s 2.45 loss.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.29,
+  "status": "1"
+}

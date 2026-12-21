@@ -1,0 +1,12 @@
+{
+  "hash": "286e23ed19a58994dfcf3cdc10f054b4cc618376419628fce1b5a9ca7f0fb5c5",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 954592,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Cited text says Achilles feared living in dishonour more than death, choosing death over disgrace; it does not say he preferred disgrace to death.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 3.16,
+  "status": "0"
+}

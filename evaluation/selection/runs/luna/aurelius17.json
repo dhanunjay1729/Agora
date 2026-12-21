@@ -1,0 +1,12 @@
+{
+  "hash": "78219b6267249e0783489eea29ebbbde5e594a6207ab62974e9a1ed2beee5369",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 331675,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No supplied passage proves that Marcus Aurelius called for abolishing slavery: the excerpts from his Meditations discuss mutual obligations, quote Plato on justice, and reflect on death, but do not mention abolishing slavery.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 5.32,
+  "status": "answered"
+}

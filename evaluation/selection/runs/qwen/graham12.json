@@ -1,0 +1,12 @@
+{
+  "hash": "2a97d8c4be84cb0e7e7e456ade0ed27097ff3e6fe3806e3c77012e9cb5ed470a",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 46570,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham argues that performing unscalable tasks initially, such as giving excessive attention to a small number of customers, can trigger exponential growth through word-of-mouth. He suggests viewing startup ideas not just as the product itself but as a combination of the product and the necessary initial unscalable efforts.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 1.95,
+  "status": "answered"
+}

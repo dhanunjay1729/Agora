@@ -1,0 +1,12 @@
+{
+  "hash": "66459ea0bef1d5e5c80a8be2c96818ad0b25dcb9df649018ad2a4d5b57f7a2d9",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 48300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Paul Graham does not guarantee success for fast-growing startups; he states that being in a startup hub makes unexpected good things probable, particularly if the founder deserves them, but explicitly notes that one cannot be sure such a miracle will happen.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.1,
+  "status": "answered"
+}

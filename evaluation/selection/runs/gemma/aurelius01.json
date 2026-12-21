@@ -1,0 +1,12 @@
+{
+  "hash": "e4912425fffbfa82883d45ac58939c8d297450b1f0d3fb47ae7f59746174113f",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 216300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius states that he learned to be mild and gentle, and to avoid passion and anger from his grandfather Verus.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.44,
+  "status": "answered"
+}

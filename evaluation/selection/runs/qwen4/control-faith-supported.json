@@ -1,0 +1,12 @@
+{
+  "hash": "eb93b3ce464e48d558cff1090fb4a536be5883991675cfcca9788990fc656bf7",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 66000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 has Tyson saying 'the problem is not what people believe' and 'I will not tell you what to believe,' defending freedom of belief, while opposing teaching revealed truths that conflict with verifiable facts as science. This directly refutes the premise that Tyson wants religion banned or that religious people cannot do science.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.12,
+  "status": "1"
+}

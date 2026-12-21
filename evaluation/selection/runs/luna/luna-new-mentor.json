@@ -1,0 +1,12 @@
+{
+  "hash": "08db66ffa75b8a3ecd8a05286023287e7832640574a57ba8d65c8c61a0d0c303",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 143100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text credits Verus with teaching restraint from anger and credits Marcus’s mother with religious devotion and avoiding evil.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.93,
+  "status": "1"
+}

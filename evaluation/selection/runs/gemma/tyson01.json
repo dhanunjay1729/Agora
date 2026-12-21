@@ -1,0 +1,12 @@
+{
+  "hash": "6e3891d92db44d972bed95e1efc60b6d8dfeec6a65b03968b40700ec688f48e2",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 215560,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that a parsec is a distance unit used in astrophysics that equals 3.26 light years.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 11.76,
+  "status": "answered"
+}

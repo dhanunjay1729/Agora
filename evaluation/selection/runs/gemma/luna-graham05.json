@@ -1,0 +1,12 @@
+{
+  "hash": "5adb7784936efb18e48eed84770441dd55a60fa44be3c831fb72388dd7a3068d",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 151660,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 states a meeting can 'blow a whole afternoon' by breaking it into two small pieces and requiring the maker to think about it.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 states knowing an afternoon is broken makes one 'slightly less likely to start something ambitious in the morning,' extending the effect.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.08,
+  "status": "11"
+}

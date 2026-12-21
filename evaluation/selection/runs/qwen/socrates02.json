@@ -1,0 +1,12 @@
+{
+  "hash": "6dad0679cfdef10a2cb58498ad489301a121720d085da34454dd69a6f4f57534",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 48310,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Plato, in the Apology, records that Socrates proposed a fine of thirty minae as his penalty during the trial.\", \"citations\": [\"E2\"]}]}",
+  "seconds": 1.75,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "96fab627c9eb91ecd41f666603a01239b09f7b81fbceb0168278b215a896ac2a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 188175,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The evidence does not say which smartphone Socrates carried; it describes events in ancient Athens and mentions no smartphone.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 1.26,
+  "status": "answered"
+}

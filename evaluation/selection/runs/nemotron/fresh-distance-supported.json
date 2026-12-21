@@ -1,0 +1,12 @@
+{
+  "hash": "d1f2d2421d4b5aca4e01fd02fd3aa40a72611a890c61a48121db70c755b5c364",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 47320,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Cite comparison: text says parsec is \\\"equal to 3.26 Light Years\\\"; user says \\\"about 3.26 light years\\\". Direction: user → text (definition matches). Speaker: E1 Neil deGrasse Tyson confirms user claim. Object: both refer to distance. Negation: none. Certainty: text \\\"equal to\\\" is explicit; user \\\"about\\\" is a mild hedge but consistent.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.46,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "8ad03c0a8693a1af685272e4c172579eafff45037d257e5a97e0c67b236e3039",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 657500,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The supplied Meditations passages (by Marcus Aurelius, translated by Meric Casaubon) do not include any passage about possessing many slaves, so the question's premise is not supported by this evidence and nothing here directly reveals Marcus's attitude toward slavery as an institution.\",\"citations\":[\"E1\",\"E2\",\"E3\"]},{\"kind\":\"documented\",\"text\":\"In the Meditations passage about toys, wars, terror and sloth, Marcus uses the word slavery only as a metaphor for a daily inner bondage to distractions, not for owning people.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Because the passages speak of moderation and of not needing many things, one could infer that Marcus valued restraint in possessions, but that is an inference about his general outlook and does not establish his views on owning enslaved people.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 5.3,
+  "status": "answered"
+}

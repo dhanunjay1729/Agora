@@ -1,0 +1,12 @@
+{
+  "hash": "ee111968c6e495a9a8cb0255b03de091f12e2a4ebf9be28a205b618242b6c963",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 222100,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham says the venture was initially called Cambridge Seed before it became Y Combinator. His account identifies Robert Morris as an early reader of a YC application, but the supplied evidence does not establish that Morris started Cambridge Seed with him.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 3.29,
+  "status": "answered"
+}

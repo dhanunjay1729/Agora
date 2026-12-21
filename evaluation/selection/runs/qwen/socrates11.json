@@ -1,0 +1,12 @@
+{
+  "hash": "b7331122926a17b72085fd84c22628a8cedf0985cc77e4830c5d4e8a5971a9f6",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 51740,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato's Socrates argues that one should trust the opinion of a single expert, such as a physician or trainer, rather than the opinions of the many when improving at a sport.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"This suggests that expertise in a specific field is more valuable for improvement than general public opinion.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.04,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "be77f4a425558f825b742a595efd8ffc7fce9d34b1f14e0f1eac781dea122b33",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 30170,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that the Moon exerts a stronger gravitational pull on Earth's side closest to it than on its center.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.5,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "63387eabe59235de097248768811749bec66f777ad2644a9dbed331932dbe5d1",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 85700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says Artix was started before Viaweb, so the claim reverses the stated order.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.27,
+  "status": "0"
+}

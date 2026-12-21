@@ -1,0 +1,12 @@
+{
+  "hash": "124e87ddee3bdedccfe9efecb64150afd9434ce351db442f6962be75b979aa38",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 184900,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"A single meeting can disrupt a programmer's entire afternoon by dividing it into two smaller segments, neither of which is sufficient for completing substantial work.\", \"citations\": [\"E2\"]}, {\"kind\": \"documented\", \"text\": \"Programmers, operating on a maker's schedule, find meetings particularly disruptive because they require a mental shift, interrupting their focused work mode.\", \"citations\": [\"E2\"]}, {\"kind\": \"documented\", \"text\": \"The cost of meetings for programmers is higher because they operate on a maker's schedule, which contrasts with the manager's schedule that allows for hourly time segmentation.\", \"citations\": [\"E3\"]}]}",
+  "seconds": 2.11,
+  "status": "answered"
+}

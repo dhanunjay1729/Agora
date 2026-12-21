@@ -1,0 +1,12 @@
+{
+  "hash": "1b5205269330ed195ea8b4da4520951300cafebffc3230d059279cba448f36b3",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 36090,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text attributes delight in possessing slaves to 'common sort of people' and those with 'gentle and curious' admiration, contrasting them with the philosopher who honors reason. It does not state Marcus approved.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 2.2,
+  "status": "0"
+}

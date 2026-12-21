@@ -1,0 +1,12 @@
+{
+  "hash": "b03c338a217c7d7defdbcf2f05823c3d25b5634a04c475b72f41b093c17d607a",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 76160,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"interpretation\", \"text\": \"Marcus Aurelius distinguishes between internal mental retreat and external social withdrawal by framing the former as a method for maintaining inner tranquility against external chaos, while the latter is presented as a sign of moral virtue through detachment from worldly status.\", \"citations\": [\"E1\", \"E3\"]}, {\"kind\": \"documented\", \"text\": \"In Meditations, Marcus Aurelius advises withdrawing into oneself to recognize that external objects do not disturb the soul, but rather one's own opinions cause turmoil, suggesting this internal retreat protects against the 'tumult' of the world.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius suggests that respecting one's mind and divine part above all else allows a person to cease being a stranger in their country and to stop anxiously depending on things outside their control.\", \"citations\": [\"E2\"]}, {\"kind\": \"documented\", \"text\": \"According to Marcus Aurelius, a man is considered better when he withdraws himself from external pomp, greatness, and other worldly possessions, indicating that such social or material withdrawal reflects positively on his character.\", \"citations\": [\"E3\"]}]}",
+  "seconds": 3.86,
+  "status": "answered"
+}

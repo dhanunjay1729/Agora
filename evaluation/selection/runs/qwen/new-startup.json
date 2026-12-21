@@ -1,0 +1,12 @@
+{
+  "hash": "415d902538dc724fbaf49b8fb63302d92c7e5b4d89c0056c51f73099ae207c10",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 33070,
+  "finish": "stop",
+  "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Paul Graham states that Viaweb was not the first startup he and Robert Morris attempted together; they previously started a company called Artix in January 1995.\",\n    \"citations\": [\n      \"E1\"\n    ]\n  }\n]\n}",
+  "seconds": 1.91,
+  "status": "answered"
+}

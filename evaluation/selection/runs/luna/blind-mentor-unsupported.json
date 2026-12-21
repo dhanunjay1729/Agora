@@ -1,0 +1,12 @@
+{
+  "hash": "21df7fbf2ae56559f2b857f575c26a768840d35557bd91519f91d6520995057e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 147100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage credits his grandfather with refraining from anger; it credits his mother with religiousness, generosity, and avoiding evil. The claim misattributes anger to his mother.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 2.02,
+  "status": "0"
+}

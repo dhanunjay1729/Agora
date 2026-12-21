@@ -1,0 +1,12 @@
+{
+  "hash": "79595e757c32fd6db38ef2e3256597108100b202f7576ea3957ebe5d7f107be8",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 31560,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text states learning to 'refrain from all anger', contradicting claim's 'express his anger freely'.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.83,
+  "status": "0"
+}

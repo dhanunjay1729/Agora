@@ -1,0 +1,12 @@
+{
+  "hash": "c61ee093ec5841888746f05a5bec8dc067bbf0b1e6d4b8cc439f5bfb887a531f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 187000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 has Karpathy saying 'we've achieved 2.3 and dramatically improved on the bigram language model using this simple neural net', with 2.3 much lower than 2.45 for the bigram. The claim matches the speaker's statement and figures.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.39,
+  "status": "1"
+}

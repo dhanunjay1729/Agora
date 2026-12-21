@@ -1,0 +1,12 @@
+{
+  "hash": "0f5df13e4ac72120d47bfe7044823003380ef2e6aed83e2d5ce4cbeedbdd0b9e",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 329692,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Meditations says Marcus learned from grandfather Verus to be gentle, meek, and refrain from anger and passion; faithful paraphrase.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.11,
+  "status": "1"
+}

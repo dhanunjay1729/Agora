@@ -1,0 +1,12 @@
+{
+  "hash": "0400850d2b3cfee2cf57049374e86902d17490164a202e4a44bc9caba109299b",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 1159492,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Passage refers generically to 'they that delight in the possession of many slaves,' not Marcus himself, and does not approve it as good.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 4.15,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "896af013a6db6de58f65137c5f042970e308963b21af1f6469cd069da4532a85",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 95660,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 states paying 'a ridiculous amount of attention' to initial customers can 'ideally' kick off exponential growth; it does not 'guarantee' it.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 0.82,
+  "status": "0"
+}

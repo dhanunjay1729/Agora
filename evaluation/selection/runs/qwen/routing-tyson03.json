@@ -1,0 +1,12 @@
+{
+  "hash": "bc926530faa3efcd8efa5382f571d75a48a1f77691d56e90c3fcecab13d10737",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 33130,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text confirms light speed (C) is in relativity equations for time dilation but does not mention light-years or their definition.\",\n      \"support\": \"unsupported\",\n      \"role\": \"context\"\n    }\n  ]\n}",
+  "seconds": 1.62,
+  "status": "0"
+}

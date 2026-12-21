@@ -1,0 +1,12 @@
+{
+  "hash": "f2375943bbfd0cfc597eacc1d021a96e7d677c9e92c379c578ef2664a2846135",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 138480,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham stated in a Startup School Radio interview that he, along with Robert and Trevor, did not enjoy talking to users very much.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"In his essay A Word to the Resourceful, Paul Graham described that one of the most immediate warning signs of trouble with unsuccessful startup founders was that he could not talk to them, linking this to an underlying lack of resourcefulness rather than mere unpopularity.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Graham never said founders should ignore users. The premise of the question is not supported by the evidence. Graham's comment about disliking talking to users (E1) is distinct from advising anyone to ignore them, and his essay (E2) actually frames difficulty in communicating as a negative trait in founders — suggesting the opposite concern, not a recommendation to disregard users.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 1.38,
+  "status": "answered"
+}

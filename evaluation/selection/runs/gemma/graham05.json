@@ -1,0 +1,12 @@
+{
+  "hash": "e63c51e465f94a1337b0ba555c69a247a3dd0c3889960d9b52ef7fcb799bffde",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 194460,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham states that a meeting can ruin an afternoon by splitting it into segments that are each too short to perform difficult work.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 2.97,
+  "status": "answered"
+}

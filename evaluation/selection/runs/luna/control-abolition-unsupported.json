@@ -1,0 +1,12 @@
+{
+  "hash": "40345a7c9ebc8b95c9f61fe9da0f8aa4f2cd81a67ee5ab7593237a9104273e91",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 233700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage contrasts delight in owning slaves with honoring rational sociability; it does not call for immediate abolition.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.35,
+  "status": "0"
+}

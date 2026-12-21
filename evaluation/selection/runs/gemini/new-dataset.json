@@ -1,0 +1,12 @@
+{
+  "hash": "dd81ab4a0d578ec805c18f14dc6a8094ddc4c99f7dac2318086b2f18617fb009",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 71900,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Andrej Karpathy used a simpler example of 32,000 names, with each name on a separate line, for microgpt.\", \"citations\": [\"E1\"]}]}",
+  "seconds": 1.54,
+  "status": "answered"
+}

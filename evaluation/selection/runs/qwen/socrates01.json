@@ -1,0 +1,12 @@
+{
+  "hash": "65a7a7b2759cb6bd977bd4d586d0e6f681ab2288c4de1be9aefaaa7afb6c8050",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 52880,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"interpretation\", \"text\": \"Chaerephon is the individual who went to Delphi, as Socrates references him in the Gorgias passage where he suggests Chaerephon ask a question.\", \"citations\": [\"E3\"]}]}",
+  "seconds": 1.79,
+  "status": "answered"
+}

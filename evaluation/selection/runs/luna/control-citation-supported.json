@@ -1,0 +1,12 @@
+{
+  "hash": "50c6583cc71f9c1028d9eb4568476e846df097228546e230882681f9be744729",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 153100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Graham says he did not like talking to users very much; this establishes dislike, not a recommendation to ignore customers.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.3,
+  "status": "0"
+}

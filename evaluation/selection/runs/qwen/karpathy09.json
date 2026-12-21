@@ -1,0 +1,12 @@
+{
+  "hash": "e674687bcc56a34a9918cdafc7521335edbee0a81532e54540dfd54398a9328f",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 54450,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"To address a training loss that will not fall, one should attempt to overfit on a single tiny batch of data by increasing the model's capacity and verifying that the loss can reach zero.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"This procedure serves as a debugging step to ensure the model has sufficient capacity and that there are no implementation bugs before proceeding with further training.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 5.37,
+  "status": "answered"
+}

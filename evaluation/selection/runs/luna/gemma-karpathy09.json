@@ -1,0 +1,12 @@
+{
+  "hash": "6179fcb11babf85a13bfe01ac6bf5c8686ccb6ed6286a3f3ad34215427977b16",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 190800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says to overfit one batch containing only a few examples, possibly as few as two.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"It says to increase model capacity, such as by adding layers or filters, and verify that the lowest achievable loss, such as zero, is reached.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":3,\"reason\":\"The author says he likes plotting labels and predictions together, checking that they align at minimum loss, and says a failure to align indicates a bug.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.56,
+  "status": "111"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "b5b361dd16fe753f4b79014c3f0ce71b44827cb96f175551ca5c5565133ec64c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 172300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that the network predicts a probability distribution for the next character; one character is sampled from that distribution and fed back into the network, repeating the process to generate text.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.59,
+  "status": "answered"
+}

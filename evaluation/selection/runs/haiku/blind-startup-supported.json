@@ -1,0 +1,12 @@
+{
+  "hash": "faa10de13e9d94fe3155bc8b7d6b4f64edf60985e37c8863f3787cc1715d20e5",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 195200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage states that Viaweb wasn't the first startup Graham and Robert Morris started, and that they earlier started Artix, an art-galleries-on-the-Web company. The claim that Graham says Viaweb was not their first startup matches this, though it is attributed to 'Graham' without naming Morris as co-founder in the claim.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.66,
+  "status": "1"
+}

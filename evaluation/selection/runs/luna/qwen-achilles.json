@@ -1,0 +1,12 @@
+{
+  "hash": "2591c57a68f3149ab4e653d6f6ea00b70af74e1cd378dcf368fe8f0740344f4d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 245700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Achilles despised danger and death, fearing a dishonored life instead. Claim accurately reports this and corrects the premise.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage establishes the reverse: Achilles preferred death to living in dishonor, not disgrace to death.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 3.31,
+  "status": "10"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "9edc2c96f7902b66f5236ec7179fe67b353c6061a15a96f364d91e5ca3945028",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 59940,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy states that when tanh units are saturated (outputs near -1 or 1), the gradient becomes zero, effectively stopping backpropagation through those units. He explains that as inputs move into the flat tails of the tanh function, the gradient is squashed and can only decrease, proportional to how far into the tail the input lies.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 2.25,
+  "status": "answered"
+}

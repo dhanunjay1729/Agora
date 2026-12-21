@@ -1,0 +1,12 @@
+{
+  "hash": "4df4d63cb3b6777b7d194558e671747e17632cb4a7cdb8fdaefbbd30bf6513fa",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 92600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 confirms paying 'ridiculous amount of attention' to initial customers can ideally kick off exponential growth via word of mouth.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.9,
+  "status": "1"
+}

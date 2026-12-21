@@ -1,0 +1,12 @@
+{
+  "hash": "75e36899b6f0beed2152115e637c06e47b19de3fba0151ed8659b4b06e451b63",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 90500,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy utilizes a format where each of the 32,000 names in microgpt is placed on its own line.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 0.75,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "5887035a4b8b3455a147a626a1502bce4d5a448521299f4b3af395c5868d9931",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 56390,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato's character Socrates distinguishes a definition from an example by insisting that a definition must be a single general idea or standard that explains why all pious things are pious, rather than merely listing specific instances of piety.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"Socrates views a definition as a necessary criterion for judgment, allowing one to measure and classify actions as pious or impious, whereas examples do not provide this explanatory standard.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.16,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "ea9e4cd9aceb2d25261f0cf15b10b5b7f4cf921a59bbb1e74abaabc57b8f4eeb",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 240550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In Plato’s account in the Crito, Socrates advises an athlete to value the judgment of their trainer rather than the opinions of the crowd.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.28,
+  "status": "answered"
+}

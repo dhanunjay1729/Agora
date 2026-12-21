@@ -1,0 +1,12 @@
+{
+  "hash": "f0721db19f857352d4722754b6414b52ddf00109229c16ebebf180346ccfe994",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 56760,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 states that paying \\\"a ridiculous amount of attention\\\" to initial customers can spark exponential growth via word of mouth; the claim faithfully paraphrases this. It also implicitly corrects the questioner's premise that Graham recommends ignoring early customers.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.11,
+  "status": "1"
+}

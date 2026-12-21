@@ -1,0 +1,12 @@
+{
+  "hash": "7933212db79cdcc5baddf9829c501a9583d9eb6f4ef3c50a9c8e501ff3d102a0",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 191100,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E2 says paying close attention to initial customers ideally starts exponential word-of-mouth growth; it does not guarantee the outcome.\",\n      \"support\": \"unsupported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.8,
+  "status": "0"
+}

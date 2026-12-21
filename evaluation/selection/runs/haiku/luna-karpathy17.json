@@ -1,0 +1,12 @@
+{
+  "hash": "e6dcd261638973f2f2b02671a7fd65d1cd5e39a5fa6ffc8245a1ede5c126921d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 299800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says the model samples statistically plausible sequences with no concept of truth, and that hallucinated names and confident false facts are the same phenomenon. The claim's 'not every output is false' point is a labeled inference, reasonably implied by 'happen not to be real'.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.51,
+  "status": "1"
+}

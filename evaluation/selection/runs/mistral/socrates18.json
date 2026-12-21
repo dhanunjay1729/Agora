@@ -1,0 +1,12 @@
+{
+  "hash": "e0bd08bd627a9469d6d449018074d81f488537ea4e1687a6c4ff4daafc4ba06b",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 280455,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The premise is reversed: Plato’s Apology, in Benjamin Jowett’s translation, reports Socrates saying that Achilles despised danger and death and chose to die rather than live in dishonor.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 2.02,
+  "status": "answered"
+}

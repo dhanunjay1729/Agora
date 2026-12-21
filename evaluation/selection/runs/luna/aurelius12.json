@@ -1,0 +1,12 @@
+{
+  "hash": "89d1a1b5e3443bd1c46123a759cfa8ed8e32508ae300de581045e4ffde5bebe5",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 253925,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius presents accepting what the universe brings as compatible with doing what one’s nature and the common good require: acceptance concerns the circumstances, while duty guides one’s response.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.65,
+  "status": "answered"
+}

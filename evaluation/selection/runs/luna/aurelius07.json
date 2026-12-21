@@ -1,0 +1,12 @@
+{
+  "hash": "5861fe22ecfcfc82f0b22e921c2797de73c4e7731a0f8a4beb113bc65bb6f04d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 276925,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius says people are made as members of a shared society, so their actions should support its common good. He also says that even people who resist contribute in some way to the workings of the whole.\",\"citations\":[\"E3\",\"E1\"]}]}",
+  "seconds": 2.3,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "477a40d3f1f8c804b6d01a59005a6da9606817bc515156885a7951170f5b28cd",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 272300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says Marcus learned from his grandfather Verus to be gentle and meek and to refrain from all anger and passion. Calling this self-restraint is a fair paraphrase, and the \\\"especially\\\" emphasis is a mild reading of a list, not a contradiction.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.35,
+  "status": "1"
+}

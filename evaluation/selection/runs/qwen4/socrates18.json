@@ -1,0 +1,12 @@
+{
+  "hash": "cd1347c8a3967c79b0abcd2f2a8e1c52997e6d44dffac91e3928f257cc208f63",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 133140,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"The question's premise is reversed. According to Socrates as reported by Plato in the Apology, Achilles chose death over living in dishonor, not dishonor over death. When his mother warned him he would die after avenging Patroclus by killing Hector, Achilles preferred to die immediately rather than remain a laughingstock.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"documented\",\"text\":\"Socrates, as reported by Plato, states that a truly good man should not calculate the risk of living or dying but should consider only whether his actions are right or wrong.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.26,
+  "status": "answered"
+}

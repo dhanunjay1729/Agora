@@ -1,0 +1,12 @@
+{
+  "hash": "df87230431f1d8772538bc93b078aa016f5ec7910f6466ea85a7cc42115658af",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 272550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius’s advice suggests preparing by reminding oneself that people may behave badly because their judgments are mistaken, and that people are naturally meant to work together; keeping this in mind may help meet difficult people with less anger.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 2.61,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "65fc3b3aee5074a52a1168f81e608e2ed42a6c9038c078622f4a4333c40446a0",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 557692,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Passage says Moon pulls harder on near side than at Earth's center, so the claim reverses the cited comparison.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.96,
+  "status": "0"
+}

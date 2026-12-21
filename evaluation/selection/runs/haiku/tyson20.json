@@ -1,0 +1,12 @@
+{
+  "hash": "a31347bbaddee34c79e3c11980617c214c16638ae23abe6934b5845891a504a6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 345800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The passages do not say what Neil deGrasse Tyson privately ate for breakfast yesterday; they contain no information about his breakfast or any private meal, so the question's premise cannot be confirmed.\",\"citations\":[\"E1\",\"E2\",\"E3\"]},{\"kind\":\"documented\",\"text\":\"In a transcript of a StarTalk Radio episode, Tyson is recorded talking about a eggnog float made with eggnog ice cream and mentioning the green room food, but this is public broadcast speech about a holiday treat, not a report of his private breakfast.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.08,
+  "status": "answered"
+}

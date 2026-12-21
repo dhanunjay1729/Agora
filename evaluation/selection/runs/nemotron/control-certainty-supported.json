@@ -1,0 +1,12 @@
+{
+  "hash": "f685c82d8cf40572df0b814f04515a48570d015f786f420758fc700bb0e1dcb5",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 38340,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Graham says focusing on initial users can kick off exponential growth; he does not advise ignoring them.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.98,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "4b2cd7398d541e68bc6c82813a3021ed1ac09ba40af18496eba79bcd3af2ca44",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 7924000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy advises overfitting a single tiny batch of a few examples by increasing model capacity and checking that the lowest possible loss is reached, with labels and predictions lining up.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 6.47,
+  "status": "answered"
+}

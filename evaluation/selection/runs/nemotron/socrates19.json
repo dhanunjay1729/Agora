@@ -1,0 +1,12 @@
+{
+  "hash": "44d6c454dfd3ff5e033b8cbf3229da18e1769c050e62d779a6f12ca58aadba4a",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 83880,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"There is no evidence in the provided passages that Socrates used or carried a smartphone.\", \"citations\":[]}]}",
+  "seconds": 1.31,
+  "status": "invalid"
+}

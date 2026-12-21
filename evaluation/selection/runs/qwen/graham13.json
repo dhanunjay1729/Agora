@@ -1,0 +1,12 @@
+{
+  "hash": "f057e17a93783698bec15fe1b849e488a7ce77731429ddcc07598fb6ffc0d998",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 55270,
+  "finish": "stop",
+  "content": "{\n\"claims\": [\n  {\n    \"kind\": \"interpretation\",\n    \"text\": \"Paul Graham suggests that founder mode is inherently more complex than manager mode because it requires navigating variable boundaries of autonomy and delegation as managers earn trust, whereas manager mode implies a more standardized structure.\",\n    \"citations\": [\"E3\"]\n  },\n  {\n    \"kind\": \"documented\",\n    \"text\": \"According to Paul Graham, founder mode operates differently from manager mode in ways that are not yet codified in business literature or schools, relying instead on individual founder experiments.\",\n    \"citations\": [\"E2\"]\n  }\n]\n}",
+  "seconds": 2.34,
+  "status": "answered"
+}

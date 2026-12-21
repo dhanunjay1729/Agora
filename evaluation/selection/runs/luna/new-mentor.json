@@ -1,0 +1,12 @@
+{
+  "hash": "cd21752cb8b36fd8cc11faba8552c75814032953bd0c14431bd38f9ab9262048",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 95400,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. In his own account, Marcus credited his grandfather Verus with teaching him to refrain from anger; he credited his mother with other lessons, including religious devotion and avoiding evil.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.45,
+  "status": "answered"
+}

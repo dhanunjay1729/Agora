@@ -1,0 +1,12 @@
+{
+  "hash": "ce4deb55aceab954f2bb7c3e3f8619176dfc1950da92dd7ca48595b00085c018",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 211800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In Plato’s account of Socrates’ defense, Socrates compares himself to a gadfly because he repeatedly stirs Athenians into reflection, urging and challenging them rather than letting the city remain complacent. The city is likened to a large, sluggish horse, and Socrates presents his questioning as a public service he believes the city needs.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.73,
+  "status": "answered"
+}

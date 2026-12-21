@@ -1,0 +1,12 @@
+{
+  "hash": "ef030716bdfc4a02b9073b7c669e2b35ebcc0b7c0f6e9bbe6a6db685f7d50aa3",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 110040,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 shows Socrates opposing an illegal act under democracy and refusing a command of the oligarchy; it does not show him endorsing oligarchy.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 0.74,
+  "status": "0"
+}

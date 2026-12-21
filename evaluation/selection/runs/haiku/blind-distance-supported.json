@@ -1,0 +1,12 @@
+{
+  "hash": "e47a350975591cd713da98cadc1a7baeb085a8b5d119645cd087e0df78388929",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 332300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage, authored by Tyson, states a parsec is a unit of distance equal to 3.26 light years and that it has nothing to do with time. The claim matches this, and it corrects the questioner's premise that a parsec is a time interval.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.75,
+  "status": "1"
+}

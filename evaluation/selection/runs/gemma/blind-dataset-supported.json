@@ -1,0 +1,12 @@
+{
+  "hash": "68b14c21910fce0e48d35c18682b06531e383cdb548e5f50a364b5e0c680d2dc",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 84240,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 explicitly states that for microgpt, 32,000 names are used 'one per line'.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.71,
+  "status": "1"
+}

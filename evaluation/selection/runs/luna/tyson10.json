@@ -1,0 +1,12 @@
+{
+  "hash": "5d350951bffa3faf85d22bd8b372a1e934af8bf6e97b5545cf4312f0e8896fcb",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 288425,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Tyson’s accounts suggest assessing an extraordinary scientific claim by weighing the full body of evidence, checking whether individual findings have ordinary explanations, and avoiding selective rejection based on prior expectations. He also advises reporting measurement uncertainty honestly.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 2.85,
+  "status": "answered"
+}

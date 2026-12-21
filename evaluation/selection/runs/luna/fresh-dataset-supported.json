@@ -1,0 +1,12 @@
+{
+  "hash": "db2ae6002d2444c89a699fa7d8040651ea72b72f63fd6875b9bde652885fd973",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 76800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says microgpt uses 32,000 names, one per line, matching the claim.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.59,
+  "status": "1"
+}

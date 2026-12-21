@@ -1,0 +1,12 @@
+{
+  "hash": "0eace8bb3a2dcb261b9bf1ea097a2391b4bd633b4738fc0e7b36294a02cd98b6",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 41440,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Tyson describes the Moon's differential gravitational pull across Earth's radius, not center vs near side comparison\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 1.03,
+  "status": "0"
+}

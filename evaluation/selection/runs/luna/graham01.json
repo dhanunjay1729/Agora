@@ -1,0 +1,12 @@
+{
+  "hash": "1b909791dadb82c33830a97426dc546ed0358b88de3138dc91a417136502eac4",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 177550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham defines “ramen profitable” as a startup earning just enough to cover its founders’ living expenses. He says this can give the company time to continue without needing to raise money to survive, but it does not mean the startup has succeeded.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 1.74,
+  "status": "answered"
+}

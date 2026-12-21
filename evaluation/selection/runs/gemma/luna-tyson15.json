@@ -1,0 +1,12 @@
+{
+  "hash": "b6326d904dd9cf8f038710d6f92bf6d03033946a990d01253ad32f4e22d6dd85",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 144580,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 confirms science relies on verification and religion on faith; E2 states treating creationism as science hinders learning. The claim correctly identifies these as inferences.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.95,
+  "status": "1"
+}

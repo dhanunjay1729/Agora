@@ -1,0 +1,12 @@
+{
+  "hash": "3aabbc08340aa12dfc13fbad4383632314222ee9b859b1f5d07f3b275ddee814",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 162100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages say exceptional attention to initial customers may trigger exponential word-of-mouth growth, and unscalable labor is nearly universal in getting a startup started.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.32,
+  "status": "1"
+}

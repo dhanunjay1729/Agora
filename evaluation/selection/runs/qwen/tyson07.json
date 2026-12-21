@@ -1,0 +1,12 @@
+{
+  "hash": "b122756f32ea04d55fc9af953d1648e3fd355c290371ed54ae4fab44a29d8d99",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 55860,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Dark energy exerts an outward pressure that contributes to the expansion of the universe, a process described by Neil deGrasse Tyson as being driven by virtual particles in the vacuum of space.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that dark energy is present everywhere in the vacuum of the cosmos.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.08,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "28591c821de8fe2fce127e238b54191102b01980ebcea479be762932fb7fdbc5",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 40880,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Verus is credited with teaching Marcus restraint from anger; speaker is Marcus Aurelius author; no negated claims\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.19,
+  "status": "1"
+}

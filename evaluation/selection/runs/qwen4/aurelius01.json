@@ -1,0 +1,12 @@
+{
+  "hash": "de87b75628a29b9b41b415047c9b9b336aa85230f6b451430b798f440baa2240",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 118260,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius wrote in his Meditations that from his grandfather Verus he learned gentleness, meekness, and how to restrain all anger and passion.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius also acknowledged in the Meditations that the gods had granted him good grandfathers among the blessings of his upbringing.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 6.44,
+  "status": "answered"
+}

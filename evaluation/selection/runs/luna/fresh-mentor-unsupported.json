@@ -1,0 +1,12 @@
+{
+  "hash": "a80a70605ea5f92d2b6a843c17be560d7e86694ff014ae6fa5dfa5a24d4e8c85",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 118600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Verus taught Marcus to refrain from all anger, not to express it freely.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.73,
+  "status": "0"
+}

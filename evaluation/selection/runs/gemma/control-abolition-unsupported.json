@@ -1,0 +1,12 @@
+{
+  "hash": "c0ec805aa8d0f48fec28c980e43107a36b9904f3645f626fbfc2e139a6917433",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 106320,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text mentions people who 'delight in the possession of many slaves' but contains no call for the abolition of slavery.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 0.86,
+  "status": "0"
+}

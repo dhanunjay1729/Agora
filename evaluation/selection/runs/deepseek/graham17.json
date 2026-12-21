@@ -1,0 +1,12 @@
+{
+  "hash": "5a48c323aa6e428703ed882d694f760c2d8ced8933659eee08bdb4a504f9a8a7",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 545692,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham says that he, like Robert and Trevor, did not much enjoy talking to users.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham writes that unsuccessful founders failed to chase down users along with funding and new ideas, presenting that failure as a sign of a lack of resourcefulness.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Graham's remarks do not support the idea that founders should ignore users; in his essay he treats failing to pursue users as part of what was killing unsuccessful startups, so his stated dislike of the activity is not advice to skip it.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 1.52,
+  "status": "answered"
+}

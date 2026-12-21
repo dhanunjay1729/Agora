@@ -1,0 +1,12 @@
+{
+  "hash": "25bfc4c2208d9d9845cc44ee11f835e153443428046d8d883f5379bca1cff977",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 425010,
+  "finish": "length",
+  "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Paul Graham argues that unscalable early work can seed scalable growth because intens",
+  "seconds": 3.71,
+  "status": "length"
+}

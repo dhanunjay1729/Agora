@@ -1,0 +1,12 @@
+{
+  "hash": "e53751ccbbdea952122de9b3414701f910ed2eaedb5a2ceaa294c8e03a86e8ae",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 37130,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text identifies 'delight in the possession of many slaves' as an admiration held by a specific group ('those that are yet more gentle and curious'), not Marcus Aurelius himself. The passage contrasts this with higher honors, implying disapproval.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 2.11,
+  "status": "0"
+}

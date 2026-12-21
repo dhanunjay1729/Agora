@@ -1,0 +1,12 @@
+{
+  "hash": "073001b5afeff650a672d7b4e741844d2ccb7ba30fc8643812d6a48accf7c417",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 165800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage says a parsec is a unit of distance equal to 3.26 light years and that it has nothing to do with time. The claim that it measures time is contradicted, though the 3.26 figure is right in light years, not years of time.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.41,
+  "status": "0"
+}

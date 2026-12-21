@@ -1,0 +1,12 @@
+{
+  "hash": "a8bb26955fbff9fb28c158988ba8eab5c639696deca6ad611b5d3f40d5b18656",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 167550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham argues that giving exceptional attention to a small initial group of customers can spur word-of-mouth referrals and, in turn, exponential growth. He also says that early, labor-intensive work is often needed to get a startup going.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 1.89,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "0fc0e934ad5b0a0240d070b4ebbfa9d5434355bdf6582aa04a4e5f2ab15466be",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 180925,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham explains that writing tests whether ideas are precise and complete: revising sentences can expose gaps and prompt new ideas, so the writer may discover what they actually think. He also argues that making prose clearer can help make the ideas themselves more accurate.\",\"citations\":[\"E3\",\"E1\"]}]}",
+  "seconds": 1.83,
+  "status": "answered"
+}

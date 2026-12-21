@@ -1,0 +1,12 @@
+{
+  "hash": "c334fb9dc3df3e2ca3adfd6e622ccb374a724df809a5de164f618b4a112e016d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 126200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says the 32,000 names are “one per line,” not together on a single line; it supports using separate lines.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.98,
+  "status": "0"
+}

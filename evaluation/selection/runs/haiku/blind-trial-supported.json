@@ -1,0 +1,12 @@
+{
+  "hash": "64e16125b5ad05dd83adcee476561ec7fae67d3ed99462d410676cbf4f9c93a3",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 294400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Apology text says 'he proposes death as the penalty' while Socrates is speaking about himself, so the proposer is someone other than Socrates. The claim is faithful to that.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.55,
+  "status": "1"
+}

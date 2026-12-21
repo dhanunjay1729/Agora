@@ -1,0 +1,12 @@
+{
+  "hash": "216609f3b15a4e52d50222e5d3c60c99ddf49f429af4670c5d44f851db05cc55",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 75500,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Karpathy states the dataset contains 32,000 names, not internet pages.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.23,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "f59156c067e835ea7bb5d7ffeb7d371fea9e90cdfbd895601380012df7be6d11",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 6570000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Tyson says the Moon pulls harder on the near side than at Earth's middle, not harder at the center than the near side.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 8.26,
+  "status": "0"
+}

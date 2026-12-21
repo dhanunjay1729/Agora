@@ -1,0 +1,12 @@
+{
+  "hash": "ba9745e4e58ebe7586ddbdf06f2ea7759988f5b54ae5ae629dcf3fee539bbf56",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 443400,
+  "finish": "stop",
+  "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"For name prediction, Andrej Karpathy says the bigram model assigns probabilities to likely next characters, while his 3,400-parameter multilayer perceptron was a dramatic improvement, with loss of 2.3 versus 2.45 for the bigram model.\",\n      \"citations\": [\"E1\", \"E2\", \"E3\"]\n    }\n  ]\n}",
+  "seconds": 3.37,
+  "status": "answered"
+}

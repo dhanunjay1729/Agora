@@ -1,0 +1,12 @@
+{
+  "hash": "2e4fc1e63edce7a093ff990e6cf34d0527810404488470069f6241a1598a562d",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 151110,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E1 states that 'he' proposes death as the penalty; Plato's account therefore identifies the proposed penalty as death.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.33,
+  "status": "1"
+}

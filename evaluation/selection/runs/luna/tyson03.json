@@ -1,0 +1,12 @@
+{
+  "hash": "695a09159d3761f2288aa9a57ffd77b819e52f07b4fa6c0d3077bdde494dcde7",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 422425,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Tyson links light’s speed with how long a beam takes to travel a distance; in that sense, a light-year is the distance light travels in one year. His passage does not explicitly define the term.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 4.58,
+  "status": "answered"
+}

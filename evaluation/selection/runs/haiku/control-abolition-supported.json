@@ -1,0 +1,12 @@
+{
+  "hash": "3c4b354f9736596830a96230df47551d86e94d79089cf3791832c87f8dc4a8f8",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 315000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage lists 'they that delight in the possession of many slaves' among people whose admiration is confined to reasonable creatures. The claim faithfully reports this mention. It does not show he wanted slavery abolished, and the passage does not condemn slavery, so it does not answer the question.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.51,
+  "status": "0"
+}

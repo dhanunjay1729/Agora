@@ -1,0 +1,12 @@
+{
+  "hash": "40a7c02d54416b49a98359bf83ab3c0fb1be35d565b3748549980ca69db345f1",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 237050,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In Plato’s account, Socrates distinguishes a definition—which identifies the general feature that makes all pious things pious and can serve as a standard for judging actions—from examples of particular pious acts.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.07,
+  "status": "answered"
+}

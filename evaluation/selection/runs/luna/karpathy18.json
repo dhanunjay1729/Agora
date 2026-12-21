@@ -1,0 +1,12 @@
+{
+  "hash": "e7464e0a0eaaa6b2366528876ba791d50180e7411edabef41b634bad91edd67b",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 250550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Andrej Karpathy lists training longer, increasing model size, or using more data as possible ways to improve results, but does not say to tune the biggest model before examining data.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 3.78,
+  "status": "answered"
+}

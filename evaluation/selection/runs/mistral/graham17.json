@@ -1,0 +1,12 @@
+{
+  "hash": "bf71ecba6fed17616e6caea10fd592539e75ce6ffc3cb16eea553e73cf95ba82",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 292620,
+  "finish": "stop",
+  "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"That does not follow: Paul Graham said in an interview that he disliked talking to users, but his essay treats failing to engage with users and other information as a sign of poor resourcefulness and gives no advice to ignore them.\",\n      \"citations\": [\"E1\", \"E2\"]\n    }\n  ]\n}",
+  "seconds": 2.67,
+  "status": "answered"
+}

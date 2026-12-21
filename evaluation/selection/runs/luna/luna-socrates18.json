@@ -1,0 +1,12 @@
+{
+  "hash": "b45100344eb2e779c329a156b5fb176b2715043291e0828ec8ea5c3ec7d28db6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 126000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Achilles feared living in dishonor and preferred death to remaining a laughing-stock; the claim corrects the question’s premise.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.0,
+  "status": "1"
+}

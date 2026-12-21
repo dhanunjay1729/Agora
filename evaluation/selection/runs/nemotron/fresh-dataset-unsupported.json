@@ -1,0 +1,12 @@
+{
+  "hash": "7c46e0c642f223b442a9e82639d172435a5b4d844f5ecebe2c03b88fdaa37d87",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 38480,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Compare claim to cited passage. Claim asserts '32,000 internet pages'. Passage states '32,000 names, one per line'. Difference in content and scope.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 1.25,
+  "status": "0"
+}

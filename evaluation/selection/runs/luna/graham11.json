@@ -1,0 +1,12 @@
+{
+  "hash": "b243a0045dcf58b6c898884a29f4eb3b7bb50e27c5b1026d83b47aad748c10b7",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 280425,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham emphasizes choosing a cofounder carefully and maintaining the relationship, because he says cofounders are difficult to change and founders strongly affect a startup’s success. The supplied passages do not specify particular traits or criteria to look for.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 4.61,
+  "status": "answered"
+}

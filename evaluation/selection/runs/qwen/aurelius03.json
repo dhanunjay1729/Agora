@@ -1,0 +1,12 @@
+{
+  "hash": "23b7ed4f989bf06966e7db418a036f027933f47137cc640e1a4687a2cca94b45",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 53800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius states that people seek private retiring places such as country villages, the sea-shore, and mountains.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.76,
+  "status": "answered"
+}

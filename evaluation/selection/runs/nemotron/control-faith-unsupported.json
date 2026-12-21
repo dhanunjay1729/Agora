@@ -1,0 +1,12 @@
+{
+  "hash": "97718c03cf004064120f7f4cadcb313b2110e71ce7d0475ef5ece6d9989976cd",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 45180,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Source comparison of Tyson's view on religion and science education\",\"support\":\"unsupported\",\"role\":\"context\"},{\"id\":2,\"reason\":\"Tyson's stance on belief and teaching science per E1\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.08,
+  "status": "invalid"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "c9b1574463c4f022f65b5402f26efe4e2fc3b22531d8788e31ea64ee18207af0",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 57090,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"According to Plato's Phaedo, recollection explains learning as the process of recovering knowledge that was acquired before birth but forgotten at birth, triggered by sensory perception reminding the individual of previously known things.\",\"citations\":[\"E1\",\"E3\"]},{\"kind\":\"documented\",\"text\":\"Plato's Meno records Socrates stating that what is called learning is actually a process of recollection rather than teaching, though he does not provide a detailed explanation of the mechanism in this passage.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 2.22,
+  "status": "answered"
+}

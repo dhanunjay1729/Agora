@@ -1,0 +1,12 @@
+{
+  "hash": "b529b07c1d7d6b72c9721dc5f8143f7c140419479e2491746615b42c21137004",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 215425,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius advises meeting an insult without anger or suspicion: protect yourself if needed, but do so calmly rather than treating the other person as an enemy.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Marcus Aurelius also suggests using reason to point out a person’s fault and admonish them; if they listen, he says, anger may no longer be needed.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.8,
+  "status": "answered"
+}

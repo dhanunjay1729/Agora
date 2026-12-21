@@ -1,0 +1,12 @@
+{
+  "hash": "98be26d8c4c99f14e9e8a73589c9259650e0130581a1384809218c030a6768d2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 150900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text says both name hallucinations and false facts are plausible-sounding completions from a model without a concept of truth; it does not say every output is false.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.14,
+  "status": "1"
+}

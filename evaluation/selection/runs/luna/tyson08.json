@@ -1,0 +1,12 @@
+{
+  "hash": "18cf7ab70c10512e3f6bf25e3d59b5be041044a7fff25f483a0281f698c7c87a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 353550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Neil deGrasse Tyson’s explanation points to the Coriolis effect: Earth’s rotation deflects large-scale motion in opposite directions across the hemispheres, helping make cyclones turn counterclockwise in the north and clockwise in the south.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 4.58,
+  "status": "answered"
+}

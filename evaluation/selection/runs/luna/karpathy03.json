@@ -1,0 +1,12 @@
+{
+  "hash": "32389797dd1d4ab06f5df9036dab9a422579b7244cea7121ff3135f34e765528",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 178300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy describes micrograd as being written in Python.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.38,
+  "status": "answered"
+}

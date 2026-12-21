@@ -1,0 +1,12 @@
+{
+  "hash": "75b2c0748c0d95dd2dc36ec32e878983317a862678fc0746f83d47ab61927322",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 53000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Comparing Marcus' disapproval of slave admiration with the claim that he approved of owning them. The cited passage identifies slaves as objects of admiration for \\\"common sort of people\\\" who delight in possession, while Marcus contrasts this with those who honor reasonable souls. He explicitly frames such admiration as beneath serious philosophical concern, indicating disapproval rather than approval.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 1.67,
+  "status": "0"
+}

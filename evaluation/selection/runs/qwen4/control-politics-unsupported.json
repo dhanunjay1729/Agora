@@ -1,0 +1,12 @@
+{
+  "hash": "ac59b6287e0070d4d1acad06ecf75946b07161ca9468a77da710ccd5ecf378af",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 67320,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 shows Socrates defied the democracy's illegal order AND refused the Thirty Tyrants' order to kill Leon. Both refusals indicate principle-based opposition to lawless commands from any government—not endorsement of oligarchy. The passage actually undermines the claim of endorsing oligarchy.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.37,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "125e1fbcb0ea227af7904cde16c6e658fa742f4adb44f06cf388bf37ef0179b8",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 243800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham says a macro may be needed when the required behavior is something only a macro can provide; the supplied passage does not specify a particular example.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 2.24,
+  "status": "answered"
+}

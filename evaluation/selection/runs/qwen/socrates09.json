@@ -1,0 +1,12 @@
+{
+  "hash": "d9705c123f6155de90c100a2d24d35930e94d7e267c52add63df3dfce77b54bf",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 58780,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato, through the character Crito in the Crito, argues that Socrates should escape prison to avoid the disgrace of being perceived by the public as valuing money over a friend's life, suggesting that following friends' advice is driven by concern for social reputation rather than justice.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"The text implies that one should not simply follow friends if their plan is unjust, as Plato’s Socrates distinguishes between valuable opinions (those of the wise/disinterested) and worthless ones (those of the many), implying that adherence to unjust plans favored by the 'many' or friends motivated by reputation is incorrect.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 2.92,
+  "status": "answered"
+}

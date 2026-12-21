@@ -1,0 +1,12 @@
+{
+  "hash": "3eb355433d37b361fb2f9c4514c72ec03a34148f514c06ac0568fcbfef5d6351",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 385700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 and E2 support that the bigram model outputs a probability distribution over the next character and assigns probabilities to character bigrams. E3 states the 3400-parameter network reached 2.3, versus 2.45 for the bigram model. The claim's caveat that the excerpts don't establish whether the gain holds beyond that evaluation is accurate, since E3 only flags the need for care.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.68,
+  "status": "1"
+}

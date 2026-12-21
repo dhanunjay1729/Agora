@@ -1,0 +1,12 @@
+{
+  "hash": "7e7bdf24d9a993410908fe7a6030fd4b749985a38c59197976bc26f64a669859",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 190300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius argues that posthumous fame matters little because it depends on later people who are short-lived and cannot fully understand even themselves, much less someone long dead.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"He also treats fame as temporary: later generations and their memories pass away, so pursuing lasting renown is misplaced.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.9,
+  "status": "answered"
+}

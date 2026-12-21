@@ -1,0 +1,12 @@
+{
+  "hash": "c4fea5245d0ff24950a1f17c58d6c8b397328eb57ae3feca1f133081b1dde230",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 165050,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The supplied evidence does not say what GPU Karpathy will buy in 2040.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 2.8,
+  "status": "answered"
+}

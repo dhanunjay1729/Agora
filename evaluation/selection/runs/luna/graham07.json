@@ -1,0 +1,12 @@
+{
+  "hash": "a6955700d255f424bbe2da89b5b1e41abe0a63fd95351b2d9ce689b0b71dfc0d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 187050,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham argues that a tiny initial market can be promising if it provides a real group of eager users and offers a plausible path to a much larger market, either by growing or by moving into one. Those first users can also help a startup find more customers.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 1.83,
+  "status": "answered"
+}

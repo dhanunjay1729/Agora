@@ -1,0 +1,12 @@
+{
+  "hash": "9ce71ca1488d67c925b261183be496af2b90ce8e403dce94edb4fb90326cc65f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 241175,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Plato’s account in the *Crito* suggests Socrates cared more about sound judgment on justice than popular opinion, but the supplied passages do not establish why he questioned people regarded as wise.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.42,
+  "status": "answered"
+}

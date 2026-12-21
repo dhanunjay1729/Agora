@@ -1,0 +1,12 @@
+{
+  "hash": "5ba4dab9f4d9f6bb7fac1b8af64417fa5d1faf26b6d2d2d653eafa95be279a25",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 54640,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The Apology records Socrates recounting Achilles' attitude toward death and dishonor. Achilles despised danger and death, fearing dishonor more. Socrates uses this as an example when responding to charges about his own 'untimely end'. The cited text explicitly states Achilles 'feared rather to live in dishonour'.\", \"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.02,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "3d3cbaf0fc6b8b1c71dc0664145673365bded25553226a2a9fcd371ee8504f3a",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 78900,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"The cited text states a parsec measures distance, not time. It explicitly says it has nothing to do with time.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.08,
+  "status": "0"
+}

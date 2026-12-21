@@ -1,0 +1,12 @@
+{
+  "hash": "a3a8ddc84a51cd99251ea43079bebdc01be8fe1f9d13b7036e13c3e412ac5d04",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 743092,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"The question rests on an unsupported premise: none of the supplied accounts by Plato mentions Socrates owning, carrying, or using a smartphone, and the passages instead depict him discussing the poison cup, a logical argument about carrying, and a prophetic dream.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 2.15,
+  "status": "answered"
+}

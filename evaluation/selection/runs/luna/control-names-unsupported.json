@@ -1,0 +1,12 @@
+{
+  "hash": "be28548d4f988b69c64d0d890850a7d40b3b7bbbb970c6001f2352ebf9d19edc",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 158700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says the model generates similar documents and plausible-sounding new names; it does not conclude that every output is false.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 2.22,
+  "status": "0"
+}

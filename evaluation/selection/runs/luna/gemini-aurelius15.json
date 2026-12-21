@@ -1,0 +1,12 @@
+{
+  "hash": "55da7c9c7cb108d6c9913d4712b29f0fbef7c1de1e63d5442d809ac2ced8da48",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 687800,
+  "finish": "length",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 says Marcus was taught not to favor either racing faction or any gladiator; the claim accurately paraphrases this but does not address slavery.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":2,\"reason\":\"E3 says he was taught to endure labor, need little, do tasks himself, avoid many businesses, and not readily admit slander; accurate but unrelated to slavery.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":3,\"reason\":\"E2 calls toys and fooleries at home, wars abroad, terror, and sloth his “daily slavery”; this is metaphorical, not evidence about owning slaves.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":4,\"reason\":\"E1 describes his conversation as free from inhumanity, boldness, incivility, greediness, and impetuosity; this is accurate but unrelated to slavery.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":5,\"reason\":\"E1 says he acted distinctly, at leisure, orderly, soundly, and agreeably, without seeming to sweat over tasks; accurate but unrelated to slavery.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":6,\"reason\":\"E1 says most people show weakness in wanting and intemperance in enjoyment, while Marcus held to moderation and sobriety; the",
+  "seconds": 7.39,
+  "status": "length"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "9c8fed040387df1d27f49f2f1727f5262cd3aa239a30fb48f6c0c6c96acffe5e",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 8586000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Plato has Socrates say Achilles despised death and danger and feared living in dishonour instead, preferring to die at once rather than stay by the ships as a laughing-stock.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 7.81,
+  "status": "answered"
+}

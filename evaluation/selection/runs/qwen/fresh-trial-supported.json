@@ -1,0 +1,12 @@
+{
+  "hash": "db26ed725eece1e3dd72c55b4c9e5c5466f31639c6e81694334dad61f40e5ec1",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 36480,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Plato's text states Socrates proposes death as his due penalty. The claim attributes this to 'the prosecutor', but the text shows it is Socrates' own proposal in response to the prosecution's request for a lesser penalty.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.98,
+  "status": "0"
+}

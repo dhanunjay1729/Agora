@@ -1,0 +1,12 @@
+{
+  "hash": "58fa403a57d0ab86f559632074bc2b2dc954bbd50954014df3cb965cd92bbe4d",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 88000,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Tyson defends freedom of belief but objects to teaching revealed truths as science when they conflict with verifiable truths.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.25,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "bbf64aac2c42518bbd4f6cb8bb72dc92e2abec7a13badb67ef3abb42647418bd",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 591592,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that a parsec is an obscure unit of distance in astrophysics, equal to 3.26 light years, and that it has nothing to do with time.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.53,
+  "status": "answered"
+}

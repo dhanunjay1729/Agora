@@ -1,0 +1,12 @@
+{
+  "hash": "9b322bec135ddf944e9cf7c05fb2a22351bc5fc9976d74f730e00cef31b339c1",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 524692,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius wrote that from his grandfather Verus he learned to be gentle and meek, and to hold back from all anger and passion.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.11,
+  "status": "answered"
+}

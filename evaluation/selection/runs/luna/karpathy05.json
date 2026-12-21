@@ -1,0 +1,12 @@
+{
+  "hash": "78d8bf6eac270474535df5fb747aa31cee32cf8307722442bd09c5e559fe2abf",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 306550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that backpropagation works backward from the loss through the computation graph to calculate how each parameter affects the loss, including whether a small increase would raise or lower it and by how much.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Those gradients can guide weight updates toward values that reduce the loss.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.92,
+  "status": "answered"
+}

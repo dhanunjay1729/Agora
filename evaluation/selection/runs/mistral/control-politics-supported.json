@@ -1,0 +1,12 @@
+{
+  "hash": "3949920212564d660d2af7cf622812bb867a65f6d5f8557d74e9cc25422f7a64",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 201225,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E2 records Socrates resisting an illegality under democracy and unlawful commands under the Thirty, without endorsing oligarchy or hating democracy.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 2.83,
+  "status": "1"
+}

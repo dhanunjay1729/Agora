@@ -1,0 +1,12 @@
+{
+  "hash": "d875c0cb895e8a6274c7ed549013ef80d0013e422ecfadd510b82ea8d9e855ae",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 305550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius describes retreating into oneself as an inward practice: seeing that distress comes from one’s judgments about events, and remembering that events change. He also emphasizes living according to nature, rather than treating withdrawal from life as the goal.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"So inner retreat need not mean withdrawing from social obligations. The passages support changing one’s perspective while continuing to live in accordance with nature; they do not directly spell out particular social duties.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 3.25,
+  "status": "answered"
+}

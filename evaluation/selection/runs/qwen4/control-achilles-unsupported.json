@@ -1,0 +1,12 @@
+{
+  "hash": "29d179a382839e9da91fe4510f88f7729ba9add7fcf842a2199e2184c43304c9",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 66780,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 explicitly describes Achilles (\\\"son of Thetis\\\") who \\\"despised danger and death,\\\" preferred dishonor over living without avenging Patroclus, presented as a noble example. The claim accurately paraphrases this.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.69,
+  "status": "1"
+}

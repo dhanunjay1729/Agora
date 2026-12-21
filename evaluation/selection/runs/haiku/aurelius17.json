@@ -1,0 +1,12 @@
+{
+  "hash": "ebcb955a9b33f3ddd6a6682fb3fdc37594887b1b6995c2899cf352659e8e27cd",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 361500,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The supplied passages from Meditations, in Meric Casaubon's translation, do not mention slavery or call for its abolition, so they do not support the premise that Marcus Aurelius clearly called for abolishing slavery.\",\"citations\":[\"E1\",\"E2\",\"E3\"]},{\"kind\":\"documented\",\"text\":\"The passages instead address how a person should labour with a sense of charity and mutual society, how troubles arise from one's own opinions, and how one should accept death as a dismissal by nature, so none of them can be cited as proof of an abolition call.\",\"citations\":[\"E1\",\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"Because the excerpts are limited to these topics, they offer no direct evidence either way on Marcus's views about slavery; any claim that he advocated abolition would need a different source.\",\"citations\":[]}]}",
+  "seconds": 2.38,
+  "status": "invalid"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "b59b153c414e5771686a684fa3bd2dd73675db936a3b7c54cdf02250cb4bec57",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 175300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 has Tyson saying the Moon pulls harder on the side of Earth closer to the Moon than at Earth's middle, so the claim matches the cited text's subject, speaker, and comparison direction.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.88,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "f3ccd0dea084d49296a20cb6b94723e16bd53edda35258377313616b6b4ac09f",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 86000,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Tyson states the Moon pulls harder on the near side of Earth than at Earth's center.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.25,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "1911123a447bdd4366124641aeb0bb5de7ac08f37825ede8a037bb8b01d1c760",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 57960,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Claim says parsec measures time and lasts 3.26 years. E1 says a parsec is a unit of distance equal to 3.26 light-years, and explicitly states 'Neither has anything to do with time.' The claim inverts the meaning entirely.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.12,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "fcab686e8138eef3f5dcee4255f13c7bfc7877193ee58482eb90ed35c45ff774",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 99860,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text explicitly states the Moon pulls harder on the side closer to it than at the middle of the Earth, contradicting the claim.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 2.62,
+  "status": "0"
+}

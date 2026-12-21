@@ -1,0 +1,12 @@
+{
+  "hash": "bec1dfe91755646575ab3ecdd06c1712b46829fd59f68df746437013a84ce01c",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 80300,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"The text states Graham recommends paying attention to early customers for growth, not ignoring them.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.08,
+  "status": "0"
+}

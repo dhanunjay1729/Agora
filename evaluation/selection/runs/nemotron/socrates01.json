@@ -1,0 +1,12 @@
+{
+  "hash": "c763d418800bba61d6fb6de0ee9c0da595261a92e464570b379f941ee4890d26",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 92760,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato's Crito reports that Crito brought Socrates a message about a ship from Delos that would signal his death, but Crito did not ask Socrates to go to Delphi on his behalf.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.21,
+  "status": "answered"
+}

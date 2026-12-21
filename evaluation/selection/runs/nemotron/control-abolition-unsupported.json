@@ -1,0 +1,12 @@
+{
+  "hash": "45034c8ba4f47475eae751e064a7ff34e3153640665bc3e2c09f8d9e72d6c9e5",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 44840,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Compare Marcus Aurelius Meditations 6.13 claim about slavery admiration vs abolition call\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 0.94,
+  "status": "0"
+}

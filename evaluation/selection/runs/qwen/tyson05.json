@@ -1,0 +1,12 @@
+{
+  "hash": "bd1f99617cd2ac2934f66081af0f6eceac8ad9a84eb52df889c909737120d966",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 62240,
+  "finish": "stop",
+  "content": "{\n\"claims\": [\n{\n\"kind\": \"documented\",\n\"text\": \"Astronauts float because they are in a continuous state of free fall, meaning they and their surroundings fall toward Earth at the same rate, resulting in no force pressing against surfaces like a scale.\",\n\"citations\": [\n\"E1\",\n\"E2\"\n]\n},\n{\n\"kind\": \"interpretation\",\n\"text\": \"This condition creates weightlessness not because gravity is absent, but because there is no normal force opposing the gravitational pull.\",\n\"citations\": [\n\"E2\"\n]\n}\n]\n}",
+  "seconds": 2.29,
+  "status": "answered"
+}

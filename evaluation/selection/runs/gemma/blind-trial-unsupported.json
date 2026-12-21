@@ -1,0 +1,12 @@
+{
+  "hash": "9c5f92cb4fbcc6bab1e0bf360e7caa8bc13f14c86d582413adc47c534179da83",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 105180,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text explicitly states that 'he proposes death as the penalty' in the context of Socrates speaking.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.89,
+  "status": "1"
+}

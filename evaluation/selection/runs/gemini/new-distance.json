@@ -1,0 +1,12 @@
+{
+  "hash": "5f0dca8953f8bb8fac5971ab3551498ab0dcf8fb22d709bba4ae73c7d20558df",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 102800,
+  "finish": "stop",
+  "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"A parsec is a unit of distance, not time.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    },\n    {\n      \"kind\": \"documented\",\n      \"text\": \"A parsec is equivalent to 3.26 light-years.\",\n      \"citations\": [\n        \"E1\"\n      ]\n    }\n  ]\n}",
+  "seconds": 1.28,
+  "status": "answered"
+}

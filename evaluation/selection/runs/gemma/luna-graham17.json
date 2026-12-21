@@ -1,0 +1,12 @@
+{
+  "hash": "46b05dc0d6b1df197bb3a2dc1bbed1678a417fe3c9f97eb72686aa81c0bc32e5",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 122580,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 confirms Graham disliked talking to users; E2 identifies failing to pursue users as a problem for unsuccessful founders.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 explicitly links the failure to pursue users with unsuccessful startups, contradicting the idea that he advised ignoring them.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.29,
+  "status": "11"
+}

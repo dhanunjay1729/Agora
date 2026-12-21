@@ -1,0 +1,12 @@
+{
+  "hash": "635c24ec9b6a3135a0ccb8e29306dc8913b63c9ed0d06be28052eb6b9dc5fc21",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 50590,
+  "finish": "stop",
+  "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Paul Graham states that a macro is required instead of a function when the specific task cannot be accomplished by a function.\",\n    \"citations\": [\"E2\"]\n  }\n]\n}",
+  "seconds": 1.66,
+  "status": "answered"
+}

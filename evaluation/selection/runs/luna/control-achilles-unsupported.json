@@ -1,0 +1,12 @@
+{
+  "hash": "ba2c2416693e2445a23ddaea5a95ddaa80eeadc283817c4a084bba98a9ceea6d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 168700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Achilles despised danger and death and feared living in dishonour; it presents his choice as an example of valuing right action, not preferring disgrace to death.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 2.5,
+  "status": "0"
+}

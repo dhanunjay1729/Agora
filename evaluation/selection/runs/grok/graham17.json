@@ -1,0 +1,12 @@
+{
+  "hash": "0e9b6e3aa3ae2742c079e1e6061f7e2e624a6e58a6a805f2f640ca53c330ffa3",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 9146000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"The supplied evidence does not show Paul Graham telling anyone to ignore users.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham said he did not much like talking with users, along with Robert and Trevor.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham wrote that unsuccessful founders also failed to pursue users, among other things.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 9.85,
+  "status": "answered"
+}

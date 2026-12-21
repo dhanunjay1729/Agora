@@ -1,0 +1,12 @@
+{
+  "hash": "43c926f44e58388fd49eca657976e234292c87175ba156d49b19ea5bfc327a76",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 422100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says 'he proposes death as the penalty,' meaning the accuser's proposal. Socrates then asks what his own due is, framing his counter as reward, not death. The claim that Socrates proposed death as his own penalty is contradicted.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 3.73,
+  "status": "0"
+}

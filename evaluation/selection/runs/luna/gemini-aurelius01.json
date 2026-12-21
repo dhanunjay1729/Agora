@@ -1,0 +1,12 @@
+{
+  "hash": "56ee6347161b5739eb96fa46e9d457d20d5baacec30a86b785fbc888f8bd560c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 518675,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 states Verus taught gentleness, meekness, and restraint from anger and passion.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 attributes shamefastness and manlike behaviour to the fame and memory of Marcus’s father.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":3,\"reason\":\"E1 attributes each listed quality and restraint to Marcus’s mother.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":4,\"reason\":\"E1 says his great-grandfather taught him to attend public schools, obtain good teachers at home, and accept the expense.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":5,\"reason\":\"E3 says Marcus received good grandfathers and other family and household members from the gods; it does not say what he learned from them.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":6,\"reason\":\"E3 says divine mercy prevented circumstances that might have led Marcus to transgress against family members.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":7,\"reason\":\"E3 credits the gods with his not being long raised by his father’s concubine and with preserving his youth; he says he delayed acting as a man.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":8,\"reason\":\"E3 says his lord and father curbed pride and vainglory, leading him to think a prince could live at court without a troop of attendants.\",\"support\":\"supported\",\"role\":\"irrelevant\"}]}",
+  "seconds": 5.5,
+  "status": "10000000"
+}

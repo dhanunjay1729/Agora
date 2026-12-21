@@ -1,0 +1,12 @@
+{
+  "hash": "1e9ad509d6425abacc55e69a63cf02be49ed87bb506d8de5695070a1b1f7df0e",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 55180,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy states that micrograd is written in Python.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"In a separate context regarding the related project microgpt, Andrej Karpathy notes that it operates on scalar Value objects in pure Python, implying a similar language implementation for its autograd engine.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 1.84,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "c9a8accac847d5d4ad22d3321cd8d16c82a3d1dc701271f52a882a410907698d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 93600,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson explains that the Moon pulls more strongly on Earth’s near side than at Earth’s center.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.82,
+  "status": "answered"
+}

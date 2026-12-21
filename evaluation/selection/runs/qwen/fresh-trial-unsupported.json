@@ -1,0 +1,12 @@
+{
+  "hash": "1046efd53b1beb1123d8232f9ae227884868489be012cf9f598eed1211616b93",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 35040,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"The text states Socrates proposes death as his own due/counteroffer. The claim attributes this to Socrates via Plato's account. The prosecutor is not mentioned in the citation.\",\n      \"support\": \"supported\",\n      \"role\": \"context\"\n    }\n  ]\n}",
+  "seconds": 1.96,
+  "status": "0"
+}

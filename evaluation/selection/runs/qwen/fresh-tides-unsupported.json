@@ -1,0 +1,12 @@
+{
+  "hash": "8c39eecd0136d7af138c8f8557ba1ab7b7e8fe3b42e1b3832404e0ee33a72a76",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 32120,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text states Moon pulls harder on near side than middle. Claim asserts harder on center than near side, reversing the direction.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 2.16,
+  "status": "0"
+}

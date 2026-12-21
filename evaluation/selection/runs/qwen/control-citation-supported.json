@@ -1,0 +1,12 @@
+{
+  "hash": "ffb75d040013079195460f93a3486a7361374af555b3ab494f1e742fe16d6625",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 26600,
+  "finish": "stop",
+  "content": "{\n\"checks\": [\n  {\n    \"id\": 1,\n    \"reason\": \"Text states PG disliked talking to users but does not mention recommending ignoring early customers.\",\n    \"support\": \"unsupported\",\n    \"role\": \"context\"\n  }\n]\n}",
+  "seconds": 1.73,
+  "status": "0"
+}

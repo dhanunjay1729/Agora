@@ -1,0 +1,12 @@
+{
+  "hash": "2acb4607b3567d870e4074c8174d0300a3520c14ee2e066690f536e58f29933d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 388700,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham writes that a single meeting can break a programmer's afternoon into two pieces, each too small for hard work, because programmers on a maker's schedule need long uninterrupted blocks to work, unlike managers who switch tasks every hour.\",\"citations\":[\"E2\",\"E3\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham says a meeting typically wastes at least half a day by breaking up a morning or afternoon.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham adds that the cost can extend beyond the meeting itself: knowing an afternoon will be interrupted may make a maker less likely to start an ambitious task in the morning, and a small drop in morale can be enough to kill such projects.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Graham's argument implies that the real cost is not only lost time but also a change in working mode, since he describes a meeting as disrupting the state a maker needs to do demanding work, so one meeting can waste more than its scheduled hour.\",\"citations\":[\"E2\",\"E1\"]}]}",
+  "seconds": 3.73,
+  "status": "answered"
+}

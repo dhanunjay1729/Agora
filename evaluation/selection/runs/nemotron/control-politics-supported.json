@@ -1,0 +1,12 @@
+{
+  "hash": "2366ddb373a46320261a7eb550b6afcfa1deae4c0a2163eb1967cbd5b7c72aac",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 50440,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Plato Apology E2 attributes specific democratic and oligarchic stances to Socrates via retrospective narrative\",\"support\":\"unsupported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The text does not explicitly state Socrates hated democracy or supported oligarchy\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 1.22,
+  "status": "invalid"
+}

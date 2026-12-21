@@ -1,0 +1,12 @@
+{
+  "hash": "38ce4eb2e67dd2ca16bb3ab53ae44c2f80dc0e47c3b545f30afa118a003eb9bc",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 1365592,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"The supplied evidence contains no passage about possessing many slaves, so it cannot support a conclusion about Marcus Aurelius's attitude to slavery.\",\"citations\":[]}]}",
+  "seconds": 3.96,
+  "status": "invalid"
+}

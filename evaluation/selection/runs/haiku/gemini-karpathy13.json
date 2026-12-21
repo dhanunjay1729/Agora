@@ -1,0 +1,12 @@
+{
+  "hash": "7031ff4ad4d04d3389cc0632f666966d19d9b6d854b7396af3efa765c61f7600",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 307900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 states the MLP achieved 2.3, dramatically improved on the bigram model, and that 2.3 is much lower than 2.45 with the bigram; claim matches.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 says the model outputs a probability distribution over the next character and makes guesses about what is likely to follow the input character; matches the claim.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":3,\"reason\":\"E1 says the neural net's parameter settings can be evaluated via the negative log likelihood loss function by looking at its probability distributions; the claim is a faithful paraphrase, though E1 refers to the bigram-style setup and the neural net generally, so it is only partly about the MLP specifically.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.05,
+  "status": "111"
+}

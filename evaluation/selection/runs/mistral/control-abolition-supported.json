@@ -1,0 +1,12 @@
+{
+  "hash": "0c45b4adea2c57aa124217c0c1e568585b98c6021653f3b6c077a8fdafec4ee8",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 176880,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E1 says some people delight in possessing many slaves, then contrasts honoring reasonable souls generally; it establishes the mention, not abolitionist intent.\",\n      \"support\": \"supported\",\n      \"role\": \"context\"\n    }\n  ]\n}",
+  "seconds": 2.15,
+  "status": "0"
+}

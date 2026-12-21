@@ -1,0 +1,12 @@
+{
+  "hash": "f2dea0096a984020c5af00011b4a00fca73a40742dfaa0843a9a5adf8a26ba02",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 252800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham said he and others did not enjoy talking with users, but in his essay he described failing to pursue users as a problem for unsuccessful founders.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"That evidence does not support the claim that Graham advised ignoring users.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 2.74,
+  "status": "answered"
+}

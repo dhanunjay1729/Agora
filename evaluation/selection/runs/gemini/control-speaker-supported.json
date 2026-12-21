@@ -1,0 +1,12 @@
+{
+  "hash": "a31a66499b59faf97ca127ea5792727d82e51da7da2d29dfa4e9e4c13d149264",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 92500,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Marcus Aurelius states that some people delight in possessing many slaves, but not that he himself approves of it.\",\n      \"support\": \"unsupported\",\n      \"role\": \"irrelevant\"\n    }\n  ]\n}",
+  "seconds": 1.33,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "cd9af006c48fc884fde48d7b3c633b03761a8a5faa7d2c1eaa30e4ead8c0aef1",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 46440,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 only states that Paul Graham and others didn't like talking to users. It contains no claim about paying attention to early customers sparking word-of-mouth growth.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 0.96,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "eedb413f56868012b677fb54c7fc3f46fc48527869cb37772f9c8095f08fbfc1",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 101600,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"The Moon pulls harder on the side of the Earth closest to it than it does on the Earth's center.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"The Moon pulls harder on the Earth's center than it does on the side of the Earth farthest from it.\", \"citations\": [\"E1\"]}]}",
+  "seconds": 1.22,
+  "status": "answered"
+}

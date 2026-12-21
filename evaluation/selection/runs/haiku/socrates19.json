@@ -1,0 +1,12 @@
+{
+  "hash": "61fd2054c0b7bac9b250b9f3df3b839f114041c026bc45064a40685ddd18f32e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 266500,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The provided passages do not mention any smartphone. They are from Plato's dialogues (as translated by Benjamin Jowett), which describe Socrates drinking hemlock poison in the Phaedo, so the question's premise that Socrates carried a smartphone is unsupported by this evidence.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 2.17,
+  "status": "answered"
+}

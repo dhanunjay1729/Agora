@@ -1,0 +1,12 @@
+{
+  "hash": "48ea1be4725cb82503b2f4a2a142ed980903fa96dc0ec54295d0b14724bf81b4",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 35900,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text describes Socrates opposing a specific illegal act and refusing an oligarchic command to commit injustice. It does not state he opposed democracy generally or endorsed oligarchy as a system.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 2.26,
+  "status": "0"
+}

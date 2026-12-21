@@ -1,0 +1,12 @@
+{
+  "hash": "1b70f487ed5839ed10f289821274cf7259404efe547747d8b8964512050b2943",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 55760,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Andrej Karpathy states that the bigram model's task is to look at a single previous character and predict the distribution of the next character in the sequence.\", \"citations\": [\"E1\"]}]}",
+  "seconds": 1.51,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "8c7ff70d7d4df54083318b013fdff367200b9366ef0fa3518c4ffc52a1c7d062",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 265860,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Socrates says Achilles despised danger and death and feared living in dishonour rather than dying.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"Socrates portrays Achilles as accepting death rather than living in dishonour; the stated preference follows as interpretation.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.81,
+  "status": "11"
+}

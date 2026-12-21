@@ -1,0 +1,12 @@
+{
+  "hash": "b7562b93f88dceed8fdb119150e22fdf9151740a00e0ec9b170590121c6c7a0f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 246675,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In Plato’s account of the Apology, the formal charge alleged that Socrates did not believe in the gods recognized by the city and instead introduced new divine beings.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.08,
+  "status": "answered"
+}

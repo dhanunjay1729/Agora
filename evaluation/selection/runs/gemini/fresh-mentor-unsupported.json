@@ -1,0 +1,12 @@
+{
+  "hash": "e6a9611834dd5229652a75fb5ef560a8a2cf5096c4cef982a0fd6611e431eae5",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 86400,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"The user's claim states Marcus learned to express anger freely, but E1 states he learned to refrain from anger.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.02,
+  "status": "0"
+}

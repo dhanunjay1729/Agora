@@ -1,0 +1,12 @@
+{
+  "hash": "0ade0b2c067d9b5dc2cc11b6390d282c36e555ad9db27aca3f3973707284c007",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 211550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that saturated tanh units have very small derivatives, so they weaken the gradient passed backward; at the extreme outputs of −1 or 1, the gradient stops. This can hinder learning because gradients used to adjust weights are reduced.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 1.71,
+  "status": "answered"
+}

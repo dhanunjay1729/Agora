@@ -1,0 +1,12 @@
+{
+  "hash": "faeb53b932774d83c19f0aaceaea81eb33e4fda035f1791070374e3be88c7346",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 224100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says light would take 6,000 years to arrive, contrasts Earth and traveler times, and identifies the speed of light in the relativity factor. The claim is a faithful paraphrase, but it does not explain that a light-year is the distance light travels in a year; it is context for the question.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.17,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "cbfe9e03f6de91629c2ab8b3b02cfd9fbd0e4d537aba443bf9a8426cc313e833",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 80600,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"The cited text states that Paul Graham recommends paying close attention to early customers for exponential growth.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.22,
+  "status": "0"
+}

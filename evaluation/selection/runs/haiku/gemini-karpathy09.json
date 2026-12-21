@@ -1,0 +1,12 @@
+{
+  "hash": "f55727b35cd83a5a88bdf5e0ec4527a6a3380c89d9958219ddc4ed6bfc7c9f56",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 449100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says to overfit a single small batch by increasing model capacity, verify the lowest achievable loss, and check that label and prediction align at minimum loss; misalignment signals a bug. The 'absence of bugs' wording is a fair inference from that.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E3 says to verify decreasing training loss on a toy model, which should be underfitting, by increasing capacity a bit and checking that loss goes down. It concerns the full toy-model check, not the tiny-batch overfit step.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.58,
+  "status": "11"
+}

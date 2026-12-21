@@ -1,0 +1,12 @@
+{
+  "hash": "afa81b5b6a6fd05762784ae6dbbed68fea6b96c0ec2c03fd4af79370f60694a7",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 58640,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"interpretation\", \"text\": \"Neil deGrasse Tyson explains that traveling at speeds near the speed of light causes time dilation, allowing a traveler to experience only one year of passage while observers on Earth measure thousands of years, thereby linking the constant speed of light (C) to the distance covered in a year.\", \"citations\": [\"E1\", \"E2\"]}]}",
+  "seconds": 1.99,
+  "status": "answered"
+}

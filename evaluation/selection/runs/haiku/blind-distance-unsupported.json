@@ -1,0 +1,12 @@
+{
+  "hash": "519a37e3dc6c6597e484e40b70254678b03c0bac92e05f0f582ae99e88878120",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 291800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage says Tyson describes a parsec as equal to 3.26 light years, not 3.62. It also states that a parsec is a distance and has nothing to do with time, so the claim misquotes the figure.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 2.35,
+  "status": "0"
+}

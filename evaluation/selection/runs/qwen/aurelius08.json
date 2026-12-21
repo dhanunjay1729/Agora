@@ -1,0 +1,12 @@
+{
+  "hash": "2f55c7895b63282b899c069a20b49f05b368579be074bb178f3fd3a9ed0e3ac7",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 46500,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius argues that posthumous fame is insignificant because it relies on the memories of future generations who are themselves mortal, ignorant of true reality, and transient like leaves in nature.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 1.81,
+  "status": "answered"
+}

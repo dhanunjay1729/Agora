@@ -1,0 +1,12 @@
+{
+  "hash": "6da71177fd05f354a0dbed95cc0c4d5b0dd1b5e7215cfe25a1c8e2b38becd999",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 145900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says the 32,000 names are one per line, supporting the claim and answering the formatting question.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.4,
+  "status": "1"
+}

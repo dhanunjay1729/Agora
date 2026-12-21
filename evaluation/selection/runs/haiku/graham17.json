@@ -1,0 +1,12 @@
+{
+  "hash": "9e0f9301ed15ca29d535ef864b55744294e5d9d3d5eaa2e05e12c04904345f6a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 669800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"The evidence does not support the premise that Paul Graham says founders should ignore users. The sources show him admitting a personal dislike of talking to users, but his essay treats neglecting users as a failing.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"documented\",\"text\":\"In a radio interview, Paul Graham said that he and two others, Robert and Trevor, did not much like talking to users.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"In his essay \\\"A Word to the Resourceful,\\\" Paul Graham wrote that unsuccessful founders also failed to pursue funding, users, and new ideas, and that being hard to talk to was a symptom of a broader lack of resourcefulness rather than the cause of failure.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 5.26,
+  "status": "invalid"
+}

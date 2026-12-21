@@ -1,0 +1,12 @@
+{
+  "hash": "faf0e249c91eee8e0954ff16ade9908fee6536e281e300df57b4c52c90cc0dc3",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 179200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Graham recommends paying close attention to a tiny initial customer base, saying it may ideally spark word-of-mouth growth—not that it guarantees growth.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 2.82,
+  "status": "0"
+}

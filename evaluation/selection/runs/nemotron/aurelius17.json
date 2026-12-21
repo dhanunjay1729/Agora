@@ -1,0 +1,12 @@
+{
+  "hash": "1e068e6daaa86d975b277cc23f20b5e4182e84d6f0f8f294b8fa84cd129e164c",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 93500,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius did not argue for abolishing slavery; his Meditations contain no passage advocating the end of the practice.\", \"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 1.11,
+  "status": "answered"
+}

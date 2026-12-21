@@ -1,0 +1,12 @@
+{
+  "hash": "1a94882453a57c3af9dfd5f13afdfcc417d9de2bc7da0ef26f87ce6fae7b47e6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 95100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 says Marcus was taught to endure labor, need few things, and do tasks himself rather than through others; it says nothing about owning many slaves or directly stating an attitude to slavery.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.43,
+  "status": "1"
+}

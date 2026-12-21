@@ -1,0 +1,12 @@
+{
+  "hash": "4ca29b8aad994c6cce1ce4c47062f95228375e3b19939690f5c426807ba9f3f0",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 313300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato’s account in *Crito* says Socrates could have proposed banishment, but it does not state what penalty the prosecutors sought.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 3.67,
+  "status": "answered"
+}

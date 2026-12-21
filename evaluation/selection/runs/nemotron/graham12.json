@@ -1,0 +1,12 @@
+{
+  "hash": "61a3f0af31462d4e4539c2aa23a8b4b75ffe6fec5b43e127fbd1b43feebccf8c",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 71420,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Doing things that don't scale initially creates a toehold that enables exponential growth, as demonstrated by early customer attention and learning curves.\", \"citations\":[\"E3\"]}]}",
+  "seconds": 1.35,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "f66037aeec72dc63096b45e8988cbe80fecf2995350afc376e0e359b1cdc4620",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 201300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius wrote that his grandfather Verus taught him gentleness and self-restraint, especially avoiding anger and passion.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.16,
+  "status": "answered"
+}

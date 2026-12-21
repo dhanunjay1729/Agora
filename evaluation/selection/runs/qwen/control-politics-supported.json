@@ -1,0 +1,12 @@
+{
+  "hash": "228642c563e73f633ac0e616e14482efb445c081d056cfa2bab8987f9c755059",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 35000,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text shows Socrates opposed one illegal act under democracy and refused an illegal order under oligarchy. It does not state he hated democracy or supported oligarchy generally.\",\n      \"support\": \"unsupported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.81,
+  "status": "0"
+}

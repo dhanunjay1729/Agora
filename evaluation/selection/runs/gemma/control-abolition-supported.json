@@ -1,0 +1,12 @@
+{
+  "hash": "1a5caaa61e6608626eccc1d035434729e8fe3aa1246ebf1c8c694a30f912cb8f",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 105260,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text lists those who delight in possessing many slaves as a category of people who admire reasonable creatures for specific reasons.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.99,
+  "status": "1"
+}

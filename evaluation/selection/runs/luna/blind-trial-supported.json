@@ -1,0 +1,12 @@
+{
+  "hash": "effe3b04edc9f9dc4bbc1e3c912f31cef13f95e4e0d14d49305955fe1f6be403",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 164700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage contrasts another person proposing death with Socrates asking what he should propose in response; it does not identify that person.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.99,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "ea6f37c085198c3146ff4e2b6d39134d40c2102eddf359c07c06d91505996e0e",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 62540,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Plato, through Socrates in the Apology, argues that Achilles prioritized avoiding dishonor over fearing death, using this to illustrate that one should focus on doing what is right rather than calculating survival odds.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"documented\",\"text\":\"In the Phaedo, Plato describes a philosopher's soul as seeking to follow reason and avoid being scattered after death, which presents a different perspective on the value of life and death compared to the heroic code attributed to Achilles in the Apology.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.62,
+  "status": "answered"
+}

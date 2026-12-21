@@ -1,0 +1,12 @@
+{
+  "hash": "e6e4ec2508c2c224c1f10cd6cc337114d38ef586845cb122cd83036a8cadb69a",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 87600,
+  "finish": "stop",
+  "content": "{\"checks\": [{\"id\": 1, \"reason\": \"Socrates in Plato's Apology states Achilles despised danger and death, choosing disgrace over it.\", \"support\": \"supported\", \"role\": \"answer\"}]}",
+  "seconds": 1.5,
+  "status": "1"
+}

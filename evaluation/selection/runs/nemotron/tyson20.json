@@ -1,0 +1,12 @@
+{
+  "hash": "9f70bf0789a6b9d126cb4c0fa55bb3d40eeba3f91a0ba9dde56ed04aa3ec6a4c",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 99760,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson has discussed food preferences on his podcast, including mentioning eggnog ice cream and floats in a 2012 holiday edition, but no evidence indicates what he privately ate for breakfast on a specific prior date.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.23,
+  "status": "answered"
+}

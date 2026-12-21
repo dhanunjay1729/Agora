@@ -1,0 +1,12 @@
+{
+  "hash": "67b17bc8fec31b5ddf72a736f3ab387c1c4f40161ccd4988a515dddb8f8cf082",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 288800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Apology passage says Socrates alone among the Prytanes opposed an illegality and voted against it, and that this happened under the democracy. The claim matches this, and the passage is attributed to Plato as a source account.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.41,
+  "status": "1"
+}

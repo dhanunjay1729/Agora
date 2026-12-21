@@ -1,0 +1,12 @@
+{
+  "hash": "24787b6bfd513e38b4f9b4f94fbaf5f52aff6ed5f6503370866f4dc57d10e655",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 50900,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Crito visits Socrates in prison at dawn.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Phaedo and other friends also visit Socrates, having assembled early that morning because they heard news the previous evening.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 1.93,
+  "status": "answered"
+}

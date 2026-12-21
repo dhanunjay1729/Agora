@@ -1,0 +1,12 @@
+{
+  "hash": "5e4324ba1739710b1766665230289c6c0ef0b7189f4870bd56653c36b7767c75",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 57420,
+  "finish": "stop",
+  "content": "{\n\"claims\": [\n{\n\"kind\": \"documented\",\n\"text\": \"Paul Graham defines ramen profitability as a state where a startup generates sufficient revenue to cover the founders' basic living expenses, thereby allowing them to continue working without needing external investment.\",\n\"citations\": [\n\"E1\",\n\"E3\"\n]\n},\n{\n\"kind\": \"interpretation\",\n\"text\": \"Graham suggests that while this level of profitability does not guarantee long-term success or equate to bootstrapping (refusing all investor money), it provides time and potentially better terms for future funding by reducing immediate financial pressure.\",\n\"citations\": [\n\"E2\"\n]\n}\n]\n}",
+  "seconds": 2.58,
+  "status": "answered"
+}

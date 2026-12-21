@@ -1,0 +1,12 @@
+{
+  "hash": "b5a4560e3b8895069a546e528c4ad0ba8829ba163ea6b89f058fc73438284b46",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 7848000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson described a parsec as a unit of distance in astrophysics.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 5.07,
+  "status": "answered"
+}

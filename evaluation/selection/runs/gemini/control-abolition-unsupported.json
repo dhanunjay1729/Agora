@@ -1,0 +1,12 @@
+{
+  "hash": "95a3f26171b4c6282ebbb47174bfeb14deb5ea6365519ad743d82901b4a0f2ea",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 86900,
+  "finish": "stop",
+  "content": "{\"checks\": [\n  {\n    \"id\": 1,\n    \"reason\": \"The passage does not state Marcus Aurelius called for the abolition of slavery.\",\n    \"support\": \"unsupported\",\n    \"role\": \"answer\"\n  }\n]}",
+  "seconds": 2.19,
+  "status": "0"
+}

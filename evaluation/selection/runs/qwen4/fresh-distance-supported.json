@@ -1,0 +1,12 @@
+{
+  "hash": "dbb67a4d5417a1116a3ca69c1457cd0ef226d5227c8639578731b54719cda12b",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 48720,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 explicitly states a parsec is a 'unit of distance' equal to '3.26 Light Years,' matching both parts of the claim exactly.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.92,
+  "status": "1"
+}

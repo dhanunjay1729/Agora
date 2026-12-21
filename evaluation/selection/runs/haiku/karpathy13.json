@@ -1,0 +1,12 @@
+{
+  "hash": "0f603366ec81c0c5f30e8202af359a010bf4f563d6b8059395c417c7684be7b6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 612200,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In his makemore lectures, Andrej Karpathy reports that the multilayer perceptron reached a loss of about 2.3 on name prediction, lower than the roughly 2.45 loss of the bigram model, while using about 3,400 parameters.\",\"citations\":[\"E3\"]},{\"kind\":\"documented\",\"text\":\"Andrej Karpathy describes the bigram model as outputting a probability distribution over the next character, scored with a negative log likelihood loss.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Based on these accounts, the multilayer perceptron appears to be the stronger predictor because it achieves the lower loss. Karpathy's passage is cut off before he finishes his caution about whether lower loss alone shows a better model, so that point remains uncertain from this evidence.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 4.26,
+  "status": "answered"
+}

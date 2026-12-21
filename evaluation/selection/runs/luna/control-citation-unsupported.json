@@ -1,0 +1,12 @@
+{
+  "hash": "67459e3e50fb558e6bbc852e4e95e55f7e9d63438f072977a845d12edc6e58b5",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 156900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Graham and two others did not like talking to users; it does not mention attention to customers or word-of-mouth growth.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 2.32,
+  "status": "0"
+}

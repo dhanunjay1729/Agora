@@ -1,0 +1,12 @@
+{
+  "hash": "b09ebb9a96d65213bd61a5359f2508355241ce23d02fc19289a39a8cc57dfd37",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 81900,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"The author states his grandfather Verus taught him to refrain from anger.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.15,
+  "status": "1"
+}

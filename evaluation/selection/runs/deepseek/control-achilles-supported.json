@@ -1,0 +1,12 @@
+{
+  "hash": "95b0ba5ed488033638197d2fc02e949c45ad3d8fcf20dc1ceb183d4f96b866bc",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 809700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Apology passage says Achilles despised death and feared living in dishonour instead, so he chose death over disgrace.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.45,
+  "status": "1"
+}

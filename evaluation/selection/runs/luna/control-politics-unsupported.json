@@ -1,0 +1,12 @@
+{
+  "hash": "1f8d90e1af3e7c669efd3eb8c45e0a61645f194ddd666fbc3bf1cdc9574cf36c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 190600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Socrates opposed an illegal action during the democracy and refused the Thirty’s unjust order; it does not say he endorsed oligarchy.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 2.53,
+  "status": "0"
+}

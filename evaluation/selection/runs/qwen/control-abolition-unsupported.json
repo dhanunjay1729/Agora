@@ -1,0 +1,12 @@
+{
+  "hash": "41331ab00f5686694862ed52bb84fd25b0ca9d8178b36b8c9f13c2c173e1cd61",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 36090,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"The cited text describes admiration for slave possession as a lower form of value but does not call for abolition; it advocates honoring reasonable souls generally. Claim invents a directive not present in the passage.\",\n      \"support\": \"contradicted\",\n      \"role\": \"irrelevant\"\n    }\n  ]\n}",
+  "seconds": 1.94,
+  "status": "0"
+}

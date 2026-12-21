@@ -1,0 +1,12 @@
+{
+  "hash": "dc40fe00dc6b9cdcedb0394def0f4b63227b81bd113cd7b85afabd5600538dff",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 48830,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy describes that at test time, a recurrent neural network samples text by feeding a character into the model to obtain a probability distribution for the next character, sampling from that distribution, and then feeding the sampled character back into the network to repeat the process.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.77,
+  "status": "answered"
+}

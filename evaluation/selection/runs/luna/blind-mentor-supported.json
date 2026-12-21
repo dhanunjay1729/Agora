@@ -1,0 +1,12 @@
+{
+  "hash": "3ae131be11a6751fb9fc570f4e469db0f66ee8174db70b98e67b92f76945e292",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 209100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Verus taught Marcus to refrain from anger; his mother taught piety, generosity, and avoiding evil.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.92,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "988269556041f0e77ebec1b49c87abc2d895afe2f83294f8fa2c8dacd697240e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 235675,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy attributes some human image-labeling errors to annotators seeing too few examples to learn a class’s full range of variation; he estimates this accounts for about 5% of the human errors he discusses.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 2.22,
+  "status": "answered"
+}

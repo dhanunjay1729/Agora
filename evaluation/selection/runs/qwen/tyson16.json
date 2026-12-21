@@ -1,0 +1,12 @@
+{
+  "hash": "918b6b2186dc6adb4dc0b35bfd3d9a3f9f14d95b7aa7c5ed9eb52f63b7ae56a1",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 48350,
+  "finish": "stop",
+  "content": "{\"claims\": []}",
+  "seconds": 0.98,
+  "status": "insufficient"
+}

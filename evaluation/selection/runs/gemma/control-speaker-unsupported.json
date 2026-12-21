@@ -1,0 +1,12 @@
+{
+  "hash": "9747257649e434fbafde96edaf2fbccd558014591d213abde5e12cb5393e0728",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 107120,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Text lists 'they that delight in the possession of many slaves' as a category of people, not as Marcus describing his own desires.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.0,
+  "status": "0"
+}

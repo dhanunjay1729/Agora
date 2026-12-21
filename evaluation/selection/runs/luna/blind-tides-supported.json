@@ -1,0 +1,12 @@
+{
+  "hash": "0a829520b228d89953d873151a16d82e15413f0e443cde343b8b4de7813c4ac2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 115800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says the Moon pulls harder on Earth’s near side than at its middle; Tyson’s claim directly answers the comparison.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.69,
+  "status": "1"
+}

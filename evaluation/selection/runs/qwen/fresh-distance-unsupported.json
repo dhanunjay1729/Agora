@@ -1,0 +1,12 @@
+{
+  "hash": "550bbdaedd7fdf9a2d41fac53209a04842929a1ec999d2467e5aeceff7a8e5df",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 30130,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Claim asserts parsec measures time and lasts years; text explicitly states it is a unit of distance and neither unit has anything to do with time.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.8,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "20e85b31d48b79aa4c8e3fc8f4aa048d7d74a4cbd2448923e57c78833cf88367",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 368175,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson explains that models using known physics cannot reproduce galaxies and early-universe structure without adding dark matter. He describes one hypothesis in which this unseen matter exerts gravity but does not interact with light, making it detectable through its gravitational effects rather than by seeing it directly.\",\"citations\":[\"E2\",\"E1\"]}]}",
+  "seconds": 3.97,
+  "status": "answered"
+}

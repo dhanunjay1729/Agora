@@ -1,0 +1,12 @@
+{
+  "hash": "5c7e9676505ee588ddd9f6a127c14de47ea697673cf5dbb086f86a3834ae089e",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 285480,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 states Verus taught him to be gentle, meek, and refrain from anger and passion.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 states he learned shamefastness and manlike behavior from the memory of his father.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":3,\"reason\":\"E1 states his mother taught him religion, bounty, avoiding evil, spare diet, and avoiding wealth excesses.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":4,\"reason\":\"E1 states his great-grandfather provided public schools, home teachers, and accepted the excessive charges.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":5,\"reason\":\"E3 states he received good grandfathers, parents, sister, masters, domestics, and kinsmen from the gods.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":6,\"reason\":\"E3 states the mercy of the gods prevented occasion for him to transgress against family.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":7,\"reason\":\"E3 states gods prevented long upbringing by father's concubine and delayed him acting like a man.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":8,\"reason\":\"E3 states his lord and father removed pride and vainglory and taught a prince could live without troops.\",\"support\":\"supported\",\"role\":\"irrelevant\"}]}",
+  "seconds": 3.64,
+  "status": "10000000"
+}

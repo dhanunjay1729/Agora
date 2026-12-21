@@ -1,0 +1,12 @@
+{
+  "hash": "529d6f65ef2f78edc1d2692d1c8d70b095d6f61dd45bd110f446a0c4d8567feb",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 143600,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In Plato’s account, death was proposed as the penalty against Socrates; the passage does not identify his counteroffer.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.06,
+  "status": "answered"
+}

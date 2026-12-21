@@ -1,0 +1,12 @@
+{
+  "hash": "1f1166b546e1fa939f411413ee4ab1c0f2fcae6cc69eb046bf3fb1a5e4e8feb0",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 57280,
+  "finish": "stop",
+  "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Plato reports that Socrates compares rhetoric to cooking because he classifies both as mere experiences or routines focused on producing delight and gratification, rather than genuine arts, grouping them together under the broader category of flattery.\",\n    \"citations\": [\n      \"E1\",\n      \"E3\"\n    ]\n  }\n]\n}",
+  "seconds": 2.06,
+  "status": "answered"
+}

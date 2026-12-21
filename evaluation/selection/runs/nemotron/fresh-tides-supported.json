@@ -1,0 +1,12 @@
+{
+  "hash": "b0c8308eba69591a03e3e4f0c7b8220d5b9f75244df652cc80774b937477d5ed",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 45280,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Tyson states the Moon pulls harder on the near side than at Earth's center, and harder at center than far side due to distance. This is a faithful paraphrase of the cited passage where Tyson describes differential tidal forces.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.03,
+  "status": "1"
+}

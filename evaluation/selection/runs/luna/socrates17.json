@@ -1,0 +1,12 @@
+{
+  "hash": "741540e8e0cc5dd493b627e0468f591f23540c7a7c8c90b5a3ce48be7a1b091c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 256550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Plato’s Meno passage concerns Socrates questioning Meno about a boy’s geometrical knowledge; it does not describe an oracle or establish that Socrates knew everything.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.18,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "11374a00541ebd9ec494c6b8051a571a970af64c15e2b2c9226f97121750aae9",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 51500,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham advises that selecting a cofounder is the most critical decision in starting a company, comparing their importance to real estate location because they are difficult to change later.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"documented\",\"text\":\"Graham notes that startup founders frequently express surprise at how much care is required in choosing and maintaining relationships with cofounders.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.34,
+  "status": "answered"
+}

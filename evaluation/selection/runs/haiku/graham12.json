@@ -1,0 +1,12 @@
+{
+  "hash": "3f80b09a56b06ed68f3d7df7afe015cfb52eff1e49e1f2164a44e8b86d22f8da",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 562700,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham says the startup version of this idea is to do things that don't scale: by giving close attention to a tiny initial group of customers, a company may set off exponential growth through word of mouth.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham applies the same principle to learning, noting that early effort to gain a foothold makes later progress easier, since each bit learned lowers the cost of learning more.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham argues that nearly every startup needs some laborious, unscalable work at the start, and proposes describing a startup as the product it will build paired with the unscalable steps taken initially to get it going.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"Taken together, these passages suggest that Graham sees unscalable early work as a way to build a small base of users or skill that then compounds, so the scalable growth comes from the early foundation rather than from the early effort being scalable itself. The sources do not give a detailed mechanism beyond word of mouth and easier later learning.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 5.09,
+  "status": "answered"
+}

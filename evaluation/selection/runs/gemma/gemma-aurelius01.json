@@ -1,0 +1,12 @@
+{
+  "hash": "e5d70873e25d1c6c200bba17a47d5e0c3190c02c82954a20b2640c8b8c2be8fc",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 97020,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 states Marcus learned tenderness/meekness and to avoid anger/passion from his grandfather Verus.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.86,
+  "status": "1"
+}

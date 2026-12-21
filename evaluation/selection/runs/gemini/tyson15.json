@@ -1,0 +1,12 @@
+{
+  "hash": "5c95b3ba421c151e4eed2dfb8f1d73a3855e133175f977b73b553d6062a3cffb",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 216600,
+  "finish": "stop",
+  "content": "{\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Tyson suggests that science and religion, as currently practiced, have no common ground because science relies on experimental verification while religion relies on faith, making their approaches to knowledge irreconcilable.\",\n    \"citations\": [\"E3\"]\n  },\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Tyson views scientific literacy as a form of inoculation or a vaccine against pseudoscience, suggesting it can prevent susceptibility to those who might exploit ignorance of natural law.\",\n    \"citations\": [\"E2\"]\n  },\n  {\n    \"kind\": \"interpretation\",\n    \"text\": \"Tyson implies that teaching creationism as science is problematic because it misrepresents creationism as a scientific endeavor rather than a religious belief, which he distinguishes from science.\",\n    \"citations\": [\"E2\"]\n  }\n]}",
+  "seconds": 1.33,
+  "status": "answered"
+}

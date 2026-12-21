@@ -1,0 +1,12 @@
+{
+  "hash": "2bb21080917d33e8432da6f1937661377f6a1eb511f61117275698dc9d04b9f3",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 59120,
+  "finish": "stop",
+  "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Marcus Aurelius argues that Stoicism does not require indifference to others, but rather a balanced social conduct where one avoids being obnoxious or overly yielding while also refusing to act like an ungrateful person.\",\n      \"citations\": [\n       \"E1\"\n      ]\n    },\n    {\n      \"kind\": \"interpretation\",\n      \"text\": \"The text suggests that caring about external validations or worldly things is foolish, implying that a Stoic should prioritize internal virtue over the esteem of others rather than ignoring people entirely.\",\n      \"citations\": [\n       \"E2\",\n       \"E3\"\n      ]\n    }\n  ]\n}",
+  "seconds": 3.06,
+  "status": "answered"
+}

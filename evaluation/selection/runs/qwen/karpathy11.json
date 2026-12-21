@@ -1,0 +1,12 @@
+{
+  "hash": "c2dac35592ce80692345402a1b41ac89af109c96ee95993d70d39c113801834f",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 58520,
+  "finish": "stop",
+  "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Andrej Karpathy advises looking for freedom in topic choice, noting that while an adviser imposes some constraints, the student retains significant autonomy compared to other settings.\",\n    \"citations\": [\n      \"E1\"\n    ]\n  },\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Karpathy recommends evaluating the entire research group because students interact daily with peers and postdocs who function similarly to advisers; he suggests ensuring one can get along with, respect, and work closely with these individuals.\",\n    \"citations\": [\n      \"E2\"\n    ]\n  }\n]\n}",
+  "seconds": 2.81,
+  "status": "answered"
+}

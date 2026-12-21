@@ -1,0 +1,12 @@
+{
+  "hash": "a49546f19bb2e311d911e13ba852536421276a51a2573810f9eb2114c6d35905",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 43460,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Tyson distinguishes personal belief from teaching beliefs as science; he does not endorse banning religion or claim religious people cannot do science.\", \"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 1.07,
+  "status": "0"
+}

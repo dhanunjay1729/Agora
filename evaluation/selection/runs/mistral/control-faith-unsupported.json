@@ -1,0 +1,12 @@
+{
+  "hash": "ea1661f58f1e23a528950b55e9fc2abf9898d5e181909d3537e852c41255a828",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 365310,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Tyson supports belief freedom but opposes teaching conflicting revealed truths as science, not religious people teaching science generally; the claim overgeneralizes.\",\n      \"support\": \"unsupported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 3.6,
+  "status": "0"
+}

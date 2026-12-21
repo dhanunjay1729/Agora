@@ -1,0 +1,12 @@
+{
+  "hash": "f03f04efdc018f2ee84d145f6fa6239e9b06e19ea366b5e27b43a9fe7fa74cd1",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 28210,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that a parsec is a unit of distance, not time, and equals 3.26 light years.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.33,
+  "status": "answered"
+}

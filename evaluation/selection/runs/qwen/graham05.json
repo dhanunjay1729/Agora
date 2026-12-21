@@ -1,0 +1,12 @@
+{
+  "hash": "5d660cdc9e3f52134f29bf6e2212d19e5b63072c7ad96a20298773aa99416632",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 55960,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham argues that a single meeting can ruin a programmer's afternoon because it breaks their focused work period into smaller fragments that are too short for complex tasks, and forces a disruptive shift in mental mode.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Graham suggests this occurs because programmers operate on a 'maker's schedule' which requires long, uninterrupted blocks of time, unlike the 'manager's schedule' which accommodates frequent context switching.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.93,
+  "status": "answered"
+}

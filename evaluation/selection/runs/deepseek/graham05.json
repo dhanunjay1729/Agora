@@ -1,0 +1,12 @@
+{
+  "hash": "9183299a881d2a7a6509ffe9f58f0b8740f0a2d42f67e799df9ad10a49c1840c",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 1334400,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham explains that on the maker's schedule, a single meeting can destroy a whole afternoon because it splits the time into two pieces, each too small to accomplish anything difficult.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Graham adds that the meeting must also be remembered and attended, and that it does not merely switch the person from one task to another but changes the mode in which they work.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Graham writes that a meeting commonly costs at least half a day by breaking up a morning or afternoon, and that it can have a cascading effect, since knowing the afternoon will be interrupted makes him less likely to begin something ambitious earlier.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Graham's premise is that programmers dislike meetings because they follow a different schedule from other people, and that meetings therefore cost them more.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"Connecting these points, the expense for a programmer comes not only from the meeting's own length but from the fragmentation of the remaining time and the cognitive overhead of anticipating and remembering it.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 3.41,
+  "status": "answered"
+}

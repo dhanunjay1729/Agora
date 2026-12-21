@@ -1,0 +1,12 @@
+{
+  "hash": "c57d1c08da84ca9a6426655c5b5dd33db171c046254fa4b1bf370c304a063d77",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 1468492,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham writes that paying a ridiculous amount of attention to a tiny initial set of customers can, ideally, kick off exponential growth through word of mouth.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham says the same principle applies to anything that grows exponentially, giving learning as an example: the initial effort to get a toehold is worthwhile because learning becomes easier as one learns more.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham argues that the need to do something unscalably laborious to get started is nearly universal, and suggests treating startup ideas as pairs of what will be built plus the unscalable things done initially to get the company going.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"In Graham's account, unscalable actions serve as an initial seed or toehold that may initiate growth, rather than as the scalable mechanism itself.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 4.76,
+  "status": "answered"
+}

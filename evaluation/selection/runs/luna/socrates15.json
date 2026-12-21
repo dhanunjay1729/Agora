@@ -1,0 +1,12 @@
+{
+  "hash": "99614a94f9cef4276d67fda7427a9afc5c76698e52816940d1ce3a4d668ad3e0",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 278925,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Plato’s Crito portrays Socrates as rejecting the many’s opinions as the measure of justice, but it does not show him endorsing oligarchy; criticizing majority judgment alone does not establish support for rule by a few.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.49,
+  "status": "answered"
+}

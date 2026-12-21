@@ -1,0 +1,12 @@
+{
+  "hash": "81caa6809ee6152affe292361b376cd2b85160c02bb11ff5d78cf03cbbd2cb8a",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 60490,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"According to Plato's account in the Gorgias, Socrates argues that committing injustice is a greater evil than suffering it because doing wrong is more disgraceful and exceeds in evil, whereas suffering does not exceed in pain or evil.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Socrates ranks committing injustice higher as an evil because he views punishment as a corrective measure for wrongdoing, implying that escaping punishment allows the soul to remain corrupted, which constitutes a greater harm than the physical or emotional pain of being victimized.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.19,
+  "status": "answered"
+}

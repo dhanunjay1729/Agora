@@ -1,0 +1,12 @@
+{
+  "hash": "9bd2e986994f56938fe9171493eaa9cb018eac49d2c409fd2b49768228dcd622",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 419300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Apology passages say Achilles, warned he would die after killing Hector, despised danger and feared living in dishonour more, so he chose to die avenging Patroclus. This directly reverses the user's premise.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The cited text has Socrates say a good man should not calculate the chance of living or dying, only whether his acts are right or wrong. This is background to the Achilles point, not a direct answer.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.39,
+  "status": "11"
+}

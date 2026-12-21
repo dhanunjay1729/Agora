@@ -1,0 +1,12 @@
+{
+  "hash": "bfecfd88ad987fbace1a9b672aca9cf89b51b9891e5841add9c52203fdf2cbd3",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 888592,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Tyson said the problem arises when people who want to learn science believe creationism is science, which leaves them removed from the frontier of cosmic discovery.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Tyson wrote that scientific claims rest on experimental verification while religious claims rest on faith, calling these irreconcilable approaches to knowing.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"The supplied evidence does not show Tyson drawing an explicit distinction framed as religious freedom versus teaching creationism as science; his nearest contrast is between science's experimental verification and religion's faith, alongside his objection to treating creationism as science.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 2.35,
+  "status": "answered"
+}

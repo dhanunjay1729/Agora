@@ -1,0 +1,12 @@
+{
+  "hash": "eb3ad0f503e7614d5ce13da13c565676214b1f9ebc8b2fe211a1cdd898355b7a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 364300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage has Socrates first propose a mina, then, at his friends' urging, say thirty minae, with Plato among the sureties, and conclude 'Let thirty minae be the penalty.' The claim that Socrates proposed thirty minae is faithful, but it concerns the defendant's proposal, not the prosecutors' sought penalty.\",\"support\":\"supported\",\"role\":\"irrelevant\"}]}",
+  "seconds": 3.0,
+  "status": "0"
+}

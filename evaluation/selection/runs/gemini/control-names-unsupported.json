@@ -1,0 +1,12 @@
+{
+  "hash": "ccf0f784ed2a97831a5076569a42be93fd1c0a37ae4efa88f5014ddbffab3724",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 67500,
+  "finish": "stop",
+  "content": "{\"checks\": [{\"id\":1,\"reason\":\"Karpathy states his model hallucinates and generates new names, but does not state that all its output is false.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 1.33,
+  "status": "0"
+}

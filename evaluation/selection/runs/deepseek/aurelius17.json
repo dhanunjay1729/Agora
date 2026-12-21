@@ -1,0 +1,12 @@
+{
+  "hash": "2a6d3d31fc1651367cf30c7cb011f54767b9bf915130bf5bfca4a442367ac2a6",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 916192,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In the three supplied excerpts from Marcus Aurelius's Meditations, as translated by Meric Casaubon, the passages concern charity and mutual society (E1), a quotation of Plato on justice, duty, and fear of shame (E2), and accepting death as a natural dismissal from life (E3); none of them mentions slavery or calls for its abolition.\",\"citations\":[\"E1\",\"E2\",\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"The question's premise that Marcus Aurelius clearly called for abolishing slavery is not supported by the evidence provided, so no passage here proves such a call; the excerpts simply do not address the topic.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 2.5,
+  "status": "answered"
+}

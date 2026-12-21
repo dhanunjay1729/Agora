@@ -1,0 +1,12 @@
+{
+  "hash": "4d9ba59008166770c65d8792d98c5db05193ec8e9961b58e045516c66c34dfc8",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 86940,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 explicitly defines a parsec as a unit of distance equal to 3.26 light years.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.3,
+  "status": "1"
+}

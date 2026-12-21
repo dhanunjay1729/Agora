@@ -1,0 +1,12 @@
+{
+  "hash": "34a03953da1641dfdc50f37ae3ef3a5b6acc7aec963ec527fffdebb4df2ce79c",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 288500,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Marcus Aurelius learned gentleness, meekness, and to avoid anger and passion from his grandfather Verus.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius learned manlike behavior and shamefastness from the memory of his father.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius's mother taught him to be religious, bountiful, to avoid intending or doing evil, to be content with little, and to shun excesses related to wealth.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius's great-grandfather supported his education by ensuring he attended public schools and hired private tutors, even if it incurred significant expenses.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius received good grandfathers, parents, a sister, masters, domestics, and kinsmen from the gods.\", \"citations\": [\"E3\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius attributes his avoidance of transgressing against his family to the mercy of the gods, which prevented problematic situations.\", \"citations\": [\"E3\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius was prevented by the gods from being raised by his father's concubine and preserved his youth, not acting like a man before he was ready.\", \"citations\": [\"E3\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius's lord and father helped him to be free of pride and vainglory, leading him to believe that a prince could live at court without excessive attendants.\", \"citations\": [\"E3\"]}]}",
+  "seconds": 6.33,
+  "status": "answered"
+}

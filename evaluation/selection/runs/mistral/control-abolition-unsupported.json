@@ -1,0 +1,12 @@
+{
+  "hash": "d40fa199a2802f8554e52a7dd2ce0a1c344aa34766c47d4809fdcf9c61bb2067",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 189480,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage discusses human admiration and valuing reason; it neither calls for abolition nor states Marcus Aurelius’s policy on slavery.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 1.9,
+  "status": "0"
+}

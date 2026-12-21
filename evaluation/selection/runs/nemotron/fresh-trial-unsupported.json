@@ -1,0 +1,12 @@
+{
+  "hash": "b11e1dd7efc6b361e7776147fd7a02dc238a22a4f9fe96093118ba427a8ae037",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 44360,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Comparing the document claim that Socrates proposed death to the E1 passage text.\",\"support\":\"contradicted\",\"role\":\"context\"}]}",
+  "seconds": 0.83,
+  "status": "0"
+}

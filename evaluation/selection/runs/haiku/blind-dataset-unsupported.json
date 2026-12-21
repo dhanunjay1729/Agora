@@ -1,0 +1,12 @@
+{
+  "hash": "41fd2b727a3623e642ab9556b17be4d21706a50818163d47a40de7b214c4eefa",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 210300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says microgpt uses 32,000 names, 'one per line', which states the opposite of placing all names on a single line.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.9,
+  "status": "0"
+}

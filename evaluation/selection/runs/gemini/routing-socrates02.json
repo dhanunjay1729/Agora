@@ -1,0 +1,12 @@
+{
+  "hash": "89347ea1d9ff63cadcae676acdd8706d668cfa0d2bff882c32a42d4dec611edd",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 75900,
+  "finish": "stop",
+  "content": "{\"checks\": [{\"id\": 1, \"reason\": \"Plato's Apology states Socrates proposed thirty minae, with friends as sureties, as his penalty.\", \"support\": \"supported\", \"role\": \"answer\"}]}",
+  "seconds": 1.06,
+  "status": "1"
+}

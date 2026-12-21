@@ -1,0 +1,12 @@
+{
+  "hash": "b4459e7bc18a362d39c82f091937b171c6f184b392d61159fbe46567707fc08e",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 112040,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text states Achilles 'despised danger and death' and 'feared rather to live in dishonour' than to die.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.07,
+  "status": "1"
+}

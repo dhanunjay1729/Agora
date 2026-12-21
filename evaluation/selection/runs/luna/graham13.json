@@ -1,0 +1,12 @@
+{
+  "hash": "095ba18cda5ebee8f54df093c0621e9fc02cdf8e4cf29e800d7381248a82955f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 363550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham describes founder mode as involving delegation while allowing managers different degrees of autonomy, with those boundaries able to change as managers earn trust. He says this makes founder mode more complicated than manager mode, which he does not detail here, and argues that founder mode works better.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"Paul Graham’s account supports a comparison about flexible delegation, but it does not explain how either mode specifically works across multiple reporting levels.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 4.7,
+  "status": "answered"
+}

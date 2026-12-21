@@ -1,0 +1,12 @@
+{
+  "hash": "0f9622ca154e6e29709759b702361abd32e3f4c48fc668fa02f43ed570062ff0",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 734200,
+  "finish": "length",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"The supplied passages do not support the premise that Tyson draws a distinction between religious freedom and teaching creationism as science. None of the three passages discusses religious freedom or the legal or civil rights side of teaching creationism.\",\"citations\":[\"E1\",\"E2\",\"E3\"]},{\"kind\":\"documented\",\"text\":\"In a 2014 podcast transcript, Neil deGrasse Tyson argues that scientific literacy protects people from pseudoscience, which he links to creationism being presented as science. He describes this protection as a kind of vaccine against those who would exploit public ignorance of natural law.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"",
+  "seconds": 6.06,
+  "status": "length"
+}

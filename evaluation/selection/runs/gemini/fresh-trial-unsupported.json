@@ -1,0 +1,12 @@
+{
+  "hash": "1d0df4c16f2892d12066801e18946f9a300397c0e3d3c0c754171983bd201008",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 79300,
+  "finish": "stop",
+  "content": "{\"checks\": [{\"id\": 1, \"reason\": \"The passage states that Socrates himself proposed death as the penalty.\", \"support\": \"supported\", \"role\": \"answer\"}]}",
+  "seconds": 1.03,
+  "status": "1"
+}

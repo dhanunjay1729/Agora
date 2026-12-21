@@ -1,0 +1,12 @@
+{
+  "hash": "c8a9bd1a88d9cb6006661ca3750e72b39dacdb173ca3b178a3d1d99d92e9d9b3",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 190800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Plato says Achilles feared dishonor and failing to avenge his friend more than death, choosing death rather than dishonor.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.27,
+  "status": "1"
+}

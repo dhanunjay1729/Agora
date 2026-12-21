@@ -1,0 +1,12 @@
+{
+  "hash": "0e43841228c027ed359d96c7af74a27c98994058803c337c5709761099e6d5cd",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 30580,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius stated that he learned from his mother to be religious, bountiful, to refrain from doing or intending evil, to be content with a simple diet, and to avoid the excesses associated with wealth.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.72,
+  "status": "answered"
+}

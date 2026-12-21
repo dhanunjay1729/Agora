@@ -1,0 +1,12 @@
+{
+  "hash": "e1ca7709bab8eadc165bac909260bc7f493d00cb3d55c912e5e0966ed5dce524",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 214000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Tyson says people may believe freely, but opposes teaching revealed claims as science when they conflict with verifiable truths; the passage does not say religious people cannot do science.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.72,
+  "status": "1"
+}

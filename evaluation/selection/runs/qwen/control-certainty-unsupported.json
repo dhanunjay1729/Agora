@@ -1,0 +1,12 @@
+{
+  "hash": "0c44f984e6564a7e7fea35d167e527ea3e727a8400b6210e68afcfa603b01ba5",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 31560,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text states paying 'ridiculous amount of attention' to early customers is ideal for growth. Claim says Graham recommends ignoring them. Text contradicts claim.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.78,
+  "status": "0"
+}

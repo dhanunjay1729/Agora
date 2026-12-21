@@ -1,0 +1,12 @@
+{
+  "hash": "50a1dcb97d373e282d70b06765b7a332e99b80bd890fda658af822cc86e035eb",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 300550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson describes two possible approaches: heat one side of the asteroid with neutron radiation so material jets away and pushes it off course, or attach slow, steady rockets to nudge it. He says acting early could make a small nudge sufficient.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.86,
+  "status": "answered"
+}

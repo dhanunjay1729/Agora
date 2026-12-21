@@ -1,0 +1,12 @@
+{
+  "hash": "dec21b6b7daeb88a2f67ca2c7c39d7834182fb266b87d4bcafc6c3045a6bd772",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 184400,
+  "finish": "stop",
+  "content": "{\"checks\": [{\"id\": 1, \"reason\": \"The text states a meeting can 'blow a whole afternoon' by breaking it into two pieces 'too small to do anything hard in'.\", \"support\": \"supported\", \"role\": \"answer\"}, {\"id\": 2, \"reason\": \"The text notes meetings for those on a maker's schedule 'change the mode in which you work' rather than just switching tasks.\", \"support\": \"supported\", \"role\": \"answer\"}, {\"id\": 3, \"reason\": \"The text says meetings 'cost them more' because they are on a different schedule than managers, whose days are cut into hour intervals.\", \"support\": \"supported\", \"role\": \"answer\"}]}",
+  "seconds": 1.66,
+  "status": "111"
+}

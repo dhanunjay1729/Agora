@@ -1,0 +1,12 @@
+{
+  "hash": "56cf520f8f2c075bb80917cc7c49d1a51bcced67c16dd249559c5aacfb48be80",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 159400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says a parsec is a distance equal to 3.26 light-years, not a time interval; it supports the claim’s attribution to Tyson.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.55,
+  "status": "1"
+}

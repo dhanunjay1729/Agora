@@ -1,0 +1,12 @@
+{
+  "hash": "cc6993c87b6ad6ab590580c4691b878dcef3b469cc6da8e77352ae2039f2112f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 256800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Passage says to overfit one batch of only a few examples, e.g. as little as two. Claim matches.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"Passage says to increase model capacity (e.g. add layers or filters) and verify reaching lowest achievable loss (e.g. zero). Claim matches; 'advises' is a fair reading.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":3,\"reason\":\"Passage says Karpathy likes to visualize label and prediction on the same plot and ensure they align once minimum loss is reached; if not, there is a bug. Claim matches.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.9,
+  "status": "111"
+}

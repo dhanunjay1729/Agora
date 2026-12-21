@@ -1,0 +1,12 @@
+{
+  "hash": "86bffd2c1eea4c4968080f63f76e61ec547ea7a245c96ef368404953d52aadef",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 51130,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"interpretation\", \"text\": \"Marcus Aurelius credits the person who raised him for teaching him to avoid idle pursuits and frivolous factions, such as those in the circus or amphitheatre.\", \"citations\": [\"E2\"]}]}",
+  "seconds": 1.56,
+  "status": "answered"
+}

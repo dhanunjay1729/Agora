@@ -1,0 +1,12 @@
+{
+  "hash": "dc9cb223d0561bd10d9453e8b9ca83e854b11f1234aee99c0c1fb94eb8544b64",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 58230,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius presents the possibility that all things, including Alexander of Macedon and his mule dresser, are either resumed into original rational essences or scattered into atoms as one of two potential outcomes for the dead.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Marcus uses this atomic hypothesis alongside the rational essence theory to illustrate the impermanence and equality of all human conditions in death, rather than asserting atomism as a factual cosmological model.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.54,
+  "status": "answered"
+}

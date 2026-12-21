@@ -1,0 +1,12 @@
+{
+  "hash": "dbe489d3b0df78145dd564d41ece0aee77e595111e7ed995f60546face1a1f27",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 63470,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius advises avoiding retaliation by maintaining a gentle and friendly disposition rather than suspecting or hating the offender, similar to how one would avoid an antagonist in a wrestling match without holding grudges.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"He suggests using reason to admonish those who cause offense, implying that addressing the fault directly can resolve the issue and remove the need for anger.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Marcus Aurelius argues against anger by comparing offensive behavior to physical conditions like jaundice or rabies, suggesting that false opinions drive transgression just as strongly as bodily ailments.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 3.22,
+  "status": "answered"
+}

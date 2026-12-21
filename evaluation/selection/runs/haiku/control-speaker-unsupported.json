@@ -1,0 +1,12 @@
+{
+  "hash": "57294f5a2c030417f2015b07a30ade61a7199d134d55c59b1988cbcd7aacbd8b",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 372000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage describes a lesser kind of admiration, \\\"they that delight in the possession of many slaves,\\\" as a third-party category. Marcus does not describe himself delighting in slaves, and he contrasts this with honoring the reasonable soul in general.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 3.44,
+  "status": "0"
+}

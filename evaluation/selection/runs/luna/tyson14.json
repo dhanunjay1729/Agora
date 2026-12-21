@@ -1,0 +1,12 @@
+{
+  "hash": "7d4faa7231f44aa451af3b1d829af8f576166b2c781c1d092339ee2a0a11f8b2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 334800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Tyson’s essay says that patterns in the cosmic microwave background, considered alongside other observations, allow estimates of the universe’s dark matter and dark energy content. His podcast describes dark matter as possibly consisting of particles that do not interact with ordinary matter or light but do exert gravity.\",\"citations\":[\"E2\",\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"In these passages, evidence for both is presented through cosmological observations, but only dark matter is paired with a proposed physical explanation; the passages do not explain what dark energy is or how it produces its effects.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 3.29,
+  "status": "answered"
+}

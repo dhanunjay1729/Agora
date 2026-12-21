@@ -1,0 +1,12 @@
+{
+  "hash": "464b23e4c1aea7567cb1bad4f390febe57c4e0e111c304ce574ae8505b367a15",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 61710,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson proposed using neutron bombs to heat one side of an asteroid, causing material to spew forth and recoil the object out of its collision path, or alternatively attaching slow but steady rockets to nudge it away.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"This suggests that effective defense requires early detection and cataloging of large Earth-crossing objects to allow sufficient time for such maneuvers.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.01,
+  "status": "answered"
+}

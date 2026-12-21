@@ -1,0 +1,12 @@
+{
+  "hash": "cf31f6ca6a9bfa1fdc65cb25116612a34c91f0f17cc1bf1fed4cf20a17e14b15",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 50550,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Paul Graham stated that he, along with Robert and Trevor, did not enjoy talking to users very much.\", \"citations\": [\"E1\"]}, {\"kind\": \"interpretation\", \"text\": \"Graham's admission of disliking user interaction does not constitute advice to ignore them; rather, his essays suggest that failing to engage with users is a symptom of deeper resourcefulness issues in unsuccessful startups.\", \"citations\": [\"E2\"]}]}",
+  "seconds": 2.63,
+  "status": "answered"
+}

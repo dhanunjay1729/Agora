@@ -1,0 +1,12 @@
+{
+  "hash": "92545101f908a53d3f8fe313a47103c38b58bc76e6b2582bbdd7f430000fa85a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 224400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says a parsec is a unit of distance in astrophysics equal to 3.26 light years, and that neither has to do with time. The claim matches on both the distance measure and the 3.26 light-year figure.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.83,
+  "status": "1"
+}

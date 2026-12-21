@@ -1,0 +1,12 @@
+{
+  "hash": "485a416c4e91a878c29bc08b5afe9948dfeaf034a64c56955672b9b4294090cf",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 66780,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 explicitly states Achilles (son of Thetis) 'feared rather to live in dishonour' and 'utterly despised danger and death,' attributed to Socrates' speech in Plato's Apology. Claim faithfully paraphrases this.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.79,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "c9b483a7b6f3a50b1a8631630fdb1a49b1a8c113ffc5d85b9513101a21205dde",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 162800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Crito favors the judgment of someone who understands justice over popular opinion; it does not explain why Socrates questioned people considered wise.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.46,
+  "status": "1"
+}

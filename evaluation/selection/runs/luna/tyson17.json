@@ -1,0 +1,12 @@
+{
+  "hash": "dccc5063f9d894801912aa0eb9fa9632627237ad6d1ec88dd59905da25c386ca",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 206675,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. In a podcast passage, Neil deGrasse Tyson says people are free to believe what they want; he objects to presenting religious beliefs that conflict with verifiable facts as science, not to religion itself.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.85,
+  "status": "answered"
+}

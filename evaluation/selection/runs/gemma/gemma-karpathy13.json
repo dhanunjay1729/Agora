@@ -1,0 +1,12 @@
+{
+  "hash": "1a04bc0e09144c2d23bc4cfce88ee723e4208c8d687efd990c67c3a898559232",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 105820,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 explicitly states a simple neural net achieved 2.3, dramatically improving on the bigram model's 2.45 loss.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.11,
+  "status": "1"
+}

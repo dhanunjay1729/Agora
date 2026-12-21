@@ -1,0 +1,12 @@
+{
+  "hash": "236605dfc36352ef12cf4f59f3d0219e2e1dad312ff342289081e611875056b3",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 130100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says a parsec is a unit of distance equal to 3.26 light-years, not a measure of time.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.88,
+  "status": "0"
+}

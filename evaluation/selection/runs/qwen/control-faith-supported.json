@@ -1,0 +1,12 @@
+{
+  "hash": "10faff5ebe8e074e176b087ed05543005d32598a3455b2c120ee8de70aa8b54f",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 32860,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text states Tyson defends freedom of belief and opposes teaching conflicting beliefs as science, not banning religion or claiming religious people cannot do science.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.82,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "be64de8da037db87ab8b1c33d9b2f820ba8332dc19e413bc52d74bb3ecd9b810",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 305100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage has Paul Graham saying he and his co-founders 'didn't like talking to users very much, and I didn't either.' That supports 'disliked' as a close paraphrase. It does not address whether he recommends ignoring early customers.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.64,
+  "status": "0"
+}

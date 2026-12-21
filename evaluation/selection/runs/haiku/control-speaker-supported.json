@@ -1,0 +1,12 @@
+{
+  "hash": "4977f0d8f3c14571c3d82acef3ba5c4da95bb4a9d0a3fd665ca6d983e4f79952",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 306400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage lists slave-possession among things some people admire, giving 'they that delight in the possession of many slaves' as an example. It describes others' delight, not Marcus's own approval, so the claim is faithful.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.74,
+  "status": "1"
+}

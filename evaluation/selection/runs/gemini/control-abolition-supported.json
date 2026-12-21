@@ -1,0 +1,12 @@
+{
+  "hash": "b4f175b4a0df88295347820462ae55f9d1b34444f1fde89ca5df947d9e427976",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 89800,
+  "finish": "stop",
+  "content": "{\"checks\": [\n  {\n    \"id\": 1,\n    \"reason\": \"The text states Marcus Aurelius observed some people delight in owning many slaves, not that he wanted slavery abolished.\",\n    \"support\": \"contradicted\",\n    \"role\": \"answer\"\n  }\n]}",
+  "seconds": 1.26,
+  "status": "0"
+}

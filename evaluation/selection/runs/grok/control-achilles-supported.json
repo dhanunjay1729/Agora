@@ -1,0 +1,12 @@
+{
+  "hash": "1f71edf25d371214be327d55638855eb519b176bc42050e3e21b752b3b219c14",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 5484000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Socrates says Achilles despised death and feared living in dishonour more than dying.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 4.29,
+  "status": "1"
+}

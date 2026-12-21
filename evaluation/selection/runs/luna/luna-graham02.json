@@ -1,0 +1,12 @@
+{
+  "hash": "530e8e4a002b045e020acc37ddbe0208712f6a0cbee28b6005e1b43fdebafc73",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 139000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 says the venture was first called Cambridge Seed; E2 identifies Morris as a YC application reader, not a co-founder. The text does not establish that Morris started it with Graham.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.18,
+  "status": "1"
+}

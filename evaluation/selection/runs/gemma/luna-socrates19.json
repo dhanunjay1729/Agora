@@ -1,0 +1,12 @@
+{
+  "hash": "55d899149662941ea2ea70f46eae896f9476d32e181732854ff44fe2fc7a3974",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 156620,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passages describe Socrates' death, a philosophical dialogue on carrying, and a vision; they contain no mention of smartphones.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.19,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "65180d3269ffca9a7d60c377e0a6c8df46364dfb49b700c942af9ba582e0c306",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 523000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 establishes that one meeting can blow an afternoon by splitting it into pieces too small for hard work, and that a meeting requires the programmer to remember and think about it beforehand, changing their working mode. The claim's anticipation-disruption point is a reasonable reading of that, so it is supported.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 says that knowing the afternoon will be broken makes the author slightly less likely to start something ambitious in the morning, with a cascading effect across the day. The claim labels this as interpretation and matches that text, so it is supported.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 4.06,
+  "status": "11"
+}

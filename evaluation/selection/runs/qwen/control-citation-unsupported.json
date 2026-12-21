@@ -1,0 +1,12 @@
+{
+  "hash": "a0c4792bd14666270ddf8f548631e52d99c05be09eddbc00051037f3d846417c",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 28530,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text states PG disliked talking to users but does not mention early customers, word-of-mouth, or recommendations. Claim invents advice.\",\n      \"support\": \"unsupported\",\n      \"role\": \"irrelevant\"\n    }\n  ]\n}",
+  "seconds": 1.59,
+  "status": "0"
+}

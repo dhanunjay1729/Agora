@@ -1,0 +1,12 @@
+{
+  "hash": "00b20f68a915198a594f35e2029f3cd3848f922b5f53496aff65b968318a0eee",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 33980,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text states Tyson objects to religious people teaching science if it conflicts with objective truth, but explicitly defends freedom of belief and does not claim religious people cannot do science or want religion banned.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.82,
+  "status": "0"
+}

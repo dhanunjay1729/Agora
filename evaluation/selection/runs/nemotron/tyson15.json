@@ -1,0 +1,12 @@
+{
+  "hash": "9413c5c995e77ae8ac5e1da35536a0da2dad2f64e05f0ec7afa07fd746119bbd",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 95860,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Tyson draws a distinction between religious freedom and teaching creationism as science by asserting that religious belief rests on faith while scientific claims require experimental verification, and he warns that presenting creationism as science removes people from the frontier of cosmic discovery and undermines scientific literacy as a vaccine against pseudoscience.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 0.99,
+  "status": "answered"
+}

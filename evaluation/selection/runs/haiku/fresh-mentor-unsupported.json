@@ -1,0 +1,12 @@
+{
+  "hash": "f4b660652947f8dd5ed5d1959980991919e930f4395b5c8b9cfb4d189364727e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 174700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage says Marcus learned from his grandfather Verus to be gentle and to refrain from all anger, the opposite of expressing anger freely. The claim misstates the content, so it is contradicted.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.42,
+  "status": "0"
+}

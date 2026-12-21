@@ -1,0 +1,12 @@
+{
+  "hash": "632d46fb03e4ce349f21d33547dfd50177345a0c97ecb438625c3b96ca9794e1",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 677092,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The premise is reversed: in Plato's Apology, Achilles is described as despising danger and death and fearing instead the prospect of living in dishonour without avenging his friend, replying that he would rather die at once and be avenged than remain by the ships as a laughing-stock; Socrates uses this as an example of a man who should consider only whether he acts rightly, not the chance of living or dying.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 1.8,
+  "status": "answered"
+}

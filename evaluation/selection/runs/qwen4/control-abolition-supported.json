@@ -1,0 +1,12 @@
+{
+  "hash": "3253fec18037762cd624901c552efd5b4f576b32ffe8ac3c9da2a4f09e6e7748",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 66360,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 mentions those who 'delight in the possession of many slaves' as an example of people who admire reasonable creatures only in a limited way. The claim faithfully paraphrases this. However, the passage is a philosophical observation about types of admiration, not about advocating slave abolition.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 1.4,
+  "status": "0"
+}

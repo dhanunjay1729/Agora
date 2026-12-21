@@ -1,0 +1,12 @@
+{
+  "hash": "845af500acebf7fb72dc888378bbb4a899820712a259e10bcd67ba859d495a24",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 316175,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Neil deGrasse Tyson describes dark energy as producing outward pressure, suggesting that it pushes cosmic expansion outward. The supplied passages do not specify whether or how much it accelerates expansion.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 3.38,
+  "status": "answered"
+}

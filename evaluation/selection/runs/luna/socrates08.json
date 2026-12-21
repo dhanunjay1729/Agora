@@ -1,0 +1,12 @@
+{
+  "hash": "c54730be22fff3aa9f1d3da87789c425cc63e6cec32e94e34241fdec3c3f3cd0",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 237175,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato’s account presents Socrates as arguing that learning is recollection: sensory experiences prompt a person to recover knowledge acquired before birth and later forgotten.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 2.31,
+  "status": "answered"
+}

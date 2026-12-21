@@ -1,0 +1,12 @@
+{
+  "hash": "73621b989f6cfa4152bf0531dc0bab0db39f07d17bcbab37f34435e3636694f0",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 88400,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Tyson states the Moon pulls harder on the near side than the middle, and harder on the middle than the far side.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 0.97,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "94dc349333e3dfc6c2757a1e74f9c5ca354d83ff3df3aa9a6aa6803dfd339698",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 95620,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says Verus taught him to 'refrain from all anger', not to express it freely.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 0.76,
+  "status": "0"
+}

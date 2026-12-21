@@ -1,0 +1,12 @@
+{
+  "hash": "177e472458cbf5567ae3aeb9f5bdc367e576852f03d4f61a11da6dafc51b19d3",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 105920,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text identifies a specific group of people who delight in possessing many slaves, without stating Marcus's own approval or disapproval.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.27,
+  "status": "1"
+}

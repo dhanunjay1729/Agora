@@ -1,0 +1,12 @@
+{
+  "hash": "592d30a2ab12520b4314d515679a51a8333f56ca99757311797a32633da8c3b7",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 130440,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham explains that paying a ridiculous amount of attention to your tiny initial set of customers can kick off exponential growth through word of mouth, which is the mechanism behind why doing things that don't scale leads to scalable growth.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Graham suggests that nearly every startup idea comes paired with some unscalable, laborious thing you need to do initially to get the company going, and that this is so universal it should be considered part of how you think about startup ideas.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"The logic is that the disproportionate early effort on a small number of users generates the word-of-mouth momentum needed to trigger exponential, self-sustaining growth, making the initial unscalable effort the seed from which scalability grows.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.75,
+  "status": "answered"
+}

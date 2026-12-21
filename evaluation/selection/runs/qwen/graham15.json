@@ -1,0 +1,12 @@
+{
+  "hash": "9e58f1bf2f8cc3e1ff620203e6127f15282e90b5db7b9eaa0456c23709bf645f",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 47630,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Paul Graham distinguishes economic inequality from wealth by noting that economic inequality is a composite measure with multiple causes, some beneficial like innovation, whereas wealth inequality in fields like science can be far more extreme due to superlinear returns.\", \"citations\": [\"E2\", \"E3\"]}]}",
+  "seconds": 2.05,
+  "status": "answered"
+}

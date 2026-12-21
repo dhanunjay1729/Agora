@@ -1,0 +1,12 @@
+{
+  "hash": "b895b148ef3173de410fe6e2cc876eeb622447f560321e0bbf2594b4fc175f5f",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 97700,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"The text explains that the speed of light (C) is a factor in the relativity equations used to calculate time dilation for travelers, enabling journeys that feel like one year for them but longer on Earth.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.28,
+  "status": "1"
+}

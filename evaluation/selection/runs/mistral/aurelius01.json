@@ -1,0 +1,12 @@
+{
+  "hash": "6274fd92c1a9fd78526405420257bf9ddcf64e7a22844208d77a7e03a4a5d114",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 234165,
+  "finish": "stop",
+  "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"In his Meditations, Marcus Aurelius says he learned from his grandfather Verus to be gentle and meek and to refrain from anger and passion.\",\n      \"citations\": [\"E1\"]\n    }\n  ]\n}",
+  "seconds": 2.6,
+  "status": "answered"
+}

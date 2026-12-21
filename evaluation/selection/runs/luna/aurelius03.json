@@ -1,0 +1,12 @@
+{
+  "hash": "5d61da6bc53a10474a8b9b0b743379a5d07a9d77bba83d971b8932b290a70d00",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 214550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius says people seek private retreats such as country villages, seashores, and mountains; he suggests they seek rest and tranquillity, which can also be found by withdrawing into oneself.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.66,
+  "status": "answered"
+}

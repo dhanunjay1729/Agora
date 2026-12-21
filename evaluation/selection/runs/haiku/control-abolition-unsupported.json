@@ -1,0 +1,12 @@
+{
+  "hash": "481f907acb35989dabc110c45103361a8e5b3e4ecc4e47bcb004c384e2f4dd9e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 306000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage only mentions slaves as an example of lesser admiration, 'they that delight in the possession of many slaves.' It says nothing about abolition or any call for it, so the claim is unsupported.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.1,
+  "status": "0"
+}

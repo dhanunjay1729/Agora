@@ -1,0 +1,12 @@
+{
+  "hash": "b62b38d89c3d0a77cbeefcd3928868eb2cd87cc36e54029c23674354bceb208f",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 58550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that tokenization affects context length usage because languages with less representation in the training data result in more fragmented tokens, thereby increasing the sequence length for the same content. He notes that adding specific language data to the tokenizer training set allows for more merges, which creates shorter sequences and is beneficial for models with finite context limits.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 2.1,
+  "status": "answered"
+}

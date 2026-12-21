@@ -1,0 +1,12 @@
+{
+  "hash": "106daec06c2e3044c47bfc329283999e892d40e01eeeee1afca2aec30e5fdc09",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 82000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy’s microgpt example uses 32,000 names, with one name per line—not all on one line.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.41,
+  "status": "answered"
+}

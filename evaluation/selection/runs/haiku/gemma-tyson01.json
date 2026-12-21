@@ -1,0 +1,12 @@
+{
+  "hash": "6b62383f69b091ad55e67656fda796616f3f2bdfc71f0356c4b1e446e1d24554",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 280200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited tweet, attributed to Tyson's account, says a parsec is an obscure unit of distance in astrophysics equal to 3.26 light years. The claim matches this, and the passage answers the question by identifying distance.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.62,
+  "status": "1"
+}

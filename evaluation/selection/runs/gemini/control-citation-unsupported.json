@@ -1,0 +1,12 @@
+{
+  "hash": "d9a7507c636948e99b6bda78987b7729bbe25b6078c06b0db197285f3e1eb6ff",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 63300,
+  "finish": "stop",
+  "content": "{\"checks\": [{\"id\":1,\"reason\":\"Paul Graham states he and others disliked talking to users, but the text does not mention ignoring early customers.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 0.82,
+  "status": "0"
+}

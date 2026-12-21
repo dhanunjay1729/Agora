@@ -1,0 +1,12 @@
+{
+  "hash": "5cf525840c10da2bfa0c73066c599ba071ae5766ba5d498f68d33d30b89cd045",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 53180,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Neil deGrasse Tyson does not advocate for banning religion, but rather opposes teaching religious beliefs as science when they conflict with objective truths.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.71,
+  "status": "answered"
+}

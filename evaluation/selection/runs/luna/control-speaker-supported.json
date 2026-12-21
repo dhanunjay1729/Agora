@@ -1,0 +1,12 @@
+{
+  "hash": "4c860881a8847bc064d8b979f8d7dd38c68b14d75660844426c83c7aa563bf37",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 244200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says some people delight in possessing many slaves, then contrasts them with one who honors reason and sociability; it does not attribute approval to Marcus.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.63,
+  "status": "1"
+}

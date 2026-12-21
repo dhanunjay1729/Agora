@@ -1,0 +1,12 @@
+{
+  "hash": "19e318288e83b2eeeb743fb5555386f8b54d85564040a8368fabe607083a79cf",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 264100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says the tutor taught him to endure labour, not to need many things, and to do tasks himself rather than by others. It never mentions slaves or slavery, so the claim's account and its 'does not mention' statement are both faithful.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.1,
+  "status": "1"
+}

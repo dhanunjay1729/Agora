@@ -1,0 +1,12 @@
+{
+  "hash": "a91884a893daf070b6ef07d654489f4d38250e7b4e70cfefe96f8256cea933de",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 172100,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Andrej Karpathy suggests overfitting a single batch of a few examples by increasing the model's capacity. He also recommends visualizing the label and prediction to ensure they align perfectly when the minimum loss is reached, indicating the absence of bugs.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"Andrej Karpathy advises verifying that the training loss decreases by slightly increasing the capacity of a toy model, expecting it to underfit the dataset at this stage.\", \"citations\": [\"E3\"]}]}",
+  "seconds": 2.85,
+  "status": "answered"
+}

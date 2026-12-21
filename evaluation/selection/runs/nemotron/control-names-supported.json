@@ -1,0 +1,12 @@
+{
+  "hash": "6ac5298147c7798a0f9bd793a350558d5b11f84dfdd4dbac73b045270d394f5a",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 39960,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Karpathy describes generating plausible names as pattern continuation, not claiming all output is false. The text explicitly calls the output 'hallucinate' as a feature of generative modeling, not a blanket falsehood.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 1.07,
+  "status": "0"
+}

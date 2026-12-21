@@ -1,0 +1,12 @@
+{
+  "hash": "a2600737fc5d3df036f74688851cc8234036287aea25b26080791b95cf19e13b",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 9038000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham writes that intense attention to a tiny first group of customers can start exponential word-of-mouth growth.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham writes that an unscalably laborious first step is nearly always required to get a company going.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 8.82,
+  "status": "answered"
+}

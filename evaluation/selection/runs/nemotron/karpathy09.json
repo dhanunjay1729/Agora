@@ -1,0 +1,12 @@
+{
+  "hash": "3a458ddfa34d94cfa3530718ba12aa199786be0e0197d15d176106073cf46d71",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 82780,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Overfit one batch to verify model capacity and identify bugs, using at most two examples and minimal learning rate adjustments.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 2.23,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "480a253c02a8e301ef0a4c6bba957bfe760dbb96a543a3ff1231040bbf26030b",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 241800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text says Marcus learned to refrain from anger from his grandfather Verus. From his mother he learned piety, bountifulness, avoiding evil intent, a spare diet, and avoiding excess wealth. Anger is not attributed to her, so the claim is contradicted.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.92,
+  "status": "0"
+}

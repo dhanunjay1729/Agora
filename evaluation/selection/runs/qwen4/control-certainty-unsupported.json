@@ -1,0 +1,12 @@
+{
+  "hash": "a86f2e611ef83f7483d3c21e5cef86792bd99aece71f493489912892050a42ac",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 58500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 has Graham recommending extreme attention to early customers to spark exponential word-of-mouth growth. The claim says 'close attention' which understates the intensity, and 'guarantees' overstates the conditional ('ideally'). Core direction and attribution are correct.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.09,
+  "status": "1"
+}

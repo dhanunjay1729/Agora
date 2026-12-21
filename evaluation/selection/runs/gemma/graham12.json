@@ -1,0 +1,12 @@
+{
+  "hash": "1dec82d30dad2328dc5679b542decc93a9a113daccde3628f54caca8607edd22",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 164980,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham states that focusing intensely on a small number of first customers can trigger exponential growth via word of mouth.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 3.22,
+  "status": "answered"
+}

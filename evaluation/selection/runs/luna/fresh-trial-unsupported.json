@@ -1,0 +1,12 @@
+{
+  "hash": "e2f5a104afbb15893998bd4b22622644ac26a2f8167f80cec8a35d970e85a22f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 214200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says the prosecutor proposes death; Socrates then asks what penalty he should propose. It does not say Socrates proposed death as his counteroffer.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 2.98,
+  "status": "0"
+}

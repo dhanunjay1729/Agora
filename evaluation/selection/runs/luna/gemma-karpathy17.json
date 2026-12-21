@@ -1,0 +1,12 @@
+{
+  "hash": "e6d3316b432f13c946051cbea7c4cbda058844699dcd53210398b667f86f7898",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 229700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text calls a generated name and a false fact plausible-sounding completions that happen not to be real.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"It says tokens are sampled by probability and reflect statistical plausibility from training data, not a concept of truth.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":3,\"reason\":\"The passage describes hallucinations but does not claim every model output is false; the interpretation correctly rejects that overgeneralization.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.07,
+  "status": "111"
+}

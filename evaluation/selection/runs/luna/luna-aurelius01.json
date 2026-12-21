@@ -1,0 +1,12 @@
+{
+  "hash": "2ccc63a9dc2fd46706e6bd626407f1e41fc66cc48c041c058831e566ceb21ed3",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 116000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Verus taught Marcus to be gentle and meek and refrain from anger and passion.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.46,
+  "status": "1"
+}

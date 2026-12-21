@@ -1,0 +1,12 @@
+{
+  "hash": "7277f796e23225f181c69c526f566dae05cc9efee8cc8abf8ccc2a7b7be853a4",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 63120,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 shows Socrates (via Plato's Apology) refusing to participate in illegal action under democracy, explicitly stating he opposed the illegality and risked his life. This matches the claim of opposing an illegal action during democracy.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 1.48,
+  "status": "0"
+}

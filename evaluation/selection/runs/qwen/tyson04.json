@@ -1,0 +1,12 @@
+{
+  "hash": "d4cbb3140ad3c69ce2e02b38192f1076407777790b334fe260519b603779068f",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 52750,
+  "finish": "stop",
+  "content": "{\n\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"According to Neil deGrasse Tyson, the Sun is located at the center of the Solar System.\",\n    \"citations\": [\n      \"E1\"\n    ]\n  }\n]\n}",
+  "seconds": 1.84,
+  "status": "answered"
+}

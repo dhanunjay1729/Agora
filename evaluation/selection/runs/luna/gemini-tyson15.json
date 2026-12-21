@@ -1,0 +1,12 @@
+{
+  "hash": "4a970952f265e94f1c027c3dc57bfb5e04fc35911cd6195cd16b2ce805a815a9",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 599300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 says science relies on experimental verification and religion on faith, calling these irreconcilable approaches; it does not discuss religious freedom.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":2,\"reason\":\"E2 calls scientific literacy an inoculation or vaccine against pseudoscience and exploitation of ignorance of natural law.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":3,\"reason\":\"E2 says mistaking creationism for science removes learners from cosmic discovery, but does not call creationism a religious belief or discuss religious freedom.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 7.52,
+  "status": "000"
+}

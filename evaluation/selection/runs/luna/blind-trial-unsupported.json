@@ -1,0 +1,12 @@
+{
+  "hash": "0b05db2a77fab03580762475b6d169784b8b3116ff57332755a218bfb341d8fd",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 226300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage distinguishes the prior proposal of death from Socrates’ own counteroffer, introduced as what is due to him.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 3.03,
+  "status": "0"
+}

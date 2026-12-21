@@ -1,0 +1,12 @@
+{
+  "hash": "349fbabc3b27d8424726097f25a6ae1de25f34ea39b5aeb13da548bf8c5bc6f2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 147700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says production documents may be webpages; microgpt instead uses 32,000 names, one per line.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 2.32,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "55a8a1be56a2c8535e0900c4d2f6bd96b77c05c0fa2fbf2349808955f0b73e2d",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 212680,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"According to Plato, Achilles viewed the prospect of living in dishonor and failing to avenge his friend as more fearful than facing death or danger.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 0.96,
+  "status": "answered"
+}

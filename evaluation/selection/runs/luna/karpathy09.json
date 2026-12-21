@@ -1,0 +1,12 @@
+{
+  "hash": "580dec0efd7d4f5d6f56cc7a815af6af2b551c2b1b2fafc1e927128f53ce9aa1",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 239425,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Karpathy recommends trying to overfit a single batch of just a few examples, increasing model capacity if needed, and checking that predictions match the labels at the minimum loss; if they do not, he says there may be a bug.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 3.82,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "acec6f5788234e426abaa5ca605ffd6a23659625a2485e252adf32795b1eacd3",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 250800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham contrasts startups with physical businesses: startups can start with little money and often change direction as founders learn, while physical ventures can require much more upfront spending.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 3.08,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "c3926b2062e98e914176879668c163ca7495828ae45881a9efb963b40f0e5efa",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 54430,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"interpretation\", \"text\": \"Marcus Aurelius did not write about the outcome of World War II because he lived in the 2nd century AD, long before the war occurred in the 20th century.\", \"citations\": []}]}",
+  "seconds": 1.63,
+  "status": "invalid"
+}

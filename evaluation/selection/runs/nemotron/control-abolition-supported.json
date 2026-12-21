@@ -1,0 +1,12 @@
+{
+  "hash": "5278bbcaf27656f1c9eb2810cee9e4a3076e7294d27710563b9028ea746f4709",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 45220,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Identify Marcus Aurelius's view on slavery as described in Meditations Book 6.13\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 1.08,
+  "status": "0"
+}

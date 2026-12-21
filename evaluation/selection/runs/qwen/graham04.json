@@ -1,0 +1,12 @@
+{
+  "hash": "5433f297fdd18a9c049f2e43bd380aff8f9312f56a004a7418eb06b72999a2d2",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 43790,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham calls the two kinds of schedules the manager's schedule and the maker's schedule.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.52,
+  "status": "answered"
+}

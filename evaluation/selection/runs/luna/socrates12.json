@@ -1,0 +1,12 @@
+{
+  "hash": "75e76297a5011aeb4d8e1aa2dc1814a4276bcfab01ed8b7708fd86cc6601ec53",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 357550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato’s Apology portrays Socrates testing an accuser’s reasoning; the supplied passages do not show him refusing to escape prison.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"So these passages do not establish how that refusal fits with questioning authority. They suggest only that questioning a claim need not, by itself, amount to rejecting every legal outcome.\",\"citations\":[\"E2\",\"E1\"]}]}",
+  "seconds": 4.22,
+  "status": "answered"
+}

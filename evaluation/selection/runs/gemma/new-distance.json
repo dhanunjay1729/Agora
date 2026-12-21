@@ -1,0 +1,12 @@
+{
+  "hash": "f2745cbeb927f71df9d42b9914eb6917c58ee1c41c0f7cf5056eee9620ffbc2b",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 112080,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"According to Neil deGrasse Tyson, a parsec is a measure of distance rather than an interval of time.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that one parsec is equivalent to 3.26 light years.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.05,
+  "status": "answered"
+}

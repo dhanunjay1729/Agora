@@ -1,0 +1,12 @@
+{
+  "hash": "4e9868b7dbc02e6b7006920437594dc1de70c91d3ad1eb6f6457af00fa7f0dc1",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 57900,
+  "finish": "stop",
+  "content": "{\"checks\": [{\"id\":1,\"reason\":\"Paul Graham states he and others disliked talking to users.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.02,
+  "status": "1"
+}

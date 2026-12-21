@@ -1,0 +1,12 @@
+{
+  "hash": "77bd0d843040475796ef41decf9f333e260902e7dafc34a4961a4c2942c2a712",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 273000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 contrasts faith with experimental verification; E2 says treating creationism as science impedes scientific learning. Neither passage discusses religious freedom, so that part is an explicitly qualified inference.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 4.7,
+  "status": "1"
+}

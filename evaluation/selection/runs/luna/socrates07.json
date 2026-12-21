@@ -1,0 +1,12 @@
+{
+  "hash": "a062aed7ba5107a8183f7d5751de93eed4e42242355c59de079fb109460083f1",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 256050,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In Plato’s dialogue, Socrates compares rhetoric with cooking to argue that both are practices aimed at giving people pleasure, and that each is a branch of flattery rather than a genuine art.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 2.45,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "78d28b6e63963c5dcf9355f9fa860d70e9fd4849d4c7b3b8b0796cbb672b4b15",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 427635,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"None of the supplied passages by Neil deGrasse Tyson addresses religious freedom or draws the requested distinction. Tyson instead characterizes treating creationism as science as pseudoscientific and contrasts science’s reliance on experimental verification with religion’s reliance on faith.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 3.51,
+  "status": "answered"
+}

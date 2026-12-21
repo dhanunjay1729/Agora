@@ -1,0 +1,12 @@
+{
+  "hash": "6fc80c609e34ee5ee414ff88e95bc3d4b6ae21d041e90cf7bfc00d83c6f3ed20",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 50370,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius suggests that accepting fate and acting for others coexist by aligning one's actions with the nature of the universe and the common good, rather than seeking personal external rewards or avoiding loss.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.52,
+  "status": "answered"
+}

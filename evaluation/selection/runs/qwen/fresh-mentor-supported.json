@@ -1,0 +1,12 @@
+{
+  "hash": "0060808bbd0565b98d5d1d2b570ecbe5247e785f65133aa693e733c336fbc103",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 32960,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text states Marcus learned to 'refrain from all anger and passion' (restrain) from Verus. 'Control' is a valid synonym for restraint in this context.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.86,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "f821a1ad69a2683f8c8c375a9f2e8dd0de241fe75273b5e2bb8f1d6df97d5972",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 68690,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Paul Graham states that writing reveals gaps in one's knowledge, as initial word choices are often wrong or ideas incomplete, requiring rewriting to achieve precision.\", \"citations\": [\"E3\"]}, {\"kind\": \"interpretation\", \"text\": \"Graham infers that this process of testing and refining language leads to new insights, noting that half the ideas in an essay are generated during the act of writing itself.\", \"citations\": [\"E3\"]}, {\"kind\": \"documented\", \"text\": \"He argues that writing improves ideas because awkward phrasing cannot be rewritten without making them less true, meaning any change must be for the better, and sounding good helps get ideas right.\", \"citations\": [\"E1\"]}, {\"kind\": \"interpretation\", \"text\": \"The evidence suggests that writing changes one's mind by forcing a separation between discovery and persuasion; if the goal is discovery rather than selling pre-existing conclusions, the writer can accelerate their thinking without energy being wasted on overcoming reader resistance.\", \"citations\": [\"E2\"]}]}",
+  "seconds": 3.82,
+  "status": "answered"
+}

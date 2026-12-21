@@ -1,0 +1,12 @@
+{
+  "hash": "b64e8cb5a583458f1e3ae4e0abd1ab19547bfa28b0ddaad655f4ed3cb4e124b4",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 50130,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham argues that a small initial market is promising because it serves as a necessary seed group of users who can be expanded upon through features, referrals, and targeted outreach, and because starting small allows a company to eventually dominate a larger market through a plausible sequence of growth steps.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 2.1,
+  "status": "answered"
+}

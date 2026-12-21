@@ -1,0 +1,12 @@
+{
+  "hash": "688ccf6f79aaba02483a31ce0a3e6c839eb4a4c760beabef61cb57da8ce3043d",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 68870,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that dark matter and dark energy have nothing to do with one another, noting that dark matter cannot interact with itself or stay stuck to itself, which makes containing and studying it challenging.\",\"citations\":[\"E3\"]},{\"kind\":\"documented\",\"text\":\"According to Neil deGrasse Tyson's essay, observations of the cosmic microwave background allow for the deduction that ordinary matter comprises 4%, dark matter 23%, and dark energy 73% of the universe.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"The evidence presented distinguishes dark matter as a form of matter inferred from gravitational effects and composition percentages, while dark energy is listed as a separate component of the universe's total energy budget without further descriptive comparison in the provided texts.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 3.1,
+  "status": "answered"
+}

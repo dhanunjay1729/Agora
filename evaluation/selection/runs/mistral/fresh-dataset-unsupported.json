@@ -1,0 +1,12 @@
+{
+  "hash": "0bfd95fedc89ddd3d01234325c1a996cbac5a2dd185c99dab406fe5645b07a1e",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 246105,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 specifies 32,000 names, one per line; internet web pages describe only production-grade documents.\",\"support\":\"contradicted\",\"role\":\"context\"}]}",
+  "seconds": 3.11,
+  "status": "0"
+}

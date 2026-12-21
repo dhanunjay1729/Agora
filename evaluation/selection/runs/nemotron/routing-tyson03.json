@@ -1,0 +1,12 @@
+{
+  "hash": "bcd2d36ba670dba5831a5d36c534d70de5d912de42dc7b041a374f1cc2a7cd56",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 54960,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Neil deGrasse Tyson explicitly identifies the speed of light (C) as the critical factor in the time dilation equation (sqrt(1 - V²/C²)), showing it determines the ratio between Earth-measured time and traveler-experienced time, and emphasizes its role by defining C² in the formula. The text confirms the speed of light is fundamental to calculating how a one-year journey for a traveler corresponds to a much longer Earth-measured duration.\", \"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.31,
+  "status": "1"
+}

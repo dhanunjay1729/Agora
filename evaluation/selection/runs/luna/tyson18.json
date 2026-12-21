@@ -1,0 +1,12 @@
+{
+  "hash": "ebd0c9ebfa3401c6fff1ff6db2d9bd893b58438db0d74b4e8586578a1a219cb8",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 297925,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"No. The supplied evidence does not establish that an unidentified flying object proves aliens visited Earth. Neil deGrasse Tyson discusses what observers might investigate if such an object were present, but does not identify it as extraterrestrial.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.85,
+  "status": "answered"
+}

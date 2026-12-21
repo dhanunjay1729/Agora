@@ -1,0 +1,12 @@
+{
+  "hash": "002b5f83b574476887992a656bb284a4b544fed939fa72e2b4b4df0efc701329",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 180020,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Text explicitly states science relies on experimental verification, religion on faith, and these are irreconcilable approaches to knowing.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":2,\"reason\":\"Text describes scientific literacy as an inoculation or vaccine against pseudoscience and those exploiting ignorance of natural law.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":3,\"reason\":\"Text says the problem is when people think creationism is science, moving them away from cosmic discovery.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.12,
+  "status": "111"
+}

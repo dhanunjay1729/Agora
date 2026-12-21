@@ -1,0 +1,12 @@
+{
+  "hash": "94c2b9e5f2c01d967af0587b54e7cf70f9fb98d82bd4b7f020c7501c1c998cfa",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 177500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage says the Moon pulls harder on the near side than at the Earth's center, so the near side feels a stronger pull. The claim reverses this, saying the near side feels weaker, which contradicts the text.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.29,
+  "status": "0"
+}

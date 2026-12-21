@@ -1,0 +1,12 @@
+{
+  "hash": "0f0eb5b766b384a0d1a1e668a1af096359c92e6c66947229f2d97ab53dabbbb6",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 72040,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Graham reported that he and Robert and Trevor disliked talking to users, but he did not advise ignoring them.\", \"citations\":[\"E2\"]}]}",
+  "seconds": 1.17,
+  "status": "answered"
+}

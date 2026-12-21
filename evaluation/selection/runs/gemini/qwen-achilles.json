@@ -1,0 +1,12 @@
+{
+  "hash": "8638f0b90c2de0de119c3720b87430b718c5d8be1bd669793ff2f298a5dc3601",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 121700,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Socrates states Achilles feared dishonor more than dying, not that he preferred disgrace to death.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    },\n    {\n      \"id\": 2,\n      \"reason\": \"The text states Achilles feared dishonor more than dying, not that he preferred disgrace to death.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.31,
+  "status": "10"
+}

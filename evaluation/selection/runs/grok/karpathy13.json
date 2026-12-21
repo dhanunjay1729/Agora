@@ -1,0 +1,12 @@
+{
+  "hash": "8502555c8542424975022b7f646fd3a445dbb30b6b1b414ddb062e7564a92e38",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 8000000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy reported that a simple neural net with about 3400 parameters reached a loss of 2.3, which he described as much lower than the bigram model's 2.45 and as a dramatic improvement on the bigram language model.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 5.86,
+  "status": "answered"
+}

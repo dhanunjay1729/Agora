@@ -1,0 +1,12 @@
+{
+  "hash": "79bbf5a54c4ed2a637e0dfb5d08594c0dfc207cc4a85dee441a6822003ead3d8",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 80600,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"The author states that Artix was started before Viaweb.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.19,
+  "status": "1"
+}

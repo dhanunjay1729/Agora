@@ -1,0 +1,12 @@
+{
+  "hash": "db872967811351d07a35f94ec0b5e5109c1997c719c3a1a487d064fb3c18c450",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 48000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham advises looking for problems, specifically those one experiences personally, rather than actively trying to generate startup ideas.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Actively searching for ideas is discouraged because it may cause one to overlook unconventional concepts that initially appear unappealing or insignificant.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.84,
+  "status": "answered"
+}

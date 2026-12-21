@@ -1,0 +1,12 @@
+{
+  "hash": "1a0d6f9326a3ad250501d978ed91f97be0b68625b0a037d9e9c439b1970c3f6d",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 47330,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius stated that if someone corrects his errors in opinion or action, he would gladly retract them because he seeks truth, which benefits no one, whereas remaining in error harms the individual.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 1.73,
+  "status": "answered"
+}

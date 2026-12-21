@@ -1,0 +1,12 @@
+{
+  "hash": "a45fdfd39622a14ccd4e08e01c1e6f3db43421b8f1c6a33be6d47393f92fe3b7",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 50120,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Andrej Karpathy states that insufficient training data provided to annotators can lead to human errors in image classification, as a small number of examples may not adequately convey the full range of variations within a class.\", \"citations\": [\"E2\"]}]}",
+  "seconds": 1.71,
+  "status": "answered"
+}

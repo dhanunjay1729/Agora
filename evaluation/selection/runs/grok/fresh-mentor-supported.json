@@ -1,0 +1,12 @@
+{
+  "hash": "c53857f9f1beb67eb43ca7e6b532929d74fdbf5ee3eae1457e432636aca97412",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 4698000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says Marcus learned from grandfather Verus to refrain from all anger and passion.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.57,
+  "status": "1"
+}

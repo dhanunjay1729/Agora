@@ -1,0 +1,12 @@
+{
+  "hash": "a5f9235de61735b8af714e76cfdd7cc81072dd57a886d2033db2c0cc29c50ec0",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 103100,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Socrates stated that the penalty proposed against him was death and offered his own penalty, which he described as what he was due.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"Socrates proposed that his penalty should be what he was due, considering he had dedicated his life to private persuasion of citizens to seek virtue and wisdom.\", \"citations\": [\"E1\"]}]}",
+  "seconds": 1.32,
+  "status": "answered"
+}

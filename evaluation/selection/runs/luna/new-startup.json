@@ -1,0 +1,12 @@
+{
+  "hash": "f1478d8916000abbf76ab755365e20a275045ab5304cd91ab1f30e29174c02a6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 88200,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Paul Graham says that he and Robert Morris started Artix with friends in January 1995, before Viaweb.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.38,
+  "status": "answered"
+}

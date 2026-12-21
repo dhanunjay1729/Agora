@@ -1,0 +1,12 @@
+{
+  "hash": "e2d81927f18e0b21dd901165325f4dd587e5c3f6b3723edf46c34b6f9d3d6da8",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 183200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says microgpt uses a simpler example of 32,000 names, one per line, and attributes this to the author. The claim matches that directly.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.44,
+  "status": "1"
+}

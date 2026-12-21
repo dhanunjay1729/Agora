@@ -1,0 +1,12 @@
+{
+  "hash": "9943f94c17d007e0e83eaf02f72b74b44826f9b29042a81ea3eff4e92d3f1db4",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 52200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says Verus taught Marcus to 'refrain from all anger and passion,' the opposite of 'express his anger freely.'\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.1,
+  "status": "0"
+}

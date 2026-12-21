@@ -1,0 +1,12 @@
+{
+  "hash": "d306e3d2cc5c2f347d646714fff82935a19a2b294b0f93036dfb4fd8a3a46711",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 209675,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato’s account in the *Crito* identifies Crito as the visitor who comes to Socrates in prison around dawn.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.04,
+  "status": "answered"
+}

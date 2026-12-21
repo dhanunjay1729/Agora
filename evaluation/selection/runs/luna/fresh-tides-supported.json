@@ -1,0 +1,12 @@
+{
+  "hash": "b6d791c4e6a388e009bfedf14090d7dcd6514b194cd897cb21cbcbe09b79abbe",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 87700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage states that the Moon pulls harder on the near side of Earth than at Earth's middle, matching the claim.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.21,
+  "status": "1"
+}

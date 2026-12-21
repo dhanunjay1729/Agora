@@ -1,0 +1,12 @@
+{
+  "hash": "88326575ae1ab3698b0536ba10942985c7f7f76b050283665a535a0e09371b16",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 193170,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E1 explicitly mentions people who delight in possessing many slaves, but does not attribute that approval to Marcus or explain it.\",\n      \"support\": \"supported\",\n      \"role\": \"context\"\n    }\n  ]\n}",
+  "seconds": 2.14,
+  "status": "0"
+}

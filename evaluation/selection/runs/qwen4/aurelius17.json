@@ -1,0 +1,12 @@
+{
+  "hash": "be6d6450b8ef3984eebeb4556548a780d6f64c6c98205324a0365e3f1b73e063",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 141180,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"None of the supplied passages supports the claim that Marcus Aurelius called for abolishing slavery. The passages discuss living according to reason and nature, examining one's actions for justice, and accepting mortality with equanimity. E1 speaks of acting according to the law of charity or mutual society and casting out trouble from one's own opinions. E2, drawing from Plato, focuses on not fearing death and instead examining whether one's actions are just or unjust. E3 uses the metaphor of life as a play to argue for accepting death as the nature that brought us into the world dismisses us. None of these passages addresses the institution of slavery or advocates its abolition.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 1.81,
+  "status": "answered"
+}

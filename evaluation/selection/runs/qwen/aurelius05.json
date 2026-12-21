@@ -1,0 +1,12 @@
+{
+  "hash": "8a3957857c3c31b3b74bd52170f04cbec53706876c0955f2e72694a4d7901164",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 56970,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"interpretation\", \"text\": \"Marcus Aurelius compares the reluctance to rise and act with neglecting human work by arguing that just as skilled artisans like architects or physicians adhere strictly to their trade's requirements, a person should equally adhere to the rational nature common to humans and gods, making inaction a failure to fulfill one's proper role.\", \"citations\": [\"E1\"]}]}",
+  "seconds": 2.32,
+  "status": "answered"
+}

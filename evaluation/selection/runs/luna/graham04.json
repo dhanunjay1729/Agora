@@ -1,0 +1,12 @@
+{
+  "hash": "73ff27bf387c1c67e8982621ea3668be688a5aacbb053543f41b2ed5b179e1fe",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 162300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham calls them the manager’s schedule and the maker’s schedule.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.31,
+  "status": "answered"
+}

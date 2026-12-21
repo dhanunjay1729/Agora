@@ -1,0 +1,12 @@
+{
+  "hash": "dbeab58f0dbb7f8f47212077e14648ccd64d8f5fdffb0fecbf7649024299adf2",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 162660,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham argues that a single meeting costs a programmer an afternoon because it splits the afternoon into two fragments, neither large enough to accomplish anything substantial. He also notes that the programmer must keep the meeting in mind, which is not trivial the way it is for someone on a manager's schedule.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Graham compares having a meeting to throwing an exception — it doesn't just switch the task but changes the entire mode in which the person works.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Graham further explains that knowing an afternoon will be interrupted makes a maker less likely to start ambitious work in the morning, and even a small drop in morale can kill off projects that are already close to the limits of one's capacity.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"The compounding loss Graham describes is not merely the meeting time itself but a cascading psychological effect: broken time prevents deep work, and anticipation of that broken time suppresses ambition, multiplying the cost well beyond the meeting's duration.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 2.66,
+  "status": "answered"
+}

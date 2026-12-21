@@ -1,0 +1,12 @@
+{
+  "hash": "f354b7ec261674c609f8a7aa57bd278cfac4913ba7d14569ed17a22eedd14345",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 107600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Marcus learned from his grandfather Verus to be gentle and refrain from anger.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.51,
+  "status": "1"
+}

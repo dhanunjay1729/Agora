@@ -1,0 +1,12 @@
+{
+  "hash": "844b34ecf0bbc21f62b4fc9e81f6926afbd3196203f5d003d21d16d766d6f7e5",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 106280,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Text states Socrates opposed an injustice during the democracy and refused a command from the oligarchy of the Thirty.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.79,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "7a630465e19c8cadc6de4081aff08734b65d7076d481d6076eef3ded3db88a33",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 255700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says intensive attention to initial customers can ideally spark exponential word-of-mouth growth.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 explicitly extends the principle to anything growing exponentially, including learning.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":3,\"reason\":\"E3 says the need for unscalably laborious startup work is nearly universal.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":4,\"reason\":\"E3 proposes viewing startup ideas as a pair: what to build and initial unscalable work to get the company going.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.06,
+  "status": "1111"
+}

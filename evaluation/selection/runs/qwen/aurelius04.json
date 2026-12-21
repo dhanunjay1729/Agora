@@ -1,0 +1,12 @@
+{
+  "hash": "4aea9651bc126ff47b7c312a5ab75115d6ada7a1dc5a314f9ba0117e3e00db4d",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 60330,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius states that the memories and names of famous people eventually become obscure, obsolete, and forgotten, comparable to leaves that fall from trees.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"This perspective is used to argue that fame is transient and not worth earnestly seeking or fearing as if it were permanent.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.79,
+  "status": "answered"
+}

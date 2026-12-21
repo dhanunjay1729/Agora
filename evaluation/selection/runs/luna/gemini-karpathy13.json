@@ -1,0 +1,12 @@
+{
+  "hash": "a7bfec87085d87070daa5c05f1b1f4965aa8843d4e830c3e29eb5182176f7e67",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 522600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 establishes that the neural net achieved loss 2.3, lower than the bigram model’s 2.45. The claim faithfully reports the comparison.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 establishes that the model outputs a distribution over the next character and guesses what follows the input character; this supports the bigram description.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":3,\"reason\":\"E1 establishes that a neural net’s parameter settings can be evaluated using negative log likelihood and its probability distributions, but does not identify that net as a multilayer perceptron.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 6.14,
+  "status": "110"
+}

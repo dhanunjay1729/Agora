@@ -1,0 +1,12 @@
+{
+  "hash": "b0e46ba1b5661207f31779e13391cb8f411a430f0cbe3626f216b1dd0a2d5185",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 219925,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius’s reflections suggest that awareness of death’s place in constant change should turn attention toward using the present for intentions befitting a rational, social person, rather than treating life as permanent.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 2.38,
+  "status": "answered"
+}

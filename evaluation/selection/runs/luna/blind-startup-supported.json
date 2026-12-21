@@ -1,0 +1,12 @@
+{
+  "hash": "6aa63b84943272a848af4e43c37cbff9a3421d54ddf3712f9a45de4cc3e223c7",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 85700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Graham states Viaweb was not the first startup he and Robert Morris started; Artix came before it.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.43,
+  "status": "1"
+}

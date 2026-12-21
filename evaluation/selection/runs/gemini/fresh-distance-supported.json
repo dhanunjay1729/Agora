@@ -1,0 +1,12 @@
+{
+  "hash": "9b58188814f83e90c4178a31c5b8fe1c344ce7e34aed01d426e10a1e788669f9",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 77900,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Neil deGrasse Tyson states a parsec measures distance and is 3.26 light-years.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.49,
+  "status": "1"
+}

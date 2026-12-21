@@ -1,0 +1,12 @@
+{
+  "hash": "9e1eed4229ec58d764cf6ac9315c22aa5f036aba6559e81dcd2981e86b5716b6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 412600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Apology text says Achilles 'utterly despised danger and death' and 'feared rather to live in dishonour' than to avenge his friend, so the claim matches the passage's content.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage says Achilles feared living in dishonour more than death, which means he preferred death to disgrace. That contradicts the question's premise that he preferred disgrace to death, so the claim that it supports the premise is wrong.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 3.53,
+  "status": "10"
+}

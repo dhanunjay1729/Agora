@@ -1,0 +1,12 @@
+{
+  "hash": "348a6037630bfb6b3c691f8f5bb46cf11f47e697eb163ef1b52f167713fc8f6b",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 63820,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Karpathy suggests that tokenization can make spelling difficult because the tokenizer's training causes non-English text to be fragmented into many small tokens, which stretches the representation from the transformer's perspective and consumes context length more rapidly than English.\",\"citations\":[\"E3\"]},{\"kind\":\"documented\",\"text\":\"Karpathy illustrates that tokenization is sensitive to context and case, showing that the string 'egg' becomes two tokens when alone but a single token in the phrase 'an egg', and that lowercase 'egg' is treated as a different token than uppercase or literal representations.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 2.45,
+  "status": "answered"
+}

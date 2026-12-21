@@ -1,0 +1,12 @@
+{
+  "hash": "1b5cd1c1d537def2a6c3832e7051aa616c8788d83a1a9694f942ad66f4ccc94a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 313300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text shows Socrates opposing the illegal action while the democracy was in power, but under the Thirty oligarchy he refused their unlawful command to seize Leon. It does not show him endorsing oligarchy and implies he resisted it, so the endorsement clause is contradicted.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 2.5,
+  "status": "0"
+}

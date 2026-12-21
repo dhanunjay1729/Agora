@@ -1,0 +1,12 @@
+{
+  "hash": "32adad90b52aaec412dd8dfe2a9785a58bf0a8d0689da24b4208e6ff84651fdf",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 98520,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 states a single meeting can blow an afternoon by breaking it into two pieces too small to do anything hard in.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.05,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "7d485c061f760d2120ead90eaf4a2b29afc0f4b9352e4b3ac0b112fb794ba642",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 305925,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus says he believes the gods exist and worships them, citing their apparent presence and his experience of their power and providence.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Marcus considers that after death people may return to a shared rational substance or be dispersed into atoms. The passage presents this as an alternative fate, not as a claim that the world itself is made of atoms.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 3.04,
+  "status": "answered"
+}

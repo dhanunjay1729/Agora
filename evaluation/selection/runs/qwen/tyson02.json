@@ -1,0 +1,12 @@
+{
+  "hash": "eafe14d53b1b859067be690163ecfa9750bed493d0b6a5c1af4fee31370e9555",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 49390,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The solar system is located within the Milky Way galaxy.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.6,
+  "status": "answered"
+}

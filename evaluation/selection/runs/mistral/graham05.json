@@ -1,0 +1,12 @@
+{
+  "hash": "580cdc46b49bed18501ed7b5d36528bc7e89b13e5b5bfdae1b11b2c16251c2bf",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 277710,
+  "finish": "stop",
+  "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Paul Graham explains that, on a maker's schedule, a meeting can split an afternoon into two pieces too short for difficult work, effectively sacrificing the whole afternoon.\",\n      \"citations\": [\"E2\"]\n    }\n  ]\n}",
+  "seconds": 2.63,
+  "status": "answered"
+}

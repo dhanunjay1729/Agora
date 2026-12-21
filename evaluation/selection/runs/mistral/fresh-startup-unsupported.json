@@ -1,0 +1,12 @@
+{
+  "hash": "7de81fb3bf976d0e9363f2460df893e977d6920bd58e0d1306be369d7bd9ffbc",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 193440,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E1 says Artix was started in January 1995 and Viaweb was not their first startup, establishing Artix before Viaweb.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.88,
+  "status": "0"
+}

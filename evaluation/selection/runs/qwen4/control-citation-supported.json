@@ -1,0 +1,12 @@
+{
+  "hash": "3d59c5bf00df458309f9574dfe5e0452af8a21902902418656538cd0cdd53bf6",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 43440,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 explicitly states 'I didn't either [like talking to users]' from Paul Graham. Claim faithfully paraphrases this.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.13,
+  "status": "1"
+}

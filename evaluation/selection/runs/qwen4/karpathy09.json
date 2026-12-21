@@ -1,0 +1,12 @@
+{
+  "hash": "7ebd03107e0557ab9b6066db9c09c8e08f66b8c6c058acb35d839472be46bc06",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 125940,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy recommends overfitting a single batch of very few examples (e.g. as few as two) by increasing model capacity (adding layers or filters) and verifying that the loss can reach zero. He also suggests plotting labels and predictions together to confirm they align perfectly at minimum loss, and if they do not, treating it as a sign of a bug that must be fixed before proceeding.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"After overfitting one batch, Karpathy advises slightly increasing model capacity and checking whether the training loss goes down as expected.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 3.33,
+  "status": "answered"
+}

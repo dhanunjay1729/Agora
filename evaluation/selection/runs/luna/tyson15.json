@@ -1,0 +1,12 @@
+{
+  "hash": "3b256a5a19d9e00124c09e38fed4d7d9ea2d94f8e5aec456c65849d0888363de",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 262050,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Tyson’s distinction appears to be that religious belief rests on faith, while science depends on experimental verification; allowing religious freedom does not make creationism science, and he identifies treating it as science as a problem for scientific learning. This is an inference from Tyson’s discussion, not an explicit statement about religious freedom in the supplied passages.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 2.61,
+  "status": "answered"
+}

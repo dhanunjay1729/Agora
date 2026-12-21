@@ -1,0 +1,12 @@
+{
+  "hash": "4005e6c7ba32bea329d889d97afbb3a9f82911f7bc5902e49e8618cc0ca552bf",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 98560,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text explicitly states the moon pulls harder on the side closer to it than at the middle (center).\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.93,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "119319f83142af4a3aab8cdd36ddb00d9e71b335f7fb6c5dd727cc27a6ceab27",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 227600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Plato says Socrates opposed an illegal action during the democracy; the claim faithfully reports this, but it does not establish his broader views of democracy or oligarchy.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.03,
+  "status": "0"
+}

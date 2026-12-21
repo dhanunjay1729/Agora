@@ -1,0 +1,12 @@
+{
+  "hash": "faa974ad8215ddedd8de2da7109ac83244dc31b3a9e355f7b33d117437dae64b",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 54150,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham advises founders to personally engage in unscalable, manual user acquisition and delight activities because direct interaction yields superior feedback compared to later-stage methods like focus groups, and this effort significantly increases the likelihood of startup success.\",\"citations\":[\"E1\",\"E2\",\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"The recommendation to recruit users by hand is interpreted as a strategic necessity for early-stage validation and relationship building rather than a scalable growth tactic.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 2.29,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "b01f1348027de5220a9d18f18ddc6b0b17f355ffc67223373deafc3d5be045ec",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 201050,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. Marcus Aurelius presents restraint as compatible with caring for friends: he advises avoiding behavior that is obnoxious or too yielding, while also not treating them insensitively or ungratefully.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.4,
+  "status": "answered"
+}

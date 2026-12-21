@@ -1,0 +1,12 @@
+{
+  "hash": "0eeac742fc3d60d29470353b5e7a03e2d402539f3c80e78b30015f3b45f42278",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 5684000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says some people 'delight in the possession of many slaves'; Marcus reports that of others, not himself.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 4.58,
+  "status": "0"
+}

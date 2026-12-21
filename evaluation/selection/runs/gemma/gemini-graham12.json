@@ -1,0 +1,12 @@
+{
+  "hash": "f30ef74474735dfd421aba89165810a23cf76a2d5d5ded42638f8255d155b810",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 177720,
+  "finish": "stop",
+  "content": "{\"checks\": [{\"id\": 1, \"reason\": \"Text states paying ridiculous attention to initial customers can kick off exponential growth via word of mouth.\", \"support\": \"supported\", \"role\": \"answer\"}, {\"id\": 2, \"reason\": \"Text says the principle of doing things that don't scale applies to anything that grows exponentially, mentioning learning.\", \"support\": \"supported\", \"role\": \"context\"}, {\"id\": 3, \"reason\": \"Text states the need to do something unscalably laborious to start is 'so nearly universal'.\", \"support\": \"supported\", \"role\": \"answer\"}, {\"id\": 4, \"reason\": \"Text suggests thinking of startup ideas as pairs of what to build and the initial unscalable tasks.\", \"support\": \"supported\", \"role\": \"answer\"}]}",
+  "seconds": 1.22,
+  "status": "1111"
+}

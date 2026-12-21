@@ -1,0 +1,12 @@
+{
+  "hash": "24a62351ea0fb38375946c141c78bfef521b9f122416b05dd6a68ad67877c306",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 112000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says exceptional attention to initial customers can ideally spark exponential growth through word of mouth.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.7,
+  "status": "1"
+}

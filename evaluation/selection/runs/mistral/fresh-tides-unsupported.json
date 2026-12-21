@@ -1,0 +1,12 @@
+{
+  "hash": "f1610aff9dd82720a7c85ea471a875a22aa4fa922906451f0a177436ec082bad",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 160470,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E1 states the near side is pulled harder than Earth's center; only the center is pulled harder than the far side.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.43,
+  "status": "0"
+}

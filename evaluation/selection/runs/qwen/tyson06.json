@@ -1,0 +1,12 @@
+{
+  "hash": "a5ea496f18face89768f25ecc53014038d0ca0185fcfb195106197f93962e06a",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 50860,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson explains that atoms in glowing objects absorb and emit light, leaving a unique fingerprint on the light that identifies the chemical elements or molecules present.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.56,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "3cf4e2fcc5008c12937a72b1b0e034552e60ee3983dd3ac804e752ef15882f72",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 190860,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In the Makemore 1 lecture, Karpathy explains that the bigram model outputs a probability distribution over the next character given the current character, and uses the identity of the next character in the bigram as labels to evaluate the model via a negative log likelihood loss function.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Karpathy describes the bigram model's probability assignments as a matrix B of dimensions I by 1 times I by 2 (vocabulary size by vocabulary size), summarizing the probability for each bigram pair, such as those found in names like Emma, Olivia, and Ava.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"Karpathy states in the Makemore 2 lecture that a multilayer perceptron achieved a loss of 2.3, dramatically improving on the bigram language model's loss of 2.45, using approximately 3400 parameters.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"The MLP achieves a lower loss than the bigram model (2.3 versus 2.45), indicating it is a better predictive model for the name data, though Karpathy notes there are caveats to watch for with this comparison.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 1.87,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "a7c0e361c68fad7020631ba1937e9f54bc4c2276e216429edd4167ceb5affe23",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 180175,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The evidence does not identify a specific startup Graham will fund in 2045. Paul Graham’s accounts discuss startup funding generally, not a future funding decision.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 1.78,
+  "status": "answered"
+}

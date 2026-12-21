@@ -1,0 +1,12 @@
+{
+  "hash": "08814c3f2fa9dfac3937d49f59b643c45fd62d9f0479631214e57f127828013e",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 76440,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text explicitly states that Paul Graham didn't like talking to users.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.72,
+  "status": "1"
+}

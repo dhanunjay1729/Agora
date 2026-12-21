@@ -1,0 +1,12 @@
+{
+  "hash": "4f2e7fba449967ced60c453af64e0e4fc423b172f6624864853ab2dd96186491",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 100700,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Marcus Aurelius stated that he learned religiousness, generosity, and to avoid intending or doing evil from his mother. He also learned from her to be content with a simple diet and to avoid excesses associated with wealth.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius learned gentleness and to avoid anger and passion from his grandfather, Verus.\", \"citations\": [\"E1\"]}]}",
+  "seconds": 1.25,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "6011f40a954a1feb96a01dba13c3a5410d850647afb1d8534718475a31f94bda",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 243500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says microgpt uses 32,000 names, one per line, and that internet web pages are what production-grade applications would use. It contradicts the claim that the dataset contains 32,000 internet pages.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 2.41,
+  "status": "0"
+}

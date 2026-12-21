@@ -1,0 +1,12 @@
+{
+  "hash": "5a9f6983b823019f179e3563f8bad8be70cdd91e9f86ee10043723dc1f10d68f",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 96360,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius advocated for self-sufficiency and viewed reliance on others as a form of slavery, preferring to perform tasks himself rather than delegate to servants, as stated in his teachings about personal conduct and labor.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 1.33,
+  "status": "answered"
+}

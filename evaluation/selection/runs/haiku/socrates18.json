@@ -1,0 +1,12 @@
+{
+  "hash": "198223caaa47eeeddc0772713ec80b753920535f36552e9d8d4f8306703e4f4f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 551900,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato's Apology, in Benjamin Jowett's translation, reports Socrates describing Achilles as preferring death and danger to living in dishonor, so the premise that Achilles chose dishonor over dying is reversed in this account.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Based on Plato's account, the evidence does not support agreeing that Achilles chose dishonor. It presents him as choosing to die avenging his friend Patroclus rather than live in dishonor.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 4.43,
+  "status": "answered"
+}

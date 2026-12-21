@@ -1,0 +1,12 @@
+{
+  "hash": "177bea179ba3ecf73aca19873ad61f051777ff032b43c71862b096a5a098f55c",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 102860,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text explicitly states that 'he [the prosecutor] proposes death as the penalty.'\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.02,
+  "status": "1"
+}

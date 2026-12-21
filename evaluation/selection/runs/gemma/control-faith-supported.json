@@ -1,0 +1,12 @@
+{
+  "hash": "997d171e7f27b2c0f206aabc72a6f68d50d7dd379c7cc498f90c25070f84a6d5",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 100900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Tyson explicitly supports people's freedom to believe what they want but opposes teaching non-verifiable beliefs as science.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.87,
+  "status": "1"
+}

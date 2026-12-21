@@ -1,0 +1,12 @@
+{
+  "hash": "204ec50277f9cefed25ce41a0f3df3e3b694390985de8a0fa8876fcd671a0c1a",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 173800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says a single meeting can blow a whole afternoon by breaking it into two pieces each too small for hard work. The claim matches this, including the attribution to Graham and the splitting mechanism.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.42,
+  "status": "1"
+}

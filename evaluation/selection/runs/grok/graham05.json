@@ -1,0 +1,12 @@
+{
+  "hash": "7e349e7985a20a7eb613f1afc73686d557f490905380a13272a9773ac66ac571",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 7888000,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham writes that on a maker's schedule a single meeting can wreck an afternoon by splitting it into two fragments too small for hard work, while also forcing the person to keep the appointment in mind.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 6.8,
+  "status": "answered"
+}

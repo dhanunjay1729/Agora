@@ -1,0 +1,12 @@
+{
+  "hash": "5d728e3fffea9509012f82e34955dea30629214a2072b0d5934381757efeef95",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 32460,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy suggests that for the microgpt example, the 32,000 names should be formatted with one name per line rather than all on a single line.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"This formatting choice is presented as a simplification compared to production-grade applications which would use internet web pages as documents.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.9,
+  "status": "answered"
+}

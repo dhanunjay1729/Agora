@@ -1,0 +1,12 @@
+{
+  "hash": "f290812df94f1e11401abc303abca8e62b611496224479a62c9410392163525c",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 55800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Neil deGrasse Tyson suggests that observing an unidentified flying object does not prove alien visitation, noting that such objects might be natural phenomena or human-made craft, and that their presence alone is insufficient evidence of extraterrestrial origin.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 1.9,
+  "status": "answered"
+}

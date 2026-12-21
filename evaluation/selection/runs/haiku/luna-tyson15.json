@@ -1,0 +1,12 @@
+{
+  "hash": "0a26ff86f1cf5e698ad2ca200c99dc71bcb82235fd3683de11ae928a4827e699",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 408600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says thinking creationism is science is the problem for people learning science; E3 says science relies on experimental verification and religion on faith. Religious freedom is not mentioned, but the claim labels that part as inference.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.76,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "d486ab8df59e7fbdba938d5a33d0bb31856960eccd404a840696954e84a46808",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 268300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage says the Moon pulls harder on the near side of Earth than at its center, and less at the far side. The claim reverses this, saying the center is pulled harder than the near side.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 2.29,
+  "status": "0"
+}

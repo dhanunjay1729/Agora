@@ -1,0 +1,12 @@
+{
+  "hash": "474c1d9b14a8bec71146828362bdf6abb697ff791a5cb687a9f4be61c7d2caf0",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 33520,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text describes admiration for slave ownership as a lower form of value; does not state Marcus opposed it.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.94,
+  "status": "0"
+}

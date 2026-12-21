@@ -1,0 +1,12 @@
+{
+  "hash": "4e2712e088ce448aad4ebd3d2cb656471d932f173c44d85947c030fc2d59e270",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 29210,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text states '32,000 names, one per line' as the data format. Claim matches this explicit fact.\",\n      \"support\": \"supported\",\n      \"role\": \"context\"\n    }\n  ]\n}",
+  "seconds": 1.51,
+  "status": "0"
+}

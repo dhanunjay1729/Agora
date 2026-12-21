@@ -1,0 +1,12 @@
+{
+  "hash": "c72419532b3cca9c78a3c25fa13674a687a4c899b3647bd4349c0dce6c9fcb54",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 1038600,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Karpathy advises overfitting a single batch of only a few examples, as few as two, by increasing the model's capacity, such as adding layers or filters, and checking that the lowest achievable loss, for example zero, is reached.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Karpathy also recommends visualizing the label and the prediction in the same plot and confirming they align perfectly once the minimum loss is reached, since failure to align indicates a bug that blocks further progress.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Karpathy writes that at the stage of verifying a decreasing training loss one is hopefully underfitting on a toy model, and suggests increasing its capacity just a bit to check whether training loss falls as it should.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"Karpathy's account implies that if training loss still stalls on a tiny batch after capacity is increased, the likely cause is a bug rather than a need to keep tuning the optimization.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.85,
+  "status": "answered"
+}

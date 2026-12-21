@@ -1,0 +1,12 @@
+{
+  "hash": "7711ca6a9776af50ea2bb7bf3e6b78d92aa1966680bfd4c620b0f36cf50086dc",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 161640,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Tyson distinguishes creationism from science by arguing that creationism is pseudoscience, not genuine science. He warns that people who learn science while believing creationism is science have been removed from genuine scientific discovery, and that scientific literacy acts as a kind of inoculation against pseudoscience.\",\"citations\":[\"E2\"]},{\"kind\":\"documented\",\"text\":\"In his essay Holy Wars, Tyson asserts that science and religion have no common ground as currently practiced, because science relies on experimental verification while religion relies on faith—irreconcilable approaches to knowing.\",\"citations\":[\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"The distinction Tyson draws is that religious freedom (the right to hold and practice religious belief) is separate from the classroom promotion of creationism as science. While the provided passages do not address religious freedom explicitly, Tyson's framework suggests that faith-based claims belong to the domain of religion, whereas science requires experimental verification—a standard creationism fails to meet.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 1.69,
+  "status": "answered"
+}

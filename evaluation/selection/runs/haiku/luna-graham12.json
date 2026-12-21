@@ -1,0 +1,12 @@
+{
+  "hash": "93e0560a20818e4ce2e64e43e67425aeb3e793e61fbd786d18c7234588cb1f96",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 197000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 states paying ridiculous attention to tiny initial customers can kick off exponential growth by word of mouth; E3 says unscalable laborious work is nearly universal needed to get started. Both halves of the claim are faithfully supported by the cited author passages.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.33,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "77246ad1bfd7f944726fd494dbe4c59227fdd14b90595b7bfd1d21fcefe034a0",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 225700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Marcus learned from his grandfather Verus to be gentle and meek and to refrain from all anger and passion. This supports the claim that Verus taught him to restrain anger.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.82,
+  "status": "1"
+}

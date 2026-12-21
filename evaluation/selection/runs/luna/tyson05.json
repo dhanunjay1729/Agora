@@ -1,0 +1,12 @@
+{
+  "hash": "3d0b8a09b844db518ab16a7eafbcbf2f2ff60c81698f81801a9646e46da27167",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 264050,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson explains that astronauts float because they and their spacecraft are falling together at the same rate. Gravity still acts, but there is no floor pushing up on them, so they feel weightless.\",\"citations\":[\"E2\",\"E1\"]}]}",
+  "seconds": 2.46,
+  "status": "answered"
+}

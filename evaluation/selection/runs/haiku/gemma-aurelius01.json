@@ -1,0 +1,12 @@
+{
+  "hash": "58468a4817d0bc4315ec1af5f269791e135ef43819aa90a14ab6b9717808446d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 265900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage says Marcus learned from his grandfather Verus to be gentle and meek and to refrain from all anger and passion. The claim's 'mild and gentle' and 'avoid passion and anger' are faithful paraphrases of that.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.21,
+  "status": "1"
+}

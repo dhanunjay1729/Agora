@@ -1,0 +1,12 @@
+{
+  "hash": "7aae82d39d81a5c8847bb0433897f7b2bc506ff650a6a5878a4e4bd68c921803",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 309900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 is attributed to Neil deGrasse Tyson's account and states a parsec is a unit of distance equal to 3.26 light years. The claim's 'about' is a mild hedge, not a contradiction.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.56,
+  "status": "1"
+}

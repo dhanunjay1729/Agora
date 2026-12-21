@@ -1,0 +1,12 @@
+{
+  "hash": "49d579df83b52f09f96daf5e8f343a4bfc8bf70392124b4c6581b391bfbe78a8",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 230300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"No. In Plato’s account of Socrates’ argument, Achilles feared living in dishonor more than dying, so the passage presents him as choosing death rather than dishonor.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.87,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "1dc88f8c1b0caf4831cf1fceb745a2993e62ca007bc6091dfa6c0b50facd5d42",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 239400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says a meeting splits the afternoon into two periods too short for hard work, and anticipation changes the maker’s work mode.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 says knowing the afternoon will be interrupted can make Graham less likely to start an ambitious task in the morning.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.74,
+  "status": "11"
+}

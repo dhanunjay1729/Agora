@@ -1,0 +1,12 @@
+{
+  "hash": "330caa9b91016d9193c8067c17c698fa2979afd7d99ed7c5fcbc238a784a1316",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 189800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says Achilles feared living in dishonour rather than death, supporting the claim.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.97,
+  "status": "1"
+}

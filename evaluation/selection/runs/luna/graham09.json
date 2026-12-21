@@ -1,0 +1,12 @@
+{
+  "hash": "1d90c3329a77e8378b11412e09460b8df2fdbae4898ec339334342ce182a193e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 181925,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham recommends looking for real problems, especially ones you experience yourself, rather than trying to brainstorm startup ideas directly.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"He also advises staying open to ideas that may initially seem unpromising, since deliberately searching for startup ideas can make people dismiss unusual possibilities too quickly.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 4.45,
+  "status": "answered"
+}

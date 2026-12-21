@@ -1,0 +1,12 @@
+{
+  "hash": "358e1c7d4b7a7a34bae29000bec3f95602870dc383b86d5795c7377ae3bb3c19",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 246400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text defends freedom of belief and objects to teaching revealed claims that conflict with objective truths as science—not to religious people teaching science generally.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.65,
+  "status": "0"
+}

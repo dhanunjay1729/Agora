@@ -1,0 +1,12 @@
+{
+  "hash": "32afbaf56e5a9775ce992ea2a68f84678b4d3d6c632ab120f91c34cf58aae83d",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 296010,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy recommends overfitting one tiny batch of only a few examples: increase the model’s capacity, such as by adding layers or filters, then check whether the loss reaches its minimum achievable value, such as zero, and whether predictions align with the labels. He says a failure to do so indicates a bug.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.81,
+  "status": "answered"
+}

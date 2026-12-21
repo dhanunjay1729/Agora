@@ -1,0 +1,12 @@
+{
+  "hash": "d309479a718b085f0277f3a54ec6cbda89f3a081f559dbaa18c857620214b2df",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 93900,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"The passage states Achilles feared living in dishonor more than death, aligning with the claim.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.8,
+  "status": "1"
+}

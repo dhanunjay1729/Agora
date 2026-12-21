@@ -1,0 +1,12 @@
+{
+  "hash": "35894b3db56574bf24efb48cd12932ffd2ebcec3e2ef12f6be52230b468c0caf",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 308300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Book 1 passage says Marcus learned from grandfather Verus to be gentle, meek, and to refrain from all anger and passion. It attributes anger-restraint to Verus, not his mother, who is credited with piety, bounty, and avoiding evil intent.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.07,
+  "status": "0"
+}

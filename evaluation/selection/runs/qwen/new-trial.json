@@ -1,0 +1,12 @@
+{
+  "hash": "395bc4d515e2381086e7d7efe1ee9f93cccb352553a80095aa6fcfaf1006d527",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 34120,
+  "finish": "stop",
+  "content": "{\n  \"claims\": [\n    {\n      \"kind\": \"documented\",\n      \"text\": \"Plato reports that the penalty of death was proposed by Socrates' accusers, not as a counteroffer made by Socrates himself.\",\n      \"citations\": [\n       \"E1\"\n      ]\n    }\n  ]\n}",
+  "seconds": 1.77,
+  "status": "answered"
+}

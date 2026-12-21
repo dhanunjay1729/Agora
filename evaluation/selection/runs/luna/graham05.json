@@ -1,0 +1,12 @@
+{
+  "hash": "6de2f174fe8c6cfebcb8382b85b472124c203e91463d2d301ce9e2efe69e7d38",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 201300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham explains that a meeting can split a programmer’s afternoon into two stretches too short for difficult work, while the time and attention spent anticipating the meeting can disrupt the workday.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"That disruption can also discourage starting an ambitious task beforehand, so the meeting’s effect may extend beyond its scheduled time.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.25,
+  "status": "answered"
+}

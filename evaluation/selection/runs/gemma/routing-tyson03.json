@@ -1,0 +1,12 @@
+{
+  "hash": "d2224f800fdae181e768048acc70bf82922d683a94fcabeeed24c526601104c1",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 103440,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text describes relativity equations involving light speed to compare travel time experienced by a traveler versus an observer on Earth.\",\"support\":\"supported\",\"role\":\"irrelevant\"}]}",
+  "seconds": 0.83,
+  "status": "0"
+}

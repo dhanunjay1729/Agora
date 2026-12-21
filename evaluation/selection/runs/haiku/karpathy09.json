@@ -1,0 +1,12 @@
+{
+  "hash": "9f0d84bbbbf5ebf6d4085b9f1b975e0c1388da0cc73eb8208185f49cc151738c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 490800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy, in his article A Recipe for Training Neural Networks, advises overfitting a single batch of only a few examples, such as two. He suggests increasing the model's capacity, such as adding layers or filters, until the loss can reach its lowest achievable value, ideally zero. If the loss will not fall even on this tiny batch, he treats that as a sign that the model is too weak or that a bug exists.\",\"citations\":[\"E1\",\"E3\"]},{\"kind\":\"documented\",\"text\":\"Karpathy also suggests plotting the label and the prediction together on one chart. He says they should line up closely once the loss reaches its minimum. If they do not, he says there is a bug somewhere and one should not move on to the next stage.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 3.75,
+  "status": "answered"
+}

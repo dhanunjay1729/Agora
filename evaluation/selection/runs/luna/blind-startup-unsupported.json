@@ -1,0 +1,12 @@
+{
+  "hash": "0be4c398a0430969009cc943c56bd0bb2a1d67b8af2ea63d98f968a711ec5ec1",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 89100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Graham says Viaweb was not their first startup; he identifies Artix, started with Morris and friends, as an earlier company.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.19,
+  "status": "0"
+}

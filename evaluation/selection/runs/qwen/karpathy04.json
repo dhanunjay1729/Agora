@@ -1,0 +1,12 @@
+{
+  "hash": "2470f2bb611737dc8af4277b417196a4f0abe9750ea3333728af68d7bc03fbf8",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 52120,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy's policy gradient tutorial uses the game ATARI Pong.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 1.32,
+  "status": "answered"
+}

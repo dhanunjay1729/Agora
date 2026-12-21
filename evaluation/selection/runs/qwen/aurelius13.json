@@ -1,0 +1,12 @@
+{
+  "hash": "5b1e9a067839600579df1fa62e6c03399770a8070524ff12579489e125c7c8c6",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 51790,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius argues that one should focus on maintaining a mind occupied with intentions and objects proper to a rational, sociable creature, rather than fearing change or death.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"The author suggests that since change is necessary for all things, including death, it should be accepted as natural and not feared, implying that one's conduct in the present should align with this acceptance of universal change.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 2.4,
+  "status": "answered"
+}

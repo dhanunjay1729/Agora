@@ -1,0 +1,12 @@
+{
+  "hash": "097ea61d619205e88e401c7fd3604e21cfcdd7d9354a37a501f6ba260d3fb437",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 55960,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that when applying Newton's laws and differential equations to model the universe, it is impossible to create galaxies or the structure of matter in the early universe without including dark matter in the formulations. He argues that this theoretical necessity, combined with observational requirements, provides confidence that dark matter exists.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.87,
+  "status": "answered"
+}

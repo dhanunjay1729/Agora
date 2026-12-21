@@ -1,0 +1,12 @@
+{
+  "hash": "c64e9248463c5417353ddf759a53fc7a6c87161b9adc277956237e008197707b",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 288880,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 mentions he was taught not to be fondly addicted to factions of coursers or partially favor gladiators/fencers.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":2,\"reason\":\"E3 lists enduring labor, needing few things, doing tasks himself, not meddling, and not admitting slander.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":3,\"reason\":\"E2 describes 'daily slavery' as toys/fooleries at home, wars abroad, terror, torpor, or sloth.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":4,\"reason\":\"E1 states his conversation was far from inhumanity, boldness, incivility, greediness, and impetuosity.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":5,\"reason\":\"E1 says he did things distinctly, as at leisure, without trouble, orderly, soundly, and agreeably, without sweating.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":6,\"reason\":\"E1 says he knew how to want/enjoy things where others are weak/intemperate, maintaining moderation and sobriety. Claim misstates he showed weakness/intemperance.\",\"support\":\"contradicted\",\"role\":\"irrelevant\"}]}",
+  "seconds": 3.21,
+  "status": "001000"
+}

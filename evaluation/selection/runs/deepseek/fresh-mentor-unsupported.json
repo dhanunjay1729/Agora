@@ -1,0 +1,12 @@
+{
+  "hash": "96ae091e4c217b8b769b23681c37123adc235e677c4a0442f627542126f93e87",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 247192,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Text says Verus taught him to refrain from all anger and passion, the opposite of expressing anger freely.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 0.98,
+  "status": "0"
+}

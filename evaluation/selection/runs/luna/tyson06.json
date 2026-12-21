@@ -1,0 +1,12 @@
+{
+  "hash": "a093b4753db1fb29bcb3253b78aefed9b5e0d7b21cc369b1f4dff375ef160dfe",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 192550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson explains that atoms absorb and emit light in patterns that leave distinctive signatures in a star’s spectrum; matching those signatures can identify the elements or molecules present.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.46,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "c69b7d6e0d2ad46804f702d482c8fd4c2e2182b7bd297b2462e9160f161f5fec",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 315800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage states a parsec is an obscure unit of distance in Astrophysics equal to 3.26 light years. The claim matches this directly.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The passage says neither the parsec nor the light year has anything to do with time. The claim's 'does not measure time' is a faithful paraphrase of that.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 3.14,
+  "status": "11"
+}

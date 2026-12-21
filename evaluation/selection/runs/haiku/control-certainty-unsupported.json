@@ -1,0 +1,12 @@
+{
+  "hash": "daff4e2aeeab6eb240bbb6926a538b4ec485b54f1b64d1560a0844f588664341",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 278300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says paying close attention to tiny initial customers ideally kicks off exponential word-of-mouth growth. It is hedged with 'ideally' and does not guarantee it. The claim overstates certainty by saying 'guarantees'.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 2.65,
+  "status": "0"
+}

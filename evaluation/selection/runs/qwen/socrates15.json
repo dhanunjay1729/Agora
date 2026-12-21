@@ -1,0 +1,12 @@
+{
+  "hash": "cd85506c786c5fea95ffcda8f8d54bbbf665e2c91ce5a876a9d90c62001c6453",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 53680,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"interpretation\", \"text\": \"The provided evidence does not support the claim that Socrates endorsed oligarchy; instead, Plato's Crito shows Socrates rejecting the judgment of the majority in favor of expert knowledge and truth, which is a critique of mob rule rather than an endorsement of minority rule.\", \"citations\": [\"E1\"]}]}",
+  "seconds": 1.75,
+  "status": "answered"
+}

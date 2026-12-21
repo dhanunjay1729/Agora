@@ -1,0 +1,12 @@
+{
+  "hash": "97f3a3df681fa36b92376c4baf4003f5a5ae79e50062099ee2b728631cb82882",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 170600,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"A parsec is a unit of distance used in astrophysics, equivalent to 3.26 light-years.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"Neither a parsec nor a light-year measures time.\", \"citations\": [\"E1\"]}]}",
+  "seconds": 4.79,
+  "status": "answered"
+}

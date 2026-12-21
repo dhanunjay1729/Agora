@@ -1,0 +1,12 @@
+{
+  "hash": "0ce47aea3bfbc24e9596fc7d57181320edacf82d5ad07934fc7a63204dd8f164",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 157200,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy recommends visualizing the data and labels immediately before they enter the model, since this can reveal problems in preprocessing or augmentation.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.22,
+  "status": "answered"
+}

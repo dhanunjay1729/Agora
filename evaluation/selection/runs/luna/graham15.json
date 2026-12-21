@@ -1,0 +1,12 @@
+{
+  "hash": "8f6fb1a7089b06f76c493cbbe53e093a3540a0df57a6a95325066137459baa15",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 268300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham treats wealth inequality as one part of economic inequality, which also includes differences in income; he adds that these forms of inequality can have different causes, so they should not be treated as one phenomenon.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.73,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "e0bfb2710db962fd2d016e670b7a0fe39dcc9106797614c2d1a85be0cf996ac3",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 44660,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Compare Graham's stated order of startup founding in citation E1 to the question claim.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"Check if E1 provides the answer to 'Which company did Graham start first?'\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.96,
+  "status": "invalid"
+}

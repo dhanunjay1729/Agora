@@ -1,0 +1,12 @@
+{
+  "hash": "6c1fc80bcd66e6de75f52879c80c6ac029cc8d3c863b6a829b548a954f9a8ab0",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 225675,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 has Socrates report that Achilles feared dishonoured life more than death; the claim's attribution to Plato's Apology is correct.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.1,
+  "status": "1"
+}

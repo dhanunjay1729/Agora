@@ -1,0 +1,12 @@
+{
+  "hash": "4c24705478509fe0ac6e4853252d3b0906874b705eade78ceeb437586f2b8d5c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 227300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius advises readily changing one’s view when someone makes the mistake clear, because he treats seeking truth as more important than holding on to an error.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.11,
+  "status": "answered"
+}

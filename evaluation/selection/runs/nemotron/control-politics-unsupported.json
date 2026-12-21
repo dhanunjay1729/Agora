@@ -1,0 +1,12 @@
+{
+  "hash": "9578fceae2d7d721468ab9fa4fd7239c5c8f590a4df42541e00d0c53653d36e1",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 50580,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Plato's Apology reports Socrates' direct opposition to the oligarchy's unlawful act\", \"support\":\"unsupported\",\"role\":\"context\"},{\"id\":2,\"reason\":\"Socrates' explicit vote against the orators' injustice during democracy\", \"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.52,
+  "status": "invalid"
+}

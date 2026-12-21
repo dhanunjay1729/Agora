@@ -1,0 +1,12 @@
+{
+  "hash": "0a9339d669124bdd5efcdb5c971d4eaff68429f9ba74342aae682a8bd495a875",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 28850,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text states model generates plausible-sounding names; it does not claim all output is false.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.49,
+  "status": "0"
+}

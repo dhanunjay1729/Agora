@@ -1,0 +1,12 @@
+{
+  "hash": "71857265499dd760a00f1f1e0d46108d73b3eb1ee5eef948e8aba9f6f9071b35",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 49630,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"interpretation\", \"text\": \"Neil deGrasse Tyson suggests that to evaluate an unexplained light, one should first seek a natural explanation by expanding their knowledge of meteorology and astronomy, rather than immediately concluding it is an unidentified object.\", \"citations\": [\"E3\"]}]}",
+  "seconds": 1.69,
+  "status": "answered"
+}

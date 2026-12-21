@@ -1,0 +1,12 @@
+{
+  "hash": "67880ec411627c74059fe0ea17fb02578e8559c1578f07af65cda131cf600c58",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 177300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham says Viaweb was written primarily in Lisp. He notes that its first version was mostly Lisp, although separate components were written in C and later Perl.\",\"citations\":[\"E2\",\"E1\"]}]}",
+  "seconds": 1.4,
+  "status": "answered"
+}

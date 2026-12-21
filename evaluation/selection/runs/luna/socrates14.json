@@ -1,0 +1,12 @@
+{
+  "hash": "73180d919ef489aa9b58dcbb8a5ef9aaf2af4e0039584821987bd3a2d75a526e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 292175,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In Plato’s account, Socrates ranks committing injustice as worse than suffering it: he says he would choose to suffer rather than do wrong. Plato presents his reasoning as that committing injustice is more evil, even though wrongdoers do not suffer more pain than their victims.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 2.92,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "843363fbb573d0426f12ea946e281c688fa12c88f43195f0f12fe101ac5afb79",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 318300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius’s own account says he was taught to need few things and do tasks himself rather than rely on others; this passage does not mention owning many slaves or directly state his attitude to slavery.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 4.74,
+  "status": "answered"
+}

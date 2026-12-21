@@ -1,0 +1,12 @@
+{
+  "hash": "058b6ada95e4c0eb59d4a74023578d44e99eb9ffa8e085e0b9f76d7854c74d30",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 232380,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy stated that a simple neural network achieved a loss of 2.3, which was a dramatic improvement over the bigram language model's loss of 2.45.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 0.85,
+  "status": "answered"
+}

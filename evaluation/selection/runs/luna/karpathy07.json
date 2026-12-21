@@ -1,0 +1,12 @@
+{
+  "hash": "7b63a8f456a77376695445474c70696c12b7d83d1f082384f6766e632b79cde7",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 216050,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that a validation split is used to compare model choices and tune hyperparameters, such as the hidden-layer size, embedding size, and regularization strength; the test split is reserved for evaluating final performance.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 1.51,
+  "status": "answered"
+}

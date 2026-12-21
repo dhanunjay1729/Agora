@@ -1,0 +1,12 @@
+{
+  "hash": "d4eecc84b423cd151563d4f1f2308a0763e6bfcd99d1087a1a91b1f7bc1257d7",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 228220,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy suggests attempting to overfit a single batch consisting of very few examples, such as two.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"To achieve this, Andrej Karpathy advises increasing model capacity, for instance by adding filters or layers, to check if the lowest possible loss, such as zero, can be reached.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Andrej Karpathy recommends visualizing the prediction and label on the same plot to confirm they align perfectly at minimum loss; a failure to do so indicates a bug.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.37,
+  "status": "answered"
+}

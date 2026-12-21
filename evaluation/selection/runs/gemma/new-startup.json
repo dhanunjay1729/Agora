@@ -1,0 +1,12 @@
+{
+  "hash": "9378f603ff681c1096ebf787e0f4c40d7ac785fc9d6a52fee96c8786a13bfbc3",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 115120,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"According to Paul Graham, Viaweb was not the first startup he and Robert Morris launched together.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham states that in January 1995, he, Robert Morris, and several friends founded a company called Artix to place art galleries on the internet.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 0.95,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "d6565017b54784b07bf318c1f09ca218be31f383fb1909df5b19f21a7b32d749",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 30190,
+  "finish": "stop",
+  "content": "{\n\"checks\": [\n  {\n    \"id\": 1,\n    \"reason\": \"Text defines parsec as unit of distance equal to 3.26 light years, explicitly stating it has nothing to do with time. Claim matches this fact.\",\n    \"support\": \"supported\",\n    \"role\": \"answer\"\n  }\n]\n}",
+  "seconds": 1.88,
+  "status": "1"
+}

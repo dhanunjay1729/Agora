@@ -1,0 +1,12 @@
+{
+  "hash": "b842972e82fef008e791ffcde3255a77826ff9c2f1b95951cdeb095ea19c5bed",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 1218592,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 has Socrates say Achilles despised danger and death and feared living in dishonour more than dying.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E1 states Achilles chose death over dishonour, the opposite of preferring disgrace to death.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 3.84,
+  "status": "10"
+}

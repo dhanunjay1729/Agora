@@ -1,0 +1,12 @@
+{
+  "hash": "77c7aa85ac9962cc03f5b4e202173277f8beaed89146e9a144ae3cc372d9d443",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 84700,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Tyson defends freedom of belief but objects to religious people teaching science.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.07,
+  "status": "1"
+}

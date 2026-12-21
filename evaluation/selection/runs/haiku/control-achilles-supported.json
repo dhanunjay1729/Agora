@@ -1,0 +1,12 @@
+{
+  "hash": "3091777ce6ccfd620f507cda4024b37432dbb3ad9c1c307888863b00fc49cc5b",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 309900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage has Socrates say Achilles despised danger and death and feared living in dishonour more than fearing them. The claim matches this, though it is Socrates's account of Achilles, not Plato's own view.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.42,
+  "status": "1"
+}

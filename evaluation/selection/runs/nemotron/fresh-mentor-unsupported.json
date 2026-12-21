@@ -1,0 +1,12 @@
+{
+  "hash": "7238a0ffea134732a1b440a928cba9c2d8db4dcf2f514ae6d88d3b8bd0e4985f",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 41840,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Text states grandfather taught gentleness and refraining from anger, not expressing it freely. Claim reverses the teaching focus and purpose.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 1.28,
+  "status": "0"
+}

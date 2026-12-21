@@ -1,0 +1,12 @@
+{
+  "hash": "d5f53ac08caec225527068dc34fe97abfb1f47da846b1591384394b3f9564d0c",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 165240,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Text states Achilles despised death and feared living in dishonor, choosing to die to avenge his friend.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"Text states a man good for anything should not calculate the chance of living or dying, but consider if he is doing right or wrong.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 1.0,
+  "status": "11"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "230303acc6a73ad64a8ec21bb00e56c671b299ac611d734e37fe70876948c0a0",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 164500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage states the Moon pulls harder on the near side of Earth than at the center, so the claim matches the text's direction of comparison.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.36,
+  "status": "1"
+}

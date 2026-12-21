@@ -1,0 +1,12 @@
+{
+  "hash": "a4754ae605f68b4deb3027822e3698dfa2e5787b35439add548b673eb05fda08",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 103300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Socrates states that another party proposed death as the penalty.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.2,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "05332d6d15498f063507ce738c7c27456fbd1e61cbb5313796242979b823993e",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 56470,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Assessing extraordinary scientific claims requires extraordinary evidence, a principle attributed to Carl Sagan by Neil deGrasse Tyson.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Tyson suggests that while circumstantial evidence can be compelling when aggregated, isolated items may lack sufficient rigor for definitive conclusions, and skepticism is a necessary component of evaluation.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.18,
+  "status": "answered"
+}

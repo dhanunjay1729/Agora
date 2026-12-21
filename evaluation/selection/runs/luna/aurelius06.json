@@ -1,0 +1,12 @@
+{
+  "hash": "bb69ec9ce1894a19a41102d2cf245dccf5cdfa910dc92cc1132004118a98a7cb",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 321925,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius’s account suggests that judgment contributes to distress when the mind treats events as grounds for grief or fear: he describes these responses as departures from nature, and says false opinions can strongly affect how people act.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 3.2,
+  "status": "answered"
+}

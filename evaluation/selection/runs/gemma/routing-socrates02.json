@@ -1,0 +1,12 @@
+{
+  "hash": "6d4924ced2c4b54a5c785a86dfc5083bd959105234bfaa7e971935254f7c5062",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 100520,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text states Socrates proposed thirty minae as a penalty, but the claim misidentifies the 'prosecutors' (the question) versus Socrates (the claim/text).\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.89,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "6630457e9ab4d495a9649015583899d0efc6e3ac986ef04225514864dba65a8f",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 51460,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham suggests that social pressure and taboos can be understood by analyzing the mechanisms of moral fashion, such as identifying powerful but insecure groups that wish to suppress certain ideas or distinguishing oneself from previous generations.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Graham interprets the difficulty of overcoming these pressures as a challenge to think clearly against prevailing social customs, which he compares to trying to see a wave while being part of the water.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.29,
+  "status": "answered"
+}

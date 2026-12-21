@@ -1,0 +1,12 @@
+{
+  "hash": "7617be23b34f54fcc3328c82ec7226932a6d33cf99245e341642924917bb84fc",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 169460,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 discusses charity/society, E2 discusses justice and station, and E3 discusses death; none mention abolishing slavery.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.83,
+  "status": "1"
+}

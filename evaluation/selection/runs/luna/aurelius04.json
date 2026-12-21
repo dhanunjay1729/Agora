@@ -1,0 +1,12 @@
+{
+  "hash": "95c1196ebd4a94e658ca9a1a7b75fb787952cf55ff9ee6cd87e485870a94c774",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 255300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius says that the names and memories of famous people eventually fade into obscurity; for most others, fame and memory disappear soon after death.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 2.08,
+  "status": "answered"
+}

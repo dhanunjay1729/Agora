@@ -1,0 +1,12 @@
+{
+  "hash": "f1370a288f473171a65add64a797e60571678e93611fe1ca4bf73aefef9ee749",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 50760,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The citation attributes a specific statement about slaves to Marcus Aurelius, but the passage actually frames it as an admiration common to many people, not a personal endorsement. The text contrasts this lower admiration with higher regard for rational nature, suggesting Marcus does not himself approve of owning slaves.\", \"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 1.24,
+  "status": "0"
+}

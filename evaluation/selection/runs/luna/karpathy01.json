@@ -1,0 +1,12 @@
+{
+  "hash": "4b11804def19f7f1e32245bfd41ec7933009c12099d80a7bf66bb34ca40c3fd5",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 202675,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that the bigram model uses the previous character to predict a probability distribution over the next character in a sequence.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.48,
+  "status": "answered"
+}

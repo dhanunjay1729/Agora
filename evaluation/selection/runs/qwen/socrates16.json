@@ -1,0 +1,12 @@
+{
+  "hash": "2a7248f9118dd31e6afff9ac8469cb076bc222729b67e02282231537605b1d23",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 58770,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"According to Plato's Apology, Meletus accused Socrates of doing evil, corrupting the youth, and not believing in the state's gods but instead introducing new divinities.\",\"citations\":[\"E3\"]},{\"kind\":\"documented\",\"text\":\"In Plato's Euthyphro, Socrates states that Meletus indicted him for impiety.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.74,
+  "status": "answered"
+}

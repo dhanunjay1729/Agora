@@ -1,0 +1,12 @@
+{
+  "hash": "296051ce4b4691d1c07d57cb8c74ad4de7dbc934924ee81748bc529c5a700ddd",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 182800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson identifies the Sun as occupying the central region of our solar system.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.27,
+  "status": "answered"
+}

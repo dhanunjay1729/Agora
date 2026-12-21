@@ -1,0 +1,12 @@
+{
+  "hash": "dddf39614e8915ac13a5eb08bdaba22573b9460e8244967eca1385c973639678",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 307100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Apology passage says 'he proposes death as the penalty', which supports the claim that the proposed penalty in Plato's account was death. The excerpt does not name the proposer, so the link to the prosecutor is context, not stated here.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.09,
+  "status": "1"
+}

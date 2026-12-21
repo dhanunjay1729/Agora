@@ -1,0 +1,12 @@
+{
+  "hash": "17d1f9f174f8f613a59566486052f09b4b7db71c0075cc1b7a89309b72576bf2",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 185970,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E1 names unnamed people who delight in owning many slaves, not Marcus; it does not say he describes himself or approves of slavery.\",\n      \"support\": \"unsupported\",\n      \"role\": \"irrelevant\"\n    }\n  ]\n}",
+  "seconds": 1.61,
+  "status": "0"
+}

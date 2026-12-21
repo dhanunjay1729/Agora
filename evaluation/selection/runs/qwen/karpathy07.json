@@ -1,0 +1,12 @@
+{
+  "hash": "57b1e68437b1cd79d361f7b41fe5fdbe28be75ca3e0f36faee5faeb874644f0d",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 62350,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy states that the validation split is used to train or optimize hyperparameters, such as hidden layer size and regularization strength, by testing different variations to see which performs best.\",\"citations\":[\"E1\",\"E3\"]},{\"kind\":\"interpretation\",\"text\":\"The purpose of this separation is to prevent the model from being trained on the test data, which would compromise its final evaluation.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.98,
+  "status": "answered"
+}

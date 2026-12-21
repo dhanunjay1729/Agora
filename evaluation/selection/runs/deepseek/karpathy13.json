@@ -1,0 +1,12 @@
+{
+  "hash": "57dac6a1b5f4bcb1edfbf2e61162f11df705c7b74132a84664005ce49f3cc056",
+  "rates": [
+    150,
+    600
+  ],
+  "cost": 1225792,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Karpathy reported that a simple neural net reached a loss of about 2.3 with roughly 3400 parameters, which he called a dramatic improvement over the bigram language model's approximately 2.45.\",\"citations\":[\"E3\"]},{\"kind\":\"documented\",\"text\":\"Karpathy stated that he treated the lower loss as evidence of a better model, but added that this reasoning requires caution.\",\"citations\":[\"E3\"]},{\"kind\":\"documented\",\"text\":\"Karpathy described the bigram model as producing a probability distribution over the next character in a sequence and as evaluable through a negative log likelihood loss using the identity of the next character as label.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"The supplied passages give a comparison limited to reported loss figures and parameter count; because Karpathy's remark about needing caution is cut off mid-explanation, the basis of that caveat cannot be determined from this evidence.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 3.14,
+  "status": "answered"
+}

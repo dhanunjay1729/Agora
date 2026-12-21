@@ -1,0 +1,12 @@
+{
+  "hash": "401aef5c8d69913f30d780666f4d6f58744b93c80070158e5d072c32bec4a9de",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 64800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 contains Socrates proposing a fine of thirty minae as his counter-penalty during the trial. The claim accurately attributes this to Plato's Apology and accurately reports the amount. However, the question asks what the prosecutors sought, and this claim describes Socrates' own proposed penalty, not the prosecution's demand.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 1.22,
+  "status": "0"
+}

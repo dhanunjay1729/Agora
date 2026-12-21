@@ -1,0 +1,12 @@
+{
+  "hash": "e55e067bafa4b3e8df619297a60a5b57f4fdbb242ad94e60923dfecb807e017c",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 65160,
+  "finish": "stop",
+  "content": "{\n\"claims\": [\n{\n\"kind\": \"documented\",\n\"text\": \"Marcus Aurelius states that individuals are made for cooperation because they are members of a common society, and their actions should contribute to the perfection of this shared life rather than dividing from it.\",\n\"citations\": [\n\"E3\"\n]\n},\n{\n\"kind\": \"interpretation\",\n\"text\": \"The reasoning is that just as an individual exists to perfect the whole society, any action not referencing the common good is considered disorderly or seditious.\",\n\"citations\": [\n\"E3\"\n]\n}\n]\n}",
+  "seconds": 2.88,
+  "status": "answered"
+}

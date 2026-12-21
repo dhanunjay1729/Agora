@@ -1,0 +1,12 @@
+{
+  "hash": "d78a16c183d5c0d02b517318275a6156275a490db56e3bd6d5a7117614242dc2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 177400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited text says Viaweb wasn't the first startup Graham and Morris started and that Artix was started in January 1995, implying Artix came before Viaweb. The claim that Graham started Viaweb before Artix is contradicted.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 1.33,
+  "status": "0"
+}

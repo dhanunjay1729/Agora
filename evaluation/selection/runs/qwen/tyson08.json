@@ -1,0 +1,12 @@
+{
+  "hash": "7b0aeddaa960924992fc89edd50054a7a0b565476c3f4813911c6bb362edf3c8",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 61410,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson states that hurricanes rotate counterclockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere.\",\"citations\":[\"E1\",\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"Tyson implies this difference is due to the Coriolis force, noting that the same physical arguments that create counter-clockwise motion in one hemisphere result in clockwise spirals in the other.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 2.04,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "64eefadf54af08aaf598f20b12c323a96c9bae505053a7b37183a87ee0cd5156",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 203675,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The supplied passages do not show Marcus writing about World War II, so they do not establish what he said about its outcome.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 3.91,
+  "status": "answered"
+}

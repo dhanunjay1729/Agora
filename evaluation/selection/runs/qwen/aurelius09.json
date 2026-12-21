@@ -1,0 +1,12 @@
+{
+  "hash": "33ce03c1299da420638203b181a1f1868e4683bae91b5f43773a01f8ee50189e",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 54960,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius suggests that one should not become angry or ill-disposed toward difficult people because such opposition is contrary to nature, as humans are naturally designed to work together like parts of a body. He argues that error and false opinion, rather than anger, drive people to transgress, implying that understanding this reduces the impulse for retaliation.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 2.46,
+  "status": "answered"
+}

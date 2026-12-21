@@ -1,0 +1,12 @@
+{
+  "hash": "412bd5ee6a6899cc4ada7cb57cad8c67ad0b76a3c99a2ab11a8c3c834a3250ce",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 53320,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Backpropagation helps adjust weights by calculating the gradient of the loss with respect to each parameter, indicating how a small change in that parameter affects the loss value.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.67,
+  "status": "answered"
+}

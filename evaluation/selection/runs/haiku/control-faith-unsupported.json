@@ -1,0 +1,12 @@
+{
+  "hash": "1d2df9e33b04554bafed34ac15e691bd577f047374ac72837e24bbbfd1670140",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 353500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage establishes that Tyson says belief is free ('believe what you want') and objects only to teaching revealed truths as science when they conflict with verifiable truths. It does not object to religious people teaching science generally, so the second half overstates his position.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 3.01,
+  "status": "0"
+}

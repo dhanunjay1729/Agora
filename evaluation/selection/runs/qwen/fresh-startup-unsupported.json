@@ -1,0 +1,12 @@
+{
+  "hash": "e6710de8040d1b2281410f8a2ef03eb09a3349e60cfbb4a4c3ad01215fc28f26",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 33430,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text states Viaweb was not the first startup; Artix started in Jan 1995. Claim asserts Viaweb started before Artix, contradicting the chronological order.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 2.04,
+  "status": "0"
+}

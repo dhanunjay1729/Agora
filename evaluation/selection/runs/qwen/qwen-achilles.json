@@ -1,0 +1,12 @@
+{
+  "hash": "ac4b7389a28d3bd97222ce825cb66eaa8da5d2b5bfc6415d71c844f458852d72",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 47010,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Text states Achilles 'utterly despised danger and death' and 'feared rather to live in dishonour'. This confirms he prioritized avoiding disgrace over avoiding death.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    },\n    {\n      \"id\": 2,\n      \"reason\": \"The text explicitly describes Achilles fearing dishonor more than death. Claim 1 establishes this fact, making Claim 2 a valid logical inference that the description supports the premise.\",\n      \"support\": \"supported\",\n      \"role\": \"context\"\n    }\n  ]\n}",
+  "seconds": 2.28,
+  "status": "11"
+}

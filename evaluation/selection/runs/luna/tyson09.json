@@ -1,0 +1,12 @@
+{
+  "hash": "aeb1da845635241000ec03b14c9f2fd8f54884518d384e7add4cb7621ba427d6",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 227800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson advised learning about the night sky, clouds, weather, and unusual atmospheric events before drawing conclusions; he described an unexplained sighting as unidentified, not thereby evidence of aliens.\",\"citations\":[\"E3\"]}]}",
+  "seconds": 2.2,
+  "status": "answered"
+}

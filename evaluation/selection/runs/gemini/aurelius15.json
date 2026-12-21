@@ -1,0 +1,12 @@
+{
+  "hash": "5b35d752262b45aef61c670433d0bfa17833f13a06e58f4dd0ee9a5d02d48156",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 247300,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Marcus Aurelius was taught not to be partial to any chariot racing factions or gladiators.\", \"citations\": [\"E3\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius learned to endure labor, require few things, perform tasks himself, avoid meddling in many affairs, and not readily accept slander.\", \"citations\": [\"E3\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius's daily life involved a form of slavery characterized by toys, home diversions, foreign wars, and periods of fear or sloth.\", \"citations\": [\"E2\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius's conversations were free from inhumanity, boldness, incivility, greediness, and impetuosity.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius approached tasks with distinctness, leisure, order, soundness, and agreeableness, without appearing to sweat over them.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"Marcus Aurelius was noted for his ability to want and to enjoy things, showing weakness in want and intemperance in enjoyment, while maintaining moderation and sobriety.\", \"citations\": [\"E1\"]}]}",
+  "seconds": 2.1,
+  "status": "answered"
+}

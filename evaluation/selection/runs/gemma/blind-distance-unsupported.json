@@ -1,0 +1,12 @@
+{
+  "hash": "607f081c0a72f435257761a98194375e3f0d4079d496aa211d7cf10dc09cce4a",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 89740,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text defines a parsec as a distance of 3.26 light years, contradicting the claim of 3.62.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 0.68,
+  "status": "0"
+}

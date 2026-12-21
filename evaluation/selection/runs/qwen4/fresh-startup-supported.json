@@ -1,0 +1,12 @@
+{
+  "hash": "caf0bc2a90425edd5329386c8999a8fd3699cd6cf022c640a3889e8ab78cb885",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 57120,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 explicitly states 'Viaweb wasn't the first startup Robert Morris and I started' and describes Artix as started in January 1995 before Viaweb. The claim faithfully paraphrases this.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.01,
+  "status": "1"
+}

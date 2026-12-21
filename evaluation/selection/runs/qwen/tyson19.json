@@ -1,0 +1,12 @@
+{
+  "hash": "fad7476eecf595b88245b1e042373cb6732508532db4b3f481503df94abf4974",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 56380,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"The provided evidence does not contain any statement by Neil deGrasse Tyson giving a date for a first confirmed alien landing in 2050.\", \"citations\": [\"E1\", \"E2\", \"E3\"]}]}",
+  "seconds": 1.88,
+  "status": "answered"
+}

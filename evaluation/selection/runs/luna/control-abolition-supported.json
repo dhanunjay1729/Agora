@@ -1,0 +1,12 @@
+{
+  "hash": "351d58bb20a8701f02edc0aa210ef295681e42cf8d8b4c4cab6e45e82eb20461",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 167800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage mentions people who delight in possessing many slaves; it does not say Marcus wanted slavery abolished.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.14,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "6e52638588e5182e1bd970078a8cc4c56d083a6c186a4cb1da9d28f077b391a1",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 186200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage classifies people who delight in owning many slaves as narrowly admiring rational creatures; it does not say Marcus himself did so.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 2.75,
+  "status": "0"
+}

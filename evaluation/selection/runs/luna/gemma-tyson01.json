@@ -1,0 +1,12 @@
+{
+  "hash": "6b05a804f21dfa44156e02df0de3352ff8ad3b83b4eed90b29089ac8d29fc8be",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 105000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says a parsec is a distance unit in astrophysics equal to 3.26 light-years.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.66,
+  "status": "1"
+}

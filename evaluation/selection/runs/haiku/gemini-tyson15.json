@@ -1,0 +1,12 @@
+{
+  "hash": "93bbc7f2cd8c448ec4b78b69ff94ec6686ed40d720e5d1b1175a42c905357a12",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 672600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E3 states that science and religion as currently practiced have no common ground, science relying on experimental verification and religion on faith. The claim matches, but it addresses science versus religion generally, not the religious freedom versus creationism-teaching distinction asked about.\",\"support\":\"supported\",\"role\":\"irrelevant\"},{\"id\":2,\"reason\":\"E2 says scientific literacy is a vaccine against those who would exploit ignorance of natural law, and that the educated community assumed it prevents susceptibility to pseudoscience. The claim accurately reflects this, though it is background rather than the requested distinction.\",\"support\":\"supported\",\"role\":\"context\"},{\"id\":3,\"reason\":\"E2 says the problem is people thinking creationism is science. Labeled as interpretation, the inference that this misrepresents a religious belief as science is reasonable. The contrast with religious belief comes from E3, not the cited E2, and religious freedom is never mentioned.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 5.5,
+  "status": "001"
+}

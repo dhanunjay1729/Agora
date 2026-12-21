@@ -1,0 +1,12 @@
+{
+  "hash": "d042bafb6c5ecb8a305b3dd678c02f5b359cec164d179c4a0a1faa6590ce8c27",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 231300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage calls a parsec a unit of distance equal to 3.26 light-years and is attributed to Tyson’s source account.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.14,
+  "status": "1"
+}

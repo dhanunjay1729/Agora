@@ -1,0 +1,12 @@
+{
+  "hash": "1995ade3c593503b6f86e4f865a716f238790a42a902482add31e8c36ed6d088",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 39500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Source text states the number and arrangement of names used as example data.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"No claims about organization beyond the example format are present in the cited text.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 1.08,
+  "status": "invalid"
+}

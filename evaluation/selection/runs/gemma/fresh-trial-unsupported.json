@@ -1,0 +1,12 @@
+{
+  "hash": "85c3a566d63cc7d16f97356c6b4f876e472f53b325c5b85a10b566c1f69260df",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 102480,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text states Socrates proposes death as the penalty, not the prosecutor.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 0.78,
+  "status": "0"
+}

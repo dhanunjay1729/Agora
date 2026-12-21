@@ -1,0 +1,12 @@
+{
+  "hash": "e32353aab8d42bafe1bf3b704aa90d36135b5105f06ce3efe0656d1e01416739",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 86940,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Tyson defines a parsec as a unit of distance equal to 3.26 light-years.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.78,
+  "status": "1"
+}

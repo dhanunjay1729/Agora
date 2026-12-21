@@ -1,0 +1,12 @@
+{
+  "hash": "373a664e8ee6d3767b7c206bf82b80dbd1e57493c2e7851813b351602318a973",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 34100,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited passage has Paul Graham saying he didn't like talking to users, but does not state he recommends ignoring them.\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 1.19,
+  "status": "0"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "6215c3ce1e39327f1f7da8167bc5844cf11e27e34b25a82b2778e1352d5d390e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 217675,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham recommends finding early users personally and engaging with them directly, both to learn from them and to give them an especially good experience.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 2.21,
+  "status": "answered"
+}

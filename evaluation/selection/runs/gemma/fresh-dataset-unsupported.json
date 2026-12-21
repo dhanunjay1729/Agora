@@ -1,0 +1,12 @@
+{
+  "hash": "c4c450c2227a4cbf14a2c40fd895480a42271814853951a89dd704c4a4617a89",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 86360,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text states microgpt uses 32,000 names, not internet pages; internet pages are mentioned as production-grade examples.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 0.69,
+  "status": "0"
+}

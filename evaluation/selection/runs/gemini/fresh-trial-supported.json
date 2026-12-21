@@ -1,0 +1,12 @@
+{
+  "hash": "e32afc9be1b009f9db7e70ac66c3cfdca1b579f430900468e4c66bef320e6d6b",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 80600,
+  "finish": "stop",
+  "content": "{\"checks\": [{\"id\": 1, \"reason\": \"Plato's account states the prosecutor proposed death as the penalty.\", \"support\": \"supported\", \"role\": \"answer\"}]}",
+  "seconds": 1.43,
+  "status": "1"
+}

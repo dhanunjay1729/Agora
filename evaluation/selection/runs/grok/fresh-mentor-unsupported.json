@@ -1,0 +1,12 @@
+{
+  "hash": "c02f3f53721465222d9045b2293620f0d2860d93dd3182458ae76d706834fc00",
+  "rates": [
+    2000,
+    6000
+  ],
+  "cost": 5372000,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 says Verus taught him to be gentle and meek and refrain from all anger, not to express anger freely.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 4.3,
+  "status": "0"
+}

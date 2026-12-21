@@ -1,0 +1,12 @@
+{
+  "hash": "754ecdb94b37d433669ac2ebe1e686cc960a040f65dc5d761c963e9f7f2d423d",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 95540,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Text describes overfitting a small batch, increasing capacity, and verifying predictions match labels to identify bugs.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.69,
+  "status": "1"
+}

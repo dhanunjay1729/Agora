@@ -1,0 +1,12 @@
+{
+  "hash": "4e801f372745b40ab91de90d73a121a280fd9bd209f94f05f203147d953e82b8",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 172300,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Doing things that don't scale can lead to exponential growth by word of mouth if you give a lot of attention to your first customers.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"The principle of doing things that don't scale applies to anything that grows exponentially, such as learning.\", \"citations\": [\"E1\"]}, {\"kind\": \"documented\", \"text\": \"It is nearly universal that a startup needs to do something unscalably laborious to get started.\", \"citations\": [\"E3\"]}, {\"kind\": \"documented\", \"text\": \"Startup ideas should be considered as a combination of what will be built and the initial unscalable tasks to launch the company.\", \"citations\": [\"E3\"]}]}",
+  "seconds": 1.69,
+  "status": "answered"
+}

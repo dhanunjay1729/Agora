@@ -1,0 +1,12 @@
+{
+  "hash": "62825e259a4d4666fea0882ba36ebdbdfb8e86b3775f2c5536f244e3bfa75fb4",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 58200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 explicitly states 'The moon is pulling harder on the side of the earth closer to the moon than it is at the middle of the earth,' directly matching the claim's comparison between near side and Earth's center.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.08,
+  "status": "1"
+}

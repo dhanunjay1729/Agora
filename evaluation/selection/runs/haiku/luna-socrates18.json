@@ -1,0 +1,12 @@
+{
+  "hash": "5c6f98fdcfff45dd5dc69bbbcd477aa6c0ca58892200707d5225ba51eb4b2a86",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 196900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Apology passage says Achilles feared living in dishonour more than death and chose to die to avenge his friend; it is Socrates' account, attributed to Plato's text, so the claim's description of Plato's account of Socrates' argument and the conclusion that Achilles chose death over dishonor is faithfully supported.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.36,
+  "status": "1"
+}

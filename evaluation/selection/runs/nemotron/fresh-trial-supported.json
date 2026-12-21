@@ -1,0 +1,12 @@
+{
+  "hash": "91e18cecef30523862e914de202775805a5a05c1b805c961dfdf4c87f7cdde58",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 48820,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Plato's Apology records Socrates being asked to propose his own penalty after the trial, and states he suggested death; the text reads 'And so he proposes death as the penalty.' This is an explicit factual claim in the primary source.\", \"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.05,
+  "status": "1"
+}

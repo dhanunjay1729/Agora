@@ -1,0 +1,12 @@
+{
+  "hash": "82840c72331fd976633fd96c63dd2d8d8e09498dc69e37fb69d8199b399dab08",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 202900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text credits Marcus’s grandfather with teaching him to refrain from anger; it credits his mother with the listed virtues and habits. The claim accurately paraphrases the mother’s lessons but does not establish that she taught anger control.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.69,
+  "status": "0"
+}

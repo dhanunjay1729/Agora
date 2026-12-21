@@ -1,0 +1,12 @@
+{
+  "hash": "6b48727afc2d4ad1b0c883bf709ee1b4eadb9cd1cff88a1673211a1059dbfcba",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 128800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage recommends overfitting a tiny batch, increasing capacity, and checking that predictions align with labels at minimum loss; failure indicates a bug.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.86,
+  "status": "1"
+}

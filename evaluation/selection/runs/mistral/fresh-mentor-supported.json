@@ -1,0 +1,12 @@
+{
+  "hash": "d8254316c06037ae9f97694e4fd33e715b56c4b699da6fa2d9fdf7fae20b3b15",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 150795,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E1 explicitly says Marcus learned from his grandfather Verus to be gentle, meek, and refrain from all anger and passion.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.25,
+  "status": "1"
+}

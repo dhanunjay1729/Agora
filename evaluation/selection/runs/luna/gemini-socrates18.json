@@ -1,0 +1,12 @@
+{
+  "hash": "e364bec67359372daef592dd24c979cef71dae9d1b09f7642dafa1a6489b715c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 264400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text says Achilles chose death to avenge Patroclus rather than live in dishonor; this corrects the question’s premise.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The text says a good person should weigh whether an action is right or wrong, not calculate the chances of living or dying.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.92,
+  "status": "11"
+}

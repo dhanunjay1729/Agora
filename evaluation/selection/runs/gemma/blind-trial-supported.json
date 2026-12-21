@@ -1,0 +1,12 @@
+{
+  "hash": "482a7475373057e702e8ffc1fa6538fb9eb013412be1c83c3a9db25e29519c96",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 105040,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text states 'he proposes death as the penalty' before Socrates discusses what he himself shall propose.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 0.78,
+  "status": "1"
+}

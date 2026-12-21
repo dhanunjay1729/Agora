@@ -1,0 +1,12 @@
+{
+  "hash": "b79ac8361458aad0510a60bbf599b7086d408c7cc9fc3bc9c21cecf8a8c5e147",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 342200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says a meeting can divide a maker-schedule afternoon into two pieces, each too small for hard work.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 says meetings make maker-schedule workers switch tasks and change work mode; the focused-work phrasing is a fair interpretation.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":3,\"reason\":\"E3 says meetings cost programmers more because they have a different schedule, and describes the manager’s hourly schedule; identifying the other schedule as the maker’s is a defensible inference.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 4.63,
+  "status": "111"
+}

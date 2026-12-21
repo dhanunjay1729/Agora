@@ -1,0 +1,10 @@
+{
+  "hash": "b360cf933db3b25783804ff98ce827a295eb358fb1c88786247e38f26cf24bee",
+  "rates": [
+    30,
+    130
+  ],
+  "error": "ConnectionResetError",
+  "seconds": 4.57,
+  "status": "error"
+}

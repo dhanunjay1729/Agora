@@ -1,0 +1,12 @@
+{
+  "hash": "313217817472fae3ea2c280cc135be9541c72495173d56f141a3edae5c9d9b2c",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 283300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Plato’s account in the Crito portrays Socrates as inviting his reasoning to be tested by asking whether his earlier claim was right. This supports reconsidering the argument when challenged, though the passage does not directly say how to respond when someone identifies a flaw.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 3.55,
+  "status": "answered"
+}

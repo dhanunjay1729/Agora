@@ -1,0 +1,12 @@
+{
+  "hash": "6b2bad01eedfdd57502d8f40cd85f5024f30d9b7ef36396cc685de6fbd43cbce",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 62210,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Paul Graham distinguishes startups from traditional local businesses by highlighting that startup ideas are highly mutable and require significant flexibility, whereas conventional ventures typically stick to an initial plan. He also notes that startups are defined by their low capital requirements and the scrappiness of their founders, who operate with minimal resources like laptops rather than physical assets.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham states that in his experience, approximately half of startups significantly change their direction by Demo Day, a process he encourages as necessary to follow the truth.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham contrasts the low cost of starting a startup with the high expense of physical renovations, such as those required for a bathroom, implying startups do not rely on heavy physical infrastructure.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 4.14,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "703408e128f3aa33b7a670c472fe5222eb491087f53c3a2d24958ca8e4022344",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 197000,
+  "finish": "stop",
+  "content": "{\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Socrates states that Achilles, when warned by his goddess mother that he would die if he avenged his companion Patroclus by slaying Hector, chose to die in order to avenge his friend rather than live in dishonor.\",\n    \"citations\": [\"E2\", \"E1\"]\n  },\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Socrates asserts that a person who is good for anything should not consider the possibility of living or dying, but should only focus on whether their actions are right or wrong.\",\n    \"citations\": [\"E2\"]\n  }\n]}",
+  "seconds": 1.7,
+  "status": "answered"
+}

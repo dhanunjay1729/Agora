@@ -1,0 +1,12 @@
+{
+  "hash": "cc03795dd9fa2e9d8241052e73024888c696b24dd210ab473fa4f4b4d971cb43",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 152625,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E1 says the model generates new, plausible-sounding names called “hallucinate”; it never concludes that every model output is false.\",\n      \"support\": \"unsupported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.49,
+  "status": "0"
+}

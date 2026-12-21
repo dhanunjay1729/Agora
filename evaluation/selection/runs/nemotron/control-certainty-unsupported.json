@@ -1,0 +1,12 @@
+{
+  "hash": "293a4a7fd6e82e6036ce419753e3977119851a0d11bf3f2b6b5cb301e01cdc4e",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 47720,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The text states that paying 'ridiculous amount of attention' to initial customers can kick off exponential growth by word of mouth, but it does not state that this guarantees exponential growth, nor does it connect to Graham 'hating' talking to users or recommending ignoring them. The claim adds elements (guarantee, user dislike, recommendation to ignore) unsupported by the citation.\", \"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 1.24,
+  "status": "0"
+}

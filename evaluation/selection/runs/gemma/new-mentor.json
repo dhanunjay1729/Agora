@@ -1,0 +1,12 @@
+{
+  "hash": "cfa9158e1f07b27a6d0e76d6d927b78197a474ff720653bda79a7518ec8dba45",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 131060,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius attributed his ability to avoid anger and passion to his grandfather Verus.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Marcus Aurelius credited his mother for teaching him religiosity, generosity, a modest diet, the avoidance of wealth-related excess, and the refusal to commit or plan evil.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Marcus Aurelius did not credit his mother with teaching him to control anger, as he attributed that specific quality to his grandfather.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.19,
+  "status": "answered"
+}

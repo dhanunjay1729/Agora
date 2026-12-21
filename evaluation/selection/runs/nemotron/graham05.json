@@ -1,0 +1,12 @@
+{
+  "hash": "89623ce7a24dd901d0f6ecbadaa2bec224a8290b35d54ce18368b70165d79002",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 82540,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"A single meeting can cost a programmer an afternoon by breaking it into pieces too small for deep work, forcing a mode switch that disrupts productivity.\", \"citations\":[\"E2\"]}]}",
+  "seconds": 1.86,
+  "status": "answered"
+}

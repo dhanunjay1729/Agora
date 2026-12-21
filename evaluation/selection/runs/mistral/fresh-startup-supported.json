@@ -1,0 +1,12 @@
+{
+  "hash": "11cd76e21afa8c8191a39384bcc28c82eb851de095ae7afe5f7a18c835b18818",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 169335,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E1 says Viaweb was not Robert Morris and Graham’s first startup; they started Artix in January 1995, so Artix came first.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.94,
+  "status": "1"
+}

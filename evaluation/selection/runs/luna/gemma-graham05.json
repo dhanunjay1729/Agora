@@ -1,0 +1,12 @@
+{
+  "hash": "d527e46719a352d6f3157a6411c49aa4fa52eb8d80aedf6034dde58c5ad69965",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 90600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says a meeting can break an afternoon into two pieces, each too short for difficult work; this directly answers why it can consume the afternoon.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.49,
+  "status": "1"
+}

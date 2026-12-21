@@ -1,0 +1,12 @@
+{
+  "hash": "99647334e2c2315a6c78f2a67643f29ca97df31345916813f517ef9a02f8c05f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 192675,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"The supplied passages do not mention Marcus recommending an antidepressant brand.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 1.53,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "6009e22dc1c03aa3fa73a2dbf914a65dd904f3e45cd33a799248de856f3686d3",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 190300,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Neil deGrasse Tyson identifies the galaxy containing our solar system as the Milky Way.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.27,
+  "status": "answered"
+}

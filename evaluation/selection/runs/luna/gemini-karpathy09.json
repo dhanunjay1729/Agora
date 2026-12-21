@@ -1,0 +1,12 @@
+{
+  "hash": "b2c284630d40b695402a74ed4dd719a4a5d9ef3a9091e1690bec9832fcaa20da",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 371400,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 recommends overfitting a single batch of a few examples by increasing capacity and checking that labels and predictions align at minimum loss; alignment alone is not stated to prove there are no bugs.\",\"support\":\"unsupported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E3 describes a toy model that is hopefully underfitting, suggests increasing capacity slightly, and asks whether training loss fell; it does not address overfitting one tiny batch.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 4.8,
+  "status": "00"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "bc8cb95d3cdbb6774042edc6f49bec22b1bd1e0e6daaaa8e706b75db8131e72d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 372300,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says “he” proposes death, then distinguishes Socrates’ own proposal; this excerpt does not identify “he” as the accusers.\",\"support\":\"unsupported\",\"role\":\"answer\"}]}",
+  "seconds": 4.65,
+  "status": "0"
+}

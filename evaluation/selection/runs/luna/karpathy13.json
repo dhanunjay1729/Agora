@@ -1,0 +1,12 @@
+{
+  "hash": "84bf6b8c09419650642bee5a0f30668550973b5227eeee0a99ecd40fd66289ce",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 337800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Karpathy describes the bigram model as assigning probabilities to adjacent character pairs to predict the next character. He reports that the multilayer perceptron, with 3,400 parameters, reached a loss of 2.3, compared with 2.45 for the bigram model; the excerpts do not establish whether that improvement holds beyond the reported evaluation.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 3.24,
+  "status": "answered"
+}

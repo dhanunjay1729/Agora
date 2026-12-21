@@ -1,0 +1,12 @@
+{
+  "hash": "f83f727cb2ae63f91acd12d2819e055c193c157c64460d77505ef1c2f1ab5595",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 309200,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E2 says a meeting can blow a whole afternoon by breaking it into two pieces each too small to do anything hard in, matching the claim.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"E2 says meetings are a disaster for maker's schedule and that having a meeting changes the mode in which you work, like throwing an exception; this supports the mental-shift disruption point.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":3,\"reason\":\"E3 says programmers dislike meetings because they are on a different schedule and meetings cost them more, and describes the manager's hourly schedule. The claim's comparison is supported, though E3 does not explicitly say the maker's schedule is contrasted as hourly segmentation for managers beyond the description given.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.75,
+  "status": "111"
+}

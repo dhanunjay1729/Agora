@@ -1,0 +1,12 @@
+{
+  "hash": "db24e86fab18be159b36ee15565fbf3fecd01413bd9f080cff9502ec937d3aa3",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 207450,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E2 establishes Socrates opposed an illegality under democracy and resisted the Thirty’s unjust command; it does not endorse oligarchy.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.82,
+  "status": "0"
+}

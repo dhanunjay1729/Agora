@@ -1,0 +1,12 @@
+{
+  "hash": "a2b85ddacd17dac6984ea079d220335f1470524f7af2a23fbd7b2e8fa0032956",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 46610,
+  "finish": "stop",
+  "content": "{\"claims\": [{\"kind\": \"documented\", \"text\": \"Plato's dialogues do not contain any prediction by Socrates regarding the price of Bitcoin for 2030.\", \"citations\": [\"E1\", \"E2\", \"E3\"]}]}",
+  "seconds": 2.1,
+  "status": "answered"
+}

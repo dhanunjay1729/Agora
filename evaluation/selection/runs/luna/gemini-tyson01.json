@@ -1,0 +1,12 @@
+{
+  "hash": "58327456ea4a4e364300b5b2fd2611ee4be5ca0e47c5f437c294e0e8c2731170",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 211600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The excerpt calls a parsec a distance unit in astrophysics, equal to 3.26 light-years.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"The excerpt says neither parsecs nor light-years have anything to do with time.\",\"support\":\"supported\",\"role\":\"context\"}]}",
+  "seconds": 2.94,
+  "status": "11"
+}

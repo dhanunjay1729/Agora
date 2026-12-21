@@ -1,0 +1,12 @@
+{
+  "hash": "b56bbd17c8f5bd631dc3cf9d9cac5a00724ddb7b91454bf58fc32509753a7113",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 57350,
+  "finish": "stop",
+  "content": "{\n\"claims\": [\n{\n\"kind\": \"documented\",\n\"text\": \"Paul Graham stated that Viaweb was primarily written in Lisp, noting it was one of the first major end-user applications developed in that language.\",\n\"citations\": [\n\"E2\"\n]\n},\n{\n\"kind\": \"interpretation\",\n\"text\": \"While the core editor remained largely Lisp-based even after translation efforts by Yahoo, other components like the ordering system and image generator were written in C, with a back-office manager added in Perl.\",\n\"citations\": [\n\"E1\"\n]\n}\n]\n}",
+  "seconds": 2.93,
+  "status": "answered"
+}

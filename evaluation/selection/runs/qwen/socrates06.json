@@ -1,0 +1,12 @@
+{
+  "hash": "7eeadf42ef38495766bf0c7c061713fb0248ec4adcf82eae90955aef8528b9a5",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 52320,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Plato reports that Socrates described himself as a gadfly attached to the state by God, whose role was to sting and arouse the 'great and noble steed' of the state from its sluggishness through constant questioning and reproach.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.97,
+  "status": "answered"
+}

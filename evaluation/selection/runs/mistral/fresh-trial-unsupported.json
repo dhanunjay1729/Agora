@@ -1,0 +1,12 @@
+{
+  "hash": "a4a0eed965d28dfa2a46bf84df8522b7a957c13d575df4bed286851945b03925",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 385230,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E1 establishes that the prosecutor proposes death; Socrates merely asks what he should propose, and no counteroffer is stated.\",\n      \"support\": \"contradicted\",\n      \"role\": \"irrelevant\"\n    }\n  ]\n}",
+  "seconds": 3.63,
+  "status": "0"
+}

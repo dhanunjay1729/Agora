@@ -1,0 +1,12 @@
+{
+  "hash": "d602026bcf9e06bd7246d25f30a451c85a31eb3f3cc2397144be6c01b77c9d0b",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 92300,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"The passage shows Socrates opposing an illegal action during the democracy, but does not state he hated democracy.\",\n      \"support\": \"supported\",\n      \"role\": \"context\"\n    }\n  ]\n}",
+  "seconds": 1.26,
+  "status": "0"
+}

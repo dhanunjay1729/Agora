@@ -1,0 +1,12 @@
+{
+  "hash": "1d4bdd000afd9e8c0a37a36715beb8496b05e65ed654aafdad16155c8a20c5c3",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 312050,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Plato’s account in the Crito suggests not to follow friends just because they are friends: it presents Socrates as questioning whether every person’s opinion should guide a decision, and elsewhere in Plato’s account he puts virtue ahead of lesser concerns. These passages do not directly settle what to do about a particular plan believed to be unjust, so the inference is to judge the plan by its merits rather than by friendship alone.\",\"citations\":[\"E2\",\"E3\"]}]}",
+  "seconds": 4.01,
+  "status": "answered"
+}

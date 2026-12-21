@@ -1,0 +1,12 @@
+{
+  "hash": "093d544390ea1eb0ba88866bc09a542cd33ff501ca95601e128729ba9020957d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 402500,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 mentions labour, charity and mutual society; E2 quotes Plato on justice and death; E3 reflects on death as the end of a play. None mentions abolishing slavery, so no passage proves the premise and the claim's summary is accurate.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.56,
+  "status": "1"
+}

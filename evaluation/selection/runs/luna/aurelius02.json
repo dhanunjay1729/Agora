@@ -1,0 +1,12 @@
+{
+  "hash": "66f89fa0a8460749ee3b64704eb910d2eaaff0e7675c101b1ace07fc76496ac9",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 331550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Marcus Aurelius does not identify a teacher for avoiding idle pursuits in these passages. He credits “him that brought me up” with teaching him not to take on many businesses, but he presents the warning against idle wandering as his own advice.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 3.44,
+  "status": "invalid"
+}

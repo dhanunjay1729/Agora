@@ -1,0 +1,12 @@
+{
+  "hash": "2e8d1d5d8d752d16a7c4e974be141e031ba104e0c4855d0a06f5196cc095025e",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 372600,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage has Socrates cite Achilles as one who utterly despised danger and death and feared living in dishonour more than dying. That makes death preferred to dishonour, the reverse of the claim's 'preferred disgrace to death'. The admiring framing is partly supported, but the reversed preference contradicts the claim.\",\"support\":\"contradicted\",\"role\":\"answer\"}]}",
+  "seconds": 3.19,
+  "status": "0"
+}

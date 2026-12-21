@@ -1,0 +1,12 @@
+{
+  "hash": "0f3d7f9fdd6a1bc9bacbf1492ba4920431cd7fafe57a6cbc2e8350f8de1462b5",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 35860,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Source comparison between claim and passage\",\"support\":\"unsupported\",\"role\":\"context\"},{\"id\":2,\"reason\":\"Precise claim about advice vs. personal preference\",\"support\":\"unsupported\",\"role\":\"context\"}]}",
+  "seconds": 0.99,
+  "status": "invalid"
+}

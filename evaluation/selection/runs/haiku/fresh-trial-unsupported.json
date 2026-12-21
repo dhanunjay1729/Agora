@@ -1,0 +1,12 @@
+{
+  "hash": "9f2240a32a4245c0a80d52a5014d742255400ac63ddbe1d5f862fc4ea2f1a862",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 365900,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The cited Apology passage says 'he proposes death as the penalty' (the accuser's proposal), then has Socrates ask what he should propose as his due, without naming death. The claim that Socrates proposed death is contradicted.\",\"support\":\"contradicted\",\"role\":\"irrelevant\"}]}",
+  "seconds": 3.49,
+  "status": "0"
+}

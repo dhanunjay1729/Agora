@@ -1,0 +1,12 @@
+{
+  "hash": "b5c0e84cef84ab6a0ca5d1de87d40132b165d243975eb55ff2636598b925e35f",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 445700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"E1 shows Graham and his colleagues disliked talking to users. E2 says unsuccessful founders failed to chase down users, and calls that a sign of lack of resourcefulness, which was killing them. Both parts are accurately reported.\",\"support\":\"supported\",\"role\":\"answer\"},{\"id\":2,\"reason\":\"Interpretation labeled as such. E2 treats failing to pursue users as a cause of startup failure, so the cited text does not show Graham advising founders to ignore users, and it cuts against that reading.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.52,
+  "status": "11"
+}

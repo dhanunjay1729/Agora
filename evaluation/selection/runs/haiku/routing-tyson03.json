@@ -1,0 +1,12 @@
+{
+  "hash": "bc2409e453fe849f66f63a2bb30e53ae6a876836f81b097bc7cf32098c7eabf2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 348700,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage has Tyson cite relativity equations with a factor sqrt(1 - v²/c²), where c is the speed of light, comparing Earth time with traveler time. Light would take 6,000 years, but the traveler arrives in one year by their own time. The claim's shorter-duration point is a fair reading.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 3.0,
+  "status": "1"
+}

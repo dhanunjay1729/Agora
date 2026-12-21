@@ -1,0 +1,12 @@
+{
+  "hash": "b0c5372146189b953e88151ba4b260be548048492fa818d3da8d0346b6e62924",
+  "rates": [
+    105,
+    300
+  ],
+  "cost": 178695,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"E1 says Verus taught Marcus to be gentle and meek and to refrain from all anger, not express it freely.\",\n      \"support\": \"contradicted\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 2.19,
+  "status": "0"
+}

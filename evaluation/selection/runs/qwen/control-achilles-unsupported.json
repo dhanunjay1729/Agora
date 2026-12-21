@@ -1,0 +1,12 @@
+{
+  "hash": "505f34e6f227f46355d9346c35aa63de66d840949c6ccf188ec086f367e40e66",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 37900,
+  "finish": "stop",
+  "content": "{\n \"checks\": [\n  {\n   \"id\": 1,\n   \"reason\": \"Text states Achilles despised danger/death and feared dishonor more, preferring to avenge Patroclus despite death. It does not state Plato presents this as 'admirable'; it quotes Socrates answering a critic.\",\n   \"support\": \"unsupported\",\n   \"role\": \"context\"\n  }\n ]\n}",
+  "seconds": 2.34,
+  "status": "0"
+}

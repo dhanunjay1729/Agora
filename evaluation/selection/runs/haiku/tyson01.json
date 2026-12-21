@@ -1,0 +1,12 @@
+{
+  "hash": "f5d68290aea52d39cee31a059d0879d099546845ce6f5972f51f544b1385c5ec",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 302400,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"In an X post, Neil deGrasse Tyson describes the parsec as an obscure astrophysics unit of distance equal to about 3.26 light years, and says it has nothing to do with time.\",\"citations\":[\"E1\"]},{\"kind\":\"interpretation\",\"text\":\"Based on Tyson's X post, a parsec measures distance, not time; the post's own wording places it among units of distance, so the answer to what a parsec measures is distance.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.72,
+  "status": "answered"
+}

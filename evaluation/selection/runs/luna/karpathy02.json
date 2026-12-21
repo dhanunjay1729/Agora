@@ -1,0 +1,12 @@
+{
+  "hash": "e08a3d6d911a612fcabe48335b62adeefa3161b71520181981f1e17e242d3c19",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 181800,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy describes the training data as names, with each name treated as a separate document; the supplied excerpt does not say where the names come from.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.06,
+  "status": "answered"
+}

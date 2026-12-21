@@ -1,0 +1,12 @@
+{
+  "hash": "6c073e48f56bec42705cec90707be8e959c023187cf885d7d598370cfbf11c60",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 220175,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy explains that the same sentence can use more tokens when tokenized in languages such as Korean or Japanese than in English, lengthening the sequence and using more of a model’s finite context window. He says that including more data from a language in tokenizer training can produce more merged tokens for that language and shorter sequences, allowing more text to fit within the context window.\",\"citations\":[\"E2\",\"E1\"]}]}",
+  "seconds": 1.91,
+  "status": "answered"
+}

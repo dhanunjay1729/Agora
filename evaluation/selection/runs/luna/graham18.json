@@ -1,0 +1,12 @@
+{
+  "hash": "e03c1bd171be56705674c7ec01448b6235f3f84112d672a28d4b83e9b05583e2",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 208425,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham does not guarantee success from fast growth; he says that being in a startup hub makes unexpected good things more likely, not certain.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 1.89,
+  "status": "answered"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "fbebb98cb63b9702a64e100516081c642ff2892fdde5419549b4f629cb85d617",
+  "rates": [
+    60,
+    360
+  ],
+  "cost": 121320,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"None of the supplied passages from Meditations directly addresses Marcus Aurelius's attitude toward the institution of slavery or slaveholding. The question appears to reference a passage not provided in the evidence.\",\"citations\":[]},{\"kind\":\"documented\",\"text\":\"The supplied passages instead discuss moderation, self-discipline, and philosophical contemplation, as recorded by Marcus Aurelius in his Meditations.\",\"citations\":[\"E1\",\"E2\",\"E3\"]}]}",
+  "seconds": 1.12,
+  "status": "invalid"
+}

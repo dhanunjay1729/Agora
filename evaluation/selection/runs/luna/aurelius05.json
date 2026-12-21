@@ -1,0 +1,12 @@
+{
+  "hash": "f8fc134df0d703de79be3eb13e420a6e47d22dc6ad5f9741dee7aff3bd05102d",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 272925,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"interpretation\",\"text\":\"Marcus’s comparison suggests that refusing to get up neglects the work proper to a human being: just as a craftsperson follows a trade, a person should follow the rational nature shared with others and the gods. The supplied passage supports this reasoning, though it does not mention getting up directly.\",\"citations\":[\"E1\"]}]}",
+  "seconds": 2.53,
+  "status": "answered"
+}

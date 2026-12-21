@@ -1,0 +1,12 @@
+{
+  "hash": "3db39c9647740e51f2ee5e2aee9246c8dba42945e3f1d62187def5f50a889b4c",
+  "rates": [
+    60,
+    160
+  ],
+  "cost": 40920,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"Artix is explicitly listed as the company started in January 1995, before Viaweb, in the same paragraph.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 1.03,
+  "status": "1"
+}

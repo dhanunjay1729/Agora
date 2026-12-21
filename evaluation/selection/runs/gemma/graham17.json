@@ -1,0 +1,12 @@
+{
+  "hash": "38c309b4f0c854286af70b1e748d4bbdc09614c10bf2c1a11e18ab1cf207ca3a",
+  "rates": [
+    140,
+    400
+  ],
+  "cost": 198200,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham stated that he, as well as Robert and Trevor, did not enjoy communicating with users.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Paul Graham wrote that unsuccessful founders failed to pursue users and the meaning of what users told them.\",\"citations\":[\"E2\"]},{\"kind\":\"interpretation\",\"text\":\"The provided text does not contain an instruction from Paul Graham to ignore users; rather, he identifies the failure to pursue users as a trait of unsuccessful startups.\",\"citations\":[\"E1\",\"E2\"]}]}",
+  "seconds": 1.19,
+  "status": "answered"
+}

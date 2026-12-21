@@ -1,0 +1,12 @@
+{
+  "hash": "bac5dd9f9973e5c37042072c69bb341bc6e334bdc84ba59ad0cd6bec6f1adb78",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 217550,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Paul Graham presents social pressure as a force that helps create taboos and make some ideas difficult to express; he recommends examining how moral fashions arise and questioning the customs that shape what people feel able to say.\",\"citations\":[\"E1\",\"E3\"]}]}",
+  "seconds": 2.26,
+  "status": "answered"
+}

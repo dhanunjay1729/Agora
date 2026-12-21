@@ -1,0 +1,12 @@
+{
+  "hash": "0789c996218bb33de5ab4fa63f13ed8a988647d760e7efefcde5799af0305527",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 222175,
+  "finish": "stop",
+  "content": "{\"claims\":[{\"kind\":\"documented\",\"text\":\"Andrej Karpathy recommends looking for an advisor who allows substantial freedom to pursue topics, while recognizing that some guidance or constraints are part of advising.\",\"citations\":[\"E1\"]},{\"kind\":\"documented\",\"text\":\"Andrej Karpathy also advises assessing the whole lab: look for students and postdocs you respect, get along with, and could work closely with.\",\"citations\":[\"E2\"]}]}",
+  "seconds": 1.78,
+  "status": "answered"
+}

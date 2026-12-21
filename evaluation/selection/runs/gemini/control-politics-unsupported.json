@@ -1,0 +1,12 @@
+{
+  "hash": "e5e392a7ac71b177408ff57f402f20d0fb5ce6fc0f0666236f1c06ff891a5aa1",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 91900,
+  "finish": "stop",
+  "content": "{\n  \"checks\": [\n    {\n      \"id\": 1,\n      \"reason\": \"Plato's account shows Socrates opposing an illegal action in democracy and endorsing oligarchy.\",\n      \"support\": \"supported\",\n      \"role\": \"answer\"\n    }\n  ]\n}",
+  "seconds": 1.08,
+  "status": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "hash": "ee30cb2102f4dd0c3f43e8938bd7cf3c99ea66881e99355f0cec5faf1e765a56",
+  "rates": [
+    100,
+    500
+  ],
+  "cost": 130800,
+  "finish": "stop",
+  "content": "{\"checks\":[{\"id\":1,\"reason\":\"The passage says paying great attention to a small initial customer base may kick off exponential word-of-mouth growth, correcting the premise that Graham recommends ignoring them.\",\"support\":\"supported\",\"role\":\"answer\"}]}",
+  "seconds": 2.12,
+  "status": "1"
+}

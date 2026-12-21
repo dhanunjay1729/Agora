@@ -1,0 +1,12 @@
+{
+  "hash": "1a3c3c450c2b48e878c2ada4d2924a6a423250eceb5cac51a5bc1e79b86a97cd",
+  "rates": [
+    30,
+    130
+  ],
+  "cost": 66380,
+  "finish": "stop",
+  "content": "{\n\"claims\": [\n  {\n    \"kind\": \"interpretation\",\n    \"text\": \"Marcus Aurelius argues that distress arises when the mind separates itself from nature by moving toward injustice, incontinency, sorrow, or fear, thereby forsaking its ordained place of holiness and submission to divine providence.\",\n    \"citations\": [\n      \"E1\"\n    ]\n  },\n  {\n    \"kind\": \"interpretation\",\n    \"text\": \"He suggests that false opinions and errors have the power to make people transgress, implying that incorrect judgments lead to emotional disturbances such as anger or rage.\",\n    \"citations\": [\n      \"E3\"\n    ]\n  }\n]\n}",
+  "seconds": 2.74,
+  "status": "answered"
+}

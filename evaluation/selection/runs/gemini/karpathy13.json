@@ -1,0 +1,12 @@
+{
+  "hash": "df16d3e96c2640cf556b0bc7ce86178ca0ab1ce40cfb2586dca2f9edf5c1f04a",
+  "rates": [
+    100,
+    400
+  ],
+  "cost": 228100,
+  "finish": "stop",
+  "content": "{\"claims\": [\n  {\n    \"kind\": \"documented\",\n    \"text\": \"Andrej Karpathy states that a multilayer perceptron (neural net) achieved a lower loss of 2.3 compared to the bigram language model's loss of 2.45 when predicting names.\",\n    \"citations\": [\"E3\"]\n  },\n  {\n    \"kind\": \"documented\",\n    \"text\": \"The bigram model outputs a probability distribution for the next character in a sequence, making guesses about what is likely to follow the input character.\",\n    \"citations\": [\"E1\"]\n  },\n  {\n    \"kind\": \"documented\",\n    \"text\": \"The multilayer perceptron, a neural net, is used to evaluate parameter settings via a loss function, the negative log likelihood, by examining its probability distributions.\",\n    \"citations\": [\"E1\"]\n  }\n]}",
+  "seconds": 1.36,
+  "status": "answered"
+}
