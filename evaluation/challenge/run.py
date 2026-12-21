@@ -31,7 +31,7 @@ def digest(req):
     return sha256((SYSTEM + REVIEW + json.dumps(req, ensure_ascii=False)).encode()).hexdigest()
 
 
-def draft(req, model, provider, rates, token):
+def draft(req, model, provider, rates, token, *, bounded=False):
     limit = 2048
     payload = dict(
         model=model,
@@ -46,9 +46,10 @@ def draft(req, model, provider, rates, token):
     if provider in ("alibaba", "xai"):
         payload["reasoning_effort"] = "none"
     body = json.dumps(payload).encode()
-    if len(body) > 10000 or 2 * (18000 * rates[0] + limit * rates[1]) > HOLD:
+    maximum = 2 * (18000 * rates[0] + limit * rates[1])
+    if len(body) > 10000 or maximum > HOLD:
         raise ValueError("Outside metering envelope")
-    ticket = reserve(LEDGER)
+    ticket = reserve(LEDGER, amount=maximum if bounded else HOLD)
     start = monotonic()
     result = exchange("/v1/chat/completions", body, token)
     elapsed = round(monotonic() - start, 2)

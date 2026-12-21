@@ -15,7 +15,10 @@ HOLD = WINDOW * 100 + OUTPUT * 400
 LEDGER = Path(__file__).resolve().parents[2] / ".data" / "gateway.sqlite3"
 
 
-def reserve(path):
+def reserve(path, *, amount=None):
+    amount = HOLD if amount is None else amount
+    if type(amount) is not int or not 0 < amount <= HOLD:
+        raise ValueError("Invalid reservation amount")
     with closing(sqlite3.connect(path)) as db, db:
         db.execute("BEGIN IMMEDIATE")
         db.execute(
@@ -23,9 +26,9 @@ def reserve(path):
             "amount INTEGER NOT NULL, settled INTEGER NOT NULL DEFAULT 0)"
         )
         used = db.execute("SELECT coalesce(sum(amount),0) FROM calls").fetchone()[0]
-        if used + HOLD > LIMIT:
+        if used + amount > LIMIT:
             raise ValueError("Insufficient Agora budget for another reservation")
-        return db.execute("INSERT INTO calls(amount) VALUES(?)", (HOLD,)).lastrowid
+        return db.execute("INSERT INTO calls(amount) VALUES(?)", (amount,)).lastrowid
 
 
 def settle(path, ticket, usage, *, rates=(100, 400), output_limit=OUTPUT):
@@ -48,7 +51,8 @@ def settle(path, ticket, usage, *, rates=(100, 400), output_limit=OUTPUT):
     with closing(sqlite3.connect(path)) as db, db:
         if (
             db.execute(
-                "UPDATE calls SET amount=?,settled=1 WHERE id=? AND settled=0", (amount, ticket)
+                "UPDATE calls SET amount=?,settled=1 WHERE id=? AND settled=0 AND amount>=?",
+                (amount, ticket, amount),
             ).rowcount
             != 1
         ):

@@ -109,3 +109,14 @@ def test_pilot_rates_and_output_limit(tmp_path):
             rates=(2000, 6000),
             output_limit=2048,
         )
+
+
+def test_bounded_hold_cannot_be_overdrawn(tmp_path):
+    ledger = tmp_path / "ledger"
+    for amount in (0, -1, g.HOLD + 1):
+        with pytest.raises(ValueError):
+            g.reserve(ledger, amount=amount)
+    ticket = g.reserve(ledger, amount=500)
+    with pytest.raises(ValueError):
+        g.settle(ledger, ticket, {"prompt_tokens": 2, "completion_tokens": 1})
+    assert g.settle(ledger, ticket, {"prompt_tokens": 1, "completion_tokens": 1}) == 500
