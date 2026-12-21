@@ -23,9 +23,15 @@ class Fake:
     def generate(self, *, system, data):
         assert ROW["text"] not in system
         if "passages" in json.loads(data):
-            return {"verdicts": getattr(self, "verdicts", ["supported"] * len(self.claims))}
+            return {
+                "checks": getattr(self, "checks", [check(i + 1) for i in range(len(self.claims))])
+            }
         assert json.loads(data)["evidence"]["E1"]["text"] == ROW["text"]
         return {"claims": self.claims}
+
+
+def check(i, support="supported", role="answer"):
+    return dict(id=i, support=support, role=role, reason="source check")
 
 
 def request(**fields):
@@ -90,18 +96,64 @@ def test_cli_requires_person():
         main(["ask", "Why?"])
 
 
-@pytest.mark.parametrize("verdict", ["unsupported", "irrelevant"])
-def test_withhold_whole_answer(verdict):
+@pytest.mark.parametrize(
+    "bad", [check(2, "contradicted"), check(2, "unsupported"), check(2, role="irrelevant")]
+)
+def test_keep_only_independent_answer(bad):
+    req = context("socrates", "Why?", [ROW, {**ROW, "url": "unused"}])
+    fake = Fake([claim(), claim("interpretation", refs=("E2",))])
+    fake.checks = [check(1), bad]
+    result = answer(req, fake)
+    assert result["status"] == "partial"
+    assert list(result["sources"]) == ["E1"]
+    assert len(result["claims"]) == 1
+    assert "reported_by" not in fake.claims[0]
+    assert [c["kept"] for c in result["review"]] == [True, False]
+
+
+@pytest.mark.parametrize("role", ["context", "dependent", "irrelevant"])
+def test_context_cannot_replace_a_rejected_answer(role):
     fake = Fake([claim(), claim("interpretation")])
-    fake.verdicts = ["supported", verdict]
+    fake.checks = [check(1, role=role), check(2, "unsupported")]
     result = answer(request(), fake)
     assert result["status"] == "withheld"
     assert not result["claims"] and not result["sources"]
 
 
-@pytest.mark.parametrize("bad", [[], ["yes"], ["supported", "supported"], None])
+@pytest.mark.parametrize(
+    "bad",
+    [
+        [],
+        [check(2)],
+        [check(True)],
+        [check(1, "maybe")],
+        [check(1, role="other")],
+        [check(1), check(1)],
+        None,
+    ],
+)
 def test_malformed_review(bad):
     fake = Fake([claim()])
-    fake.verdicts = bad
+    fake.checks = bad
     with pytest.raises(ValueError, match="review"):
         answer(request(), fake)
+
+
+def test_short_term_must_be_in_cited_passage():
+    from agora.ask import check_terms
+
+    passages = [{"text": "The startup is ramen profitable."}]
+    check_terms("Graham defines “ramen profitable” here.", passages)
+    for text in ('He said "profitable forever".', 'He said "ramen.', 'He said "profit".'):
+        with pytest.raises(ValueError):
+            check_terms(text, passages)
+
+
+def test_independent_reviewer_sees_only_cited_passages():
+    class Reviewer:
+        def generate(self, *, system, data):
+            assert list(json.loads(data)["passages"]) == ["E1"]
+            return {"checks": [check(1, role="context")]}
+
+    req = context("socrates", "Why?", [ROW, {**ROW, "text": "uncited"}])
+    assert answer(req, Fake([claim()]), reviewer=Reviewer())["status"] == "withheld"

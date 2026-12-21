@@ -101,7 +101,16 @@ def main(argv: list[str] | None = None) -> int:
                 from agora.gateway import Gateway
 
                 gateway = Gateway()
-                payload = {**answer(request, gateway), "billing": gateway.billing}
+                reviewer = Gateway(luna=True)
+                payload = answer(request, gateway, reviewer=reviewer)
+                payload["billing"] = {
+                    "model": gateway.model,
+                    "reviewer": reviewer.model,
+                    "charged_nano_usd": sum(
+                        g.billing["charged_nano_usd"] for g in (gateway, reviewer)
+                    ),
+                    "calls": gateway.billing["calls"] + reviewer.billing["calls"],
+                }
             else:
                 payload = {"status": "preview", **request}
             print(json.dumps(payload, indent=2, ensure_ascii=False))
