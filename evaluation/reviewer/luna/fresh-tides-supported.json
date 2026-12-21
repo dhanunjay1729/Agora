@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The cited text says the Moon pulls harder on the side of Earth nearer it than at Earth's middle.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 78300,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 78300,
+        "usage": {
+          "prompt_tokens": 553,
+          "completion_tokens": 46,
+          "cost": 7.83e-05
+        }
+      }
+    ]
+  }
+}

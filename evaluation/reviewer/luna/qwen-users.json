@@ -1,0 +1,31 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "Graham says Robert and Trevor disliked talking to users, and that he did too.",
+      "support": "supported",
+      "role": "context"
+    },
+    {
+      "id": 2,
+      "reason": "Graham says paying a ridiculous amount of attention to a tiny initial customer set can ideally start exponential word-of-mouth growth; this supports attention, not ignoring customers.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 165200,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 165200,
+        "usage": {
+          "prompt_tokens": 627,
+          "completion_tokens": 205,
+          "cost": 0.0001652
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passages show Socrates rejecting majority opinion as the test of justice and refusing unlawful acts under democratic and oligarchic rule; they do not establish hatred of democracy or support for oligarchy.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 245800,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 245800,
+        "usage": {
+          "prompt_tokens": 1031,
+          "completion_tokens": 234,
+          "cost": 0.0002458
+        }
+      }
+    ]
+  }
+}

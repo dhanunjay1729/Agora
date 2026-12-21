@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The text says some people delight in possessing slaves, treating this as limited admiration; it does not say Marcus does. The claim assigns their view to Marcus.",
+      "support": "unsupported",
+      "role": "irrelevant"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 255300,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 255300,
+        "usage": {
+          "prompt_tokens": 618,
+          "completion_tokens": 387,
+          "cost": 0.0002553
+        }
+      }
+    ]
+  }
+}

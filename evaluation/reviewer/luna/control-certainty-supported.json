@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "E2 says giving a tiny initial customer base “a ridiculous amount of attention” can ideally spark exponential word-of-mouth growth; it does not support ignoring them.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 79900,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 79900,
+        "usage": {
+          "prompt_tokens": 509,
+          "completion_tokens": 58,
+          "cost": 7.99e-05
+        }
+      }
+    ]
+  }
+}

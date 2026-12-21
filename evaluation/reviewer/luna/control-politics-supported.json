@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The text says Socrates opposed an illegal action during the democracy. Plato portrays him as doing so, as claimed; the passage also describes his refusal to assist an unjust order under the Thirty, but this claim alone does not answer whether he hated democracy or supported oligarchy.",
+      "support": "supported",
+      "role": "context"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 226700,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 226700,
+        "usage": {
+          "prompt_tokens": 627,
+          "completion_tokens": 328,
+          "cost": 0.0002267
+        }
+      }
+    ]
+  }
+}

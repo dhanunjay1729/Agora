@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The text says Verus taught Marcus to be gentle and meek and to refrain from anger, not to express anger freely.",
+      "support": "contradicted",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 148200,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 148200,
+        "usage": {
+          "prompt_tokens": 547,
+          "completion_tokens": 187,
+          "cost": 0.0001482
+        }
+      }
+    ]
+  }
+}

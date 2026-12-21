@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "Plato's account shows Socrates opposing an illegal action during democracy and refusing to participate in an illegal order from the oligarchy.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "google/gemini-2.5-flash-lite",
+    "charged_nano_usd": 83200,
+    "calls": [
+      {
+        "model": "google/gemini-2.5-flash-lite",
+        "charged_nano_usd": 83200,
+        "usage": {
+          "prompt_tokens": 624,
+          "completion_tokens": 52,
+          "cost": 8.32e-05
+        }
+      }
+    ]
+  }
+}

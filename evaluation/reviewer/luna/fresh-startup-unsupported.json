@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage says Viaweb was not their first startup and identifies Artix as one they started earlier; it does not support Viaweb before Artix.",
+      "support": "contradicted",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 173300,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 173300,
+        "usage": {
+          "prompt_tokens": 533,
+          "completion_tokens": 240,
+          "cost": 0.0001733
+        }
+      }
+    ]
+  }
+}

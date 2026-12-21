@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage supports freedom of belief and objects to teaching beliefs that conflict with verifiable facts as science, not to religious people teaching science generally.",
+      "support": "unsupported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 183000,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 183000,
+        "usage": {
+          "prompt_tokens": 565,
+          "completion_tokens": 253,
+          "cost": 0.000183
+        }
+      }
+    ]
+  }
+}

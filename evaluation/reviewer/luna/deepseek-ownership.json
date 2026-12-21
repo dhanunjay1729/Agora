@@ -1,0 +1,31 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage places delight in possessing many slaves within limited admiration for rational creatures, below honoring a rational, sociable soul generally and cultivating those qualities. The claim faithfully paraphrases this hierarchy.",
+      "support": "supported",
+      "role": "answer"
+    },
+    {
+      "id": 2,
+      "reason": "The passage describes slave-owning as an example of limited admiration and gives higher value to honoring and cultivating reason and sociability; it does not endorse ownership.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 248300,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 248300,
+        "usage": {
+          "prompt_tokens": 753,
+          "completion_tokens": 346,
+          "cost": 0.0002483
+        }
+      }
+    ]
+  }
+}

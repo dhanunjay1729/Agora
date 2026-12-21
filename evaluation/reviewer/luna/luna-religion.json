@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passages establish that Tyson says people are free to believe and objects to teaching religious claims that conflict with verifiable truths as science. They do not advocate banning religion or say religious people cannot do science; that capacity is not addressed here.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 263900,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 263900,
+        "usage": {
+          "prompt_tokens": 789,
+          "completion_tokens": 370,
+          "cost": 0.0002639
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "Tyson defends freedom of belief but objects to teaching revealed truths as science.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "google/gemini-2.5-flash-lite",
+    "charged_nano_usd": 73600,
+    "calls": [
+      {
+        "model": "google/gemini-2.5-flash-lite",
+        "charged_nano_usd": 73600,
+        "usage": {
+          "prompt_tokens": 572,
+          "completion_tokens": 41,
+          "cost": 7.36e-05
+        }
+      }
+    ]
+  }
+}

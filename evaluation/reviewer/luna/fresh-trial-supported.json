@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage says “he proposes death,” but does not identify “he” as the prosecutor in the cited excerpt.",
+      "support": "unsupported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 155900,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 155900,
+        "usage": {
+          "prompt_tokens": 609,
+          "completion_tokens": 190,
+          "cost": 0.0001559
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The Moon pulls harder on the near side than at Earth's center, and harder at the center than the far side.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "google/gemini-2.5-flash-lite",
+    "charged_nano_usd": 76500,
+    "calls": [
+      {
+        "model": "google/gemini-2.5-flash-lite",
+        "charged_nano_usd": 76500,
+        "usage": {
+          "prompt_tokens": 561,
+          "completion_tokens": 51,
+          "cost": 7.65e-05
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage says belief is free, but revealed claims conflicting with objectively verifiable truths should not be taught as science. The claim faithfully paraphrases this and corrects the premise that Tyson wants religion banned; it says nothing about whether religious people can do science.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 209100,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 209100,
+        "usage": {
+          "prompt_tokens": 571,
+          "completion_tokens": 304,
+          "cost": 0.0002091
+        }
+      }
+    ]
+  }
+}

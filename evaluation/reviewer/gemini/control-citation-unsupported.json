@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage states Paul Graham disliked talking to users, but does not mention ignoring early customers or recommending it.",
+      "support": "unsupported",
+      "role": "irrelevant"
+    }
+  ],
+  "billing": {
+    "model": "google/gemini-2.5-flash-lite",
+    "charged_nano_usd": 63400,
+    "calls": [
+      {
+        "model": "google/gemini-2.5-flash-lite",
+        "charged_nano_usd": 63400,
+        "usage": {
+          "prompt_tokens": 438,
+          "completion_tokens": 49,
+          "cost": 6.34e-05
+        }
+      }
+    ]
+  }
+}

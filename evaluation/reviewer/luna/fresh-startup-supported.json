@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "Graham says Viaweb was not their first startup and that they started Artix in January 1995; this establishes Artix came first.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 116700,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 116700,
+        "usage": {
+          "prompt_tokens": 532,
+          "completion_tokens": 127,
+          "cost": 0.0001167
+        }
+      }
+    ]
+  }
+}

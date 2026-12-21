@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage establishes that Graham also did not like talking to users very much; it does not address whether he recommends ignoring early customers.",
+      "support": "supported",
+      "role": "context"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 127700,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 127700,
+        "usage": {
+          "prompt_tokens": 427,
+          "completion_tokens": 170,
+          "cost": 0.0001277
+        }
+      }
+    ]
+  }
+}

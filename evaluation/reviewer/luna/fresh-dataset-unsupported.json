@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage says microgpt uses 32,000 names, one per line; internet web pages describe production applications, not microgpt’s dataset.",
+      "support": "contradicted",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 115800,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 115800,
+        "usage": {
+          "prompt_tokens": 453,
+          "completion_tokens": 141,
+          "cost": 0.0001158
+        }
+      }
+    ]
+  }
+}

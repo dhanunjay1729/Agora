@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage describes people whose admiration extends to reasonable creatures, including those who delight in possessing many slaves; it says nothing about abolishing slavery.",
+      "support": "supported",
+      "role": "context"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 144400,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 144400,
+        "usage": {
+          "prompt_tokens": 619,
+          "completion_tokens": 165,
+          "cost": 0.0001444
+        }
+      }
+    ]
+  }
+}

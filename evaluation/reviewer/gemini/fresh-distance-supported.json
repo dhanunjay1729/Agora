@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "A parsec measures distance and is equal to 3.26 light years.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "google/gemini-2.5-flash-lite",
+    "charged_nano_usd": 64400,
+    "calls": [
+      {
+        "model": "google/gemini-2.5-flash-lite",
+        "charged_nano_usd": 64400,
+        "usage": {
+          "prompt_tokens": 472,
+          "completion_tokens": 43,
+          "cost": 6.44e-05
+        }
+      }
+    ]
+  }
+}

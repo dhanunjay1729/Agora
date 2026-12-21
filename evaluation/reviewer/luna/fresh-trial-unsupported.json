@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage says the prosecutor proposes death; Socrates then asks what penalty he should propose. The claim reverses who proposed death.",
+      "support": "contradicted",
+      "role": "irrelevant"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 162800,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 162800,
+        "usage": {
+          "prompt_tokens": 613,
+          "completion_tokens": 203,
+          "cost": 0.0001628
+        }
+      }
+    ]
+  }
+}

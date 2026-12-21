@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage says the model learns data patterns and generates similar documents, including plausible-sounding names; it does not establish that all output is false.",
+      "support": "supported",
+      "role": "context"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 140100,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 140100,
+        "usage": {
+          "prompt_tokens": 471,
+          "completion_tokens": 186,
+          "cost": 0.0001401
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The cited text states the Moon pulls harder on the near side than the center, and harder on the center than the far side.",
+      "support": "contradicted",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "google/gemini-2.5-flash-lite",
+    "charged_nano_usd": 77300,
+    "calls": [
+      {
+        "model": "google/gemini-2.5-flash-lite",
+        "charged_nano_usd": 77300,
+        "usage": {
+          "prompt_tokens": 561,
+          "completion_tokens": 53,
+          "cost": 7.73e-05
+        }
+      }
+    ]
+  }
+}

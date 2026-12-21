@@ -1,0 +1,18 @@
+{
+  "result": null,
+  "billing": {
+    "model": "google/gemini-2.5-flash-lite",
+    "charged_nano_usd": 86800,
+    "calls": [
+      {
+        "model": "google/gemini-2.5-flash-lite",
+        "charged_nano_usd": 86800,
+        "usage": {
+          "prompt_tokens": 648,
+          "completion_tokens": 55,
+          "cost": 8.68e-05
+        }
+      }
+    ]
+  }
+}

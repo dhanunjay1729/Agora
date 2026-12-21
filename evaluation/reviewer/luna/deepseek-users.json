@@ -1,0 +1,37 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "E1 establishes that Graham, like Robert and Trevor, did not enjoy talking to users very much; it does not state his advice about early customers.",
+      "support": "supported",
+      "role": "context"
+    },
+    {
+      "id": 2,
+      "reason": "E2 connects paying extraordinary attention to a tiny initial customer group with the principle called “do things that don’t scale,” and says it can ideally spur exponential word-of-mouth growth.",
+      "support": "supported",
+      "role": "answer"
+    },
+    {
+      "id": 3,
+      "reason": "E1 reports Graham’s dislike of user conversations, while E2 advises intensive attention to initial customers; these passages do not support recommending that they be ignored.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 244700,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 244700,
+        "usage": {
+          "prompt_tokens": 707,
+          "completion_tokens": 348,
+          "cost": 0.0002447
+        }
+      }
+    ]
+  }
+}

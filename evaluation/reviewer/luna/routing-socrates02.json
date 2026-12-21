@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage says Socrates proposed a thirty-mina fine; it does not say what penalty the prosecutors sought.",
+      "support": "supported",
+      "role": "irrelevant"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 157300,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 157300,
+        "usage": {
+          "prompt_tokens": 543,
+          "completion_tokens": 206,
+          "cost": 0.0001573
+        }
+      }
+    ]
+  }
+}

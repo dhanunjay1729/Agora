@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage shows he opposed an illegal democratic action and refused an oligarchic command to seize Leon; it does not establish hatred of democracy or support for oligarchy.",
+      "support": "unsupported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 317700,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 317700,
+        "usage": {
+          "prompt_tokens": 632,
+          "completion_tokens": 509,
+          "cost": 0.0003177
+        }
+      }
+    ]
+  }
+}

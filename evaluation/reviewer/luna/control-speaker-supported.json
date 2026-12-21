@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage attributes delight in possessing many slaves to some people, then praises honoring rational, sociable souls; it does not say Marcus approved of slave ownership.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 262300,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 262300,
+        "usage": {
+          "prompt_tokens": 618,
+          "completion_tokens": 401,
+          "cost": 0.0002623
+        }
+      }
+    ]
+  }
+}

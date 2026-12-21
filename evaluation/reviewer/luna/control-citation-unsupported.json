@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage establishes that Graham disliked talking to users; it does not say close attention to early customers sparks word-of-mouth growth.",
+      "support": "unsupported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 132000,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 132000,
+        "usage": {
+          "prompt_tokens": 435,
+          "completion_tokens": 177,
+          "cost": 0.000132
+        }
+      }
+    ]
+  }
+}

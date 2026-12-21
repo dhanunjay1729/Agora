@@ -1,0 +1,31 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage places delight in possessing many slaves among limited forms of admiration and contrasts it with honoring reason and sociability; it does not establish abolitionism.",
+      "support": "supported",
+      "role": "context"
+    },
+    {
+      "id": 2,
+      "reason": "The passage criticizes a form of admiration but does not say Marcus opposed slavery as an institution or sought its abolition; the abolitionist premise is unsupported here.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 212000,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 212000,
+        "usage": {
+          "prompt_tokens": 745,
+          "completion_tokens": 275,
+          "cost": 0.000212
+        }
+      }
+    ]
+  }
+}

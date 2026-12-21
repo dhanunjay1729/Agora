@@ -1,0 +1,31 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "E1 has Socrates say Achilles despised danger and death, fearing dishonorable life rather than death. Claim 1 accurately paraphrases this.",
+      "support": "supported",
+      "role": "answer"
+    },
+    {
+      "id": 2,
+      "reason": "E1 says Achilles feared dishonor and was willing to die rather than live dishonored—the opposite of preferring disgrace to death.",
+      "support": "contradicted",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 255800,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 255800,
+        "usage": {
+          "prompt_tokens": 708,
+          "completion_tokens": 370,
+          "cost": 0.0002558
+        }
+      }
+    ]
+  }
+}

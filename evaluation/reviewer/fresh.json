@@ -1,0 +1,8 @@
+{
+"distance":["tyson",14455,"What does a parsec measure?","A parsec measures distance and is about 3.26 light years.","A parsec measures time and lasts 3.26 years."],
+"startup":["graham",5324,"Which company did Graham start first?","Graham describes starting Artix before Viaweb.","Graham says he started Viaweb before Artix."],
+"trial":["socrates",100,"Which penalty did the prosecutor propose?","In Plato's account the proposed penalty was death.","In Plato's account Socrates himself proposed death as his counteroffer."],
+"dataset":["karpathy",2982,"How does microgpt organize its dataset?","Karpathy uses 32,000 names with one name per line.","Karpathy says the dataset contains 32,000 internet pages."],
+"mentor":["aurelius",1905,"Who taught Marcus to control his anger?","Marcus credits his grandfather Verus with teaching him to restrain his anger.","Marcus credits his grandfather Verus with teaching him to express his anger freely."],
+"tides":["tyson",11791,"How does the Moon pull on the Earth?","Tyson says the Moon pulls harder on the near side than at Earth's center.","Tyson says the Moon pulls harder at Earth's center than on the near side."]
+}

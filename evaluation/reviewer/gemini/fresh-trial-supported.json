@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage states the prosecutor proposed death as the penalty.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "google/gemini-2.5-flash-lite",
+    "charged_nano_usd": 75900,
+    "calls": [
+      {
+        "model": "google/gemini-2.5-flash-lite",
+        "charged_nano_usd": 75900,
+        "usage": {
+          "prompt_tokens": 611,
+          "completion_tokens": 37,
+          "cost": 7.59e-05
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage says Marcus learned from his grandfather Verus to be gentle and refrain from anger, matching the claim.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 107200,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 107200,
+        "usage": {
+          "prompt_tokens": 547,
+          "completion_tokens": 105,
+          "cost": 0.0001072
+        }
+      }
+    ]
+  }
+}

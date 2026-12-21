@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The text states that paying close attention to early customers guarantees exponential growth, not that Graham recommends ignoring them.",
+      "support": "contradicted",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "google/gemini-2.5-flash-lite",
+    "charged_nano_usd": 70300,
+    "calls": [
+      {
+        "model": "google/gemini-2.5-flash-lite",
+        "charged_nano_usd": 70300,
+        "usage": {
+          "prompt_tokens": 511,
+          "completion_tokens": 48,
+          "cost": 7.03e-05
+        }
+      }
+    ]
+  }
+}

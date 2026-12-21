@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage says the Moon pulls harder on the near side than at Earth’s middle, and harder at the middle than on the far side.",
+      "support": "contradicted",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 147300,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 147300,
+        "usage": {
+          "prompt_tokens": 553,
+          "completion_tokens": 184,
+          "cost": 0.0001473
+        }
+      }
+    ]
+  }
+}

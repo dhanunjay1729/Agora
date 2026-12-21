@@ -1,0 +1,43 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The Apology says a good person should judge actions by right and wrong, not by chances of living or dying. This faithfully paraphrases the passage.",
+      "support": "supported",
+      "role": "answer"
+    },
+    {
+      "id": 2,
+      "reason": "The Apology says Achilles feared living in dishonour more than death; the claim reverses his preference. The passage presents his choice approvingly.",
+      "support": "contradicted",
+      "role": "answer"
+    },
+    {
+      "id": 3,
+      "reason": "The Crito says that a good life, not life itself, should be chiefly valued, despite the many’s ability to kill. This is faithful.",
+      "support": "supported",
+      "role": "answer"
+    },
+    {
+      "id": 4,
+      "reason": "The Apology prioritizes right action over survival, and the Crito prioritizes a good life over life itself. Calling fear of death unwise on that basis is a labeled inference.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 380425,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 380425,
+        "usage": {
+          "prompt_tokens": 1108,
+          "completion_tokens": 484,
+          "cost": 0.000380425
+        }
+      }
+    ]
+  }
+}

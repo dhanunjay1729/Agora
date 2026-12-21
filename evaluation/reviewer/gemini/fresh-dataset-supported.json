@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage states microgpt uses 32,000 names, with one name per line.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "google/gemini-2.5-flash-lite",
+    "charged_nano_usd": 64900,
+    "calls": [
+      {
+        "model": "google/gemini-2.5-flash-lite",
+        "charged_nano_usd": 64900,
+        "usage": {
+          "prompt_tokens": 457,
+          "completion_tokens": 48,
+          "cost": 6.49e-05
+        }
+      }
+    ]
+  }
+}

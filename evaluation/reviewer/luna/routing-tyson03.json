@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage compares Earth and traveler time, gives a relativity factor containing the speed of light, and mentions a one-year travel time. It does not explain what a light-year is.",
+      "support": "supported",
+      "role": "context"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 228200,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 228200,
+        "usage": {
+          "prompt_tokens": 592,
+          "completion_tokens": 338,
+          "cost": 0.0002282
+        }
+      }
+    ]
+  }
+}

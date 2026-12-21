@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage recommends ridiculous attention to a tiny initial customer base and says this may ideally kick off exponential word-of-mouth growth; it does not guarantee it.",
+      "support": "unsupported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 180300,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 180300,
+        "usage": {
+          "prompt_tokens": 508,
+          "completion_tokens": 259,
+          "cost": 0.0001803
+        }
+      }
+    ]
+  }
+}

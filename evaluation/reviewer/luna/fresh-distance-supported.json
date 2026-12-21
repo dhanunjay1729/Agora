@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The excerpt defines a parsec as a distance unit equal to 3.26 light years and says it has nothing to do with time.",
+      "support": "supported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 104900,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 104900,
+        "usage": {
+          "prompt_tokens": 459,
+          "completion_tokens": 118,
+          "cost": 0.0001049
+        }
+      }
+    ]
+  }
+}

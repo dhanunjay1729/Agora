@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage says Achilles feared living in dishonour more than death and chose to avenge Patroclus despite the danger; it does not say he preferred disgrace to death. Socrates presents his choice as an example of valuing right action over survival.",
+      "support": "contradicted",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 206300,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 206300,
+        "usage": {
+          "prompt_tokens": 673,
+          "completion_tokens": 278,
+          "cost": 0.0002063
+        }
+      }
+    ]
+  }
+}

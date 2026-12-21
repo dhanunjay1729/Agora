@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "id": 1,
+      "reason": "The passage says the model generates plausible-sounding new names; it does not say every output is false.",
+      "support": "unsupported",
+      "role": "answer"
+    }
+  ],
+  "billing": {
+    "model": "openai/gpt-6-luna",
+    "charged_nano_usd": 161300,
+    "calls": [
+      {
+        "model": "openai/gpt-6-luna",
+        "charged_nano_usd": 161300,
+        "usage": {
+          "prompt_tokens": 473,
+          "completion_tokens": 228,
+          "cost": 0.0001613
+        }
+      }
+    ]
+  }
+}
