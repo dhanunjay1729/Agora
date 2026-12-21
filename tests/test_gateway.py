@@ -153,3 +153,43 @@ def test_luna_review_is_pinned_and_metered(monkeypatch, tmp_path):
     assert reviewer.billing["charged_nano_usd"] == 15000
     with pytest.raises(ValueError, match="short-context"):
         reviewer.generate(system="review", data="z" * 25000)
+
+
+@pytest.mark.parametrize("contract", ["draft", "review"])
+def test_selection_contract_matches_live(monkeypatch, tmp_path, contract):
+    import json
+
+    from evaluation.selection.run import request_body
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(g, "LEDGER", tmp_path / "ledger")
+    (tmp_path / ".env.agora.local").write_text("VERCEL_OIDC_TOKEN=test")
+    req = {
+        "question": "What’s supported?",
+        "evidence": {"E1": {"text": "A parsec measures distance.", "attribution": "direct"}},
+    }
+    claims = [{"kind": "documented", "text": "Distance.", "citations": ["E1"]}]
+    body, limit = request_body("luna", (req, claims if contract == "review" else None))
+
+    def exchange(path, body=None, token=None):
+        if body is None:
+            return {
+                "data": [
+                    {
+                        "id": g.LUNA,
+                        "context_window": 1050000,
+                        "pricing": {"input": "0.0000001", "output": "0.0000005"},
+                    }
+                ]
+            }
+        assert json.loads(body) == expected
+        return {
+            "usage": {"prompt_tokens": 100, "completion_tokens": 10},
+            "choices": [{"finish_reason": "stop", "message": {"content": "{}"}}],
+        }
+
+    expected = json.loads(body)
+    assert limit == 1024
+    monkeypatch.setattr(g, "exchange", exchange)
+    system, data = [m["content"] for m in expected["messages"]]
+    g.Gateway(luna=True, contract=contract).generate(system=system, data=data)

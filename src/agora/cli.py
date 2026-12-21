@@ -100,8 +100,8 @@ def main(argv: list[str] | None = None) -> int:
                 from agora.ask import answer
                 from agora.gateway import Gateway
 
-                gateway = Gateway()
-                reviewer = Gateway(luna=True)
+                gateway = Gateway(luna=True, contract="draft")
+                reviewer = Gateway(luna=True, contract="review")
                 payload = answer(request, gateway, reviewer=reviewer)
                 payload["billing"] = {
                     "model": gateway.model,

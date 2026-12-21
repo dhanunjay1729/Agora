@@ -508,25 +508,23 @@ temporary OIDC token. Keep this file private. Offline previews never load it.
 
 From the editable checkout root, run
 `.venv/bin/agora ask --live --person graham "Why do things that don't scale?"`.
-By default this sends the question and three passages with metadata to Gemini 2.5 Flash-Lite
+By default this sends the question and three passages with metadata to GPT-6 Luna
 via Vercel Gateway. The JSON includes claims, request-local source references,
 passages, and billing. Check cited passages before relying on a claim.
 
 The cumulative USD 1 budget lives in `.data/gateway.sqlite3` in this checkout,
 independent of --data-dir. Preserve this file across runs. Other checkouts
 and clients do not share it. Vercel's project budget is a second, soft limit.
-For Gemini generation, check catalog rates and reserve the entire input window
-plus 1,024 output tokens ($0.1052672). This deliberately stops early near
-the cap. Settle at the higher of list-price usage or reported cost, rounded
+Both calls check catalog rates and reserve a conservative short-request maximum. Settle at the higher of list-price usage or reported cost, rounded
 up to nanodollars. Missing usage, timeouts and HTTP failures leave the hold
 in place. No automatic retries. A malformed answer can still incur charges.
 
-### Claim review (6.5.3)
+### Claim review (6.5.5)
 
-The live CLI drafts with Gemini 2.5 Flash-Lite and reviews nonempty,
+The live CLI uses GPT-6 Luna with strict schemas for drafting and reviews nonempty,
 structurally valid drafts with GPT-6 Luna through Vercel. Each call has
 a separate budget reservation. Luna uses a short-request limit of 24,000
-serialized bytes and reserves twice the cost of 32,000 input and 2,048
+serialized bytes and reserves twice the cost of 32,000 input and 1,024
 output tokens. Billing lists the model per call. A review failure can
 still leave a paid draft. No automatic retries.
 
@@ -537,7 +535,7 @@ the result is `partial`. With no such answer the result is `withheld`.
 The CLI returns only retained claims and their sources. Review IDs refer
 to the original draft order. Malformed reviews fail closed. Quoted terms
 of up to four words must occur in a cited passage. Direct quotations still
-require exact text and attribution. See the [review audit](evaluation/reviewer/README.md).
+require exact text and attribution. See the [final comparison](evaluation/final/README.md) and [review audit](evaluation/reviewer/README.md).
 
 ### Expanded retrieval (6.5.2)
 

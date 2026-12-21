@@ -7,6 +7,8 @@ from decimal import ROUND_CEILING, Decimal
 from http.client import HTTPSConnection
 from pathlib import Path
 
+from agora.schema import schema
+
 MODEL = "google/gemini-2.5-flash-lite"
 LUNA = "openai/gpt-6-luna"
 LIMIT = 1_000_000_000
@@ -74,7 +76,10 @@ def exchange(path, body=None, token=None):
 
 
 class Gateway:
-    def __init__(self, *, luna=False, short=False):
+    def __init__(self, *, luna=False, short=False, contract=None):
+        if contract not in (None, "draft", "review"):
+            raise ValueError("Unknown generation contract")
+        self.contract = contract
         self.luna = luna
         self.short = short or luna
         self.model = LUNA if luna else MODEL
@@ -96,19 +101,22 @@ class Gateway:
             or rates.get("output") != ("0.0000005" if self.luna else "0.0000004")
         ):
             raise ValueError("Gateway pricing or context changed; review budget")
-        limit = 2048 if self.luna else OUTPUT
+        limit = 2048 if self.luna and self.contract is None else OUTPUT
         body = json.dumps(
             {
                 "model": self.model,
                 "max_tokens": limit,
                 **({} if self.luna else {"temperature": 0}),
                 "provider": {"only": ["openai" if self.luna else "google"]},
-                "response_format": {"type": "json_object"},
+                "response_format": schema(self.contract == "review")
+                if self.contract
+                else {"type": "json_object"},
                 "messages": [
                     {"role": "system", "content": system},
                     {"role": "user", "content": data},
                 ],
-            }
+            },
+            ensure_ascii=self.contract is None,
         ).encode()
         # Bound short Luna requests well below the long-context pricing tier.
         hold = HOLD

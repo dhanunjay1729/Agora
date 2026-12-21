@@ -11,6 +11,7 @@ from time import monotonic
 from agora.ask import SYSTEM, validate_draft
 from agora.gateway import LEDGER, exchange, reserve, settle
 from agora.review import PROMPT, assess, review_data, select
+from agora.schema import schema
 from evaluation.challenge.run import digest
 from evaluation.reviewer.run import fixtures
 
@@ -20,43 +21,6 @@ SCREEN = (
     "graham05 karpathy09 tyson01 aurelius01 socrates01 graham12 "
     "karpathy13 aurelius15 tyson15 socrates18 graham17 karpathy17 aurelius17 socrates19 tyson20"
 ).split()
-
-
-def schema(review):
-    def obj(**fields):
-        return dict(
-            type="object", properties=fields, required=list(fields), additionalProperties=False
-        )
-
-    def enum(s):
-        return dict(type="string", enum=s.split())
-
-    def array(item):
-        return dict(type="array", items=item)
-
-    string = dict(type="string")
-    if review:
-        item = obj(
-            id=dict(type="integer"),
-            reason=string,
-            support=enum("supported contradicted unsupported"),
-            role=enum("answer context dependent irrelevant"),
-        )
-        spec = obj(checks=array(item))
-    else:
-        spec = obj(
-            claims=array(
-                obj(
-                    kind=enum("documented interpretation quote"),
-                    text=string,
-                    citations=array(string),
-                )
-            )
-        )
-    return dict(
-        type="json_schema",
-        json_schema=dict(name="review" if review else "draft", strict=True, schema=spec),
-    )
 
 
 def cases():
