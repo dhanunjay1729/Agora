@@ -129,7 +129,7 @@ def check_terms(text, passages):
             raise ValueError("Unverified quoted term")
 
 
-def validate_draft(request, result, provider=None):
+def validate_draft(request, result, provider=None, *, allow_terms=False):
     """Omit semantic review only for offline draft comparisons."""
     evidence = request["evidence"]
     if (
@@ -172,7 +172,7 @@ def validate_draft(request, result, provider=None):
                 raise ValueError("Unverified quotation")
             sources[ref] = source
         if kind != "quote" and re.search(r'["“”]', text):
-            if provider is None:
+            if provider is None and not allow_terms:
                 # Frozen pre-6.5.3 replays have no semantic reviewer.
                 raise ValueError("Embedded citation, link or quotation")
             check_terms(text, [sources[ref] for ref in refs])

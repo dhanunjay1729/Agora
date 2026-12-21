@@ -23,8 +23,8 @@ irrelevant = wrong question, wrong actor for the question, digression or repetit
 Do not mistake the questioner's assumptions for the speaker's views."""
 
 
-def assess(provider, question, claims, sources):
-    data = {
+def review_data(question, claims, sources):
+    return {
         "question": question,
         "claims": [dict(c, id=i) for i, c in enumerate(claims, 1)],
         "passages": {
@@ -32,6 +32,10 @@ def assess(provider, question, claims, sources):
             for ref, r in sources.items()
         },
     }
+
+
+def assess(provider, question, claims, sources):
+    data = review_data(question, claims, sources)
     result = provider.generate(system=PROMPT, data=json.dumps(data, ensure_ascii=False))
     checks = result.get("checks") if isinstance(result, dict) else None
     if not isinstance(checks, list) or len(checks) != len(claims):
