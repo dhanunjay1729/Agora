@@ -1,89 +1,50 @@
 # Agora
 
-**What did Socrates say about the fear of death?**
+**What would Marcus Aurelius say to you after a bad day?**
 
-> For the fear of death is indeed the pretence of wisdom, and not real wisdom, being a pretence of knowing the unknown…
->
-> — Plato, [*Apology*](https://www.gutenberg.org/ebooks/1656), translated by Benjamin Jowett
+Agora lets you have a virtual conversation with people whose ideas you want to
+understand. Ask a question in your own words and get a sense of how they might
+answer, with citations you can follow back to the books, essays or conversations
+that shaped the response.
 
-Agora is a command-line tool for exploring someone’s ideas through their books,
-essays, lectures and interviews. Search returns the passage above with its source
-and location. You can also ask for a short answer and inspect the evidence behind
-each claim.
+Ask Marcus about criticism, for example, and you can trace the answer back to
+a passage in *Meditations* that he wrote for himself.
 
-The distinction matters for Socrates. What we have here is Plato’s account of
-his defence, in translation. Agora keeps that attribution visible.
+## Who you can talk to
 
-## Try it locally
+The [collection](evaluation/corpus55.json) currently spans **382 sources and 14,461 passages**.
 
-With Python 3.11–3.14 and [uv](https://docs.astral.sh/uv/getting-started/installation/),
-run these commands from the repository root.
+| Domain | People |
+| --- | --- |
+| Philosophy | Socrates, Marcus Aurelius |
+| Artificial intelligence | Andrej Karpathy |
+| Startups | Paul Graham |
+| Astrophysics | Neil deGrasse Tyson |
 
-```sh
-uv sync --locked
-uv run agora ingest
-uv run agora search "Why fear death?" --limit 1
-```
+## How it works
 
-The first command after setup downloads Plato’s *Apology* and builds a local
-SQLite index. Searches then work offline without an API key.
+Agora uses **retrieval-augmented generation (RAG)** to ground each conversation
+in material specific to the person you choose.
 
-## What works today
-
-The [collection](evaluation/corpus55.json) spans **382 sources and 14,461 passages**
-across Socrates, Marcus Aurelius, Paul Graham, Andrej Karpathy and Neil deGrasse Tyson.
-
-- **Search** by keyword, by meaning, or with both methods together.
-- **Preview** the passages Agora would use to answer a question about one person.
-- **Ask for a cited answer** with `--live`. A second pass checks each claim for
-  support and relevance. Agora can return a partial answer or withhold it entirely.
-
-<details>
-<summary>Try semantic search and optional paid answers</summary>
-
-Install the embedding dependencies and build a local index for Paul Graham.
-The first run downloads the sources and the E5 model. Reading *On Lisp* requires
-`pdftotext` (`poppler-utils` on Ubuntu).
-
-```sh
-uv sync --locked --extra dense
-.venv/bin/agora ingest --person graham
-.venv/bin/agora embed
-.venv/bin/agora ask --person graham "Why do things that don't scale?"
-```
-
-The last command previews three passages locally. To index all five people,
-use `ingest --all` in place of `ingest --person graham` before embedding.
-
-For a paid answer, link your Vercel project and run
-`vercel env pull .env.agora.local --environment=development`. Keep the file private.
-
-```sh
-.venv/bin/agora ask --live --person graham "Why do things that don't scale?"
-```
-
-This sends your question and evidence to GPT-6 Luna through Vercel AI Gateway.
-Drafting and review are billed separately. Failed requests can still cost money.
-The $1 cumulative limit applies to this checkout. Keep `.data/gateway.sqlite3`
-to preserve the spending history.
-
-</details>
-
-## Does review help?
-
-On [100 fixed questions](evaluation/final/README.md), review caught a subtle error.
-A Paul Graham passage discussed luck in startup hubs. The draft used it to deny
-a guarantee of fast growth. That sounded plausible, but the passage didn’t say it.
-
-Review also dropped useful answers. Across the same questions, direct, supported
-answers fell from **69 to 67**, while unsupported answers fell from **one to zero**.
-AI graders assessed this development set. The results don’t establish an error rate
-for new questions.
+1. **Data ingestion.** Agora downloads books, essays and transcripts from a
+   [curated catalog](src/agora/library.json). Each format needs different handling.
+   For Plato’s *Apology*, the parser removes the translator’s introduction.
+   For interviews, speaker labels help separate the guest’s words from the host’s.
+2. **Chunking and indexing.** Agora splits the text into overlapping passages,
+   keeps their attribution and location in SQLite, and generates E5 embeddings
+   for semantic search.
+3. **Retrieval.** Agora searches the selected person’s collection using cosine
+   similarity. Optional hybrid search combines semantic and BM25 keyword rankings
+   with reciprocal rank fusion. A cross-encoder can rerank the shortlist by
+   reading each passage alongside the question.
+4. **Generation and review.** The model drafts an answer with citations.
+   Agora checks the references and quoted text, then a second pass checks each
+   claim for support and relevance. If the evidence is thin, Agora can give a
+   partial answer or withhold it.
 
 ## What’s next
 
-The proposed next step is to test fresh questions with human reviewers, especially
-cases where Agora rejected a reasonable interpretation or cited a passage that
-didn’t answer the question.
+Launch a portrait gallery organized by domain, with a conversation view that
+lets you open cited passages alongside the chat.
 
-[Source catalog](src/agora/library.json) · [Search benchmarks](evaluation/performance/README.md) · [Answer comparisons](evaluation/final/README.md)
+[Search benchmarks](evaluation/performance/README.md) · [Answer comparisons](evaluation/final/README.md)
