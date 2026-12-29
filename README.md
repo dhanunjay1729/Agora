@@ -230,3 +230,28 @@ The archive option adds Lex Fridman's episode index. It only expands matching
 transcript links. Use --seed for other public archives. --parallel remains
 explicitly paid. The new planning templates and interleaved search results
 have not been benchmarked on fresh paid results. Keep 6.6.6 deferred.
+See [discovery evaluation](evaluation/discovery/README.md).
+
+### Publisher connectors
+
+Run `.venv/bin/agora collect --person "Sam Altman" --limit 4` to print
+unapproved JSON from a curated starting point. The limit counts fetched URLs,
+so one Atom feed can yield multiple posts. Use `--seed` to supply your own
+supported source. See the [five-person experiment](evaluation/connectors/README.md).
+
+### 6.6.11 · Name-only discovery
+
+`.venv/bin/agora onboard --person "Jane Goodall" --parallel --limit 8`
+makes one **paid** Vercel Gateway request with Parallel Fast and prints
+unapproved JSON. The page limit includes direct URLs and one level of same-site
+links. Robots checks and redirects are handled separately. An Atom page can
+yield many documents. The command never uses the hand-picked publisher roots
+or writes to either knowledge index. Search links come through the model and
+can be wrong. Check the search record for errors and inspect source boundaries
+before using any evidence. A name match cannot distinguish all namesakes.
+
+The [pilot protocol](evaluation/autonomous/protocol.md) describes the frozen
+comparison. With local captures, run `.venv/bin/python -m evaluation.autonomous.check`
+for an offline replay. Adding `--live` pays for missing search records and
+fetches uncached pages. The ignored .data/autonomous6611 directory contains
+the raw captures, search responses and per-person batches.

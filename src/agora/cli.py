@@ -119,8 +119,17 @@ def main(argv: list[str] | None = None) -> int:
     collect.add_argument("--person", required=True)
     collect.add_argument("--seed", action="append")
     collect.add_argument("--limit", type=positive_int, default=5)
+    auto = commands.add_parser("onboard", help="Paid name-only discovery into unapproved JSON")
+    auto.add_argument("--person", required=True)
+    auto.add_argument("--parallel", action="store_true", required=True, help="Pay for one search")
+    auto.add_argument("--limit", type=positive_int, default=8)
     args = parser.parse_args(argv)
     try:
+        if args.command == "onboard":
+            from agora.autonomous import run
+
+            print(json.dumps(run(args), ensure_ascii=False, indent=2))
+            return 0
         if args.command == "collect":
             from agora.connectors import run
 
