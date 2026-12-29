@@ -95,8 +95,41 @@ def main(argv: list[str] | None = None) -> int:
     )
     ask.add_argument("--live", action="store_true", help="Send evidence to paid Gateway")
     ask.add_argument("question")
+    discover = commands.add_parser("discover", help="Plan searches or stage untrusted pages")
+    discover.add_argument("--person")
+    discover.add_argument("--topic", action="append")
+    mode = discover.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--parallel", action="store_true", help="Paid Luna + Parallel Fast search and crawl"
+    )
+    mode.add_argument("--seed", action="append", help="Fetch this URL and same-host links")
+    mode.add_argument("--replay", type=Path, help="Replay the saved Parallel pilot offline")
+    mode.add_argument("--from-pages", type=Path, help="Reassess saved discovery pages offline")
+    discover.add_argument(
+        "--podcast-archive", action="store_true", help="Include Lex Fridman's public episode index"
+    )
+    discover.add_argument("--limit", type=positive_int, default=10)
+    discover.add_argument("--depth", type=int, choices=[0, 1, 2], default=1)
+    archive = commands.add_parser("fronto", help="Stage the 213-entry correspondence archive")
+    archive.add_argument("--download", action="store_true", help="Fetch missing public HTML")
+    from agora import experimental
+
+    experimental.register(commands, positive_int)
     args = parser.parse_args(argv)
     try:
+        if args.command == "experiment":
+            print(json.dumps(experimental.run(args), indent=2, ensure_ascii=False))
+            return 0
+        if args.command == "fronto":
+            from agora.correspondence import process
+
+            print(json.dumps(process(args.data_dir / "fronto-stage", args.download), indent=2))
+            return 0
+        if args.command == "discover":
+            from agora.discovery import run
+
+            print(json.dumps(run(args), indent=2, ensure_ascii=False))
+            return 0
         if args.command == "chat":
             from agora.chat_cli import run
 

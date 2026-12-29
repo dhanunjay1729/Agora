@@ -85,7 +85,7 @@ class Gateway:
         self.model = LUNA if luna else MODEL
         self.billing = {"model": self.model, "charged_nano_usd": 0, "calls": []}
 
-    def generate(self, *, system, data):
+    def checked_token(self):
         lines = Path(".env.agora.local").read_text().splitlines()
         token = next(
             (s.split("=", 1)[1].strip('"') for s in lines if s.startswith("VERCEL_OIDC_TOKEN=")), ""
@@ -101,6 +101,10 @@ class Gateway:
             or rates.get("output") != ("0.0000005" if self.luna else "0.0000004")
         ):
             raise ValueError("Gateway pricing or context changed; review budget")
+        return token
+
+    def generate(self, *, system, data):
+        token = self.checked_token()
         limit = 2048 if self.luna and self.contract is None else OUTPUT
         body = json.dumps(
             {
