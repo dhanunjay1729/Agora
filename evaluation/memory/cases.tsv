@@ -1,0 +1,51 @@
+id	previous	followup
+s01	The oracle called Socrates wise.	Why, if he claimed to know so little?
+s02	Socrates had a chance to escape from prison.	Why refuse it?
+s03	I'm thinking about divine approval and piety.	Does the first make an act pious or does the second explain the first?
+s04	Suppose I know absolutely nothing about a subject.	How could I even search for it?
+s05	Socrates compares public speaking to cooking.	Why compare those two?
+s06	Consider suffering an injustice versus committing one.	Which is worse and why?
+s07	Tell me about the boy solving a geometry problem.	What does that example show about learning?
+s08	Let's discuss philosophers and death.	Why should they be prepared for it?
+s09	I'm torn between trusting an expert and following the majority.	Why listen to the former?
+s10	We were discussing the geometry example.	-
+k01	I'm about to train a neural network on a new dataset.	What should I inspect first?
+k02	Let's discuss how language models tokenize numbers.	How does that make arithmetic harder?
+k03	I'm debugging my network by trying to overfit a tiny batch.	Why try that?
+k04	Explain backpropagation.	What does it tell us about changing a weight?
+k05	I'm using a recurrent network for character-level text generation.	How does it generate one character at a time?
+k06	I'm training an agent to play Pong.	Why subtract one frame from the next?
+k07	I'm picking a PhD advisor.	Why is that choice so important?
+k08	I use tanh neurons.	How can I tell if they're saturated?
+k09	I'm comparing vibe coding with responsible use of coding agents.	How do they differ?
+k10	We were talking about PhD advisors.	-
+g01	A startup sometimes does work that cannot scale.	Why would it do that?
+g02	I'm a programmer with one meeting this afternoon.	How can that hurt my productivity?
+g03	Compare a startup with a newly opened local business.	What separates the two?
+g04	My initial market seems tiny.	Why could that be a good sign?
+g05	We're trying to become ramen profitable.	What's the point of that?
+g06	I want to build a company.	How can I discover problems worth tackling?
+g07	I'm choosing between a Lisp macro and a function.	When is the first more useful?
+g08	I'm a founder considering talking directly to employees several levels down.	Why might I need to do that?
+g09	I'm writing an essay.	How can that change what I think?
+g10	We were discussing Lisp macros.	-
+t01	Let's talk about matter we can't see.	How do we infer its presence?
+t02	Explain dark energy.	What is it doing to the expansion of the universe?
+t03	Earth still attracts astronauts in orbit.	Why do they appear weightless then?
+t04	I'm curious about ocean tides and the Moon.	What causes the bulge on the opposite side?
+t05	I've heard astronomers use the term parsec.	What does it actually measure?
+t06	Imagine an asteroid headed for Earth.	How could we prevent it from hitting us?
+t07	Let's talk about storms.	Why do they rotate differently north and south of the equator?
+t08	I'm looking at a star's spectrum.	What can it tell us about composition?
+t09	Someone spotted an unidentified flying object.	Why isn't that evidence of aliens?
+t10	We were discussing dark energy.	-
+a01	I expect to deal with difficult people today.	How should I prepare myself this morning?
+a02	I'm comfortable in a warm bed.	Why get up if I could stay here?
+a03	I want to retreat from the noise of daily life.	How can I do that without leaving town?
+a04	I'm chasing fame after death.	Why is that a waste of effort?
+a05	Someone insulted me.	How can I respond without becoming like them?
+a06	Someone has convincingly shown me I'm wrong.	What should I do now?
+a07	Let's discuss acting against other people.	Why is that contrary to our nature?
+a08	I'm distressed about an event.	How can changing my judgment about it help?
+a09	Tell me about Marcus and his grandfather.	What did he learn from him?
+a10	We were talking about insults.	-

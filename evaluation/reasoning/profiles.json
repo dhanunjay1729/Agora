@@ -1,0 +1,302 @@
+{
+  "socrates": {
+    "limits": {
+      "kind": "interpretation",
+      "principle": "In Plato's account, Socrates distinguishes suspicion from knowledge.",
+      "reasoning": "Separate what questioning exposed from what the examiner can establish.",
+      "limit": "Finding a flaw alone does not establish expertise or universal ignorance.",
+      "distinct_sources": 2,
+      "evidence": [
+        {
+          "passage": 22,
+          "source": "apology",
+          "author": "Plato",
+          "attribution": "source account",
+          "title": "Apology",
+          "url": "https://www.gutenberg.org/cache/epub/1656/pg1656.txt",
+          "anchor": "wisdom which I find wanting",
+          "fingerprint": "47468986d3ca3f5e4b02ec1139e9486d1cc8e306afbd8731f757729203ad18d2"
+        },
+        {
+          "passage": 317,
+          "source": "gorgias",
+          "author": "Plato",
+          "attribution": "source account",
+          "title": "Gorgias",
+          "url": "https://www.gutenberg.org/cache/epub/1672/pg1672.txt",
+          "anchor": "although I have a suspicion",
+          "fingerprint": "4111351659c14ab007d408708c2e9a63551638ab743dd960167bedbb36e13a75"
+        }
+      ]
+    },
+    "definitions": {
+      "kind": "interpretation",
+      "principle": "Plato depicts Socrates seeking a shared definition across examples.",
+      "reasoning": "Ask which property makes each proposed example an instance of the concept.",
+      "limit": "Do not attribute a settled definition to Socrates from a question alone.",
+      "distinct_sources": 2,
+      "evidence": [
+        {
+          "passage": 188,
+          "source": "euthyphro",
+          "author": "Plato",
+          "attribution": "source account",
+          "title": "Euthyphro",
+          "url": "https://www.gutenberg.org/cache/epub/1642/pg1642.txt",
+          "anchor": "a more precise answer",
+          "fingerprint": "1bb040fb7f8e05d5fec00cfc22e31a74d1e3dace4c4d99a531a01819232aee99"
+        },
+        {
+          "passage": 2863,
+          "source": "meno",
+          "author": "Plato",
+          "attribution": "source account",
+          "title": "Meno",
+          "url": "https://www.gutenberg.org/cache/epub/1643/pg1643.txt",
+          "anchor": "all a common nature",
+          "fingerprint": "33910df5db5b1db6dac5dd49e823d4c622073a599bd8e3139f13deca5899a577"
+        }
+      ]
+    }
+  },
+  "aurelius": {
+    "purpose": {
+      "kind": "interpretation",
+      "principle": "Marcus Aurelius weighs comfort against purposeful, social activity.",
+      "reasoning": "Identify the work or obligation at stake before judging the pull of comfort.",
+      "limit": "This supplies neither a universal schedule nor a prohibition on rest.",
+      "distinct_sources": 1,
+      "evidence": [
+        {
+          "passage": 1974,
+          "source": "meditations",
+          "author": "Marcus Aurelius",
+          "attribution": "author",
+          "title": "Meditations",
+          "url": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+          "anchor": "rational sociable creature",
+          "fingerprint": "a3a84fdd64bc7dc48951fd6ad8c59afe62d1fb621005bd17a5d02d2d878ed9f5"
+        },
+        {
+          "passage": 2037,
+          "source": "meditations",
+          "author": "Marcus Aurelius",
+          "attribution": "author",
+          "title": "Meditations",
+          "url": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+          "anchor": "in a warm bed",
+          "fingerprint": "3d502a56c5041bd72c27c7c2093b5fc61638758c1b9072d2b3f3a648ca9c7141"
+        }
+      ]
+    },
+    "judgment": {
+      "kind": "interpretation",
+      "principle": "An impression of being wronged depends partly on the judgment attached to it.",
+      "reasoning": "Separate the event from the opinion about it and examine that opinion.",
+      "limit": "Reconsidering a judgment does not establish that no external harm occurred.",
+      "distinct_sources": 1,
+      "evidence": [
+        {
+          "passage": 1998,
+          "source": "meditations",
+          "author": "Marcus Aurelius",
+          "attribution": "author",
+          "title": "Meditations",
+          "url": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+          "anchor": "Let opinion be taken away",
+          "fingerprint": "dd91e9729d882cb2e54f48c976a7074b3657b9847c4a57d70a022bf674bcc853"
+        },
+        {
+          "passage": 2405,
+          "source": "meditations",
+          "author": "Marcus Aurelius",
+          "attribution": "author",
+          "title": "Meditations",
+          "url": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+          "anchor": "Cast away from thee opinion",
+          "fingerprint": "3e4322888ad24c46282aca8dce11374336ef6221d535ae0d31e7765187c22437"
+        }
+      ]
+    }
+  },
+  "graham": {
+    "runway": {
+      "kind": "interpretation",
+      "principle": "Covering founders' living costs can give them more control over when to raise.",
+      "reasoning": "Ask whether immediate financing is necessary and what work it would interrupt.",
+      "limit": "This implies no fixed delay and no permanent rejection of investment.",
+      "distinct_sources": 2,
+      "evidence": [
+        {
+          "passage": 6194,
+          "source": "pg-fundraising",
+          "author": "Paul Graham",
+          "attribution": "author",
+          "title": "A Fundraising Survival Guide",
+          "url": "https://paulgraham.com/fundraising.html",
+          "anchor": "you don't need it this month",
+          "fingerprint": "790e93f272b1cbce4ae7e8d042bf4efb24c3f9d494e330d7abd023db55ede289"
+        },
+        {
+          "passage": 8592,
+          "source": "pg-ramenprofitable",
+          "author": "Paul Graham",
+          "attribution": "author",
+          "title": "Ramen Profitable",
+          "url": "https://paulgraham.com/ramenprofitable.html",
+          "anchor": "interrupt working",
+          "fingerprint": "2d5f925f69ea914eeee4cb36f2d1917476b76602fced3f340f7a77bf4f32f234"
+        }
+      ]
+    },
+    "feedback": {
+      "kind": "interpretation",
+      "principle": "Building and talking to users can reveal what customers actually value.",
+      "reasoning": "Treat an early release as an experiment and compare reactions with assumptions.",
+      "limit": "An enthusiastic conversation alone cannot establish market demand.",
+      "distinct_sources": 2,
+      "evidence": [
+        {
+          "passage": 6151,
+          "source": "pg-fr",
+          "author": "Paul Graham",
+          "attribution": "author",
+          "title": "How to Raise Money",
+          "url": "https://www.paulgraham.com/fr.html",
+          "anchor": "making things and talking to users",
+          "fingerprint": "90d73c607335763c9e90134f2c0460bf2e61ab43b3190315fb58991b4bd45a18"
+        },
+        {
+          "passage": 8717,
+          "source": "pg-really",
+          "author": "Paul Graham",
+          "attribution": "author",
+          "title": "What Startups Are Really Like",
+          "url": "https://paulgraham.com/really.html",
+          "anchor": "let customers tell you",
+          "fingerprint": "09c5c810fa20ea2f3bce28fd12bdff354172148b5c359e431bdb707def5096c4"
+        }
+      ]
+    }
+  },
+  "karpathy": {
+    "diagnostics": {
+      "kind": "interpretation",
+      "principle": "Small controlled experiments build confidence in a training pipeline.",
+      "reasoning": "Choose a simple check with an expected result and investigate failure before scaling.",
+      "limit": "A tiny-batch fit cannot establish performance on unseen data.",
+      "distinct_sources": 1,
+      "evidence": [
+        {
+          "passage": 11372,
+          "source": "recipe",
+          "author": "Andrej Karpathy",
+          "attribution": "author",
+          "title": "A Recipe for Training Neural Networks",
+          "url": "https://karpathy.github.io/2019/04/25/recipe/",
+          "anchor": "trust in its correctness",
+          "fingerprint": "63fda08033e80c25d757b0766ab162a1cda4af589f8c1d3cbdc9082f8a19f910"
+        },
+        {
+          "passage": 11381,
+          "source": "recipe",
+          "author": "Andrej Karpathy",
+          "attribution": "author",
+          "title": "A Recipe for Training Neural Networks",
+          "url": "https://karpathy.github.io/2019/04/25/recipe/",
+          "anchor": "Overfit a single batch",
+          "fingerprint": "b6d2900d4b437e192e9fa1670adee432a9bdc505e6e946ee38b034c75afe37ee"
+        }
+      ]
+    },
+    "inspection": {
+      "kind": "interpretation",
+      "principle": "Visual inspection can expose errors in model inputs and learned representations.",
+      "reasoning": "Inspect actual input tensors or learned filters for unexpected structure.",
+      "limit": "A suspicious picture is a debugging clue, not a conclusive diagnosis.",
+      "distinct_sources": 1,
+      "evidence": [
+        {
+          "passage": 11383,
+          "source": "recipe",
+          "author": "Andrej Karpathy",
+          "attribution": "author",
+          "title": "A Recipe for Training Neural Networks",
+          "url": "https://karpathy.github.io/2019/04/25/recipe/",
+          "anchor": "decoding that raw tensor",
+          "fingerprint": "256bf8b65bc02dd38007aa7ce9f4931c806f2aa85b52cefeee24c5ad8fe48a54"
+        },
+        {
+          "passage": 11409,
+          "source": "recipe",
+          "author": "Andrej Karpathy",
+          "attribution": "author",
+          "title": "A Recipe for Training Neural Networks",
+          "url": "https://karpathy.github.io/2019/04/25/recipe/",
+          "anchor": "first-layer weights",
+          "fingerprint": "43ff583cf2be58a830d0598e3e405b60c034c8225b925fe3ed68037b266accb8"
+        }
+      ]
+    }
+  },
+  "tyson": {
+    "orbits": {
+      "kind": "interpretation",
+      "principle": "Orbital weightlessness is compatible with falling toward a gravitating body.",
+      "reasoning": "Identify the body being approached and the sideways motion sustaining the orbit.",
+      "limit": "Weightlessness alone does not specify a trajectory or imply absent gravity.",
+      "distinct_sources": 2,
+      "evidence": [
+        {
+          "passage": 12153,
+          "source": "star-cosmic-queries-general-astrophysics-101",
+          "author": "Neil deGrasse Tyson",
+          "attribution": "speaker",
+          "title": "Cosmic Queries: General Astrophysics 101",
+          "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E33.vtt",
+          "anchor": "sideways motion",
+          "fingerprint": "5f808d2a353d55203e47b152fb11b5270e0d5af3d492677157da45ea2ced0c1b"
+        },
+        {
+          "passage": 12734,
+          "source": "star-cosmic-queries-space-tourism",
+          "author": "Neil deGrasse Tyson",
+          "attribution": "speaker",
+          "title": "Cosmic Queries: Space Tourism",
+          "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E02.vtt",
+          "anchor": "free fall towards earth",
+          "fingerprint": "edff37c2fb7784fd910165d47d8e366e0901299f14f5b98b6c0f386328a524da"
+        }
+      ]
+    },
+    "analogy": {
+      "kind": "interpretation",
+      "principle": "Familiar falling objects can illustrate why a person feels weightless.",
+      "reasoning": "Imagine the observer and a scale falling together. Ask what compresses the scale.",
+      "limit": "Shared acceleration alone does not establish equal initial velocities.",
+      "distinct_sources": 2,
+      "evidence": [
+        {
+          "passage": 12738,
+          "source": "star-cosmic-queries-space-tourism",
+          "author": "Neil deGrasse Tyson",
+          "attribution": "speaker",
+          "title": "Cosmic Queries: Space Tourism",
+          "url": "https://startalk-transcripts.s3.us-east-2.amazonaws.com/season-05/S05E02.vtt",
+          "anchor": "elevator cable",
+          "fingerprint": "7494154b4dc71bb6e6594ea830922862dcfdb0137551de9af28e9ee4aea510b6"
+        },
+        {
+          "passage": 13909,
+          "source": "tyson-2002-11-going-ballistic",
+          "author": "Neil deGrasse Tyson",
+          "attribution": "author",
+          "title": "Going Ballistic",
+          "url": "https://neildegrassetyson.com/essays/2002-11-going-ballistic/",
+          "anchor": "squeezing the scale",
+          "fingerprint": "f641b3f140c0b78675d9b7379afb16e23e0b7ab2a4c8e9f4868a67a785ee9541"
+        }
+      ]
+    }
+  }
+}

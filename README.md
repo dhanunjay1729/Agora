@@ -42,6 +42,41 @@ in material specific to the person you choose.
    claim for support and relevance. If the evidence is thin, Agora can give a
    partial answer or withhold it.
 
+## Chat in the terminal
+
+With the E5 model and index installed, start an offline session from the repository root.
+
+```sh
+.venv/bin/agora chat --person tyson
+```
+
+Try “Explain dark energy.” followed by “What does it do?” The terminal shows
+the search query and passages. Offline previews keep the previous question in
+memory only. They create a session ID but never save the preview as a turn.
+
+For **paid** answers, add `--live`. This sends your question, recent conversation
+context and retrieved evidence to Luna through Vercel Gateway for drafting and
+review. Adding `--resolve` also enables a paid resolution call on follow-ups
+with usable history. The terminal shows settled charges per turn. Failed calls
+may leave reservations in the shared ledger. No command automatically retries.
+
+```sh
+.venv/bin/agora chat --person karpathy --live --resolve
+.venv/bin/agora chat --resume SESSION_ID
+```
+
+Copy the session ID printed at startup. Resuming defaults to offline mode.
+Completed live turns are stored locally in `.data/chat.sqlite3` in plain text.
+Clarification prompts ask you to rephrase and do not create a saved turn.
+
+| Command | Effect |
+| --- | --- |
+| `/history` | Show saved questions, answer status, claims and citation numbers. |
+| `/sources 2` | Check turn 2's citations against the current index and print the passages. |
+| `/new` | Start a separate session for the same person and keep the current mode. |
+| `/help` | List commands. |
+| `/exit` | Leave the session. Ctrl-D and Ctrl-C also exit. |
+
 ## What’s next
 
 Launch a portrait gallery organized by domain, with a conversation view that

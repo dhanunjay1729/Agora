@@ -78,6 +78,13 @@ def main(argv: list[str] | None = None) -> int:
     find.add_argument("--limit", type=positive_int, default=3)
     find.add_argument("--json", action="store_true", dest="as_json")
     commands.add_parser("info", help="Show source provenance and chunking configuration")
+    chat = commands.add_parser("chat", help="Start or resume a conversation", allow_abbrev=False)
+    identity = chat.add_mutually_exclusive_group(required=True)
+    identity.add_argument("--person", choices=find_persons, help="Start a new session")
+    identity.add_argument("--resume", metavar="ID", help="Resume a saved session")
+    chat.add_argument("--live", action="store_true", help="Pay for Luna answers and review")
+    chat.add_argument("--voice", action="store_true", help="Experimental simulated voice")
+    chat.add_argument("--resolve", action="store_true", help="Use paid Luna follow-up resolution")
     ask = commands.add_parser("ask", help="Preview the evidence for a question offline")
     ask.add_argument("--person", required=True, choices=find_persons)
     ask.add_argument("--rerank", action="store_true")
@@ -90,6 +97,10 @@ def main(argv: list[str] | None = None) -> int:
     ask.add_argument("question")
     args = parser.parse_args(argv)
     try:
+        if args.command == "chat":
+            from agora.chat_cli import run
+
+            return run(args)
         if args.command == "ask":
             from agora.ask import retrieve
 

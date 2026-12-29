@@ -87,9 +87,12 @@ class Encoder:
             raise ValueError(f"Input exceeds the encoder's {self.limit} token limit")
         return self._encode([self.passage_prefix + t for t in texts])
 
+    def fits_query(self, text):
+        return self._length(self.query_prefix + text) <= self.limit
+
     def query(self, text):
         value = self.query_prefix + text
-        if self._length(value) > self.limit:
+        if not self.fits_query(text):
             raise ValueError(f"Query exceeds the encoder's {self.limit} token limit")
         return self._encode([value])[0]
 

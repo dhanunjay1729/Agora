@@ -28,7 +28,7 @@ def schema(review):
                 obj(
                     kind=enum("documented interpretation quote"),
                     text=string,
-                    citations=array(string),
+                    citations={**array(string), "minItems": 1},
                 )
             )
         )
