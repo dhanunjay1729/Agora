@@ -72,6 +72,24 @@ def chat(tmp_path, monkeypatch):
     return store, session, encoder, rows
 
 
+def test_unanswerable_question_does_not_expose_retrieved_passages(chat):
+    store, session, encoder, _ = chat
+    writer, reviewer = Provider({"claims": []}), review()
+    result = respond(
+        store,
+        session,
+        "Why does a man get depressed?",
+        encoder,
+        draft=writer,
+        reviewer=reviewer,
+    )
+    assert writer.inputs[0]["evidence"]
+    assert not reviewer.inputs
+    assert result["status"] == "insufficient"
+    assert not result["claims"] and not result["sources"]
+    assert not store.history(session)["turns"][-1]["claims"]
+
+
 def test_rewrite_review_and_recovery(chat):
     store, session, encoder, rows = chat
     resolver = Provider(dict(action="reply", question="How to detect saturation?"))
