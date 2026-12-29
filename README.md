@@ -223,3 +223,10 @@ Old JSON arrays remain available for explicit, manually curated imports.
 # No paid calls. Use a public episode directory or recheck an earlier crawl.
 .venv/bin/agora discover --person "Elon Musk" --podcast-archive --limit 3 > .data/podcast.json
 .venv/bin/agora discover --person "Elon Musk" --from-pages .data/musk668/pages.json > .data/rechecked.json
+.venv/bin/agora experiment sync --collection podcast-test --input .data/podcast.json
+```
+
+The archive option adds Lex Fridman's episode index. It only expands matching
+transcript links. Use --seed for other public archives. --parallel remains
+explicitly paid. The new planning templates and interleaved search results
+have not been benchmarked on fresh paid results. Keep 6.6.6 deferred.

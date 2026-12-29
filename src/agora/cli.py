@@ -115,8 +115,17 @@ def main(argv: list[str] | None = None) -> int:
     from agora import experimental
 
     experimental.register(commands, positive_int)
+    collect = commands.add_parser("collect", help="Stage unapproved publisher and Atom sources")
+    collect.add_argument("--person", required=True)
+    collect.add_argument("--seed", action="append")
+    collect.add_argument("--limit", type=positive_int, default=5)
     args = parser.parse_args(argv)
     try:
+        if args.command == "collect":
+            from agora.connectors import run
+
+            print(run(args))
+            return 0
         if args.command == "experiment":
             print(json.dumps(experimental.run(args), indent=2, ensure_ascii=False))
             return 0
