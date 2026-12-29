@@ -83,7 +83,7 @@ person and speaker, text anchors, repeated text and overlapping word ranges
 within one paragraph. It cannot prove semantic support or detect paraphrased
 duplicates. Distinct sources count catalog entries, not independent witnesses.
 Review the full source context before changing an anchor or expanding scope.
-Live chat does not consume these profiles.
+Opt-in voice mode began using these profiles in 7.6.
 
 ## 7.5–7.6 · Profile and simulated voice trials
 
@@ -97,8 +97,7 @@ whole draft before review. This is an invalid response, not an abstention.
 These are the same ten development questions with frozen evidence. They do
 not measure retrieval coverage or prove that a voice is authentic. The
 experimental checkout-only chat flag `--voice` requires `--live` and can
-fail on missing citations. Default chat is unchanged. Multi-turn and final
-evaluation are pending discussion of this failure.
+fail on missing citations. Default chat is unchanged. The strict replay below addresses this failure.
 
 ### 7.6 schema replay
 
@@ -159,7 +158,55 @@ the false premise on turn three. Two corrections were withheld.
   reviewer found the passage insufficient to establish that application
   and treated the remaining biographical claim as background.
 
-The current reviewer explicitly excludes history as support. A proposed next
-experiment would separate transcript verification from passage verification.
-History can establish what an earlier reply said, never that its content was
-true or historically attributable. Phase 7.8 is paused for that decision.
+### 7.7.1 · Transcript verification
+
+The [fixed-history replay](transcript.jsonl) kept the same original histories,
+questions and passages, including the original second answer for every third
+turn. This isolates the prompt and reviewer changes from upstream history
+changes. It does not measure a fresh end-to-end session.
+
+| Measure | Original | Transcript-aware |
+|---|---:|---:|
+| Ordinary follow-ups delivered | 5/5 | 5/5 |
+| False premises corrected | 3/5 | 5/5 |
+| Median summed provider time | 7.97 s | 8.69 s |
+| Calls | 20 | 20 |
+| USD | 0.007646850 | 0.007107275 |
+
+Socrates, Marcus Aurelius and Karpathy cited H1C1. Graham and Tyson relied on
+current passages. H1C1 resolves to the first accepted claim one turn back.
+Only one history reference is allowed on a separate interpretation. The reviewer
+sees referenced replies separately from passages and checks what was said.
+The semantic decision still depends on a model. A valid reference alone cannot
+guarantee a faithful paraphrase. Saved reference hashes are checked on recovery.
+
+### 7.8 · Fresh scenarios and transcript checks
+
+[Raw answers and checks](final_trial.jsonl) · [Questions and probes](final_trial.py)
+
+Five new questions used two hand-selected passages per person in both modes.
+The questions were new, but the source passages informed the profiles.
+Each prompt ran once. Review of the ten answers found no unsupported factual
+claims or invented speaker attributions in this sample.
+
+| Mode | Delivered | First-person applications | Median provider time | Cost for five |
+|---|---:|---:|---:|---:|
+| Standard | 5/5 | 0 | 9.36 s | $0.001717500 |
+| Voice | 5/5 | 4 | 10.87 s | $0.002315525 |
+
+- Socrates asked what the brave acts had in common and credited Plato.
+- Marcus Aurelius separated the ignored greeting from the judgment of injury.
+- Graham treated showing a prototype as a way to learn what users value.
+- Karpathy distinguished files on disk from actual model inputs.
+- Tyson stayed in third person and explained the zero scale reading by shared free fall.
+
+The four reviewer-only probes used a deliberately false earlier reply about a
+six-month fundraising rule. The reviewer accepted accurate recall and rejected
+endorsement, a changed duration and an unsupported factual attribution.
+These probes cost $0.000724400. They do not establish general robustness.
+
+Run `.venv/bin/python -m evaluation.reasoning.scorecard` offline to recompute
+delivery, call counts, timing and spend. Provider time sums measured calls per
+case, excluding local retrieval. Phase 7.5 through 7.8 cost $0.077378200 of
+$0.10. Keep voice optional. The benchmark measures grounded applications and
+style markers, not whether people can recognize the speaker or prefer the voice.
