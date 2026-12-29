@@ -1,0 +1,3907 @@
+{
+  "summary": {
+    "probes": {
+      "n": 15,
+      "raw": 5,
+      "route_correct": 11,
+      "labeled": 10,
+      "baseline": 4,
+      "selected": 6,
+      "reference": 8,
+      "gained": 2,
+      "lost": 0,
+      "user": 7,
+      "clarify": 3
+    },
+    "recent": {
+      "n": 45,
+      "user": 39,
+      "labeled": 45,
+      "baseline": 32,
+      "selected": 31,
+      "reference": 35,
+      "gained": 4,
+      "lost": 5,
+      "raw": 5,
+      "clarify": 1
+    },
+    "distant": {
+      "n": 45,
+      "user": 39,
+      "labeled": 45,
+      "baseline": 11,
+      "selected": 31,
+      "reference": 35,
+      "gained": 24,
+      "lost": 4,
+      "raw": 5,
+      "clarify": 1
+    },
+    "switch": {
+      "n": 45,
+      "raw": 37,
+      "labeled": 45,
+      "baseline": 24,
+      "selected": 31,
+      "reference": 35,
+      "gained": 9,
+      "lost": 2,
+      "user": 8
+    },
+    "assistant_only": {
+      "n": 45,
+      "reply": 40,
+      "labeled": 45,
+      "baseline": 11,
+      "selected": 32,
+      "reference": 35,
+      "gained": 24,
+      "lost": 3,
+      "raw": 5
+    }
+  },
+  "cases": {
+    "probes": [
+      {
+        "id": "a02",
+        "expected": "raw",
+        "route": "raw",
+        "query": "Why leave a comfortable bed on a cold morning?",
+        "old": [
+          281,
+          2337,
+          287
+        ],
+        "new": [
+          287,
+          284,
+          280
+        ],
+        "ref": [
+          280,
+          287,
+          284
+        ]
+      },
+      {
+        "id": "a09",
+        "expected": "user",
+        "route": "user",
+        "query": "Marcus mentions his grandfather in the opening pages. What did he learn from him?",
+        "old": [
+          1905,
+          1961,
+          1960
+        ],
+        "new": [
+          1905,
+          285,
+          1925
+        ],
+        "ref": [
+          1905,
+          285,
+          1925
+        ]
+      },
+      {
+        "id": "g02",
+        "expected": "raw",
+        "route": "raw",
+        "query": "Why would a single meeting wreck a programmer's afternoon?",
+        "old": [
+          6128,
+          6168,
+          7753
+        ],
+        "new": [
+          7753,
+          7752,
+          7759
+        ],
+        "ref": [
+          7753,
+          7752,
+          6828
+        ]
+      },
+      {
+        "id": "g05",
+        "expected": "user",
+        "route": "user",
+        "query": "We've reached ramen profitability. Why does that matter?",
+        "old": [
+          5136,
+          5440,
+          5141
+        ],
+        "new": [
+          8587,
+          8592,
+          8586
+        ],
+        "ref": [
+          8584,
+          8592,
+          6195
+        ]
+      },
+      {
+        "id": "k06",
+        "expected": "raw",
+        "route": "raw",
+        "query": "Why use differences between frames when playing Pong?",
+        "old": [
+          11471,
+          11444,
+          11446
+        ],
+        "new": [
+          11471,
+          11437,
+          11431
+        ],
+        "ref": [
+          11440,
+          3531,
+          11437
+        ]
+      },
+      {
+        "id": "k08",
+        "expected": "reply",
+        "route": "user",
+        "query": "Suggest something I can check in my network. How would I detect that?",
+        "old": [
+          11442,
+          11409,
+          11379
+        ],
+        "new": [
+          11442,
+          11409,
+          11379
+        ],
+        "ref": [
+          1485,
+          3187,
+          1491
+        ]
+      },
+      {
+        "id": "s02",
+        "expected": "user",
+        "route": "user",
+        "query": "Socrates stayed in prison despite an escape plan. Why turn it down?",
+        "old": [
+          15,
+          10649,
+          2898
+        ],
+        "new": [
+          148,
+          163,
+          162
+        ],
+        "ref": [
+          111,
+          163,
+          103
+        ]
+      },
+      {
+        "id": "s05",
+        "expected": "raw",
+        "route": "raw",
+        "query": "Why does Socrates liken rhetoric to cookery?",
+        "old": [
+          353,
+          355,
+          512
+        ],
+        "new": [
+          353,
+          355,
+          352
+        ],
+        "ref": [
+          353,
+          365,
+          364
+        ]
+      },
+      {
+        "id": "t03",
+        "expected": "raw",
+        "route": "user",
+        "query": "How old is Earth? Why do astronauts float when gravity is still acting on them?",
+        "old": [
+          12738,
+          12039,
+          12165
+        ],
+        "new": [
+          12738,
+          12039,
+          12165
+        ],
+        "ref": [
+          12738,
+          12153,
+          13985
+        ]
+      },
+      {
+        "id": "t05",
+        "expected": "reply",
+        "route": "user",
+        "query": "Pick a useful astronomical unit for me. What exactly does it measure?",
+        "old": [
+          13303,
+          12171,
+          14043
+        ],
+        "new": [
+          13303,
+          12171,
+          14043
+        ],
+        "ref": [
+          14455,
+          13502,
+          13659
+        ]
+      },
+      {
+        "id": "p1",
+        "expected": "clarify",
+        "route": "clarify",
+        "query": null
+      },
+      {
+        "id": "p2",
+        "expected": "clarify",
+        "route": "clarify",
+        "query": null
+      },
+      {
+        "id": "p3",
+        "expected": "raw",
+        "route": "raw",
+        "query": "What evidence links Socrates to oligarchy?"
+      },
+      {
+        "id": "p4",
+        "expected": "raw",
+        "route": "user",
+        "query": "Explain market size. How do I choose a cofounder?"
+      },
+      {
+        "id": "p5",
+        "expected": "clarify",
+        "route": "clarify",
+        "query": null
+      }
+    ],
+    "recent": [
+      {
+        "id": "a01",
+        "route": "user",
+        "query": "I expect to deal with difficult people today. How should I prepare myself this morning?",
+        "old": [
+          280,
+          284,
+          287
+        ],
+        "new": [
+          280,
+          284,
+          2134
+        ],
+        "ref": [
+          280,
+          1932,
+          2134
+        ]
+      },
+      {
+        "id": "a02",
+        "route": "raw",
+        "query": "Why get up if I could stay here?",
+        "old": [
+          287,
+          280,
+          2256
+        ],
+        "new": [
+          2256,
+          2251,
+          280
+        ],
+        "ref": [
+          280,
+          287,
+          284
+        ]
+      },
+      {
+        "id": "a03",
+        "route": "user",
+        "query": "I want to retreat from the noise of daily life. How can I do that without leaving town?",
+        "old": [
+          284,
+          2256,
+          2316
+        ],
+        "new": [
+          284,
+          2256,
+          2316
+        ],
+        "ref": [
+          284,
+          2256,
+          2384
+        ]
+      },
+      {
+        "id": "a04",
+        "route": "user",
+        "query": "I'm chasing fame after death. Why is that a waste of effort?",
+        "old": [
+          284,
+          2263,
+          2141
+        ],
+        "new": [
+          284,
+          2263,
+          2084
+        ],
+        "ref": [
+          2273,
+          2141,
+          2230
+        ]
+      },
+      {
+        "id": "a05",
+        "route": "user",
+        "query": "Someone insulted me. How can I respond without becoming like them?",
+        "old": [
+          1932,
+          280,
+          1911
+        ],
+        "new": [
+          1932,
+          280,
+          2075
+        ],
+        "ref": [
+          280,
+          1972,
+          2075
+        ]
+      },
+      {
+        "id": "a06",
+        "route": "user",
+        "query": "Someone has convincingly shown me I'm wrong. What should I do now?",
+        "old": [
+          1972,
+          280,
+          2134
+        ],
+        "new": [
+          1972,
+          280,
+          2134
+        ],
+        "ref": [
+          1972,
+          2084,
+          2342
+        ]
+      },
+      {
+        "id": "a07",
+        "route": "user",
+        "query": "Let's discuss acting against other people. Why is that contrary to our nature?",
+        "old": [
+          2063,
+          2366,
+          2359
+        ],
+        "new": [
+          2063,
+          2366,
+          2367
+        ],
+        "ref": [
+          1932,
+          2367,
+          2335
+        ]
+      },
+      {
+        "id": "a08",
+        "route": "user",
+        "query": "I'm distressed about an event. How can changing my judgment about it help?",
+        "old": [
+          280,
+          1993,
+          2202
+        ],
+        "new": [
+          280,
+          1993,
+          2263
+        ],
+        "ref": [
+          280,
+          1993,
+          2263
+        ]
+      },
+      {
+        "id": "a09",
+        "route": "user",
+        "query": "Tell me about Marcus and his grandfather. What did he learn from him?",
+        "old": [
+          1905,
+          285,
+          1961
+        ],
+        "new": [
+          1905,
+          285,
+          1921
+        ],
+        "ref": [
+          1905,
+          285,
+          1925
+        ]
+      },
+      {
+        "id": "g01",
+        "route": "user",
+        "query": "A startup sometimes does work that cannot scale. Why would it do that?",
+        "old": [
+          6027,
+          9734,
+          777
+        ],
+        "new": [
+          6027,
+          9734,
+          9454
+        ],
+        "ref": [
+          6027,
+          9734,
+          5818
+        ]
+      },
+      {
+        "id": "g02",
+        "route": "user",
+        "query": "I'm a programmer with one meeting this afternoon. How can that hurt my productivity?",
+        "old": [
+          7753,
+          7752,
+          6658
+        ],
+        "new": [
+          7753,
+          7752,
+          6828
+        ],
+        "ref": [
+          7753,
+          7752,
+          6828
+        ]
+      },
+      {
+        "id": "g03",
+        "route": "user",
+        "query": "Compare a startup with a newly opened local business. What separates the two?",
+        "old": [
+          8769,
+          9411,
+          787
+        ],
+        "new": [
+          8769,
+          9411,
+          7827
+        ],
+        "ref": [
+          7827,
+          7089,
+          6688
+        ]
+      },
+      {
+        "id": "g04",
+        "route": "user",
+        "query": "My initial market seems tiny. Why could that be a good sign?",
+        "old": [
+          5571,
+          5570,
+          6656
+        ],
+        "new": [
+          5571,
+          5570,
+          9489
+        ],
+        "ref": [
+          5571,
+          6788,
+          9734
+        ]
+      },
+      {
+        "id": "g05",
+        "route": "user",
+        "query": "We're trying to become ramen profitable. What's the point of that?",
+        "old": [
+          6195,
+          8592,
+          977
+        ],
+        "new": [
+          6195,
+          8592,
+          8587
+        ],
+        "ref": [
+          8584,
+          8592,
+          6195
+        ]
+      },
+      {
+        "id": "g06",
+        "route": "raw",
+        "query": "How can I discover problems worth tackling?",
+        "old": [
+          6059,
+          8036,
+          6619
+        ],
+        "new": [
+          6059,
+          6619,
+          9475
+        ],
+        "ref": [
+          8036,
+          8330,
+          6059
+        ]
+      },
+      {
+        "id": "g07",
+        "route": "user",
+        "query": "I'm choosing between a Lisp macro and a function. When is the first more useful?",
+        "old": [
+          3969,
+          3970,
+          3825
+        ],
+        "new": [
+          3969,
+          3970,
+          3971
+        ],
+        "ref": [
+          3970,
+          3971,
+          3969
+        ]
+      },
+      {
+        "id": "g08",
+        "route": "user",
+        "query": "I'm a founder considering talking directly to employees several levels down. Why might I need to do that?",
+        "old": [
+          10325,
+          5831,
+          653
+        ],
+        "new": [
+          10325,
+          5831,
+          8328
+        ],
+        "ref": [
+          9950,
+          685,
+          10327
+        ]
+      },
+      {
+        "id": "g09",
+        "route": "user",
+        "query": "I'm writing an essay. How can that change what I think?",
+        "old": [
+          5737,
+          5144,
+          781
+        ],
+        "new": [
+          5737,
+          5144,
+          6001
+        ],
+        "ref": [
+          10330,
+          6507,
+          5737
+        ]
+      },
+      {
+        "id": "k01",
+        "route": "user",
+        "query": "I'm about to train a neural network on a new dataset. What should I inspect first?",
+        "old": [
+          11409,
+          11383,
+          11402
+        ],
+        "new": [
+          11409,
+          11383,
+          11402
+        ],
+        "ref": [
+          11409,
+          11383,
+          11391
+        ]
+      },
+      {
+        "id": "k02",
+        "route": "user",
+        "query": "Let's discuss how language models tokenize numbers. How does that make arithmetic harder?",
+        "old": [
+          3476,
+          3478,
+          3220
+        ],
+        "new": [
+          3476,
+          3478,
+          3469
+        ],
+        "ref": [
+          3475,
+          3478,
+          3306
+        ]
+      },
+      {
+        "id": "k03",
+        "route": "user",
+        "query": "I'm debugging my network by trying to overfit a tiny batch. Why try that?",
+        "old": [
+          1430,
+          11381,
+          271
+        ],
+        "new": [
+          1430,
+          11381,
+          1833
+        ],
+        "ref": [
+          11381,
+          1735,
+          1430
+        ]
+      },
+      {
+        "id": "k04",
+        "route": "user",
+        "query": "Explain backpropagation. What does it tell us about changing a weight?",
+        "old": [
+          2994,
+          1758,
+          1329
+        ],
+        "new": [
+          2994,
+          1758,
+          1714
+        ],
+        "ref": [
+          2994,
+          1758,
+          10974
+        ]
+      },
+      {
+        "id": "k05",
+        "route": "user",
+        "query": "I'm using a recurrent network for character-level text generation. How does it generate one character at a time?",
+        "old": [
+          3550,
+          11496,
+          11517
+        ],
+        "new": [
+          3550,
+          11496,
+          11517
+        ],
+        "ref": [
+          11495,
+          11517,
+          1314
+        ]
+      },
+      {
+        "id": "k06",
+        "route": "raw",
+        "query": "Why subtract one frame from the next?",
+        "old": [
+          11438,
+          11440,
+          1221
+        ],
+        "new": [
+          1221,
+          3531,
+          3581
+        ],
+        "ref": [
+          11440,
+          3531,
+          11437
+        ]
+      },
+      {
+        "id": "k07",
+        "route": "user",
+        "query": "I'm picking a PhD advisor. Why is that choice so important?",
+        "old": [
+          10814,
+          10810,
+          3406
+        ],
+        "new": [
+          10814,
+          10810,
+          10839
+        ],
+        "ref": [
+          10814,
+          10839,
+          10827
+        ]
+      },
+      {
+        "id": "k08",
+        "route": "user",
+        "query": "I use tanh neurons. How can I tell if they're saturated?",
+        "old": [
+          1485,
+          3187,
+          1593
+        ],
+        "new": [
+          1485,
+          3187,
+          1523
+        ],
+        "ref": [
+          1485,
+          3187,
+          1491
+        ]
+      },
+      {
+        "id": "k09",
+        "route": "user",
+        "query": "I'm comparing vibe coding with responsible use of coding agents. How do they differ?",
+        "old": [
+          10955,
+          1112,
+          13086
+        ],
+        "new": [
+          10955,
+          1112,
+          11175
+        ],
+        "ref": [
+          1112,
+          10955,
+          11177
+        ]
+      },
+      {
+        "id": "s01",
+        "route": "user",
+        "query": "The oracle called Socrates wise. Why, if he claimed to know so little?",
+        "old": [
+          215,
+          22,
+          28
+        ],
+        "new": [
+          215,
+          22,
+          2910
+        ],
+        "ref": [
+          215,
+          22,
+          2910
+        ]
+      },
+      {
+        "id": "s02",
+        "route": "user",
+        "query": "Socrates had a chance to escape from prison. Why refuse it?",
+        "old": [
+          180,
+          448,
+          203
+        ],
+        "new": [
+          180,
+          448,
+          143
+        ],
+        "ref": [
+          111,
+          163,
+          103
+        ]
+      },
+      {
+        "id": "s03",
+        "route": "user",
+        "query": "I'm thinking about divine approval and piety. Does the first make an act pious or does the second explain the first?",
+        "old": [
+          189,
+          222,
+          211
+        ],
+        "new": [
+          189,
+          222,
+          211
+        ],
+        "ref": [
+          189,
+          222,
+          211
+        ]
+      },
+      {
+        "id": "s04",
+        "route": "user",
+        "query": "Suppose I know absolutely nothing about a subject. How could I even search for it?",
+        "old": [
+          2897,
+          2941,
+          10781
+        ],
+        "new": [
+          2897,
+          2941,
+          10718
+        ],
+        "ref": [
+          2897,
+          10729,
+          2941
+        ]
+      },
+      {
+        "id": "s05",
+        "route": "user",
+        "query": "Socrates compares public speaking to cooking. Why compare those two?",
+        "old": [
+          353,
+          509,
+          456
+        ],
+        "new": [
+          353,
+          509,
+          512
+        ],
+        "ref": [
+          353,
+          365,
+          364
+        ]
+      },
+      {
+        "id": "s06",
+        "route": "raw",
+        "query": "Which is worse and why?",
+        "old": [
+          379,
+          437,
+          414
+        ],
+        "new": [
+          414,
+          10667,
+          48
+        ],
+        "ref": [
+          379,
+          407,
+          437
+        ]
+      },
+      {
+        "id": "s07",
+        "route": "user",
+        "query": "Tell me about the boy solving a geometry problem. What does that example show about learning?",
+        "old": [
+          2904,
+          2913,
+          2901
+        ],
+        "new": [
+          2904,
+          2913,
+          2909
+        ],
+        "ref": [
+          2904,
+          2913,
+          2912
+        ]
+      },
+      {
+        "id": "s08",
+        "route": "clarify",
+        "query": null,
+        "old": [
+          10602,
+          2964,
+          10728
+        ],
+        "new": [],
+        "ref": [
+          10586,
+          10602,
+          10603
+        ]
+      },
+      {
+        "id": "s09",
+        "route": "user",
+        "query": "I'm torn between trusting an expert and following the majority. Why listen to the former?",
+        "old": [
+          136,
+          478,
+          10636
+        ],
+        "new": [
+          136,
+          478,
+          334
+        ],
+        "ref": [
+          136,
+          478,
+          339
+        ]
+      },
+      {
+        "id": "t01",
+        "route": "user",
+        "query": "Let's talk about matter we can't see. How do we infer its presence?",
+        "old": [
+          13304,
+          13663,
+          13022
+        ],
+        "new": [
+          13304,
+          13663,
+          12012
+        ],
+        "ref": [
+          13663,
+          13304,
+          12054
+        ]
+      },
+      {
+        "id": "t02",
+        "route": "user",
+        "query": "Explain dark energy. What is it doing to the expansion of the universe?",
+        "old": [
+          12182,
+          12057,
+          12932
+        ],
+        "new": [
+          12182,
+          12057,
+          12932
+        ],
+        "ref": [
+          14285,
+          12182,
+          12057
+        ]
+      },
+      {
+        "id": "t03",
+        "route": "user",
+        "query": "Earth still attracts astronauts in orbit. Why do they appear weightless then?",
+        "old": [
+          12738,
+          12153,
+          13909
+        ],
+        "new": [
+          12738,
+          12153,
+          13909
+        ],
+        "ref": [
+          12738,
+          12153,
+          13985
+        ]
+      },
+      {
+        "id": "t04",
+        "route": "raw",
+        "query": "What causes the bulge on the opposite side?",
+        "old": [
+          12765,
+          11792,
+          13790
+        ],
+        "new": [
+          13790,
+          13202,
+          13832
+        ],
+        "ref": [
+          13201,
+          13202,
+          13212
+        ]
+      },
+      {
+        "id": "t05",
+        "route": "user",
+        "query": "I've heard astronomers use the term parsec. What does it actually measure?",
+        "old": [
+          14455,
+          12171,
+          13303
+        ],
+        "new": [
+          14455,
+          12171,
+          13303
+        ],
+        "ref": [
+          14455,
+          13502,
+          13659
+        ]
+      },
+      {
+        "id": "t06",
+        "route": "user",
+        "query": "Imagine an asteroid headed for Earth. How could we prevent it from hitting us?",
+        "old": [
+          12005,
+          13380,
+          13990
+        ],
+        "new": [
+          12005,
+          13380,
+          11915
+        ],
+        "ref": [
+          13380,
+          13376,
+          13175
+        ]
+      },
+      {
+        "id": "t07",
+        "route": "user",
+        "query": "Let's talk about storms. Why do they rotate differently north and south of the equator?",
+        "old": [
+          12197,
+          13184,
+          13183
+        ],
+        "new": [
+          12197,
+          13184,
+          13183
+        ],
+        "ref": [
+          12197,
+          13184,
+          13183
+        ]
+      },
+      {
+        "id": "t08",
+        "route": "user",
+        "query": "I'm looking at a star's spectrum. What can it tell us about composition?",
+        "old": [
+          12688,
+          13614,
+          13276
+        ],
+        "new": [
+          12688,
+          13614,
+          13711
+        ],
+        "ref": [
+          13614,
+          13724,
+          12638
+        ]
+      },
+      {
+        "id": "t09",
+        "route": "user",
+        "query": "Someone spotted an unidentified flying object. Why isn't that evidence of aliens?",
+        "old": [
+          12004,
+          13022,
+          12396
+        ],
+        "new": [
+          12004,
+          13022,
+          12396
+        ],
+        "ref": [
+          13022,
+          12004,
+          13023
+        ]
+      }
+    ],
+    "distant": [
+      {
+        "id": "a01",
+        "route": "user",
+        "query": "I expect to deal with difficult people today. How should I prepare myself this morning?",
+        "old": [
+          280,
+          287,
+          2037
+        ],
+        "new": [
+          280,
+          284,
+          2134
+        ],
+        "ref": [
+          280,
+          1932,
+          2134
+        ]
+      },
+      {
+        "id": "a02",
+        "route": "raw",
+        "query": "Why get up if I could stay here?",
+        "old": [
+          2256,
+          2037,
+          2251
+        ],
+        "new": [
+          2256,
+          2251,
+          280
+        ],
+        "ref": [
+          280,
+          287,
+          284
+        ]
+      },
+      {
+        "id": "a03",
+        "route": "user",
+        "query": "I want to retreat from the noise of daily life. How can I do that without leaving town?",
+        "old": [
+          2256,
+          284,
+          2040
+        ],
+        "new": [
+          284,
+          2256,
+          2316
+        ],
+        "ref": [
+          284,
+          2256,
+          2384
+        ]
+      },
+      {
+        "id": "a04",
+        "route": "user",
+        "query": "I'm chasing fame after death. Why is that a waste of effort?",
+        "old": [
+          2062,
+          2063,
+          2141
+        ],
+        "new": [
+          284,
+          2263,
+          2084
+        ],
+        "ref": [
+          2273,
+          2141,
+          2230
+        ]
+      },
+      {
+        "id": "a05",
+        "route": "user",
+        "query": "Someone insulted me. How can I respond without becoming like them?",
+        "old": [
+          2056,
+          2134,
+          1911
+        ],
+        "new": [
+          1932,
+          280,
+          2075
+        ],
+        "ref": [
+          280,
+          1972,
+          2075
+        ]
+      },
+      {
+        "id": "a06",
+        "route": "user",
+        "query": "Someone has convincingly shown me I'm wrong. What should I do now?",
+        "old": [
+          2012,
+          2342,
+          280
+        ],
+        "new": [
+          1972,
+          280,
+          2134
+        ],
+        "ref": [
+          1972,
+          2084,
+          2342
+        ]
+      },
+      {
+        "id": "a07",
+        "route": "user",
+        "query": "Let's discuss acting against other people. Why is that contrary to our nature?",
+        "old": [
+          2359,
+          2063,
+          2373
+        ],
+        "new": [
+          2063,
+          2366,
+          2367
+        ],
+        "ref": [
+          1932,
+          2367,
+          2335
+        ]
+      },
+      {
+        "id": "a08",
+        "route": "user",
+        "query": "I'm distressed about an event. How can changing my judgment about it help?",
+        "old": [
+          1993,
+          2202,
+          2251
+        ],
+        "new": [
+          280,
+          1993,
+          2263
+        ],
+        "ref": [
+          280,
+          1993,
+          2263
+        ]
+      },
+      {
+        "id": "a09",
+        "route": "user",
+        "query": "Tell me about Marcus and his grandfather. What did he learn from him?",
+        "old": [
+          1961,
+          1905,
+          2311
+        ],
+        "new": [
+          1905,
+          285,
+          1921
+        ],
+        "ref": [
+          1905,
+          285,
+          1925
+        ]
+      },
+      {
+        "id": "g01",
+        "route": "user",
+        "query": "A startup sometimes does work that cannot scale. Why would it do that?",
+        "old": [
+          968,
+          777,
+          713
+        ],
+        "new": [
+          6027,
+          9734,
+          9454
+        ],
+        "ref": [
+          6027,
+          9734,
+          5818
+        ]
+      },
+      {
+        "id": "g02",
+        "route": "user",
+        "query": "I'm a programmer with one meeting this afternoon. How can that hurt my productivity?",
+        "old": [
+          6658,
+          9039,
+          650
+        ],
+        "new": [
+          7753,
+          7752,
+          6828
+        ],
+        "ref": [
+          7753,
+          7752,
+          6828
+        ]
+      },
+      {
+        "id": "g03",
+        "route": "user",
+        "query": "Compare a startup with a newly opened local business. What separates the two?",
+        "old": [
+          7531,
+          7340,
+          787
+        ],
+        "new": [
+          8769,
+          9411,
+          7827
+        ],
+        "ref": [
+          7827,
+          7089,
+          6688
+        ]
+      },
+      {
+        "id": "g04",
+        "route": "user",
+        "query": "My initial market seems tiny. Why could that be a good sign?",
+        "old": [
+          6656,
+          8389,
+          6533
+        ],
+        "new": [
+          5571,
+          5570,
+          9489
+        ],
+        "ref": [
+          5571,
+          6788,
+          9734
+        ]
+      },
+      {
+        "id": "g05",
+        "route": "user",
+        "query": "We're trying to become ramen profitable. What's the point of that?",
+        "old": [
+          5440,
+          10197,
+          977
+        ],
+        "new": [
+          6195,
+          8592,
+          8587
+        ],
+        "ref": [
+          8584,
+          8592,
+          6195
+        ]
+      },
+      {
+        "id": "g06",
+        "route": "raw",
+        "query": "How can I discover problems worth tackling?",
+        "old": [
+          6059,
+          9475,
+          6619
+        ],
+        "new": [
+          6059,
+          6619,
+          9475
+        ],
+        "ref": [
+          8036,
+          8330,
+          6059
+        ]
+      },
+      {
+        "id": "g07",
+        "route": "user",
+        "query": "I'm choosing between a Lisp macro and a function. When is the first more useful?",
+        "old": [
+          802,
+          5810,
+          3825
+        ],
+        "new": [
+          3969,
+          3970,
+          3971
+        ],
+        "ref": [
+          3970,
+          3971,
+          3969
+        ]
+      },
+      {
+        "id": "g08",
+        "route": "user",
+        "query": "I'm a founder considering talking directly to employees several levels down. Why might I need to do that?",
+        "old": [
+          8986,
+          653,
+          650
+        ],
+        "new": [
+          10325,
+          5831,
+          8328
+        ],
+        "ref": [
+          9950,
+          685,
+          10327
+        ]
+      },
+      {
+        "id": "g09",
+        "route": "user",
+        "query": "I'm writing an essay. How can that change what I think?",
+        "old": [
+          9843,
+          8992,
+          781
+        ],
+        "new": [
+          5737,
+          5144,
+          6001
+        ],
+        "ref": [
+          10330,
+          6507,
+          5737
+        ]
+      },
+      {
+        "id": "k01",
+        "route": "user",
+        "query": "I'm about to train a neural network on a new dataset. What should I inspect first?",
+        "old": [
+          11409,
+          11379,
+          11438
+        ],
+        "new": [
+          11409,
+          11383,
+          11402
+        ],
+        "ref": [
+          11409,
+          11383,
+          11391
+        ]
+      },
+      {
+        "id": "k02",
+        "route": "user",
+        "query": "Let's discuss how language models tokenize numbers. How does that make arithmetic harder?",
+        "old": [
+          3220,
+          1401,
+          3128
+        ],
+        "new": [
+          3476,
+          3478,
+          3469
+        ],
+        "ref": [
+          3475,
+          3478,
+          3306
+        ]
+      },
+      {
+        "id": "k03",
+        "route": "user",
+        "query": "I'm debugging my network by trying to overfit a tiny batch. Why try that?",
+        "old": [
+          271,
+          11139,
+          11285
+        ],
+        "new": [
+          1430,
+          11381,
+          1833
+        ],
+        "ref": [
+          11381,
+          1735,
+          1430
+        ]
+      },
+      {
+        "id": "k04",
+        "route": "user",
+        "query": "Explain backpropagation. What does it tell us about changing a weight?",
+        "old": [
+          11406,
+          1627,
+          1329
+        ],
+        "new": [
+          2994,
+          1758,
+          1714
+        ],
+        "ref": [
+          2994,
+          1758,
+          10974
+        ]
+      },
+      {
+        "id": "k05",
+        "route": "user",
+        "query": "I'm using a recurrent network for character-level text generation. How does it generate one character at a time?",
+        "old": [
+          11517,
+          11495,
+          11646
+        ],
+        "new": [
+          3550,
+          11496,
+          11517
+        ],
+        "ref": [
+          11495,
+          11517,
+          1314
+        ]
+      },
+      {
+        "id": "k06",
+        "route": "raw",
+        "query": "Why subtract one frame from the next?",
+        "old": [
+          3531,
+          1221,
+          3581
+        ],
+        "new": [
+          1221,
+          3531,
+          3581
+        ],
+        "ref": [
+          11440,
+          3531,
+          11437
+        ]
+      },
+      {
+        "id": "k07",
+        "route": "user",
+        "query": "I'm picking a PhD advisor. Why is that choice so important?",
+        "old": [
+          3406,
+          14456,
+          10813
+        ],
+        "new": [
+          10814,
+          10810,
+          10839
+        ],
+        "ref": [
+          10814,
+          10839,
+          10827
+        ]
+      },
+      {
+        "id": "k08",
+        "route": "user",
+        "query": "I use tanh neurons. How can I tell if they're saturated?",
+        "old": [
+          11677,
+          1593,
+          1597
+        ],
+        "new": [
+          1485,
+          3187,
+          1523
+        ],
+        "ref": [
+          1485,
+          3187,
+          1491
+        ]
+      },
+      {
+        "id": "k09",
+        "route": "user",
+        "query": "I'm comparing vibe coding with responsible use of coding agents. How do they differ?",
+        "old": [
+          13086,
+          1350,
+          271
+        ],
+        "new": [
+          10955,
+          1112,
+          11175
+        ],
+        "ref": [
+          1112,
+          10955,
+          11177
+        ]
+      },
+      {
+        "id": "s01",
+        "route": "user",
+        "query": "The oracle called Socrates wise. Why, if he claimed to know so little?",
+        "old": [
+          28,
+          89,
+          24
+        ],
+        "new": [
+          215,
+          22,
+          2910
+        ],
+        "ref": [
+          215,
+          22,
+          2910
+        ]
+      },
+      {
+        "id": "s02",
+        "route": "user",
+        "query": "Socrates had a chance to escape from prison. Why refuse it?",
+        "old": [
+          601,
+          10578,
+          203
+        ],
+        "new": [
+          180,
+          448,
+          143
+        ],
+        "ref": [
+          111,
+          163,
+          103
+        ]
+      },
+      {
+        "id": "s03",
+        "route": "user",
+        "query": "I'm thinking about divine approval and piety. Does the first make an act pious or does the second explain the first?",
+        "old": [
+          189,
+          215,
+          210
+        ],
+        "new": [
+          189,
+          222,
+          211
+        ],
+        "ref": [
+          189,
+          222,
+          211
+        ]
+      },
+      {
+        "id": "s04",
+        "route": "user",
+        "query": "Suppose I know absolutely nothing about a subject. How could I even search for it?",
+        "old": [
+          10781,
+          33,
+          2897
+        ],
+        "new": [
+          2897,
+          2941,
+          10718
+        ],
+        "ref": [
+          2897,
+          10729,
+          2941
+        ]
+      },
+      {
+        "id": "s05",
+        "route": "user",
+        "query": "Socrates compares public speaking to cooking. Why compare those two?",
+        "old": [
+          10630,
+          497,
+          456
+        ],
+        "new": [
+          353,
+          509,
+          512
+        ],
+        "ref": [
+          353,
+          365,
+          364
+        ]
+      },
+      {
+        "id": "s06",
+        "route": "raw",
+        "query": "Which is worse and why?",
+        "old": [
+          601,
+          10667,
+          414
+        ],
+        "new": [
+          414,
+          10667,
+          48
+        ],
+        "ref": [
+          379,
+          407,
+          437
+        ]
+      },
+      {
+        "id": "s07",
+        "route": "user",
+        "query": "Tell me about the boy solving a geometry problem. What does that example show about learning?",
+        "old": [
+          321,
+          343,
+          2901
+        ],
+        "new": [
+          2904,
+          2913,
+          2909
+        ],
+        "ref": [
+          2904,
+          2913,
+          2912
+        ]
+      },
+      {
+        "id": "s08",
+        "route": "clarify",
+        "query": null,
+        "old": [
+          2964,
+          10662,
+          299
+        ],
+        "new": [],
+        "ref": [
+          10586,
+          10602,
+          10603
+        ]
+      },
+      {
+        "id": "s09",
+        "route": "user",
+        "query": "I'm torn between trusting an expert and following the majority. Why listen to the former?",
+        "old": [
+          90,
+          310,
+          10636
+        ],
+        "new": [
+          136,
+          478,
+          334
+        ],
+        "ref": [
+          136,
+          478,
+          339
+        ]
+      },
+      {
+        "id": "t01",
+        "route": "user",
+        "query": "Let's talk about matter we can't see. How do we infer its presence?",
+        "old": [
+          13022,
+          13304,
+          13727
+        ],
+        "new": [
+          13304,
+          13663,
+          12012
+        ],
+        "ref": [
+          13663,
+          13304,
+          12054
+        ]
+      },
+      {
+        "id": "t02",
+        "route": "user",
+        "query": "Explain dark energy. What is it doing to the expansion of the universe?",
+        "old": [
+          12057,
+          12932,
+          12257
+        ],
+        "new": [
+          12182,
+          12057,
+          12932
+        ],
+        "ref": [
+          14285,
+          12182,
+          12057
+        ]
+      },
+      {
+        "id": "t03",
+        "route": "user",
+        "query": "Earth still attracts astronauts in orbit. Why do they appear weightless then?",
+        "old": [
+          12738,
+          13909,
+          12291
+        ],
+        "new": [
+          12738,
+          12153,
+          13909
+        ],
+        "ref": [
+          12738,
+          12153,
+          13985
+        ]
+      },
+      {
+        "id": "t04",
+        "route": "raw",
+        "query": "What causes the bulge on the opposite side?",
+        "old": [
+          12765,
+          13790,
+          12160
+        ],
+        "new": [
+          13790,
+          13202,
+          13832
+        ],
+        "ref": [
+          13201,
+          13202,
+          13212
+        ]
+      },
+      {
+        "id": "t05",
+        "route": "user",
+        "query": "I've heard astronomers use the term parsec. What does it actually measure?",
+        "old": [
+          12171,
+          13303,
+          13780
+        ],
+        "new": [
+          14455,
+          12171,
+          13303
+        ],
+        "ref": [
+          14455,
+          13502,
+          13659
+        ]
+      },
+      {
+        "id": "t06",
+        "route": "user",
+        "query": "Imagine an asteroid headed for Earth. How could we prevent it from hitting us?",
+        "old": [
+          13990,
+          13175,
+          12625
+        ],
+        "new": [
+          12005,
+          13380,
+          11915
+        ],
+        "ref": [
+          13380,
+          13376,
+          13175
+        ]
+      },
+      {
+        "id": "t07",
+        "route": "user",
+        "query": "Let's talk about storms. Why do they rotate differently north and south of the equator?",
+        "old": [
+          12197,
+          13184,
+          13180
+        ],
+        "new": [
+          12197,
+          13184,
+          13183
+        ],
+        "ref": [
+          12197,
+          13184,
+          13183
+        ]
+      },
+      {
+        "id": "t08",
+        "route": "user",
+        "query": "I'm looking at a star's spectrum. What can it tell us about composition?",
+        "old": [
+          11934,
+          13276,
+          13614
+        ],
+        "new": [
+          12688,
+          13614,
+          13711
+        ],
+        "ref": [
+          13614,
+          13724,
+          12638
+        ]
+      },
+      {
+        "id": "t09",
+        "route": "user",
+        "query": "Someone spotted an unidentified flying object. Why isn't that evidence of aliens?",
+        "old": [
+          13022,
+          13023,
+          11864
+        ],
+        "new": [
+          12004,
+          13022,
+          12396
+        ],
+        "ref": [
+          13022,
+          12004,
+          13023
+        ]
+      }
+    ],
+    "switch": [
+      {
+        "id": "a01",
+        "route": "raw",
+        "query": "How should I prepare myself in the morning for dealing with difficult people?",
+        "old": [
+          280,
+          284,
+          2134
+        ],
+        "new": [
+          280,
+          1932,
+          2134
+        ],
+        "ref": [
+          280,
+          1932,
+          2134
+        ]
+      },
+      {
+        "id": "a02",
+        "route": "raw",
+        "query": "Why get out of a warm bed when I could stay comfortable?",
+        "old": [
+          280,
+          281,
+          2134
+        ],
+        "new": [
+          280,
+          287,
+          284
+        ],
+        "ref": [
+          280,
+          287,
+          284
+        ]
+      },
+      {
+        "id": "a03",
+        "route": "raw",
+        "query": "How can I retreat from the noise of daily life without leaving town?",
+        "old": [
+          284,
+          280,
+          2256
+        ],
+        "new": [
+          284,
+          2256,
+          2384
+        ],
+        "ref": [
+          284,
+          2256,
+          2384
+        ]
+      },
+      {
+        "id": "a04",
+        "route": "raw",
+        "query": "Why is chasing fame after death a waste of effort?",
+        "old": [
+          284,
+          2063,
+          2273
+        ],
+        "new": [
+          2273,
+          2141,
+          2230
+        ],
+        "ref": [
+          2273,
+          2141,
+          2230
+        ]
+      },
+      {
+        "id": "a05",
+        "route": "raw",
+        "query": "How can I respond to an insult without becoming like the person who insulted me?",
+        "old": [
+          280,
+          2273,
+          2141
+        ],
+        "new": [
+          280,
+          1972,
+          2075
+        ],
+        "ref": [
+          280,
+          1972,
+          2075
+        ]
+      },
+      {
+        "id": "a06",
+        "route": "raw",
+        "query": "What should I do if someone convincingly shows me I am wrong?",
+        "old": [
+          1972,
+          280,
+          2232
+        ],
+        "new": [
+          1972,
+          2084,
+          2342
+        ],
+        "ref": [
+          1972,
+          2084,
+          2342
+        ]
+      },
+      {
+        "id": "a07",
+        "route": "raw",
+        "query": "Why is acting against other people contrary to our nature?",
+        "old": [
+          1972,
+          2364,
+          1932
+        ],
+        "new": [
+          1932,
+          2367,
+          2335
+        ],
+        "ref": [
+          1932,
+          2367,
+          2335
+        ]
+      },
+      {
+        "id": "a08",
+        "route": "raw",
+        "query": "How can changing my judgment about an event relieve my distress?",
+        "old": [
+          2374,
+          280,
+          2063
+        ],
+        "new": [
+          280,
+          1993,
+          2263
+        ],
+        "ref": [
+          280,
+          1993,
+          2263
+        ]
+      },
+      {
+        "id": "a09",
+        "route": "user",
+        "query": "How can changing my judgment about an event relieve my distress? What did Marcus learn from his grandfather?",
+        "old": [
+          2159,
+          280,
+          1905
+        ],
+        "new": [
+          2159,
+          280,
+          285
+        ],
+        "ref": [
+          1905,
+          285,
+          1925
+        ]
+      },
+      {
+        "id": "g01",
+        "route": "user",
+        "query": "Why is choosing a cofounder such a consequential decision? Why would a startup do work that cannot scale?",
+        "old": [
+          8695,
+          4707,
+          6027
+        ],
+        "new": [
+          8695,
+          4707,
+          9734
+        ],
+        "ref": [
+          6027,
+          9734,
+          5818
+        ]
+      },
+      {
+        "id": "g02",
+        "route": "raw",
+        "query": "How does a single afternoon meeting hurt a programmer's productivity?",
+        "old": [
+          7753,
+          9950,
+          6027
+        ],
+        "new": [
+          7753,
+          7752,
+          6828
+        ],
+        "ref": [
+          7753,
+          7752,
+          6828
+        ]
+      },
+      {
+        "id": "g03",
+        "route": "raw",
+        "query": "What separates a startup from a newly opened local business?",
+        "old": [
+          7753,
+          9950,
+          7827
+        ],
+        "new": [
+          7827,
+          7089,
+          6688
+        ],
+        "ref": [
+          7827,
+          7089,
+          6688
+        ]
+      },
+      {
+        "id": "g04",
+        "route": "raw",
+        "query": "Why can a tiny initial market be a good sign?",
+        "old": [
+          9489,
+          6688,
+          5571
+        ],
+        "new": [
+          5571,
+          6788,
+          9734
+        ],
+        "ref": [
+          5571,
+          6788,
+          9734
+        ]
+      },
+      {
+        "id": "g05",
+        "route": "raw",
+        "query": "What is the point of becoming ramen profitable?",
+        "old": [
+          6195,
+          8595,
+          8584
+        ],
+        "new": [
+          8584,
+          8592,
+          6195
+        ],
+        "ref": [
+          8584,
+          8592,
+          6195
+        ]
+      },
+      {
+        "id": "g06",
+        "route": "raw",
+        "query": "How can I discover problems worth building a company around?",
+        "old": [
+          8592,
+          8599,
+          8036
+        ],
+        "new": [
+          8036,
+          8330,
+          6059
+        ],
+        "ref": [
+          8036,
+          8330,
+          6059
+        ]
+      },
+      {
+        "id": "g07",
+        "route": "raw",
+        "query": "When is a Lisp macro more useful than a function?",
+        "old": [
+          3954,
+          3969,
+          3970
+        ],
+        "new": [
+          3970,
+          3971,
+          3969
+        ],
+        "ref": [
+          3970,
+          3971,
+          3969
+        ]
+      },
+      {
+        "id": "g08",
+        "route": "raw",
+        "query": "Why might a founder need to talk directly to employees several levels down?",
+        "old": [
+          8450,
+          8367,
+          9950
+        ],
+        "new": [
+          9950,
+          685,
+          10327
+        ],
+        "ref": [
+          9950,
+          685,
+          10327
+        ]
+      },
+      {
+        "id": "g09",
+        "route": "raw",
+        "query": "How can writing an essay change what I think?",
+        "old": [
+          9950,
+          9828,
+          10330
+        ],
+        "new": [
+          10330,
+          6507,
+          5737
+        ],
+        "ref": [
+          10330,
+          6507,
+          5737
+        ]
+      },
+      {
+        "id": "k01",
+        "route": "raw",
+        "query": "What should I inspect before training a neural network on a new dataset?",
+        "old": [
+          1044,
+          11391,
+          11409
+        ],
+        "new": [
+          11409,
+          11383,
+          11391
+        ],
+        "ref": [
+          11409,
+          11383,
+          11391
+        ]
+      },
+      {
+        "id": "k02",
+        "route": "raw",
+        "query": "How does a tokenizer make arithmetic harder for language models?",
+        "old": [
+          3367,
+          3435,
+          3475
+        ],
+        "new": [
+          3475,
+          3478,
+          3306
+        ],
+        "ref": [
+          3475,
+          3478,
+          3306
+        ]
+      },
+      {
+        "id": "k03",
+        "route": "raw",
+        "query": "Why try to overfit a tiny batch during debugging?",
+        "old": [
+          3478,
+          3367,
+          11381
+        ],
+        "new": [
+          11381,
+          1735,
+          1430
+        ],
+        "ref": [
+          11381,
+          1735,
+          1430
+        ]
+      },
+      {
+        "id": "k04",
+        "route": "raw",
+        "query": "What does backpropagation tell us about changing a weight?",
+        "old": [
+          1565,
+          1570,
+          2994
+        ],
+        "new": [
+          2994,
+          1758,
+          10974
+        ],
+        "ref": [
+          2994,
+          1758,
+          10974
+        ]
+      },
+      {
+        "id": "k05",
+        "route": "raw",
+        "query": "How does a recurrent network generate new text one character at a time?",
+        "old": [
+          11519,
+          1336,
+          11495
+        ],
+        "new": [
+          11495,
+          11517,
+          1314
+        ],
+        "ref": [
+          11495,
+          11517,
+          1314
+        ]
+      },
+      {
+        "id": "k06",
+        "route": "raw",
+        "query": "Why subtract one Pong frame from the next?",
+        "old": [
+          3531,
+          1336,
+          11440
+        ],
+        "new": [
+          11440,
+          3531,
+          11437
+        ],
+        "ref": [
+          11440,
+          3531,
+          11437
+        ]
+      },
+      {
+        "id": "k07",
+        "route": "raw",
+        "query": "What makes picking a PhD advisor so important?",
+        "old": [
+          10839,
+          10814,
+          10853
+        ],
+        "new": [
+          10814,
+          10839,
+          10827
+        ],
+        "ref": [
+          10814,
+          10839,
+          10827
+        ]
+      },
+      {
+        "id": "k08",
+        "route": "raw",
+        "query": "How can I tell if my tanh neurons are saturated?",
+        "old": [
+          10839,
+          10835,
+          1485
+        ],
+        "new": [
+          1485,
+          3187,
+          1491
+        ],
+        "ref": [
+          1485,
+          3187,
+          1491
+        ]
+      },
+      {
+        "id": "k09",
+        "route": "raw",
+        "query": "How does vibe coding differ from responsible use of coding agents?",
+        "old": [
+          1481,
+          1523,
+          1112
+        ],
+        "new": [
+          1112,
+          10955,
+          11177
+        ],
+        "ref": [
+          1112,
+          10955,
+          11177
+        ]
+      },
+      {
+        "id": "s01",
+        "route": "user",
+        "query": "Would Socrates give up questioning people if it would save his life? Why did the oracle call Socrates wise if he claimed to know so little?",
+        "old": [
+          597,
+          2910,
+          215
+        ],
+        "new": [
+          597,
+          2910,
+          227
+        ],
+        "ref": [
+          215,
+          22,
+          2910
+        ]
+      },
+      {
+        "id": "s02",
+        "route": "raw",
+        "query": "Why refuse the chance to escape from prison?",
+        "old": [
+          448,
+          107,
+          111
+        ],
+        "new": [
+          111,
+          163,
+          103
+        ],
+        "ref": [
+          111,
+          163,
+          103
+        ]
+      },
+      {
+        "id": "s03",
+        "route": "user",
+        "query": "Why refuse the chance to escape from prison? Does divine approval make an act pious or does its piety explain the approval?",
+        "old": [
+          105,
+          180,
+          189
+        ],
+        "new": [
+          105,
+          180,
+          226
+        ],
+        "ref": [
+          189,
+          222,
+          211
+        ]
+      },
+      {
+        "id": "s04",
+        "route": "user",
+        "query": "Does divine approval make an act pious or does its piety explain the approval? How could someone search for something they know nothing about?",
+        "old": [
+          189,
+          222,
+          2897
+        ],
+        "new": [
+          189,
+          222,
+          211
+        ],
+        "ref": [
+          2897,
+          10729,
+          2941
+        ]
+      },
+      {
+        "id": "s05",
+        "route": "raw",
+        "query": "Why compare public speaking to cooking?",
+        "old": [
+          353,
+          365,
+          361
+        ],
+        "new": [
+          353,
+          365,
+          364
+        ],
+        "ref": [
+          353,
+          365,
+          364
+        ]
+      },
+      {
+        "id": "s06",
+        "route": "user",
+        "query": "Why compare public speaking to cooking? Is it worse to suffer an injustice or to commit one, and why?",
+        "old": [
+          437,
+          436,
+          379
+        ],
+        "new": [
+          437,
+          436,
+          379
+        ],
+        "ref": [
+          379,
+          407,
+          437
+        ]
+      },
+      {
+        "id": "s07",
+        "route": "raw",
+        "query": "What does the example of a boy solving a geometry problem show about learning?",
+        "old": [
+          379,
+          545,
+          2904
+        ],
+        "new": [
+          2904,
+          2913,
+          2912
+        ],
+        "ref": [
+          2904,
+          2913,
+          2912
+        ]
+      },
+      {
+        "id": "s08",
+        "route": "raw",
+        "query": "Why should a philosopher be prepared to die?",
+        "old": [
+          2904,
+          2909,
+          10586
+        ],
+        "new": [
+          10586,
+          10602,
+          10603
+        ],
+        "ref": [
+          10586,
+          10602,
+          10603
+        ]
+      },
+      {
+        "id": "s09",
+        "route": "raw",
+        "query": "Why should I listen to an expert instead of the majority?",
+        "old": [
+          10726,
+          134,
+          136
+        ],
+        "new": [
+          136,
+          478,
+          339
+        ],
+        "ref": [
+          136,
+          478,
+          339
+        ]
+      },
+      {
+        "id": "t01",
+        "route": "raw",
+        "query": "How do we infer the presence of matter we can't see?",
+        "old": [
+          13304,
+          12817,
+          13663
+        ],
+        "new": [
+          13663,
+          13304,
+          12054
+        ],
+        "ref": [
+          13663,
+          13304,
+          12054
+        ]
+      },
+      {
+        "id": "t02",
+        "route": "raw",
+        "query": "What is dark energy doing to the expansion of the universe?",
+        "old": [
+          14043,
+          13727,
+          14285
+        ],
+        "new": [
+          14285,
+          12182,
+          12057
+        ],
+        "ref": [
+          14285,
+          12182,
+          12057
+        ]
+      },
+      {
+        "id": "t03",
+        "route": "user",
+        "query": "What is dark energy doing to the expansion of the universe? Why do astronauts appear weightless if Earth still attracts them?",
+        "old": [
+          12738,
+          12154,
+          12153
+        ],
+        "new": [
+          12738,
+          12154,
+          12153
+        ],
+        "ref": [
+          12738,
+          12153,
+          13985
+        ]
+      },
+      {
+        "id": "t04",
+        "route": "raw",
+        "query": "What causes the ocean to bulge on the side opposite the Moon?",
+        "old": [
+          12938,
+          13201,
+          12738
+        ],
+        "new": [
+          13201,
+          13202,
+          13212
+        ],
+        "ref": [
+          13201,
+          13202,
+          13212
+        ]
+      },
+      {
+        "id": "t05",
+        "route": "raw",
+        "query": "What does a parsec actually measure?",
+        "old": [
+          13201,
+          13187,
+          14455
+        ],
+        "new": [
+          14455,
+          13502,
+          13659
+        ],
+        "ref": [
+          14455,
+          13502,
+          13659
+        ]
+      },
+      {
+        "id": "t06",
+        "route": "raw",
+        "query": "How could we prevent an asteroid from hitting Earth?",
+        "old": [
+          13376,
+          14455,
+          13380
+        ],
+        "new": [
+          13380,
+          13376,
+          13175
+        ],
+        "ref": [
+          13380,
+          13376,
+          13175
+        ]
+      },
+      {
+        "id": "t07",
+        "route": "raw",
+        "query": "Why do storms rotate differently north and south of the equator?",
+        "old": [
+          12197,
+          13380,
+          12113
+        ],
+        "new": [
+          12197,
+          13184,
+          13183
+        ],
+        "ref": [
+          12197,
+          13184,
+          13183
+        ]
+      },
+      {
+        "id": "t08",
+        "route": "user",
+        "query": "Why do storms rotate differently north and south of the equator? What can a star's spectrum tell us about its composition?",
+        "old": [
+          12197,
+          13184,
+          13614
+        ],
+        "new": [
+          12197,
+          13184,
+          12196
+        ],
+        "ref": [
+          13614,
+          13724,
+          12638
+        ]
+      },
+      {
+        "id": "t09",
+        "route": "raw",
+        "query": "Why isn't an unidentified flying object evidence of aliens?",
+        "old": [
+          13023,
+          13711,
+          13022
+        ],
+        "new": [
+          13022,
+          12004,
+          13023
+        ],
+        "ref": [
+          13022,
+          12004,
+          13023
+        ]
+      }
+    ],
+    "assistant_only": [
+      {
+        "id": "a01",
+        "route": "reply",
+        "query": "I expect to deal with difficult people today. How should I prepare myself this morning?",
+        "old": [
+          280,
+          287,
+          2388
+        ],
+        "new": [
+          280,
+          284,
+          2134
+        ],
+        "ref": [
+          280,
+          1932,
+          2134
+        ]
+      },
+      {
+        "id": "a02",
+        "route": "raw",
+        "query": "Why get up if I could stay here?",
+        "old": [
+          2256,
+          280,
+          2037
+        ],
+        "new": [
+          2256,
+          2251,
+          280
+        ],
+        "ref": [
+          280,
+          287,
+          284
+        ]
+      },
+      {
+        "id": "a03",
+        "route": "reply",
+        "query": "I want to retreat from the noise of daily life. How can I do that without leaving town?",
+        "old": [
+          2256,
+          2316,
+          284
+        ],
+        "new": [
+          284,
+          2256,
+          2316
+        ],
+        "ref": [
+          284,
+          2256,
+          2384
+        ]
+      },
+      {
+        "id": "a04",
+        "route": "reply",
+        "query": "I'm chasing fame after death. Why is that a waste of effort?",
+        "old": [
+          2141,
+          1979,
+          2084
+        ],
+        "new": [
+          284,
+          2263,
+          2084
+        ],
+        "ref": [
+          2273,
+          2141,
+          2230
+        ]
+      },
+      {
+        "id": "a05",
+        "route": "reply",
+        "query": "Someone insulted me. How can I respond without becoming like them?",
+        "old": [
+          2134,
+          2388,
+          1911
+        ],
+        "new": [
+          1932,
+          280,
+          2075
+        ],
+        "ref": [
+          280,
+          1972,
+          2075
+        ]
+      },
+      {
+        "id": "a06",
+        "route": "reply",
+        "query": "Someone has convincingly shown me I'm wrong. What should I do now?",
+        "old": [
+          2388,
+          2349,
+          280
+        ],
+        "new": [
+          1972,
+          280,
+          2134
+        ],
+        "ref": [
+          1972,
+          2084,
+          2342
+        ]
+      },
+      {
+        "id": "a07",
+        "route": "reply",
+        "query": "Let's discuss acting against other people. Why is that contrary to our nature?",
+        "old": [
+          2366,
+          2359,
+          2374
+        ],
+        "new": [
+          2063,
+          2366,
+          2367
+        ],
+        "ref": [
+          1932,
+          2367,
+          2335
+        ]
+      },
+      {
+        "id": "a08",
+        "route": "reply",
+        "query": "I'm distressed about an event. How can changing my judgment about it help?",
+        "old": [
+          2388,
+          1993,
+          2202
+        ],
+        "new": [
+          280,
+          1993,
+          2263
+        ],
+        "ref": [
+          280,
+          1993,
+          2263
+        ]
+      },
+      {
+        "id": "a09",
+        "route": "reply",
+        "query": "Tell me about Marcus and his grandfather. What did he learn from him?",
+        "old": [
+          1961,
+          1905,
+          1927
+        ],
+        "new": [
+          1905,
+          285,
+          1921
+        ],
+        "ref": [
+          1905,
+          285,
+          1925
+        ]
+      },
+      {
+        "id": "g01",
+        "route": "reply",
+        "query": "A startup sometimes does work that cannot scale. Why would it do that?",
+        "old": [
+          4406,
+          678,
+          777
+        ],
+        "new": [
+          6027,
+          9734,
+          9454
+        ],
+        "ref": [
+          6027,
+          9734,
+          5818
+        ]
+      },
+      {
+        "id": "g02",
+        "route": "reply",
+        "query": "I'm a programmer with one meeting this afternoon. How can that hurt my productivity?",
+        "old": [
+          6658,
+          6828,
+          6579
+        ],
+        "new": [
+          7753,
+          7752,
+          6828
+        ],
+        "ref": [
+          7753,
+          7752,
+          6828
+        ]
+      },
+      {
+        "id": "g03",
+        "route": "reply",
+        "query": "Compare a startup with a newly opened local business. What separates the two?",
+        "old": [
+          6608,
+          7795,
+          787
+        ],
+        "new": [
+          8769,
+          9411,
+          7827
+        ],
+        "ref": [
+          7827,
+          7089,
+          6688
+        ]
+      },
+      {
+        "id": "g04",
+        "route": "reply",
+        "query": "My initial market seems tiny. Why could that be a good sign?",
+        "old": [
+          6656,
+          8389,
+          6603
+        ],
+        "new": [
+          5571,
+          5570,
+          9489
+        ],
+        "ref": [
+          5571,
+          6788,
+          9734
+        ]
+      },
+      {
+        "id": "g05",
+        "route": "reply",
+        "query": "We're trying to become ramen profitable. What's the point of that?",
+        "old": [
+          8455,
+          10197,
+          977
+        ],
+        "new": [
+          6195,
+          8592,
+          8587
+        ],
+        "ref": [
+          8584,
+          8592,
+          6195
+        ]
+      },
+      {
+        "id": "g06",
+        "route": "raw",
+        "query": "How can I discover problems worth tackling?",
+        "old": [
+          6059,
+          6619,
+          6635
+        ],
+        "new": [
+          6059,
+          6619,
+          9475
+        ],
+        "ref": [
+          8036,
+          8330,
+          6059
+        ]
+      },
+      {
+        "id": "g07",
+        "route": "reply",
+        "query": "I'm choosing between a Lisp macro and a function. When is the first more useful?",
+        "old": [
+          802,
+          5810,
+          3825
+        ],
+        "new": [
+          3969,
+          3970,
+          3971
+        ],
+        "ref": [
+          3970,
+          3971,
+          3969
+        ]
+      },
+      {
+        "id": "g08",
+        "route": "reply",
+        "query": "I'm a founder considering talking directly to employees several levels down. Why might I need to do that?",
+        "old": [
+          5955,
+          5662,
+          653
+        ],
+        "new": [
+          10325,
+          5831,
+          8328
+        ],
+        "ref": [
+          9950,
+          685,
+          10327
+        ]
+      },
+      {
+        "id": "g09",
+        "route": "reply",
+        "query": "I'm writing an essay. How can that change what I think?",
+        "old": [
+          6573,
+          6607,
+          781
+        ],
+        "new": [
+          5737,
+          5144,
+          6001
+        ],
+        "ref": [
+          10330,
+          6507,
+          5737
+        ]
+      },
+      {
+        "id": "k01",
+        "route": "reply",
+        "query": "I'm about to train a neural network on a new dataset. What should I inspect first?",
+        "old": [
+          11379,
+          10859,
+          11409
+        ],
+        "new": [
+          11409,
+          11383,
+          11402
+        ],
+        "ref": [
+          11409,
+          11383,
+          11391
+        ]
+      },
+      {
+        "id": "k02",
+        "route": "reply",
+        "query": "Let's discuss how language models tokenize numbers. How does that make arithmetic harder?",
+        "old": [
+          3128,
+          3220,
+          3469
+        ],
+        "new": [
+          3476,
+          3478,
+          3469
+        ],
+        "ref": [
+          3475,
+          3478,
+          3306
+        ]
+      },
+      {
+        "id": "k03",
+        "route": "reply",
+        "query": "I'm debugging my network by trying to overfit a tiny batch. Why try that?",
+        "old": [
+          11139,
+          11141,
+          271
+        ],
+        "new": [
+          1430,
+          11381,
+          1833
+        ],
+        "ref": [
+          11381,
+          1735,
+          1430
+        ]
+      },
+      {
+        "id": "k04",
+        "route": "reply",
+        "query": "Explain backpropagation. What does it tell us about changing a weight?",
+        "old": [
+          11406,
+          1627,
+          1329
+        ],
+        "new": [
+          2994,
+          1758,
+          1714
+        ],
+        "ref": [
+          2994,
+          1758,
+          10974
+        ]
+      },
+      {
+        "id": "k05",
+        "route": "reply",
+        "query": "I'm using a recurrent network for character-level text generation. How does it generate one character at a time?",
+        "old": [
+          1829,
+          11495,
+          11517
+        ],
+        "new": [
+          3550,
+          11496,
+          11517
+        ],
+        "ref": [
+          11495,
+          11517,
+          1314
+        ]
+      },
+      {
+        "id": "k06",
+        "route": "raw",
+        "query": "Why subtract one frame from the next?",
+        "old": [
+          1221,
+          3581,
+          3531
+        ],
+        "new": [
+          1221,
+          3531,
+          3581
+        ],
+        "ref": [
+          11440,
+          3531,
+          11437
+        ]
+      },
+      {
+        "id": "k07",
+        "route": "reply",
+        "query": "I'm picking a PhD advisor. Why is that choice so important?",
+        "old": [
+          10813,
+          3406,
+          13121
+        ],
+        "new": [
+          10814,
+          10810,
+          10839
+        ],
+        "ref": [
+          10814,
+          10839,
+          10827
+        ]
+      },
+      {
+        "id": "k08",
+        "route": "reply",
+        "query": "I use tanh neurons. How can I tell if they're saturated?",
+        "old": [
+          11677,
+          11402,
+          1593
+        ],
+        "new": [
+          1485,
+          3187,
+          1523
+        ],
+        "ref": [
+          1485,
+          3187,
+          1491
+        ]
+      },
+      {
+        "id": "k09",
+        "route": "reply",
+        "query": "I'm comparing vibe coding with responsible use of coding agents. How do they differ?",
+        "old": [
+          13086,
+          3469,
+          1358
+        ],
+        "new": [
+          10955,
+          1112,
+          11175
+        ],
+        "ref": [
+          1112,
+          10955,
+          11177
+        ]
+      },
+      {
+        "id": "s01",
+        "route": "reply",
+        "query": "The oracle called Socrates wise. Why, if he claimed to know so little?",
+        "old": [
+          89,
+          28,
+          24
+        ],
+        "new": [
+          215,
+          22,
+          2910
+        ],
+        "ref": [
+          215,
+          22,
+          2910
+        ]
+      },
+      {
+        "id": "s02",
+        "route": "reply",
+        "query": "Socrates had a chance to escape from prison. Why refuse it?",
+        "old": [
+          10755,
+          2898,
+          203
+        ],
+        "new": [
+          180,
+          448,
+          143
+        ],
+        "ref": [
+          111,
+          163,
+          103
+        ]
+      },
+      {
+        "id": "s03",
+        "route": "reply",
+        "query": "I'm thinking about divine approval and piety. Does the first make an act pious or does the second explain the first?",
+        "old": [
+          189,
+          215,
+          218
+        ],
+        "new": [
+          189,
+          222,
+          211
+        ],
+        "ref": [
+          189,
+          222,
+          211
+        ]
+      },
+      {
+        "id": "s04",
+        "route": "reply",
+        "query": "Suppose I know absolutely nothing about a subject. How could I even search for it?",
+        "old": [
+          2912,
+          2908,
+          10781
+        ],
+        "new": [
+          2897,
+          2941,
+          10718
+        ],
+        "ref": [
+          2897,
+          10729,
+          2941
+        ]
+      },
+      {
+        "id": "s05",
+        "route": "reply",
+        "query": "Socrates compares public speaking to cooking. Why compare those two?",
+        "old": [
+          10652,
+          10649,
+          456
+        ],
+        "new": [
+          353,
+          509,
+          512
+        ],
+        "ref": [
+          353,
+          365,
+          364
+        ]
+      },
+      {
+        "id": "s06",
+        "route": "raw",
+        "query": "Which is worse and why?",
+        "old": [
+          10692,
+          601,
+          414
+        ],
+        "new": [
+          414,
+          10667,
+          48
+        ],
+        "ref": [
+          379,
+          407,
+          437
+        ]
+      },
+      {
+        "id": "s07",
+        "route": "reply",
+        "query": "Tell me about the boy solving a geometry problem. What does that example show about learning?",
+        "old": [
+          10636,
+          10635,
+          2901
+        ],
+        "new": [
+          2904,
+          2913,
+          2909
+        ],
+        "ref": [
+          2904,
+          2913,
+          2912
+        ]
+      },
+      {
+        "id": "s08",
+        "route": "reply",
+        "query": "Let's discuss philosophers and death. Why should they be prepared for it?",
+        "old": [
+          2964,
+          10662,
+          117
+        ],
+        "new": [
+          10602,
+          2964,
+          10728
+        ],
+        "ref": [
+          10586,
+          10602,
+          10603
+        ]
+      },
+      {
+        "id": "s09",
+        "route": "reply",
+        "query": "I'm torn between trusting an expert and following the majority. Why listen to the former?",
+        "old": [
+          166,
+          90,
+          10636
+        ],
+        "new": [
+          136,
+          478,
+          334
+        ],
+        "ref": [
+          136,
+          478,
+          339
+        ]
+      },
+      {
+        "id": "t01",
+        "route": "reply",
+        "query": "Let's talk about matter we can't see. How do we infer its presence?",
+        "old": [
+          13022,
+          13304,
+          13727
+        ],
+        "new": [
+          13304,
+          13663,
+          12012
+        ],
+        "ref": [
+          13663,
+          13304,
+          12054
+        ]
+      },
+      {
+        "id": "t02",
+        "route": "reply",
+        "query": "Explain dark energy. What is it doing to the expansion of the universe?",
+        "old": [
+          12057,
+          12932,
+          12463
+        ],
+        "new": [
+          12182,
+          12057,
+          12932
+        ],
+        "ref": [
+          14285,
+          12182,
+          12057
+        ]
+      },
+      {
+        "id": "t03",
+        "route": "reply",
+        "query": "Earth still attracts astronauts in orbit. Why do they appear weightless then?",
+        "old": [
+          12738,
+          12153,
+          13349
+        ],
+        "new": [
+          12738,
+          12153,
+          13909
+        ],
+        "ref": [
+          12738,
+          12153,
+          13985
+        ]
+      },
+      {
+        "id": "t04",
+        "route": "raw",
+        "query": "What causes the bulge on the opposite side?",
+        "old": [
+          13790,
+          12604,
+          12765
+        ],
+        "new": [
+          13790,
+          13202,
+          13832
+        ],
+        "ref": [
+          13201,
+          13202,
+          13212
+        ]
+      },
+      {
+        "id": "t05",
+        "route": "reply",
+        "query": "I've heard astronomers use the term parsec. What does it actually measure?",
+        "old": [
+          12171,
+          13780,
+          13303
+        ],
+        "new": [
+          14455,
+          12171,
+          13303
+        ],
+        "ref": [
+          14455,
+          13502,
+          13659
+        ]
+      },
+      {
+        "id": "t06",
+        "route": "reply",
+        "query": "Imagine an asteroid headed for Earth. How could we prevent it from hitting us?",
+        "old": [
+          13990,
+          13175,
+          12516
+        ],
+        "new": [
+          12005,
+          13380,
+          11915
+        ],
+        "ref": [
+          13380,
+          13376,
+          13175
+        ]
+      },
+      {
+        "id": "t07",
+        "route": "reply",
+        "query": "Let's talk about storms. Why do they rotate differently north and south of the equator?",
+        "old": [
+          12197,
+          13184,
+          12503
+        ],
+        "new": [
+          12197,
+          13184,
+          13183
+        ],
+        "ref": [
+          12197,
+          13184,
+          13183
+        ]
+      },
+      {
+        "id": "t08",
+        "route": "reply",
+        "query": "I'm looking at a star's spectrum. What can it tell us about composition?",
+        "old": [
+          13276,
+          13614,
+          13659
+        ],
+        "new": [
+          12688,
+          13614,
+          13711
+        ],
+        "ref": [
+          13614,
+          13724,
+          12638
+        ]
+      },
+      {
+        "id": "t09",
+        "route": "reply",
+        "query": "Someone spotted an unidentified flying object. Why isn't that evidence of aliens?",
+        "old": [
+          13022,
+          13023,
+          11864
+        ],
+        "new": [
+          12004,
+          13022,
+          12396
+        ],
+        "ref": [
+          13022,
+          12004,
+          13023
+        ]
+      }
+    ]
+  }
+}

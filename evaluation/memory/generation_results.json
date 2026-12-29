@@ -1,0 +1,147 @@
+{
+  "E5": {
+    "grades": {
+      "A": 5,
+      "L": 4,
+      "M": 2,
+      "P": 13,
+      "E": 1
+    },
+    "gained": [],
+    "lost": [],
+    "calls": 45,
+    "cost": 9949175,
+    "median_ms": 5543,
+    "inputs": 51377,
+    "extra_cited": 0,
+    "results": {
+      "aurelius1": "A",
+      "aurelius2": "L",
+      "aurelius3": "M",
+      "aurelius4": "P",
+      "aurelius5": "E",
+      "graham1": "P",
+      "graham2": "L",
+      "graham3": "L",
+      "graham4": "P",
+      "graham5": "P",
+      "karpathy1": "A",
+      "karpathy2": "M",
+      "karpathy3": "P",
+      "karpathy4": "P",
+      "karpathy5": "A",
+      "socrates1": "P",
+      "socrates2": "P",
+      "socrates3": "P",
+      "socrates4": "P",
+      "socrates5": "P",
+      "tyson1": "A",
+      "tyson2": "L",
+      "tyson3": "P",
+      "tyson4": "P",
+      "tyson5": "A"
+    }
+  },
+  "E5 six": {
+    "grades": {
+      "A": 2,
+      "P": 17,
+      "E": 2,
+      "L": 4
+    },
+    "gained": [
+      "aurelius2",
+      "karpathy2",
+      "karpathy5",
+      "tyson1",
+      "tyson2"
+    ],
+    "lost": [
+      "karpathy3"
+    ],
+    "calls": 46,
+    "cost": 13853225,
+    "median_ms": 5930,
+    "inputs": 75633,
+    "extra_cited": 13,
+    "results": {
+      "aurelius1": "A",
+      "aurelius2": "P",
+      "aurelius3": "E",
+      "aurelius4": "P",
+      "aurelius5": "E",
+      "graham1": "P",
+      "graham2": "L",
+      "graham3": "L",
+      "graham4": "P",
+      "graham5": "P",
+      "karpathy1": "A",
+      "karpathy2": "P",
+      "karpathy3": "L",
+      "karpathy4": "P",
+      "karpathy5": "P",
+      "socrates1": "P",
+      "socrates2": "P",
+      "socrates3": "P",
+      "socrates4": "P",
+      "socrates5": "P",
+      "tyson1": "P",
+      "tyson2": "P",
+      "tyson3": "P",
+      "tyson4": "P",
+      "tyson5": "L"
+    }
+  },
+  "Hybrid extra": {
+    "grades": {
+      "P": 17,
+      "L": 6,
+      "A": 1,
+      "M": 1
+    },
+    "gained": [
+      "aurelius1",
+      "aurelius2",
+      "aurelius5",
+      "graham2",
+      "karpathy2",
+      "tyson2"
+    ],
+    "lost": [
+      "graham1",
+      "karpathy3"
+    ],
+    "calls": 50,
+    "cost": 14831925,
+    "median_ms": 5836,
+    "inputs": 79465,
+    "extra_cited": 15,
+    "results": {
+      "aurelius1": "P",
+      "aurelius2": "P",
+      "aurelius3": "L",
+      "aurelius4": "P",
+      "aurelius5": "P",
+      "graham1": "A",
+      "graham2": "P",
+      "graham3": "L",
+      "graham4": "P",
+      "graham5": "P",
+      "karpathy1": "L",
+      "karpathy2": "P",
+      "karpathy3": "L",
+      "karpathy4": "P",
+      "karpathy5": "L",
+      "socrates1": "P",
+      "socrates2": "P",
+      "socrates3": "P",
+      "socrates4": "P",
+      "socrates5": "P",
+      "tyson1": "L",
+      "tyson2": "P",
+      "tyson3": "P",
+      "tyson4": "P",
+      "tyson5": "M"
+    }
+  }
+}

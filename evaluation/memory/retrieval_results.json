@@ -1,0 +1,570 @@
+{
+  "name_changes": {
+    "aurelius1": [
+      false,
+      true
+    ],
+    "aurelius2": [
+      false,
+      true
+    ],
+    "aurelius3": [
+      false,
+      false
+    ],
+    "aurelius5": [
+      true,
+      true
+    ],
+    "graham1": [
+      true,
+      true
+    ],
+    "graham2": [
+      false,
+      false
+    ],
+    "graham3": [
+      false,
+      true
+    ],
+    "karpathy1": [
+      false,
+      false
+    ],
+    "karpathy3": [
+      true,
+      false
+    ],
+    "socrates1": [
+      true,
+      true
+    ],
+    "socrates2": [
+      true,
+      true
+    ],
+    "socrates3": [
+      true,
+      true
+    ],
+    "socrates4": [
+      true,
+      true
+    ],
+    "socrates5": [
+      true,
+      true
+    ],
+    "tyson1": [
+      false,
+      true
+    ],
+    "tyson3": [
+      true,
+      true
+    ]
+  },
+  "sensitivity": {
+    "E5": {
+      "hits": 14,
+      "gained": [],
+      "lost": [],
+      "mean_chars": 1763
+    },
+    "BM25": {
+      "hits": 10,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "karpathy2",
+        "tyson2"
+      ],
+      "lost": [
+        "aurelius4",
+        "aurelius5",
+        "graham1",
+        "karpathy3",
+        "socrates2",
+        "socrates3",
+        "socrates4",
+        "socrates5"
+      ],
+      "mean_chars": 1831
+    },
+    "Hybrid": {
+      "hits": 15,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "karpathy2",
+        "tyson2"
+      ],
+      "lost": [
+        "karpathy3",
+        "socrates2",
+        "socrates4"
+      ],
+      "mean_chars": 1773
+    },
+    "Rerank": {
+      "hits": 15,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "graham2",
+        "graham3",
+        "karpathy2"
+      ],
+      "lost": [
+        "graham1",
+        "karpathy3",
+        "karpathy4",
+        "socrates2"
+      ],
+      "mean_chars": 1867
+    },
+    "E5 six": {
+      "hits": 18,
+      "gained": [
+        "aurelius2",
+        "karpathy5",
+        "tyson2",
+        "tyson5"
+      ],
+      "lost": [],
+      "mean_chars": 3586
+    },
+    "Hybrid six": {
+      "hits": 18,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "karpathy2",
+        "tyson2"
+      ],
+      "lost": [],
+      "mean_chars": 3633
+    },
+    "Rerank six": {
+      "hits": 20,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "graham2",
+        "graham3",
+        "karpathy2",
+        "tyson1",
+        "tyson2"
+      ],
+      "lost": [
+        "socrates2"
+      ],
+      "mean_chars": 3772
+    },
+    "Hybrid extra": {
+      "hits": 18,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "karpathy2",
+        "tyson2"
+      ],
+      "lost": [],
+      "mean_chars": 3629
+    },
+    "Rerank extra": {
+      "hits": 20,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "graham2",
+        "graham3",
+        "karpathy2",
+        "tyson2"
+      ],
+      "lost": [],
+      "mean_chars": 3724
+    },
+    "Pool": {
+      "hits": 25,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "aurelius3",
+        "graham2",
+        "graham3",
+        "karpathy1",
+        "karpathy2",
+        "karpathy5",
+        "tyson1",
+        "tyson2",
+        "tyson5"
+      ],
+      "lost": [],
+      "mean_chars": 22280
+    }
+  },
+  "chat": {
+    "E5": {
+      "hits": 14,
+      "gained": [],
+      "lost": [],
+      "mean_chars": 1763
+    },
+    "BM25": {
+      "hits": 10,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "karpathy2",
+        "tyson2"
+      ],
+      "lost": [
+        "aurelius4",
+        "aurelius5",
+        "graham1",
+        "karpathy3",
+        "socrates2",
+        "socrates3",
+        "socrates4",
+        "socrates5"
+      ],
+      "mean_chars": 1831
+    },
+    "Hybrid": {
+      "hits": 15,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "karpathy2",
+        "tyson2"
+      ],
+      "lost": [
+        "karpathy3",
+        "socrates2",
+        "socrates4"
+      ],
+      "mean_chars": 1773
+    },
+    "Rerank": {
+      "hits": 15,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "graham2",
+        "graham3",
+        "karpathy2"
+      ],
+      "lost": [
+        "graham1",
+        "karpathy3",
+        "karpathy4",
+        "socrates2"
+      ],
+      "mean_chars": 1867
+    },
+    "E5 six": {
+      "hits": 17,
+      "gained": [
+        "aurelius2",
+        "karpathy5",
+        "tyson2"
+      ],
+      "lost": [],
+      "mean_chars": 3586
+    },
+    "Hybrid six": {
+      "hits": 18,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "karpathy2",
+        "tyson2"
+      ],
+      "lost": [],
+      "mean_chars": 3633
+    },
+    "Rerank six": {
+      "hits": 20,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "graham2",
+        "graham3",
+        "karpathy2",
+        "tyson1",
+        "tyson2"
+      ],
+      "lost": [
+        "socrates2"
+      ],
+      "mean_chars": 3772
+    },
+    "Hybrid extra": {
+      "hits": 18,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "karpathy2",
+        "tyson2"
+      ],
+      "lost": [],
+      "mean_chars": 3629
+    },
+    "Rerank extra": {
+      "hits": 20,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "graham2",
+        "graham3",
+        "karpathy2",
+        "tyson2"
+      ],
+      "lost": [],
+      "mean_chars": 3724
+    },
+    "Pool": {
+      "hits": 24,
+      "gained": [
+        "aurelius1",
+        "aurelius2",
+        "aurelius3",
+        "graham2",
+        "graham3",
+        "karpathy1",
+        "karpathy2",
+        "karpathy5",
+        "tyson1",
+        "tyson2"
+      ],
+      "lost": [],
+      "mean_chars": 22280
+    }
+  },
+  "regression": {
+    "E5": {
+      "hits": 41,
+      "gained": [],
+      "lost": [],
+      "mean_chars": 1775
+    },
+    "BM25": {
+      "hits": 27,
+      "gained": [
+        "aurelius06",
+        "graham14",
+        "socrates01",
+        "socrates02",
+        "socrates17",
+        "tyson03",
+        "tyson07",
+        "tyson18"
+      ],
+      "lost": [
+        "aurelius09",
+        "aurelius10",
+        "aurelius11",
+        "graham07",
+        "graham08",
+        "graham09",
+        "graham12",
+        "karpathy03",
+        "karpathy08",
+        "karpathy09",
+        "karpathy10",
+        "karpathy12",
+        "karpathy14",
+        "karpathy16",
+        "socrates07",
+        "socrates11",
+        "socrates18",
+        "tyson05",
+        "tyson08",
+        "tyson09",
+        "tyson11",
+        "tyson17"
+      ],
+      "mean_chars": 1766
+    },
+    "Hybrid": {
+      "hits": 41,
+      "gained": [
+        "aurelius06",
+        "graham14",
+        "socrates01",
+        "socrates02",
+        "socrates05",
+        "socrates17",
+        "tyson18"
+      ],
+      "lost": [
+        "aurelius09",
+        "aurelius10",
+        "karpathy09",
+        "karpathy10",
+        "karpathy16",
+        "socrates07",
+        "tyson09"
+      ],
+      "mean_chars": 1823
+    },
+    "Rerank": {
+      "hits": 44,
+      "gained": [
+        "aurelius05",
+        "aurelius06",
+        "aurelius15",
+        "graham02",
+        "graham14",
+        "socrates01",
+        "socrates15",
+        "socrates17",
+        "tyson03",
+        "tyson07",
+        "tyson13",
+        "tyson18"
+      ],
+      "lost": [
+        "graham09",
+        "karpathy08",
+        "karpathy09",
+        "karpathy10",
+        "karpathy16",
+        "socrates11",
+        "socrates13",
+        "tyson05",
+        "tyson17"
+      ],
+      "mean_chars": 2013
+    },
+    "E5 six": {
+      "hits": 45,
+      "gained": [
+        "graham02",
+        "graham14",
+        "socrates05",
+        "tyson18"
+      ],
+      "lost": [],
+      "mean_chars": 3596
+    },
+    "Hybrid six": {
+      "hits": 49,
+      "gained": [
+        "aurelius06",
+        "graham14",
+        "socrates01",
+        "socrates02",
+        "socrates05",
+        "socrates17",
+        "tyson03",
+        "tyson07",
+        "tyson18"
+      ],
+      "lost": [
+        "tyson09"
+      ],
+      "mean_chars": 3564
+    },
+    "Rerank six": {
+      "hits": 51,
+      "gained": [
+        "aurelius05",
+        "aurelius06",
+        "aurelius13",
+        "aurelius15",
+        "graham02",
+        "graham14",
+        "socrates01",
+        "socrates02",
+        "socrates05",
+        "socrates12",
+        "socrates15",
+        "socrates17",
+        "tyson03",
+        "tyson07",
+        "tyson13",
+        "tyson18"
+      ],
+      "lost": [
+        "karpathy09",
+        "karpathy10",
+        "karpathy16",
+        "socrates11",
+        "tyson05",
+        "tyson17"
+      ],
+      "mean_chars": 3955
+    },
+    "Hybrid extra": {
+      "hits": 50,
+      "gained": [
+        "aurelius06",
+        "graham14",
+        "socrates01",
+        "socrates02",
+        "socrates05",
+        "socrates17",
+        "tyson03",
+        "tyson07",
+        "tyson18"
+      ],
+      "lost": [],
+      "mean_chars": 3540
+    },
+    "Rerank extra": {
+      "hits": 56,
+      "gained": [
+        "aurelius05",
+        "aurelius06",
+        "aurelius13",
+        "aurelius15",
+        "graham02",
+        "graham14",
+        "socrates01",
+        "socrates02",
+        "socrates05",
+        "socrates15",
+        "socrates17",
+        "tyson03",
+        "tyson07",
+        "tyson13",
+        "tyson18"
+      ],
+      "lost": [],
+      "mean_chars": 3787
+    },
+    "Pool": {
+      "hits": 59,
+      "gained": [
+        "aurelius05",
+        "aurelius06",
+        "aurelius13",
+        "aurelius15",
+        "graham02",
+        "graham06",
+        "graham14",
+        "socrates01",
+        "socrates02",
+        "socrates05",
+        "socrates12",
+        "socrates15",
+        "socrates17",
+        "tyson03",
+        "tyson07",
+        "tyson13",
+        "tyson15",
+        "tyson18"
+      ],
+      "lost": [],
+      "mean_chars": 21606
+    }
+  },
+  "median_stage_ms": [
+    66.13,
+    10.07,
+    4731.1
+  ]
+}

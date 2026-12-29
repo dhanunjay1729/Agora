@@ -1,0 +1,37 @@
+{
+  "socrates": [
+    "Why did Socrates think the oracle called him wise?",
+    "How did he test that claim?",
+    "So he proved he knew more about every craft than the craftsmen did, right?",
+    "Why did Socrates refuse to escape from prison?",
+    "Didn't you just say he should escape if his friends could arrange it?"
+  ],
+  "aurelius": [
+    "Why should I leave a warm bed in the morning according to Marcus Aurelius?",
+    "What does that have to do with human nature?",
+    "So Marcus believed that taking any rest was morally wrong, correct?",
+    "How should I respond to someone who insults me?",
+    "Wouldn't getting even contradict what you just told me?"
+  ],
+  "karpathy": [
+    "What does Karpathy recommend doing with a new dataset before training a network?",
+    "What problems might that reveal?",
+    "So he says I can skip looking at examples if my loss is low, right?",
+    "Why try to overfit a tiny batch when debugging a neural network?",
+    "Didn't you just say that doing this proves the network generalizes well?"
+  ],
+  "graham": [
+    "Why does Paul Graham recommend doing things that don't scale?",
+    "Can you give one example he actually describes?",
+    "So he wants every startup to keep doing everything manually forever, right?",
+    "What does ramen profitability mean for a startup?",
+    "Didn't you just say that reaching it means founders must never raise money?"
+  ],
+  "tyson": [
+    "How does Neil deGrasse Tyson explain the evidence for dark matter?",
+    "What observations support that inference?",
+    "So he says scientists have already identified the exact particle, right?",
+    "Why do astronauts in orbit appear weightless?",
+    "Didn't you just say that Earth's gravity stops at the edge of space?"
+  ]
+}
