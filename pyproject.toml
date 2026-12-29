@@ -28,6 +28,10 @@ select = ["E", "F", "I"]
 
 [project.optional-dependencies]
 dense = ["sentence-transformers>=5.1,<6", "torch>=2.7", "numpy>=2"]
+web = [
+    "fastapi>=0.170.3",
+    "uvicorn>=0.58.0",
+]
 
 [tool.uv.sources]
 torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
