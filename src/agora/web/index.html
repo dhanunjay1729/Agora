@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Agora · Conversations</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header><a href="/">Agora</a><span id="mode">Connecting…</span></header>
+  <main>
+    <section id="gallery">
+      <h1>Who’s on your mind?</h1>
+      <p>Explore a question through someone else’s work. Open any citation to read the original passage.</p>
+      <nav aria-label="Filter by field"></nav>
+      <div id="people"></div>
+    </section>
+    <section id="chat" hidden></section>
+    <p role="alert" id="error"></p>
+  </main>
+</body>
+</html>
