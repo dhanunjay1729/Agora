@@ -123,9 +123,9 @@ including earlier assistant assertions. Cite only the exact current evidence key
     if voice and profiles is None:
         raise ValueError("Voice requires profiles")
     if profiles is not None:
-        from agora.personality import focused_system, guided_system
+        from agora.personality import conversational_system, guided_system
 
-        system = (focused_system if voice else guided_system)(system, request, profiles)
+        system = (conversational_system if voice else guided_system)(system, request, profiles)
     history = replies(request)
     if history:
         system = system.replace("never as evidence.", "never as factual evidence.")

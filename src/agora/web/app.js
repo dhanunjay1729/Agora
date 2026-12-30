@@ -89,9 +89,9 @@ async function openChat(person, live, fresh = false) {
     "Free passage search. Matches may be unrelated. No AI answer is generated."), feed, status);
   if (chatMode !== "standard") {
     const note = chatMode === "voice"
-      ? "First-person advice is simulated interpretation, never a direct quotation."
-      : "Reasoning guidance draws on verified passages.";
-    chat.insertBefore(element("p", note + " Standard replies apply when no profile matches."), feed);
+      ? "First-person advice is a simulation based on the cited passages."
+      : "Reasoning guidance applies when a passage matches a verified profile.";
+    chat.insertBefore(element("p", note), feed);
   }
   let session, previous = "";
   function render(question, turn) {

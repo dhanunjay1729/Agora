@@ -26,8 +26,8 @@ may leave reservations in the shared ledger. No command automatically retries.
 ```
 
 For experimental simulated speech, run `.venv/bin/agora chat --person socrates --live --voice`
-from this checkout. Voice guidance activates only when a retrieved passage
-matches the compiled profile. First-person interpretations are simulated.
+from this checkout. Voice style applies across topics. Specific reasoning cues still
+require an exact passage match. First-person interpretations are simulated.
 A reference like `H1C1` identifies the first claim in the previous assistant
 turn. It supports a statement about the conversation only. Use `/sources N`
 to inspect the saved reply or the source passages for turn N.
@@ -223,5 +223,6 @@ the server. AGORA_CHAT_MODE defaults to standard. Set it to reasoning for
 evidence-matched guidance or voice for simulated first-person interpretation.
 Both require live chat and the checkout's compiled profiles. Restart and refresh
 after changing modes. Each mode uses its own browser session key per person.
-A mode label describes the configuration. When no exact profile passage matches,
-the draft uses standard instructions. The reviewer never receives profile cues.
+A mode label describes the configuration. In voice mode the draft can address
+the user directly even without a profile match. Only matched reasoning cues
+reach the draft. The reviewer never receives profile cues or style instructions.

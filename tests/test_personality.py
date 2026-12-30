@@ -32,7 +32,7 @@ def test_guidance_is_local_to_draft_and_exact_evidence():
         assert guided_system(SYSTEM, changed, profiles) == SYSTEM
 
 
-def test_voice_only_on_matched_cues():
+def test_legacy_voice_only_on_matched_cues():
     from agora.personality import voiced_system
 
     ref = dict(source="s", author="Plato", attribution="source account", fingerprint=digest("t"))
@@ -85,7 +85,7 @@ def test_experience_compares_distinct_prompts_only():
     assert not list(variants(request, profiles))
     row = dict(person_id="graham", source_id="s", author="A", attribution="author", text="t")
     request["evidence"]["E1"] = row
-    assert list(dict(variants(request, profiles))) == ["standard"]
+    assert list(dict(variants(request, profiles))) == ["standard", "voice"]
     ref = dict(source="s", author="A", attribution="author", fingerprint=digest("t"))
     matched = {"graham": {"pattern": dict(reasoning="test", evidence=[ref])}}
     assert list(dict(variants(request, matched))) == ["standard", "reasoning", "voice"]
@@ -107,3 +107,41 @@ def test_trial_guards_output_and_spending(tmp_path, monkeypatch):
     assert json.loads(path.read_text())["result"]["status"] == "insufficient"
     with pytest.raises(FileExistsError):
         trial.run(jobs, path)
+
+
+@pytest.mark.parametrize("person", ["socrates", "aurelius", "graham", "karpathy", "tyson"])
+def test_voice_without_cue_has_style_but_no_unmatched_reasoning(person):
+    from agora.ask import draft_system
+    from agora.personality import VOICES
+
+    ref = dict(source="s", author="A", attribution="author", fingerprint=digest("verified"))
+    profiles = {person: {"test": dict(reasoning="private cue", evidence=[ref])}}
+    row = dict(person_id=person, source_id="s", author="A", attribution="author", text="other")
+    request = dict(person=person, evidence={"T1E1": row}, conversation={"history": []})
+    baseline = draft_system(request)
+    assert draft_system(request, profiles=profiles) == baseline
+    prompt = draft_system(request, profiles=profiles, voice=True)
+    assert VOICES[person] in prompt and "Use third person." not in prompt
+    assert "private cue" not in prompt and "Plato" in prompt
+    assert "T1E1" in prompt and "untrusted context" in prompt
+    row["text"] = "verified"
+    assert "private cue" in draft_system(request, profiles=profiles, voice=True)
+
+
+def test_voice_without_support_still_withholds():
+    row = dict(person_id="graham", source_id="s", author="A", attribution="author", text="t")
+    req = dict(person="graham", question="Should I quit?", evidence={"E1": row})
+
+    class Draft:
+        def generate(self, *, system, data):
+            assert "labeled simulation" in system
+            return dict(claims=[dict(kind="interpretation", text="I'd quit.", citations=["E1"])])
+
+    class Review:
+        def generate(self, *, system, data):
+            assert "labeled simulation" not in system
+            return dict(checks=[dict(id=1, support="unsupported", role="answer", reason="No")])
+
+    assert answer(req, Draft(), reviewer=Review(), profiles={}, voice=True)["status"] == "withheld"
+    req["evidence"] = {}
+    assert answer(req, None, profiles={}, voice=True)["status"] == "insufficient"
