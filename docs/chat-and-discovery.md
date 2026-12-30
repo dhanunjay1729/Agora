@@ -208,3 +208,20 @@ comparison. With local captures, run `.venv/bin/python -m evaluation.autonomous.
 for an offline replay. Adding `--live` pays for missing search records and
 fetches uncached pages. The ignored .data/autonomous6611 directory contains
 the raw captures, search responses and per-person batches.
+
+## Web personality modes
+
+From the checkout with the web and dense dependencies, E5 and the index installed,
+start the local server with the following command.
+
+```sh
+.venv/bin/uvicorn agora.api:local_app --factory --host 127.0.0.1
+```
+
+The default is free passage preview. For paid chat set AGORA_LIVE=1 when starting
+the server. AGORA_CHAT_MODE defaults to standard. Set it to reasoning for
+evidence-matched guidance or voice for simulated first-person interpretation.
+Both require live chat and the checkout's compiled profiles. Restart and refresh
+after changing modes. Each mode uses its own browser session key per person.
+A mode label describes the configuration. When no exact profile passage matches,
+the draft uses standard instructions. The reviewer never receives profile cues.

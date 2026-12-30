@@ -12,10 +12,13 @@ async function api(route, body) {
   return response.json();
 }
 
+let chatMode = "standard";
+
 async function init() {
-  const {people, live} = await api("people");
+  const {people, live, mode} = await api("people");
+  chatMode = mode || "standard";
   gallery(people, live);
-  select("#mode").textContent = live ? "Live · paid AI simulation" : "Offline · passage preview";
+  select("#mode").textContent = live ? `Live · paid AI simulation · ${chatMode}` : "Offline · passage preview";
 }
 
 init().catch(() => { error.textContent = "Couldn’t load the collection. Refresh to try again."; });
@@ -53,7 +56,7 @@ function gallery(people, live) {
 
 async function openChat(person, live, fresh = false) {
   const chat = select("#chat");
-  const key = "agora." + person.id;
+  const key = "agora." + person.id + (chatMode === "standard" ? "" : "." + chatMode);
   error.textContent = "";
   select("#gallery").hidden = true;
   chat.hidden = false;
@@ -84,6 +87,12 @@ async function openChat(person, live, fresh = false) {
   chat.replaceChildren(bar, element("h2", person.name), element("p", live ?
     "Paid AI simulation. Questions, recent context and passages go to GPT-6 Luna via Vercel. Conversations are saved locally." :
     "Free passage search. Matches may be unrelated. No AI answer is generated."), feed, status);
+  if (chatMode !== "standard") {
+    const note = chatMode === "voice"
+      ? "First-person advice is simulated interpretation, never a direct quotation."
+      : "Reasoning guidance draws on verified passages.";
+    chat.insertBefore(element("p", note + " Standard replies apply when no profile matches."), feed);
+  }
   let session, previous = "";
   function render(question, turn) {
     const article = element("article");

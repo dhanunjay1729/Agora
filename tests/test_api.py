@@ -27,3 +27,35 @@ def test_preview(tmp_path, monkeypatch):
     response = client.post("/api/ask", json=dict(body, message="second", previous="first"))
     assert response.json() == {"status": "preview", "sources": [{"text": "passage"}]}
     assert client.post("/api/history", json=body).json()["turns"] == []
+
+
+@pytest.mark.parametrize("mode", ["standard", "reasoning", "voice"])
+def test_live_modes(tmp_path, monkeypatch, mode):
+    class Encoder:
+        def fits_query(self, message):
+            return True
+
+    def respond(store, session, message, encoder, **options):
+        assert options["voice"] == (mode == "voice")
+        if mode == "standard":
+            assert options["profiles"] is None
+        else:
+            assert options["profiles"]["graham"]
+        assert options["draft"] is not options["reviewer"]
+        return {"status": "clarify", "message": "Which one?"}
+
+    monkeypatch.setattr(api, "respond", respond)
+    app = api.create_app(tmp_path, live=True, encoder=Encoder(), mode=mode)
+    client = TestClient(app, base_url="http://localhost")
+    assert client.get("/api/people").json()["mode"] == mode
+    session = client.post("/api/start", json={"person": "graham"}).json()
+    body = dict(**session, message="Why?")
+    assert client.post("/api/ask", json=body).json()["status"] == "clarify"
+    assert client.post("/api/ask", json=dict(body, profiles={})).status_code == 422
+
+
+def test_invalid_mode(tmp_path):
+    with pytest.raises(ValueError, match="require live"):
+        api.create_app(tmp_path, mode="voice")
+    with pytest.raises(ValueError, match="Unknown"):
+        api.create_app(tmp_path, live=True, mode="other")

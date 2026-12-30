@@ -13,6 +13,7 @@ from agora.chat_answer import recover_sources, respond
 from agora.chat_retrieval import retrieve_snapshot
 from agora.dense import Encoder
 from agora.gateway import Gateway
+from agora.personality import load_profiles
 
 PEOPLE = {
     "aurelius": ("Marcus Aurelius", "Philosophy"),
@@ -44,7 +45,12 @@ class Citation(Session):
     number: int = Field(gt=0, le=2**63 - 1)
 
 
-def create_app(data_dir=Path(".data"), *, live=False, encoder=None):
+def create_app(data_dir=Path(".data"), *, live=False, encoder=None, mode="standard"):
+    if mode not in ("standard", "reasoning", "voice"):
+        raise ValueError("Unknown conversation mode")
+    if not live and mode != "standard":
+        raise ValueError("Personality modes require live chat")
+    profiles = None if mode == "standard" else load_profiles()
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1"])
     store = ChatStore(data_dir)
@@ -69,6 +75,7 @@ def create_app(data_dir=Path(".data"), *, live=False, encoder=None):
     def people():
         return {
             "live": live,
+            "mode": mode,
             "people": [dict(id=k, name=v[0], domain=v[1]) for k, v in PEOPLE.items()],
         }
 
@@ -119,6 +126,8 @@ def create_app(data_dir=Path(".data"), *, live=False, encoder=None):
                 draft=Gateway(luna=True, contract="draft"),
                 reviewer=Gateway(luna=True, contract="review"),
                 resolve_with=Gateway(luna=True),
+                profiles=profiles,
+                voice=mode == "voice",
             )
             if result["status"] == "clarify":
                 return result
@@ -139,6 +148,10 @@ def local_app():
 
     torch.set_num_threads(min(2, torch.get_num_threads()))
     encoder = Encoder(Path(".data"), key="e5")
-    app = create_app(live=os.getenv("AGORA_LIVE") == "1", encoder=encoder)
+    app = create_app(
+        live=os.getenv("AGORA_LIVE") == "1",
+        encoder=encoder,
+        mode=os.getenv("AGORA_CHAT_MODE", "standard"),
+    )
     app.mount("/", StaticFiles(directory=Path(__file__).with_name("web"), html=True))
     return app
