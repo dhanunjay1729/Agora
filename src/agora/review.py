@@ -18,6 +18,9 @@ contradicted = the cited text states or implies the opposite.
 unsupported = missing evidence, overstated certainty, wrong attribution, or unrelated citation.
 role (separate from support):
 answer = independently answers the actual question or corrects its premise.
+Check what the user wants explained, not just the topic. A related outcome or
+example without a connection to the requested aim, cause or principle is context.
+A clearly labeled inference may supply that connection if the cited text supports it.
 context = relevant background only. dependent = unintelligible or misleading without other claims.
 irrelevant = wrong question, wrong actor for the question, digression or repetition.
 Do not mistake the questioner's assumptions for the speaker's views."""

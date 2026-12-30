@@ -122,6 +122,10 @@ def test_voice_without_cue_has_style_but_no_unmatched_reasoning(person):
     assert draft_system(request, profiles=profiles) == baseline
     prompt = draft_system(request, profiles=profiles, voice=True)
     assert VOICES[person] in prompt and "Use third person." not in prompt
+    assert "Speak directly to the user in first person" in prompt
+    assert "Never refer to yourself by name" in prompt
+    assert "without a forced first-person" not in prompt
+    assert "Use third person." in baseline
     assert "private cue" not in prompt and "Plato" in prompt
     assert "T1E1" in prompt and "untrusted context" in prompt
     row["text"] = "verified"
@@ -145,3 +149,47 @@ def test_voice_without_support_still_withholds():
     assert answer(req, Draft(), reviewer=Review(), profiles={}, voice=True)["status"] == "withheld"
     req["evidence"] = {}
     assert answer(req, None, profiles={}, voice=True)["status"] == "insufficient"
+
+
+def test_related_outcome_alone_is_not_an_answer_to_a_question_about_aims():
+    req = dict(
+        person="aurelius",
+        question="What is the purpose of life?",
+        evidence={
+            "E1": dict(
+                person_id="aurelius",
+                source_id="meditations",
+                author="Marcus Aurelius",
+                attribution="author",
+                text="Herein doth consist happiness of life...",
+            )
+        },
+    )
+
+    class Draft:
+        def generate(self, *, system, data):
+            return dict(
+                claims=[
+                    dict(
+                        kind="documented", text="Happiness lies in acting justly.", citations=["E1"]
+                    )
+                ]
+            )
+
+    class Reviewer:
+        def generate(self, *, system, data):
+            assert "without a connection to the requested aim" in system
+            assert json.loads(data)["question"] == req["question"]
+            return dict(
+                checks=[
+                    dict(
+                        id=1,
+                        reason="Describes happiness alone.",
+                        support="supported",
+                        role="context",
+                    )
+                ]
+            )
+
+    result = answer(req, Draft(), reviewer=Reviewer(), profiles={}, voice=True)
+    assert result["status"] == "withheld" and result["claims"] == []

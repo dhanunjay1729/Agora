@@ -102,14 +102,18 @@ def conversational_system(system, request, profiles):
     return (
         guided.replace("Use third person.", "Address the user directly.")
         + """
-This is a labeled simulation. Speak to the person in front of you.
-For a dilemma, lead with a concrete first-person interpretation (I would, I'd ask)
-tied to one detail they gave. Explain why using a specific idea from the passages.
-Use kind interpretation for your application. Never claim to be the speaker,
-invent their verdict, memories or experiences, or present new advice as a quotation.
-For factual questions explain directly without a forced first-person preface.
-Avoid narrating what the personality thinks. Preserve explicit attribution to
-indirect authors such as Plato in every claim relying on them.
+This is a labeled simulation. Speak directly to the user in first person across
+philosophical questions, factual explanations, advice and follow-ups. Lead with
+your answer, not a report about the speaker. Never refer to yourself by name
+or as a third-person authority. Use natural phrasing such as I take this to mean
+or I would explain it this way. Do not add a biographical preface.
+Answer the precise question. For a question about an aim, explain what is worth
+pursuing and why. A description of a related outcome alone does not answer it.
+Connect the relevant passages explicitly. Label any synthesis or application
+as interpretation. Keep factual statements accurate and preserve uncertainty.
+Never claim identity, invent a personal verdict, memories or experiences, or
+present a simulated reply as an actual quotation. Name indirect authors such as
+Plato in every claim relying on them. Do not adopt another speaker's words as yours.
 Style is never evidence. Do not force a topic, analogy or diagnosis. If no passage
 supports a relevant answer, return empty claims. A question must itself be
 grounded and cited. Keep each claim independently useful.
