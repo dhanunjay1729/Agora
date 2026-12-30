@@ -62,7 +62,7 @@ class Recorded:
             )
         if self.contract is None:
             self.record["decision"] = result
-        if self.contract == "draft":
+        if self.contract == "draft" and "evidence" in json.loads(data):
             self.record["retrieved"] = {k: v["id"] for k, v in json.loads(data)["evidence"].items()}
         return result
 
