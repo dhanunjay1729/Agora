@@ -73,3 +73,19 @@ def test_draft_requires_citations_but_permits_abstention():
     assert "citations" in claims["items"]["required"]
     assert claims["items"]["properties"]["citations"]["minItems"] == 1
     assert "minItems" not in schema(True)["json_schema"]["schema"]["properties"]["checks"]
+
+
+def test_experience_compares_distinct_prompts_only():
+    from agora.personality import load_profiles
+    from evaluation.reasoning.experience import variants
+
+    profiles = load_profiles()
+    assert set(profiles) >= {"socrates", "graham", "aurelius", "tyson", "karpathy"}
+    request = dict(person="graham", evidence={})
+    assert not list(variants(request, profiles))
+    row = dict(person_id="graham", source_id="s", author="A", attribution="author", text="t")
+    request["evidence"]["E1"] = row
+    assert list(dict(variants(request, profiles))) == ["standard"]
+    ref = dict(source="s", author="A", attribution="author", fingerprint=digest("t"))
+    matched = {"graham": {"pattern": dict(reasoning="test", evidence=[ref])}}
+    assert list(dict(variants(request, matched))) == ["standard", "reasoning", "voice"]

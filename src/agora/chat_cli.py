@@ -1,8 +1,6 @@
 """Terminal conversation loop. Only explicitly live questions can reach the Gateway."""
 
-import json
 import sys
-from pathlib import Path
 
 from agora.chat import ChatStore
 from agora.chat_answer import recover_sources, respond
@@ -81,10 +79,9 @@ def run(args):
     if args.voice:
         if not args.live:
             raise ValueError("--voice requires --live")
-        path = Path(__file__).resolve().parents[2] / "evaluation/reasoning/profiles.json"
-        if not path.is_file():
-            raise ValueError("--voice requires the Agora checkout with compiled profiles")
-        profiles = json.loads(path.read_text())
+        from agora.personality import load_profiles
+
+        profiles = load_profiles()
         print("AI simulation · first-person advice is an interpretation, never actual speech.")
     store = ChatStore(args.data_dir)
     session = store.create(args.person) if args.person else args.resume

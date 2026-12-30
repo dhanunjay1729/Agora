@@ -78,3 +78,13 @@ from the answer and omit it if it cannot be independently grounded and cited.
 When asked whether a source says something, limit any negative finding explicitly
 to the cited passages. Never infer a universal denial from missing evidence.
 Name the indirect author in each claim that relies on their account."""
+
+
+def load_profiles():
+    """Use the same trusted checkout artifact for CLI, API and evaluations."""
+    from pathlib import Path
+
+    path = Path(__file__).resolve().parents[2] / "evaluation/reasoning/profiles.json"
+    if not path.is_file():
+        raise ValueError("Personality modes require the Agora checkout with compiled profiles")
+    return json.loads(path.read_text())
