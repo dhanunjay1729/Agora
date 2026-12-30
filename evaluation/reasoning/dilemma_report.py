@@ -32,6 +32,7 @@ def report(rows):
     if len(keys) != 15 or len(pairs) != len(rows) or len(rows) != 30:
         raise ValueError("Expected 15 complete pairs")
     yield "# Agora · Voice comparison"
+    yield "**Known error:** Socrates-2 (new) misattributes the recollection to Cebes."
     yield "Same questions and E5 passages within each pair. One generation per mode."
     yield "First-person markers count I, me, my or mine. They do not establish fidelity."
     table = (

@@ -259,3 +259,14 @@ comparison standard. On job progress, several answers shared a similar opening.
 The reviewer withheld the new Graham job answer and Socrates praise answer.
 It accepted an erroneous attribution to Cebes in Phaedo passage 10720.
 These are delivery and wording metrics, not a blind preference or accuracy score.
+
+### Dialogue attribution control
+
+For a paid reviewer-only replay of the six saved Socrates drafts, use
+`.venv/bin/python -m evaluation.reasoning.dialogue_check --live` with the
+same index and original log. The experimental prompt asks the reviewer to
+trace speaker changes. It still accepted the Cebes attribution (socrates-2,
+new). Cebes asks the closing question in passage 10720. The intervening
+recollection is not his. Two previously delivered answers were withheld
+and another was shortened. The six calls cost USD 0.001769800. This change
+stays out of production. Speaker boundaries remain unresolved.
