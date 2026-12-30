@@ -259,3 +259,105 @@ def test_history_references_exclude_user_rewrites_and_withheld_turns():
     refs = replies(dict(person="graham", conversation=dict(history=history, resolved_question="x")))
     assert list(refs) == ["H2C1"]
     assert refs["H2C1"]["text"] == "reviewed"
+
+
+def test_older_reply_survives_an_unanswered_turn(chat):
+    store, session, encoder, _ = chat
+    respond(
+        store,
+        session,
+        "Suggest a check.",
+        encoder,
+        draft=draft("T1E1", "Check saturation."),
+        reviewer=review(),
+    )
+    respond(
+        store,
+        session,
+        "Predict my loss.",
+        encoder,
+        draft=Provider({"claims": []}),
+        reviewer=review(),
+    )
+    resolver = Provider(dict(action="reply", question="How do I check saturation?"))
+    writer = draft("T3E1")
+    respond(
+        store,
+        session,
+        "How do I do the first check?",
+        encoder,
+        draft=writer,
+        reviewer=review(),
+        resolve_with=resolver,
+    )
+    assert resolver.inputs == [
+        dict(
+            history=["Suggest a check.", "Predict my loss."],
+            earlier_replies=["Check saturation."],
+            reply="",
+            message="How do I do the first check?",
+        )
+    ]
+    assert encoder.queries[-1] == "How do I check saturation?"
+    assert list(writer.inputs[0]["evidence"]) == ["T3E1"]
+
+
+def test_continuity_cases_keep_referents_without_exposing_labels():
+    from agora.resolver import prompt
+    from evaluation.memory.continuity import CASES, baseline, history_for, missing
+
+    assert len(CASES) == 12
+    assert missing(baseline) == ["karpathy", "graham", "tyson", "aurelius"]
+    assert not missing(prompt)
+    for _, _, _, message, *pairs in CASES:
+        assert len(pairs) == 4
+        _, data = prompt(history_for(pairs), message)
+        assert set(data) == {"history", "earlier_replies", "reply", "message"}
+        assert data["earlier_replies"] + [data["reply"]] == [r or "" for _, r in pairs]
+
+
+def test_no_reply_can_be_inferred_from_only_abstentions(chat):
+    store, session, encoder, _ = chat
+    for message in ("Forecast my loss.", "Exactly?"):
+        respond(store, session, message, encoder, draft=Provider({"claims": []}), reviewer=review())
+    before = encoder.queries.copy()
+    result = respond(
+        store,
+        session,
+        "What did you say?",
+        encoder,
+        draft=draft("T3E1"),
+        reviewer=review(),
+        resolve_with=Provider(dict(action="reply", question="Invented topic?")),
+    )
+    assert result["status"] == "clarify"
+    assert encoder.queries == before
+
+
+def test_older_replies_dropped_on_topic_switch(chat):
+    store, session, encoder, _ = chat
+    for turn in (1, 2):
+        respond(
+            store,
+            session,
+            "Suggest a check.",
+            encoder,
+            draft=draft(f"T{turn}E1", "Check saturation."),
+            reviewer=review(),
+        )
+    message = "How do I tokenize text?"
+    writer = draft("T3E1")
+    auditor = review()
+    respond(
+        store,
+        session,
+        message,
+        encoder,
+        draft=writer,
+        reviewer=auditor,
+        resolve_with=Provider(dict(action="raw", question="Unrelated rewrite")),
+    )
+    for provider in (writer, auditor):
+        assert provider.inputs[0]["conversation"]["history"] == []
+        assert "saturation" not in json.dumps(provider.inputs)
+    assert encoder.queries[-1] == message

@@ -47,14 +47,11 @@ def respond(
     window_query(message, [], 0, encoder)
     resolved = None
     if resolve_with is not None and history:
-        reply = " ".join(c["text"] for c in history[-1]["assistant"])
-        data = dict(history=[t["user"] for t in history], reply=reply, message=message)
-        decision = resolve_with.generate(system=resolver.SYSTEM, data=json.dumps(data))
-        resolver.validate(decision, message)
+        system, data = resolver.prompt(history, message)
+        decision = resolve_with.generate(system=system, data=json.dumps(data))
+        decision = resolver.normalize(decision, data)
         if decision["action"] == "clarify":
             return {"status": "clarify", "message": "Which topic or claim do you mean?"}
-        if decision["action"] == "reply" and not reply:
-            raise ValueError("No previous reply to resolve")
         resolved = decision["question"]
         if decision["action"] == "raw":
             history = []

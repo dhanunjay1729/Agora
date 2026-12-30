@@ -39,3 +39,19 @@ def test_saved_pilot():
     assert report["median_ms"] == sorted(r["ms"] for r in rows)[7]
     assert sum(r["billing"]["charged_nano_usd"] for r in rows) == report["charged_nano_usd"]
     assert 0 < report["charged_nano_usd"] <= luna.CAP
+
+
+@pytest.mark.parametrize(
+    "decision",
+    [
+        None,
+        {},
+        {"action": "clarify", "question": "guessed topic"},
+        {"action": "user", "question": " "},
+        {"action": "unknown", "question": "x"},
+    ],
+)
+def test_uncertain_resolutions_clarify(decision):
+    from agora.resolver import normalize
+
+    assert normalize(decision, {"message": "Which?"}) == dict(action="clarify", question="")
