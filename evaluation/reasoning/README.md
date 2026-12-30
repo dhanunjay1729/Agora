@@ -270,3 +270,18 @@ new). Cebes asks the closing question in passage 10720. The intervening
 recollection is not his. Two previously delivered answers were withheld
 and another was shortened. The six calls cost USD 0.001769800. This change
 stays out of production. Speaker boundaries remain unresolved.
+
+### Phase 10.2 MVP follow-up
+
+In voice mode, a missing first-person marker or a self-name in reviewed prose can
+trigger one constrained edit and one new review. An unsuccessful optional edit
+keeps the original reviewed answer. Rejected drafts were captured locally during
+evaluation only. The earlier 15-pair results predate this change.
+
+A live replay of the mixed-perspective Marcus draft kept its citation and passed
+review after editing (USD 0.000439300, excluding original generation). For the
+Phaedo excerpt above, a manually checked speaker note is tied to the exact text
+and supplied to generation and review. A fresh Socrates honesty trial attributed
+the recollection to Socrates. Review withheld the analogy as unsupported
+(USD 0.000590725). This is one abstention. Other dialogue passages still need
+independent verification.

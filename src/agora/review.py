@@ -27,7 +27,7 @@ Do not mistake the questioner's assumptions for the speaker's views."""
 
 
 def review_data(question, claims, sources):
-    return {
+    data = {
         "question": question,
         "claims": [dict(c, id=i) for i, c in enumerate(claims, 1)],
         "passages": {
@@ -35,6 +35,10 @@ def review_data(question, claims, sources):
             for ref, r in sources.items()
         },
     }
+    for ref, row in sources.items():
+        if "speaker_note" in row:
+            data["passages"][ref]["speaker_note"] = row["speaker_note"]
+    return data
 
 
 def assess(provider, question, claims, sources, *, conversation=None):

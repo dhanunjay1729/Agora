@@ -2,6 +2,7 @@
 
 import json
 import re
+from hashlib import sha256
 from typing import Protocol
 
 from agora.dense import Encoder, dense_search, key_for, unpack
@@ -32,6 +33,10 @@ class Generator(Protocol):
         ...
 
 
+# Jowett, Phaedo, paragraph 139. Chunk IDs can change when the index is rebuilt.
+PHAEDO_DIALOGUE = "881395a13d9c80ebaa502f669bf365f4f8ca5e5018b66ce81b88699d2c48d2fa"
+
+
 def context(person, question, rows):
     if not question.strip():
         raise ValueError("Question cannot be blank")
@@ -45,7 +50,17 @@ def context(person, question, rows):
             attribution = "author"
         else:
             attribution = "source account"
-        evidence[f"E{len(evidence) + 1}"] = {**row, "attribution": attribution}
+        passage = {**row, "attribution": attribution}
+        if (
+            person == "socrates"
+            and row.get("source_id") == "phaedo"
+            and sha256(row["text"].encode()).hexdigest() == PHAEDO_DIALOGUE
+        ):
+            passage["speaker_note"] = (
+                "Cebes agrees at the start and asks the final question. Socrates speaks "
+                "between them, recalling his former understanding of greater and less."
+            )
+        evidence[f"E{len(evidence) + 1}"] = passage
     return {"person": person, "question": question, "evidence": evidence}
 
 

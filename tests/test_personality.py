@@ -261,3 +261,32 @@ def test_edit_preserves_metadata_and_verbatim_quotes(change):
             return {"claims": [{**claim, **change}]}
 
     assert edit_voice(Editor(), "aurelius", [claim]) is None
+
+
+def test_phaedo_speaker_note_reaches_draft_and_review_only_for_verified_text():
+    from agora.ask import context
+    from agora.review import review_data
+
+    text = (
+        "Yes, said Cebes, I think so. Well; but let me tell you something more. There was a "
+        "time when I thought that I understood the meaning of greater and less pretty well; "
+        "and when I saw a great man standing by a little one, I fancied that one was taller "
+        "than the other by a head; or one horse would appear to be greater than another "
+        "horse: and still more clearly did I seem to perceive that ten is two more than "
+        "eight, and that two cubits are more than one, because two is the double of one. And "
+        "what is now your notion of such matters? said Cebes."
+    )
+    row = dict(
+        person_id="socrates",
+        personality="Socrates",
+        author="Plato",
+        speaker=None,
+        source_id="phaedo",
+        text=text,
+    )
+    evidence = context("socrates", "Why?", [row, dict(row, text=text[1:])])["evidence"]
+    note = evidence["E1"]["speaker_note"]
+    assert "Socrates speaks" in note
+    passages = review_data("Why?", [], evidence)["passages"]
+    assert passages["E1"]["speaker_note"] == note
+    assert "speaker_note" not in evidence["E2"] and "speaker_note" not in passages["E2"]
