@@ -89,3 +89,21 @@ def test_experience_compares_distinct_prompts_only():
     ref = dict(source="s", author="A", attribution="author", fingerprint=digest("t"))
     matched = {"graham": {"pattern": dict(reasoning="test", evidence=[ref])}}
     assert list(dict(variants(request, matched))) == ["standard", "reasoning", "voice"]
+
+
+def test_trial_guards_output_and_spending(tmp_path, monkeypatch):
+    from evaluation.reasoning import experience_trial as trial
+
+    def fake_answer(request, draft, reviewer, **kwargs):
+        assert draft.budget is reviewer.budget
+        assert draft.budget.cap == 30_000_000
+        assert draft.budget.max_calls == 48
+        return {"status": "insufficient", "claims": []}
+
+    monkeypatch.setattr(trial, "answer", fake_answer)
+    jobs = [("test", {}, "standard", {})]
+    path = tmp_path / "trial.jsonl"
+    trial.run(jobs, path)
+    assert json.loads(path.read_text())["result"]["status"] == "insufficient"
+    with pytest.raises(FileExistsError):
+        trial.run(jobs, path)

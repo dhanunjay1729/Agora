@@ -210,3 +210,27 @@ delivery, call counts, timing and spend. Provider time sums measured calls per
 case, excluding local retrieval. Phase 7.5 through 7.8 cost $0.077378200 of
 $0.10. Keep voice optional. The benchmark measures grounded applications and
 style markers, not whether people can recognize the speaker or prefer the voice.
+
+## 10.2 · Web personality comparison
+
+Run `.venv/bin/python -m evaluation.reasoning.experience` offline with the
+pilot corpus, current index and E5 installed. The 25 historical E5 turns reuse
+their original evidence, history and resolution. The 15 fresh questions use
+local first-turn retrieval. Exact matches changed both optional prompts on
+8/25 historical and 3/15 fresh inputs (Karpathy 1, Tyson 1 and 2). These
+counts measure activation only. Five fresh prompts intentionally ask about
+unsupported personal claims. A fallback can be appropriate.
+
+`.venv/bin/python -m evaluation.reasoning.experience_trial` prints the plan.
+Only --live spends money. It compares eight matched turns across three modes
+with at most 48 draft/review calls and a USD 0.03 reservation-aware cap.
+The log .data/experience102.jsonl is exclusive. Stop on failure, inspect
+charges and preserve partial records. No automated retry or resolution calls.
+
+Compare answers with mode labels hidden alongside the original question,
+history and cited evidence. Flag unsupported attribution first. Score directness,
+useful application, fidelity to the documented reasoning and naturalness each
+from 0 (absent) through 2 (strong). Record appropriate abstentions separately.
+Compare median summed provider time and total settled cost per mode.
+The voice prompt also changes claim structure. Differences measure the whole
+prompt configuration, not the isolated effect of first-person wording.
