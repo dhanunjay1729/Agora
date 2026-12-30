@@ -193,3 +193,71 @@ def test_related_outcome_alone_is_not_an_answer_to_a_question_about_aims():
 
     result = answer(req, Draft(), reviewer=Reviewer(), profiles={}, voice=True)
     assert result["status"] == "withheld" and result["claims"] == []
+
+
+@pytest.mark.parametrize(
+    "second,support,use_edit",
+    [
+        ("I would act justly.", "supported", True),
+        ("I would act justly.", "unsupported", False),
+        ("I agree. Aurelius teaches justice.", "supported", False),
+        ("Act justly.", "supported", False),
+        (None, None, False),
+        ("I would act justly.", None, False),
+    ],
+)
+def test_voice_edit_is_bounded_and_reviewed(second, support, use_edit):
+    row = dict(person_id="aurelius", source_id="s", author="A", attribution="author", text="t")
+    req = dict(person="aurelius", question="Why?", evidence={"E1": row})
+    first = "I value justice. Marcus Aurelius presents this as happiness."
+    drafts = iter([first, second])
+    checks = iter(["supported", support] if second else ["supported"])
+
+    class Draft:
+        def generate(self, *, system, data):
+            payload = json.loads(data)
+            if "claims" in payload:
+                assert set(payload) == {"person", "claims"}
+                assert payload["claims"][0]["text"].startswith("I value justice.")
+                assert "Edit only" in system
+            else:
+                assert payload == req
+            text = next(drafts)
+            if text is None:
+                raise TimeoutError
+            return dict(claims=[dict(kind="interpretation", text=text, citations=["E1"])])
+
+    class Review:
+        def generate(self, *, system, data):
+            verdict = next(checks)
+            if verdict is None:
+                raise ValueError("invalid review")
+            return dict(checks=[dict(id=1, support=verdict, role="answer", reason="test")])
+
+    result = answer(req, Draft(), reviewer=Review(), profiles={}, voice=True)
+    assert list(drafts) == list(checks) == []
+    assert result["status"] == "answered"
+    assert result["review"][0]["kept"]
+    assert result["claims"][0]["text"] == (second if use_edit else first)
+    assert result["sources"] == req["evidence"]
+
+
+def test_voice_check_preserves_quotes_and_indirect_authors():
+    from agora.personality import voice_mismatch
+
+    quote = dict(kind="quote", text="Marcus Aurelius")
+    assert not voice_mismatch("aurelius", [quote])
+    assert not voice_mismatch("socrates", [dict(kind="interpretation", text="In Plato, I ask.")])
+
+
+@pytest.mark.parametrize("change", [dict(kind="quote"), dict(citations=["E2"]), dict(text="x")])
+def test_edit_preserves_metadata_and_verbatim_quotes(change):
+    from agora.personality import edit_voice
+
+    claim = dict(kind="quote" if "text" in change else "documented", text="abc", citations=["E1"])
+
+    class Editor:
+        def generate(self, **kwargs):
+            return {"claims": [{**claim, **change}]}
+
+    assert edit_voice(Editor(), "aurelius", [claim]) is None

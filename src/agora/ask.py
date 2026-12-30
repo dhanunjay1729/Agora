@@ -141,8 +141,29 @@ def answer(request, provider: Generator, *, reviewer=None, profiles=None, voice=
     if profiles is not None and (reviewer is None or reviewer is provider):
         raise ValueError("Profile guidance requires a separate reviewer")
     system = draft_system(request, profiles=profiles, voice=voice)
-    result = provider.generate(system=system, data=json.dumps(request, ensure_ascii=False))
-    return validate_draft(request, result, provider if reviewer is None else reviewer)
+    data = json.dumps(request, ensure_ascii=False)
+
+    raw = provider.generate(system=system, data=data)
+    result = validate_draft(request, raw, provider if reviewer is None else reviewer)
+    if not voice:
+        return result
+
+    from agora.personality import edit_voice, voice_mismatch
+
+    if not voice_mismatch(request["person"], result["claims"]):
+        return result
+
+    # Style is optional. Never lose reviewed content to a failed or partial edit.
+    try:
+        edited = edit_voice(provider, request["person"], result["claims"])
+        if edited is None:
+            return result
+        retry = validate_draft(request, edited, reviewer)
+    except (ValueError, OSError):
+        return result
+    if retry["status"] != "answered" or voice_mismatch(request["person"], retry["claims"]):
+        return result
+    return {**retry, "status": result["status"]}
 
 
 def check_terms(text, passages):
