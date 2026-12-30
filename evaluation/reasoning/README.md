@@ -234,3 +234,28 @@ from 0 (absent) through 2 (strong). Record appropriate abstentions separately.
 Compare median summed provider time and total settled cost per mode.
 The voice prompt also changes claim structure. Differences measure the whole
 prompt configuration, not the isolated effect of first-person wording.
+
+## 10.2 · Dilemmas across five personalities
+
+Run `.venv/bin/python -m evaluation.reasoning.dilemmas` for an offline plan.
+Only --live sends the synthetic questions and retrieved passages to Luna.
+The one-shot run has a USD 0.05 cap and at most 60 calls. With the original
+ignored log, run `.venv/bin/python -m evaluation.reasoning.dilemma_report`.
+The prior table measures the legacy prompt. The current experience coverage
+script counts distinct style prompts independently of exact reasoning matches.
+
+Each personality got the same two dilemmas plus one topic-specific question.
+Within each pair the question, top-three E5 passages and reviewer were fixed.
+Only 2/15 matched legacy voice cues. Three workers ran 30 drafts in shuffled
+order. One trial per prompt, no resolver or persistent conversation.
+
+| Configuration | Delivered incl. partial | First person drafted | First person delivered | Median provider time | USD |
+|---|---:|---:|---:|---:|---:|
+| Legacy | 12/15 | 1 | 0 | 6.887 s | 0.008425225 |
+| Conversational | 13/15 | 12 | 10 | 6.971 s | 0.008624675 |
+
+On peer praise, Marcus examined human benefit and Karpathy suggested a
+comparison standard. On job progress, several answers shared a similar opening.
+The reviewer withheld the new Graham job answer and Socrates praise answer.
+It accepted an erroneous attribution to Cebes in Phaedo passage 10720.
+These are delivery and wording metrics, not a blind preference or accuracy score.
